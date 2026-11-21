@@ -8,3 +8,6 @@ traceback.log
 
 # Claude Code settings / agents (local only)
 .claude/
+
+# Pokémon Stadium mod: its own download, never part of the game
+Stadium-mod/
