@@ -191,7 +191,8 @@ module BloodDeoxys
     #---------------------------------------------------------------------------
     # The circle closed round this (AFK) player: off to the New Dimension
     #---------------------------------------------------------------------------
-    def abduct(d); @abduct = [d["map_id"].to_i, d["x"].to_i, d["y"].to_i]; end
+    # (never for a game that can't see him)
+    def abduct(d); @abduct = [d["map_id"].to_i, d["x"].to_i, d["y"].to_i] if BloodBoss.released?(:deoxys); end
 
     def do_abduct
       map_id, x, y = @abduct

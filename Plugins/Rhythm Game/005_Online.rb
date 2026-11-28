@@ -85,11 +85,14 @@ module RhythmGame
       puts "[Rhythm] couldn't save pending results: #{e.message}"
     end
 
-    def report(song, difficulty, score)
+    # full_combo: no note missed (and no wrong press) - the server releases
+    # Blood Meloetta for it (handlers/rhythm.js -> blood_meloetta.js)
+    def report(song, difficulty, score, full_combo = false)
       return unless score > 0 && defined?(NetworkClient)
       id = "#{Time.now.to_i.to_s(36)}#{rand(36**6).to_s(36)}"
-      pending << { msg: { action: "rhythm_result", song: song[:file], difficulty: difficulty.to_s, score: score, id: id },
-                   sends: 0, sent_at: nil, conn: nil }
+      msg = { action: "rhythm_result", song: song[:file], difficulty: difficulty.to_s, score: score, id: id }
+      msg[:full_combo] = true if full_combo
+      pending << { msg: msg, sends: 0, sent_at: nil, conn: nil }
       save_pending
       send_pending
       @board_dirty = true

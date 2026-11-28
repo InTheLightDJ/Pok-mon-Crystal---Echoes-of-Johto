@@ -14,22 +14,45 @@
 # missing it's copied from one of CART_SOURCES.
 #===============================================================================
 module PokemonStadium
-  # Stadium1.exe, relative to the game folder (first one found)
-  EXE_PATHS = [
-    "Stadium/Stadium1.exe",
-    "Stadium-mod/port/build/Release/Stadium1.exe",
-    "../Stadium-mod/port/build/Release/Stadium1.exe"
-  ]
+  # The Stadium-mod folder (a separate download from the game), relative to the
+  # game folder: next to it (one level up) or inside it. Everything Stadium needs
+  # lives in there: Stadium1.exe, the Stadium N64 ROM (any .z64/.n64/.v64) and
+  # the Red/Blue/Yellow cart (any .gb/.gbc), both at its top level.
+  MOD_FOLDERS = ["../Stadium-mod", "Stadium-mod"]
+  # Stadium1.exe inside a Stadium-mod folder (first one found)
+  EXE_NAMES = ["Stadium1.exe", "port/build/Release/Stadium1.exe"]
+  EXE_PATHS = MOD_FOLDERS.flat_map { |f| EXE_NAMES.map { |n| "#{f}/#{n}" } }
+  ROM_FOLDERS = MOD_FOLDERS
   # where a Gen 1 cart image can be found if tpak/p1.gb isn't there yet
+  # (after the .gb/.gbc files in ROM_FOLDERS)
   CART_SOURCES = [
-    "Stadium/cart.gb", "Stadium/cart.gbc",
     File.join(ENV["LOCALAPPDATA"].to_s, "EchoesOfJohto-Stadium1", "tpak", "p1.gb")
   ]
+  # Stadium1.exe keeps its own copy of the N64 ROM here once it has been given one
+  STORED_ROM = File.join(ENV["LOCALAPPDATA"].to_s, "EchoesOfJohto-Stadium1", "stadium1.n64.us.1.0.z64")
 
   module_function
 
   def game_dir
     return File.expand_path(".")
+  end
+
+  # files in ROM_FOLDERS with one of these extensions (top level only)
+  def rom_files(exts)
+    ROM_FOLDERS.flat_map do |f|
+      dir = File.expand_path(f, game_dir)
+      next [] if !File.directory?(dir)
+      Dir.children(dir).sort.select { |n| exts.include?(File.extname(n).downcase) }
+                     .map { |n| File.join(dir, n) }
+                     .select { |p| File.file?(p) }
+    end
+  end
+
+  # The N64 ROM to hand to Stadium1.exe, only while it has no copy of its own yet
+  # (it checks the ROM and stores it, so later starts don't need it)
+  def n64_rom
+    return nil if File.file?(STORED_ROM)
+    return rom_files([".z64", ".n64", ".v64"]).find { |p| File.size(p) >= 0x800000 }
   end
 
   def exe_path
@@ -62,7 +85,7 @@ module PokemonStadium
   def ensure_cart(dir)
     cart = File.join(dir, "p1.gb")
     return true if File.file?(cart)
-    CART_SOURCES.each do |src|
+    (rom_files([".gb", ".gbc"]) + CART_SOURCES).each do |src|
       full = File.expand_path(src, game_dir)
       next if !File.file?(full) || File.size(full) < 0x8000
       File.binwrite(cart, File.binread(full))
@@ -100,10 +123,12 @@ module PokemonStadium
     exe = exe.tr("/", "\\")
     # [path, argv0]: run that file directly (a plain string would be split at the
     # spaces in the path as a command line)
+    rom = n64_rom
+    args = rom ? [rom.tr("/", "\\")] : []
     pvp_dir = PokemonStadiumPVP.start
     begin
       pid = Process.spawn({ "STADIUM_TPAK_DIR" => cart_dir.tr("/", "\\"),
-                            "STADIUM_PVP_DIR"  => pvp_dir.tr("/", "\\") }, [exe, exe],
+                            "STADIUM_PVP_DIR"  => pvp_dir.tr("/", "\\") }, [exe, exe], *args,
                           :chdir => File.dirname(exe))
     rescue SystemCallError => e
       PokemonStadiumPVP.finish
@@ -144,7 +169,7 @@ module PokemonStadium
   def play
     exe = exe_path
     if !exe
-      pbMessage(_INTL("Pokémon Stadium isn't installed (Stadium/Stadium1.exe is missing)."))
+      pbMessage(_INTL("Pokémon Stadium isn't installed. Put the Stadium-mod folder next to the game's folder."))
       return false
     end
     dir = tpak_dir

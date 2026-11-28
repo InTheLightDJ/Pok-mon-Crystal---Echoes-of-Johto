@@ -13,9 +13,14 @@
 # sends players back). There the Teleport animation plays and they wake up in
 # the New Dimension (map 508, the blood gods' world), free again.
 #
-# She never leaves on her own. Fly into her for a battle: nothing hurts her,
-# and only a Blood Ball can hold her. The first catch ends her for everyone.
+# She never leaves on her own. Fly into her for a battle: only a player's own
+# Blood Darkrai hurts her (each hit a tenth of her HP; the last strikes her
+# down), and only a Blood Ball can hold her. The first catch ends her.
+# Blood Darkrai (010_BloodDarkrai.rb) is her enemy: on the same map they fight.
+#
+# Only players with BLOOD_SEE_BADGES badges see her (and Blood Darkrai) at all.
 #===============================================================================
+BLOOD_SEE_BADGES          = 8                              # must match SEE_BADGES (server)
 BLOOD_CRESSELIA_SPECIES   = :BLOODCRESSELIA
 BLOOD_CRESSELIA_MOVES     = [:MOONBLAST, :PSYCHIC, :ICEBEAM, :SHADOWBALL]
 BLOOD_CRESSELIA_CHARSET   = "Followers/BLOODCRESSELIA"
@@ -35,7 +40,11 @@ module BloodCresselia
   @played_anim = nil
 
   class << self
-    attr_reader :state
+    attr_reader :state, :char, :sprite
+
+    # she exists only for players with BLOOD_SEE_BADGES badges
+    # (and to a player she was sent after by name, whatever their badges)
+    def visible_to_me?; !!$player && ($player.badge_count >= BLOOD_SEE_BADGES || (@state && me?(@state[:target]))); end
 
     def name
       GameData::Species.exists?(BLOOD_CRESSELIA_SPECIES) ? GameData::Species.get(BLOOD_CRESSELIA_SPECIES).name : "Blood Cresselia"
@@ -54,6 +63,7 @@ module BloodCresselia
       @state = { map_id: d["map_id"].to_i, path: d["path"].map { |p| p.map(&:to_i) },
                  ms_per_tile: [d["ms_per_tile"].to_i, 1].max, exit_dir: d["exit_dir"].to_i,
                  mode: d["mode"].to_s, face: d["face"].to_i, target: d["target"], carrying: d["carrying"],
+                 hp: (d["hp"] || 1).to_i, max_hp: [(d["max_hp"] || 1).to_i, 1].max, dueling: d["dueling"] == true,
                  started: System.unscaled_uptime - (d["elapsed_ms"].to_i / 1000.0) }
       destroy_sprite unless @char && @char.moving? && @char.map.map_id != @state[:map_id]
     end
@@ -106,12 +116,16 @@ module BloodCresselia
     end
 
     def tick
-      hello if online? && $player && Graphics.frame_count % 120 == 0 && $player.badge_count != @badges_sent
+      # on every (re)login, and whenever the badge count changes (a login_ok
+      # listener isn't enough: NetworkAuth._try_login clears them all)
+      now_online = online? && $player
+      hello if now_online && (!@hello_online || (Graphics.frame_count % 120 == 0 && $player.badge_count != @badges_sent))
+      @hello_online = now_online
       start_watch if @caught && free?
       do_drop if @drop && $scene.is_a?(Scene_Map) && !$game_temp.player_transferring && !$game_temp.in_battle
       after_drop if @dropped_to
       watch_tick
-      unless active? && online? && $scene.is_a?(Scene_Map)
+      unless active? && online? && $scene.is_a?(Scene_Map) && visible_to_me?
         destroy_sprite
         return
       end
@@ -166,7 +180,7 @@ module BloodCresselia
         @battle_triggered = true
         battle = pbBloodBossBattle("blood_cresselia", BLOOD_CRESSELIA_SPECIES, BLOOD_CRESSELIA_MOVES,
                                    Battle::BloodCresseliaEncounter, name)
-        clear if battle && battle.boss_caught
+        clear if battle && (battle.boss_caught || battle.boss_defeated)
       end
     end
 
@@ -174,7 +188,7 @@ module BloodCresselia
     # Her Poké Balls (drawn here; the server says what they hit)
     #---------------------------------------------------------------------------
     def add_ball(d)
-      return unless $game_map && d["map_id"].to_i == $game_map.map_id
+      return unless $game_map && d["map_id"].to_i == $game_map.map_id && visible_to_me?
       dir = { 2 => [0, 1], 4 => [-1, 0], 6 => [1, 0], 8 => [0, -1] }[d["dir"].to_i]
       return unless dir
       end_ball(d["id"])
@@ -306,8 +320,14 @@ end
 class Battle::BloodCresseliaEncounter < Battle::BloodMewtwoEncounter
   def net; "blood_cresselia"; end
   def weaknesses; []; end
-  def wounds_text(boss); _INTL("{1} is untouchable! Only a Blood Ball can stop her!", boss.pbThis); end
-  def elsewhere_text; ""; end
+  # a Blood Darkrai of the player's own wounds her (each hit a tenth of her HP)
+  def weak_move?(move, user)
+    return true if user && !user.opposes? && user.isSpecies?(:BLOODDARKRAI)
+    super
+  end
+  def wounds_text(boss); _INTL("{1} is untouchable!", boss.pbThis); end
+  def defeat_text(by); _INTL("{1} struck {2} down!", by, @boss_name); end
+  def elsewhere_text; _INTL("{1} has been wounded elsewhere!", @boss_name); end
 end
 
 #===============================================================================

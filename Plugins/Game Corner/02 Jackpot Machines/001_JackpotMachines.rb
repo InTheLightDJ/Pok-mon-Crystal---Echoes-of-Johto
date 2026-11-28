@@ -49,6 +49,16 @@ module JackpotMachines
   PRIZE_DODGE   = 0.4     # machines 7 and 8
   PING_EVERY    = 60      # seconds; keeps the machine locked while playing
   BONUS_SPINS   = 10      # spins with the bonus icons after a jackpot
+  # a paid Red 777 jackpot: LEGEND_ITEM_CHANCE % to win one of these too (a
+  # Key Item only if it isn't owned yet; the others any time)
+  LEGEND_ITEM_CHANCE = 20
+  LEGEND_ITEMS = %i[
+    METEORITE GRACIDEA GRISEOUSORB GRISEOUSCORE ADAMANTCRYSTAL LUSTROUSGLOBE
+    FLAMEPLATE SPLASHPLATE ZAPPLATE MEADOWPLATE ICICLEPLATE FISTPLATE TOXICPLATE EARTHPLATE SKYPLATE
+    MINDPLATE INSECTPLATE STONEPLATE SPOOKYPLATE DRACOPLATE DREADPLATE IRONPLATE PIXIEPLATE
+    BURNDRIVE SHOCKDRIVE DOUSEDRIVE CHILLDRIVE REVEALGLASS DNASPLICERS PRISONBOTTLE ZYGARDECUBE
+    NSOLARIZER NLUNARIZER RUSTEDSWORD RUSTEDSHIELD REINSOFUNITY
+  ]
 
   # icons on the regular machine's sheet (Graphics/UI/Slot Machine/images)
   BASE_ICONS = { CHERRY: 0, BALL: 1, STARYU: 2, PIKACHU: 3, SQUIRTLE: 4,
@@ -252,6 +262,16 @@ module JackpotMachines
     end
   end
 
+  # a jackpot's legendary item (nil: none this time / none left)
+  def legend_item
+    return nil unless rand(100) < LEGEND_ITEM_CHANCE
+    pool = LEGEND_ITEMS.select do |i|
+      next false unless GameData::Item.exists?(i)
+      !(GameData::Item.get(i).is_key_item? && $bag.has?(i))
+    end
+    pool.sample
+  end
+
   def random_tm
     tms = []
     # this game's TMs are FieldUse = TR in items.txt, so not is_TM?
@@ -305,7 +325,11 @@ module JackpotMachines
   # sends msg and waits for the reply event for the same machine
   def request(msg, reply, frames = 300)
     got = nil
-    cb = NetworkClient.on(reply) { |d| got = d if d['machine'].to_i == msg[:machine] }
+    cb = NetworkClient.on(reply) do |d|
+      next if d['machine'].to_i != msg[:machine]
+      next if msg[:id] && d['id'] && d['id'] != msg[:id]
+      got = d
+    end
     NetworkClient.send_msg(msg)
     frames.times do
       break if got
@@ -323,15 +347,118 @@ module JackpotMachines
   def ping(n);         NetworkClient.send_msg({ action: 'jackpot_ping', machine: n });                   end
   def close(n);        NetworkClient.send_msg({ action: 'jackpot_close', machine: n });                  end
 
-  # the jackpot's Coins, or nil if the server didn't pay it
+  # A Red 777. The server's connection drops now and then (the tunnel), and
+  # Auto Reconnect only reconnects on the map, so a win reconnects by itself
+  # and asks again (WIN_TRIES). Each win has its own id: the server pays an id
+  # once and answers the same again, so asking twice never pays twice. The
+  # win sits in the save ($player.jackpot_claims) until the server answers;
+  # if it can't be reached now it's paid later, on the map, once the game is
+  # back online (claim_late).
+  # Returns the jackpot's Coins, false if the server said no (someone else
+  # has used the machine since), or nil if it couldn't be reached (kept).
+  WIN_TRIES      = 4
+  WIN_RETRY_WAIT = 2.0   # seconds between tries
+
   def win(n)
-    3.times do
-      d = request({ action: 'jackpot_win', machine: n }, 'jackpot_won')
-      return (d['ok'] ? d['amount'].to_i : nil) if d
+    claim = { 'id' => new_claim_id, 'machine' => n, 'late' => false }
+    $player.jackpot_claims << claim
+    WIN_TRIES.times do |i|
+      wait_frames(WIN_RETRY_WAIT) if i > 0
+      next if !online? && !reconnect
+      d = request({ action: 'jackpot_win', machine: n, id: claim['id'] }, 'jackpot_won', 600)
+      next if !d
+      $player.jackpot_claims.delete(claim)
+      return d['ok'] ? d['amount'].to_i : false
     end
+    claim['late'] = true
     nil
   end
+
+  def new_claim_id
+    "#{Time.now.to_i.to_s(36)}#{rand(36**8).to_s(36)}"
+  end
+
+  def wait_frames(seconds)
+    t = System.uptime
+    while System.uptime - t < seconds
+      Graphics.update
+      Input.update
+      NetworkClient.update
+    end
+  end
+
+  # logs in again as the same player, here in the machine's scene
+  def reconnect
+    return false unless defined?(NetworkAuth)
+    if defined?(AutoReconnect)
+      return false if AutoReconnect.deliberate?
+      return AutoReconnect.reconnect
+    end
+    NetworkAuth.auto_connect(silent: true)
+  rescue StandardError => e
+    puts "[Jackpot] reconnect: #{e.class}: #{e.message}"
+    false
+  end
+
+  #-----------------------------------------------------------------------------
+  # wins the server hasn't paid yet (kept in the save)
+  #-----------------------------------------------------------------------------
+  # (not a login_ok listener: NetworkAuth._try_login clears them all)
+  @was_online = false
+  @late_paid = []   # [machine, amount] waiting for the player to be on the map
+
+  # online again: ask for every kept win (answers come to late_answer)
+  def claim_late
+    return unless $player && online?
+    $player.jackpot_claims.each do |c|
+      c['late'] = true
+      NetworkClient.send_msg({ action: 'jackpot_win', machine: c['machine'].to_i, id: c['id'] })
+    end
+  end
+
+  def late_answer(d)
+    return unless $player
+    c = $player.jackpot_claims.find { |x| x['late'] && x['id'] == d['id'] }
+    return unless c
+    $player.jackpot_claims.delete(c)
+    @late_paid << [c['machine'].to_i, d['ok'] ? d['amount'].to_i : nil]
+  end
+
+
+  def late_frame
+    # back online (or the game just loaded online): ask for the kept wins
+    now_online = !!($player && online?)
+    claim_late if now_online && !@was_online && $player.jackpot_claims.any?
+    @was_online = now_online
+    return if @late_paid.empty?
+    return if defined?(AutoReconnect) ? !AutoReconnect.safe? : !$scene.is_a?(Scene_Map)
+    machine, amount = @late_paid.shift
+    if amount
+      room = Settings::MAX_COINS - $player.coins
+      $player.coins = [$player.coins + amount, Settings::MAX_COINS].min
+      if amount > room
+        pbMessage(_INTL("Jackpot Machine {1} paid out the jackpot it owed you: {2} Coins!\nYour Coin Case is full, so {3} of them didn't fit.",
+                        machine, amount.to_s_formatted, (amount - room).to_s_formatted))
+      else
+        pbMessage(_INTL("Jackpot Machine {1} paid out the jackpot it owed you: {2} Coins!",
+                        machine, amount.to_s_formatted))
+      end
+    else
+      pbMessage(_INTL("Jackpot Machine {1} couldn't pay the jackpot it owed you: someone else played it before the game got back online.",
+                      machine))
+    end
+  end
 end
+
+class Player < Trainer
+  # wins the jackpot server hasn't answered yet: [{ 'id', 'machine', 'late' }]
+  def jackpot_claims
+    @jackpot_claims ||= []
+  end
+end
+
+NetworkClient.on('jackpot_won') { |d| JackpotMachines.late_answer(d) }
+EventHandlers.add(:on_frame_update, :jackpot_late_claims, proc { JackpotMachines.late_frame })
 
 #===============================================================================
 # a reel showing a machine's own icons
@@ -661,8 +788,14 @@ You don't have enough Coins to keep playing!", cost))
       if amount
         pbMessage(_INTL("JACKPOT!!!\nYou won {1} Coins!", amount.to_s_formatted))
         coins += amount
+        if (legend = JackpotMachines.legend_item)
+          pbMessage(_INTL("Something else rattled out of the machine..."))
+          pbReceiveItem(legend)
+        end
+      elsif amount.nil?
+        pbMessage(_INTL("JACKPOT!!!\nThe machine can't reach the server right now, so your win has been written down.\nIt'll be paid out as soon as you're back online. Save your game to keep it!"))
       else
-        pbMessage(_INTL("JACKPOT!!!\nBut the machine lost its link to the server, so it couldn't pay out..."))
+        pbMessage(_INTL("JACKPOT!!!\nBut the server says this machine was taken over by someone else, so it couldn't pay out..."))
       end
     end
     with_auto_advance { prizes.each { |sym| give_prize(sym) } }

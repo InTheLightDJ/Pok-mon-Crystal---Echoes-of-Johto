@@ -21,7 +21,9 @@
 #
 # On its map, Space throws a Blood Ball (not one of yours) BLOOD_GOD_THROW_RANGE
 # tiles the way you face. If it hits the god, it stops for a moment and loses a
-# tenth of its HP, for everyone.
+# twentieth of its HP, for everyone (20 hits fell it).
+#
+# There's no running from its battle.
 #
 # Beaten: everyone who fought it (or hit it) gets a Blood Shard, 10 Server
 # Tokens and a 1% chance at a glitch Pokémon's Egg; one of them also gets a
@@ -282,6 +284,12 @@ end
 # The battle: everything hurts it, at most BLOOD_GOD_TURN_CAP a turn per battle
 #===============================================================================
 class Battle::BloodGodEncounter < Battle::BloodMewtwoEncounter
+  # no running from a god ("You can't escape!")
+  def initialize(*args)
+    super
+    @canRun = false
+  end
+
   def net; "blood_god"; end
   def weaknesses; []; end
   def open_damage?; true; end

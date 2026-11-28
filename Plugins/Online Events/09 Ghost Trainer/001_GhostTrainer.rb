@@ -12,6 +12,16 @@
 # of Ghost and Dark types picked each battle, with a glitch Pokémon as his
 # ace. The server checks the battle and gives the prizes for a win (once an
 # hour per player; until then he passes through you).
+#
+# "Hey Ghostguy catch me!" in chat (server: ghost_helper.js): he chases that
+# player; touching them (ghost_tag) catches them. Caught, they're hidden and
+# can't move, the camera follows him (as GhostWatch) to Goldenrod or Saffron,
+# and he drops them there (ghost_carry / ghost_carry_drop). No battles with
+# him while he's chasing or carrying someone.
+#
+# Hide and seek / Ghost Air (ghost_helper.js): while he's hiding (hide), the
+# first player to walk into him finds him (ghost_tag; no battle). A Ghost Air
+# ride is a carry like the one above, that the player paid for.
 #===============================================================================
 GHOST_TRAINER_TYPE       = :POKEMONTRAINER_305
 GHOST_TRAINER_NAME       = "???"
@@ -48,8 +58,12 @@ module GhostTrainer
       @state = { map_id: d["map_id"].to_i, path: d["path"].map { |p| p.map(&:to_i) },
                  ms_per_tile: [d["ms_per_tile"].to_i, 1].max, exit_dir: d["exit_dir"].to_i,
                  teleport_out: d["teleport_out"] == true, arrive: d["arrive"] == true,
+                 chase: d["chase"], carrying: d["carrying"], hide: d["hide"] == true,
                  started: System.unscaled_uptime - (d["elapsed_ms"].to_i / 1000.0) }
+      @tagged = false unless @state[:chase] || @state[:hide]
       # a new walk: drawn afresh, unless he's still stepping across onto this map
+      # (or chasing someone on this one: he just turns after them)
+      return if @char && !@sprite&.disposed? && @state[:chase] && !@state[:arrive] && @char.map.map_id == @state[:map_id]
       destroy_sprite unless @char && @char.moving? && @char.map.map_id != @state[:map_id] && !@state[:arrive]
     end
 
@@ -200,9 +214,68 @@ module GhostTrainer
       $game_temp.player_transferring  = true
     end
 
+    def me?(name)
+      name && NetworkAuth.logged_in? && name.to_s.downcase == NetworkAuth.username.to_s.downcase
+    end
+
+    def carried?; watching? && @watch[:carried]; end
+
+    # caught: hidden, can't move, the camera follows him
+    def carry(d)
+      return unless me?(d["username"])
+      start_watch
+      return unless @watch
+      @watch[:carried] = true
+      @watch[:place] = d["place"].to_s
+      $game_screen.start_flash(Color.new(180, 140, 255, 200), 12) if $game_screen
+      pbSEPlay("Battle recall") if FileTest.audio_exist?("Audio/SE/Battle recall")
+      @carry_msg = true
+    end
+
+    # he let go: there (watching put back where they were: here instead)
+    def carry_drop(d)
+      return unless carried?
+      @watch[:map_id] = d["map_id"].to_i
+      @watch[:x] = d["x"].to_i
+      @watch[:y] = d["y"].to_i
+      @watch[:dir] = 2
+      @dropped_msg = [d["map_id"].to_i, d["place"].to_s]
+      stop_watch
+    end
+
+    def carry_messages
+      return unless $scene.is_a?(Scene_Map) && !$game_temp.player_transferring && !$game_system.map_interpreter.running? &&
+                    !$game_temp.message_window_showing && !$game_temp.in_menu
+      if @carry_msg && carried?
+        @carry_msg = false
+        pbMessage(_INTL("The Ghost Guy caught you!\nHe's carrying you off to {1}...", @watch[:place]))
+      elsif @dropped_msg && $game_map.map_id == @dropped_msg[0]
+        place = @dropped_msg[1]
+        @dropped_msg = nil
+        pbMessage(_INTL("The Ghost Guy dropped you off in {1}!", place))
+      end
+    end
+
     def watch_tick
+      carry_messages
       return unless watching?
-      return stop_watch if !@state || Input.trigger?(Input::BACK)
+      if @watch[:carried]
+        # he isn't carrying me any more and no drop came (3 seconds): let go where he is
+        if !@state || !me?(@state[:carrying])
+          @watch[:lost] ||= System.unscaled_uptime
+          if System.unscaled_uptime - @watch[:lost] > 3
+            if @state && @char
+              @watch[:map_id] = @state[:map_id]
+              @watch[:x], @watch[:y] = position[0, 2]
+            end
+            return stop_watch
+          end
+          return
+        end
+        @watch[:lost] = nil
+      elsif !@state || Input.trigger?(Input::BACK)
+        return stop_watch
+      end
       return if $game_temp.player_transferring || !$scene.is_a?(Scene_Map)
       # he's on another map (walked across, or teleported): go there too
       if $game_map.map_id != @state[:map_id] && !(@char && @char.moving? && @char.map == $game_map)
@@ -220,6 +293,15 @@ module GhostTrainer
     def check_trigger
       return if watching?
       return unless @char && @char.map == $game_map
+      if @state[:chase] || @state[:carrying] || @state[:hide]
+        if (me?(@state[:chase]) || @state[:hide]) && !@tagged && @char.opacity >= GHOST_TRAINER_OPACITY / 2 && (($game_player.x - @char.x).abs + ($game_player.y - @char.y).abs) <= 1
+          @tagged = true
+          NetworkClient.send_msg({ action: "ghost_tag", map_id: $game_map.map_id })
+        end
+        # walked off: may tag again (if the server didn't count that one)
+        @tagged = false if (($game_player.x - @char.x).abs + ($game_player.y - @char.y).abs) > 2
+        return
+      end
       here = $game_player.x == @char.x && $game_player.y == @char.y && @char.opacity >= GHOST_TRAINER_OPACITY / 2
       if !here
         @battle_triggered = false
@@ -322,7 +404,9 @@ end
 # Server messages and hooks
 #===============================================================================
 NetworkClient.on("ghost_trainer_state") { |d| GhostTrainer.set_state(d) }
-NetworkClient.on("ghost_watch") { |_d| GhostTrainer.toggle_watch }
+NetworkClient.on("ghost_watch") { |_d| GhostTrainer.toggle_watch unless GhostTrainer.carried? }
+NetworkClient.on("ghost_carry") { |d| GhostTrainer.carry(d) }
+NetworkClient.on("ghost_carry_drop") { |d| GhostTrainer.carry_drop(d) }
 
 EventHandlers.add(:on_enter_map, :ghost_trainer, proc { |_old_map_id| GhostTrainer.destroy_sprite })
 

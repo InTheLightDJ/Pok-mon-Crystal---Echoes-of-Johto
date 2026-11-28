@@ -272,7 +272,7 @@ end
 # an event releases them for this player (pbReleaseBloodCelebi,
 # pbReleaseBloodMeloetta). It's kept in the save; the server is told at every
 # login and then sends that boss to this game. The server can release one too
-# (a jackpot releases Blood Meloetta for everyone): every game says hello at
+# (a Rhythm Game Full Combo releases Blood Meloetta for everyone): every game says hello at
 # login, and blood_<key>_released marks it in the save.
 #===============================================================================
 class PokemonGlobalMetadata
@@ -406,6 +406,8 @@ class Battle::BloodMewtwoEncounter < Battle
   def net; "blood_mewtwo"; end
   def weaknesses; [:confusion]; end
   def weak_to?(kind); kind ? weaknesses.include?(kind) : false; end
+  # :user_species: the species whose damaging moves hurt it (012_BloodTitans.rb)
+  def weak_species; []; end
 
   # every weakness hit takes this much of its HP (BLOOD_BOSS_WEAKNESS_DIVISOR)
   def weakness_divisor; BLOOD_BOSS_WEAKNESS_DIVISOR; end
@@ -416,6 +418,9 @@ class Battle::BloodMewtwoEncounter < Battle
   def weak_move?(move, user)
     return true if weak_to?(move.id)
     return true if weak_to?(:ohko) && move.is_a?(Battle::Move::OHKO)
+    type = move.calcType || move.type
+    return true if type && weak_to?(:"#{type.to_s.downcase}_move")
+    return true if weak_to?(:user_species) && user && weak_species.include?(user.species)
     weak_to?(:transformed) && user && user.effects[PBEffects::Transform] ? true : false
   end
 
@@ -585,6 +590,8 @@ end
 #   :transformed    any damaging move from a transformed Pokemon (Transform, Imposter) (Blood Meloetta)
 #   :ohko           one-hit KO moves: Fissure, Guillotine, Horn Drill, Sheer Cold (Blood Deoxys)
 #   :water_paralyzed  a Water-type move's hit while the boss is paralyzed (Blood Suicune, 008_BloodSuicune.rb)
+#   :<type>_move    any hit of a move of that type, e.g. :electric_move (Blood Rotom), :dark_move (Blood Ho-Oh)
+#   :user_species   any damaging move from a Pokemon of a species in weak_species (Blood Groudon / Kyogre / Rayquaza)
 #   a move id, e.g. :DREAMEATER   every hit of that move
 #===============================================================================
 BLOOD_BOSS_WEAKNESS_DIVISOR = 10
@@ -761,7 +768,8 @@ end
 # The Blood Ball: only it can be thrown at a blood boss; x5 on them, x1 on anything else.
 # Blood Meloetta on the map (her perk) makes it x3 on the others.
 #===============================================================================
-BLOOD_BOSS_SPECIES = [BLOOD_MEWTWO_SPECIES, :BLOODCELEBI, :BLOODMELOETTA, :BLOODDEOXYS, :BLOODCRESSELIA, :BLOODSUICUNE, :BLOODLUGIA]
+BLOOD_BOSS_SPECIES = [BLOOD_MEWTWO_SPECIES, :BLOODCELEBI, :BLOODMELOETTA, :BLOODDEOXYS, :BLOODCRESSELIA, :BLOODSUICUNE, :BLOODLUGIA, :BLOODDARKRAI,
+                      :BLOODROTOM, :BLOODHOOH, :BLOODGROUDON, :BLOODKYOGRE, :BLOODRAYQUAZA, :BLOODJIRACHI, :BLACKTOSE]
 BLOOD_BALL_MULT_MELOETTA_NEAR = 3
 Battle::PokeBallEffects::ModifyCatchRate.add(BLOOD_MEWTWO_BALL, proc { |ball, catchRate, battle, battler|
   next catchRate unless BLOOD_BOSS_SPECIES.any? { |sp| battler.isSpecies?(sp) }

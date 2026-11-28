@@ -26,6 +26,15 @@ module NetworkAuth
     @username
   end
 
+  # The chat window's address for this player. chat_pass (from login_ok) proves
+  # in the chat that they're the player logged into the game (an admin or mod
+  # name needs it - see ServerStuff/handlers/chat_pass.js).
+  def self.chat_url
+    url = "#{NetworkClient::CHAT_URL}/?name=#{@username}"
+    url += "&pass=#{@chat_pass}" if @chat_pass
+    url
+  end
+
   def self.pending_update_notice
     @pending_update_notice
   end
@@ -128,6 +137,7 @@ module NetworkAuth
     device_id = _get_or_create_device_id
     NetworkClient.on('login_ok') { |d|
       @username = d['username']
+      @chat_pass = d['chat_pass'].to_s[/\A[A-Za-z0-9_-]{1,64}\z/]   # (URL-safe or nothing)
       NetworkTokens.set(d['tokens'] || 0)
       NetworkTokens.daily_available = (d['daily_available'] == true)
       if d['time']

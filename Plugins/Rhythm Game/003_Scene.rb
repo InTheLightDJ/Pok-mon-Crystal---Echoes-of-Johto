@@ -406,7 +406,7 @@ module RhythmGame
       full_combo = total > 0 && @counts[:miss] == 0 && @counts[:wrong] == 0
       new_best = RhythmGame.record(@song, @difficulty, @score, grade, full_combo)
       server_top = RhythmGame.online? && @score > 0 && (!@top || @score > @top[1].to_i)
-      RhythmGame.report(@song, @difficulty, @score)
+      RhythmGame.report(@song, @difficulty, @score, full_combo)
       result = { score: @score, grade: grade, accuracy: accuracy, counts: @counts.dup,
                  max_combo: @max_combo, full_combo: full_combo, new_best: new_best, notes: total,
                  server_top: server_top }

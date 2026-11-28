@@ -666,7 +666,7 @@ if defined?(NetworkClient)
         end
         pbMessage(_INTL("Connected to the server!"))
         File.delete(File.join(ENV['LOCALAPPDATA'] || '', 'EojChatData', 'Default', 'Preferences')) rescue nil
-        system("start \"\" msedge --user-data-dir=\"%LOCALAPPDATA%\\EojChatData\" --app=\"#{NetworkClient::CHAT_URL}/?name=#{NetworkAuth.username}\" --window-size=420,580 --window-position=1170,80")
+        system("start \"\" msedge --user-data-dir=\"%LOCALAPPDATA%\\EojChatData\" --app=\"#{NetworkAuth.chat_url}\" --window-size=420,580 --window-position=1170,80")
       end
 
       cmd = pbMessage(
@@ -714,7 +714,7 @@ if defined?(NetworkClient)
           puts "[Chat] Could not kill old window: #{e.message}"
         end
         File.delete(File.join(ENV['LOCALAPPDATA'] || '', 'EojChatData', 'Default', 'Preferences')) rescue nil
-        system("start \"\" msedge --user-data-dir=\"%LOCALAPPDATA%\\EojChatData\" --app=\"#{NetworkClient::CHAT_URL}/?name=#{NetworkAuth.username}\" --window-size=420,580 --window-position=1170,80")
+        system("start \"\" msedge --user-data-dir=\"%LOCALAPPDATA%\\EojChatData\" --app=\"#{NetworkAuth.chat_url}\" --window-size=420,580 --window-position=1170,80")
         next false
       end
 

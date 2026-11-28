@@ -10,8 +10,9 @@
 # he runs for the stairs with Suicune on his heels (if he makes it he's gone to
 # another cave; if not, Suicune kills him); Suicune teleports away.
 #
-# The battle: nothing you do hurts him; only Suicune can. Catch him with a Blood
-# Ball once Suicune has worn him down (the lower his HP, the better the odds).
+# The battle: only a Blood Suicune hurts him: the wild one in their duels, or a
+# player's own (each of its hits takes a tenth of his HP; the last one strikes
+# him down). Or catch him with a Blood Ball (the lower his HP, the better the odds).
 # Hurt but left alone for 2 hours he's back to full HP (Suicune: 1 hour).
 #===============================================================================
 BLOOD_LUGIA_SPECIES = :BLOODLUGIA
@@ -200,6 +201,12 @@ end
 class Battle::BloodLugiaEncounter < Battle::BloodMewtwoEncounter
   def net; "blood_lugia"; end
   def weaknesses; []; end
+  # a Blood Suicune of the player's own wounds him (each hit a tenth of his HP)
+  def weak_move?(move, user)
+    return true if user && !user.opposes? && user.isSpecies?(:BLOODSUICUNE)
+    super
+  end
+  def defeat_text(by); _INTL("{1} struck {2} down!", by, @boss_name); end
   def wounds_text(boss)
     _INTL("{1} is untouchable! Only Blood Suicune can wound it... throw a Blood Ball!", boss.pbThis)
   end

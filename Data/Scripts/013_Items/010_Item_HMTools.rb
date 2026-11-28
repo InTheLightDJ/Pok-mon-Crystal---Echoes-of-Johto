@@ -113,27 +113,42 @@ ItemHandlers::UseInField.add(:SURFBOARD, proc { |item|
 #-------------------------------------------------------------------------------
 # WINGSUIT — Fly
 #-------------------------------------------------------------------------------
-ItemHandlers::UseFromBag.add(:WINGSUIT, proc { |item|
+# Can the Wing Suit be used here? (shows why not)
+def pbWingSuitUsable?
   if !$game_player.can_map_transfer_with_follower?
     pbMessage(_INTL("It can't be used when you have someone with you."))
-    next 0
+    return false
   end
   if !$game_map.metadata&.outdoor_map
     pbMessage(_INTL("You can't use that here."))
-    next 0
+    return false
   end
+  true
+end
+
+# The Town Map in fly mode (pbStartFlyScreen: pbStartScreen only views the
+# map and never returns a place); sets $game_temp.fly_destination
+def pbWingSuitPickDestination
+  $game_temp.fly_destination = nil
   pbFadeOutIn do
     scene = PokemonRegionMap_Scene.new(-1, false)
     screen = PokemonRegionMapScreen.new(scene)
-    ret = screen.pbStartScreen
+    ret = screen.pbStartFlyScreen
     $game_temp.fly_destination = ret if ret
-    next 99999 if ret
   end
-  next ($game_temp.fly_destination) ? 2 : 0
+  !$game_temp.fly_destination.nil?
+end
+
+ItemHandlers::UseFromBag.add(:WINGSUIT, proc { |item|
+  next 0 unless pbWingSuitUsable?
+  next pbWingSuitPickDestination ? 2 : 0
 })
 
 ItemHandlers::UseInField.add(:WINGSUIT, proc { |item|
-  next false if $game_temp.fly_destination.nil?
+  # used straight from the field (a registered item): pick the place now
+  if $game_temp.fly_destination.nil?
+    next false unless pbWingSuitUsable? && pbWingSuitPickDestination
+  end
   pbMessage(_INTL("You don the Wing Suit and leap into the sky!"))
   $stats.fly_count += 1
   pbFadeOutIn do

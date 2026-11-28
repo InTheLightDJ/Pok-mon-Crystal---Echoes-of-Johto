@@ -1,10 +1,11 @@
 #===============================================================================
 # Blood Meloetta (server: handlers/blood_meloetta.js)
 #
-# The third blood boss. She doesn't need Blood Mewtwo's switch 116. A jackpot
-# on a Jackpot Machine releases her for the WHOLE server and wakes her if she's
-# gone - the only way she comes back (no respawn timer; the server does it:
-# handlers/jackpot.js -> blood_meloetta.js releaseAll). Each game hears of it
+# The third blood boss. She doesn't need Blood Mewtwo's switch 116. A Full
+# Combo in the Rhythm Game (a song played to the end without missing a note)
+# releases her for the WHOLE server and wakes her if she's gone - the only way
+# she comes back (no respawn timer; the server does it: handlers/rhythm.js ->
+# blood_meloetta.js releaseAll). Each game hears of it
 # then or at its next login. An event can release her (for everyone) too:
 #           Script: pbReleaseBloodMeloetta        (and wakes her now, if she's resting)
 #           Script: pbReleaseBloodMeloetta(true)  (and wakes her next to the player)
@@ -23,7 +24,7 @@
 # for everyone. Her moves never run out of PP. Only a Blood Ball can catch
 # her (the first catch the server hears of wins).
 #
-# She comes back once a week after she's beaten (server). An event can wake
+# Beaten or caught, she's gone until the next Full Combo. An event can wake
 # her sooner:   Script: pbSpawnBloodMeloetta        (wherever she'd wake)
 #               Script: pbSpawnBloodMeloetta(true)  (next to the player; on a
 #                                                    route or town only)

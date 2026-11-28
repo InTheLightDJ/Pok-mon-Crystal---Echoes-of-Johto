@@ -154,14 +154,42 @@ module NetworkClient
   # directly. Instead it's published through a Cloudflare Tunnel: the game
   # launches the bundled cloudflared.exe (hidden) which listens on localhost
   # and forwards to the tunnel hostname. We then just connect to localhost.
-  USE_TUNNEL        = !LOCAL_TEST
+  # A private server: a server.txt next to Game.exe (Notepad file) points the game
+  # at someone else's copy of the server instead of the official one, e.g.
+  #   game = 100.64.12.34:5051
+  #   chat = http://100.64.12.34:5052
+  # (chat optional: the same address, port 5052). No file = the official server.
+  SERVER_FILE = 'server.txt'
+  def self._read_server_file
+    return nil unless File.file?(SERVER_FILE)
+    cfg = {}
+    File.readlines(SERVER_FILE).each do |line|
+      next if line.strip.empty? || line.strip.start_with?('#')
+      key, value = line.split('=', 2).map { |s| s.to_s.strip }
+      cfg[key.downcase] = value if key && value && !value.empty?
+    end
+    host, port = cfg['game'].to_s.split(':', 2)
+    return nil if host.to_s.empty?
+    chat = cfg['chat'] || "http://#{host}:5052"
+    chat = "http://#{chat}" unless chat =~ /\Ahttps?:\/\//i
+    return { host: host, port: (port || 5051).to_i, chat: chat.chomp('/') }
+  rescue StandardError => e
+    puts "[Network] #{SERVER_FILE} unreadable: #{e.message}"
+    return nil
+  end
+  CUSTOM_SERVER = LOCAL_TEST ? nil : _read_server_file
+
+  USE_TUNNEL        = !LOCAL_TEST && !CUSTOM_SERVER
   TUNNEL_EXE        = 'cloudflared.exe'   # must sit next to Game.exe
   TUNNEL_HOSTNAME   = 'eoj-game.lightino.online'
   TUNNEL_LOCAL_PORT = 15051
 
-  HOST     = '127.0.0.1'
-  PORT     = USE_TUNNEL ? TUNNEL_LOCAL_PORT : 5051
-  CHAT_URL = LOCAL_TEST ? 'http://127.0.0.1:5052' : 'https://eoj-chat.lightino.online'
+  HOST     = CUSTOM_SERVER ? CUSTOM_SERVER[:host] : '127.0.0.1'
+  PORT     = CUSTOM_SERVER ? CUSTOM_SERVER[:port] : (USE_TUNNEL ? TUNNEL_LOCAL_PORT : 5051)
+  CHAT_URL = if CUSTOM_SERVER then CUSTOM_SERVER[:chat]
+             elsif LOCAL_TEST then 'http://127.0.0.1:5052'
+             else 'https://eoj-chat.lightino.online'
+             end
   TIMEOUT  = 10  # seconds for initial connect
 
   @tunnel_launched = false

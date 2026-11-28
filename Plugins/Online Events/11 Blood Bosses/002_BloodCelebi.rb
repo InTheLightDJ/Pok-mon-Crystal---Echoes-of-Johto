@@ -124,7 +124,9 @@ module BloodCelebi
     def tick
       BloodBoss.report_release(:celebi) if Graphics.frame_count % 60 == 0
       return destroy_sprite unless active? && BloodMewtwo.online? && $scene.is_a?(Scene_Map)
-      update_events
+      # (what it breaks and brings back is Blood Mewtwo's doing: only for games
+      # that have him unlocked, switch 116)
+      update_events if BloodMewtwo.unlocked?
       map = host_map
       if @char && @char.map != map && @char.moving? && !@sprite.disposed?
         @char.update
@@ -145,7 +147,7 @@ module BloodCelebi
       @char.fly_to(*position(true)) unless @char.moving?
       @char.update
       @sprite.update
-      hunt_events(map) unless restoring?
+      hunt_events(map) unless restoring? || !BloodMewtwo.unlocked?
       check_trigger
     end
 
