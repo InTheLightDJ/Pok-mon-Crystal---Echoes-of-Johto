@@ -26827,6 +26827,31 @@ Pokedex = A Darkrai soaked in blood. Wherever it lingers the light drains away, 
 Generation = 9
 Flags = Mythical
 #-------------------------------
+[BLOODGENGAR]
+Name = Blood Gengar
+Types = GHOST,POISON
+BaseStats = 80,75,70,120,150,120
+GenderRatio = Genderless
+GrowthRate = Slow
+BaseExp = 300
+EVs = SPECIAL_ATTACK,3
+CatchRate = 3
+Happiness = 0
+Abilities = CURSEDBODY
+Moves = 1,LICK,1,HYPNOSIS,1,CONFUSERAY,12,HEX,24,NIGHTSHADE,36,SLUDGEBOMB,42,DARKPULSE,48,SHADOWBALL,54,GIGADRAIN,60,DREAMEATER
+TutorMoves = DARKPULSE,DAZZLINGGLEAM,DREAMEATER,ENERGYBALL,FOCUSBLAST,GIGADRAIN,HEX,HYPNOSIS,NASTYPLOT,PAINSPLIT,PROTECT,PSYCHIC,REST,SHADOWBALL,SLUDGEBOMB,SLUDGEWAVE,SUBSTITUTE,THUNDERBOLT,TOXIC,WILLOWISP
+EggGroups = Undiscovered
+HatchSteps = 30720
+Height = 1.5
+Weight = 40.5
+Color = Red
+Shape = BipedalTail
+Habitat = Rare
+Category = Bloodmoon
+Pokedex = Blood Darkrai's shadow, given a grin. It drinks the light out of ghosts and sleeping trainers' Pokémon, and grows fatter with every sip.
+Generation = 9
+Flags = Mythical
+#-------------------------------
 [BLOODROTOM]
 Name = Blood Rotom
 Types = ELECTRIC,GHOST

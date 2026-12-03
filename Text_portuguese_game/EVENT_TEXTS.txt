@@ -3446,40 +3446,40 @@ You Found the rockets potions!
 Você encontrou as poções dos rockets!
 #-------------------------------
 [Map103]
-What are these creatures?
-Que criaturas são essas?
-(he faded from this world passing through you as he did)
-(ele sumiu deste mundo, atravessando você enquanto sumia)
 Rattata use Tackle!
 Rattata, use Investida!
 Pidgy use growl!
 Pidgey, use rosnado!
+What are these creatures?
+Que criaturas são essas?
+(he faded from this world passing through you as he did)
+(ele sumiu deste mundo, atravessando você enquanto sumia)
 Rattata is focused on the fight!
 Rattata está concentrado na luta!
-Gonna get another big win!
-Vou conseguir outra grande vitória!
 \PN this is horrible!
 \PN, que horror!
 Someone broke into my lab and took one of my prized pokemon!
 Alguém invadiu meu laboratório e levou um dos meus pokémon mais preciosos!
 Please hurry back here ASAP and keep an eye out for someone with red hair!
 Por favor, volte aqui o quanto antes e fique de olho em alguém de cabelo vermelho!
+Gonna get another big win!
+Vou conseguir outra grande vitória!
 I wont lose twice!
 Não vou perder duas vezes!
 Hi! I like shorts! They're comfy and easy to wear!
 Oi! Eu adoro shorts! São confortáveis e fáceis de usar!
 Im on a real bad losing streak!
 Estou numa maré de derrotas terrível!
+I love my Pokemon!
+Eu amo meu Pokémon!
+I caught jigglypuff north of route 29!
+Capturei um jigglypuff ao norte da rota 29!
 It's a fruit-bearing tree.
 É uma árvore frutífera.
 Hey! It's a BERRY!
 Ei! É uma FRUTINHA!
 There's nothing here...
 Não há nada aqui...
-I love my Pokemon!
-Eu amo meu Pokémon!
-I caught jigglypuff north of route 29!
-Capturei um jigglypuff ao norte da rota 29!
 I love this song, Whats it called?
 Eu adoro esta música, como ela se chama?
 My buddies in a high stakes battle over there!
@@ -3796,26 +3796,30 @@ Careful this place has strong members!
 Cuidado, este lugar tem membros fortes!
 #-------------------------------
 [Map115]
-Ill duel you kid!
-Vou duelar com você, garoto!
-I couldnt beat Falkner so I came out here to train!
-Não consegui vencer o Falkner, então vim treinar aqui!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
-I bet theres a way to remove that tree over there!
-Aposto que tem um jeito de tirar aquela árvore ali!
 Trainers must fight if their eyes lock!
 Treinadores devem lutar quando seus olhares se cruzam!
 Well if your up for a rematch then so am I!
 Bom, se você topa uma revanche, eu também topo!
 Its a rule that trainers must fight!
 É regra que treinadores devem lutar!
+I couldnt beat Falkner so I came out here to train!
+Não consegui vencer o Falkner, então vim treinar aqui!
+You want a rematch? Ok lets go!
+Quer uma revanche? Tá bom, vamos lá!
+I bet theres a way to remove that tree over there!
+Aposto que tem um jeito de tirar aquela árvore ali!
+Ill duel you kid!
+Vou duelar com você, garoto!
 Hey I came up here to get away from the battles for a bit!
 Ei, eu subi aqui para fugir um pouco das batalhas!
 If you ever need a break and want to escape from a wild battle use this TM!
 Se algum dia precisar de uma pausa e quiser fugir de uma batalha selvagem, use esta MT!
-This is my favorite club!
-Este é meu clube favorito!
+I just stopped at the pokecenter so Im ready!
+Acabei de passar no centro pokémon, então estou pronto!
+Theres an old fisherman in the pokecenter!
+Tem um pescador velho no centro pokémon!
+I dont even want to fight when a grove like this is playing!
+Eu nem quero lutar quando está tocando um som desses!
 Hey I notice your a trainer!
 Ei, reparei que você é um treinador!
 There is currently an issue in Azalea town so you should go fight falkner first!
@@ -3824,12 +3828,8 @@ Is that falkners badge?
 Essa é a insígnia do falkner?
 Well you have earned my respect im sure you can handle yourselves now!
 Bom, você conquistou meu respeito. Tenho certeza de que agora vocês se viram sozinhos!
-I just stopped at the pokecenter so Im ready!
-Acabei de passar no centro pokémon, então estou pronto!
-Theres an old fisherman in the pokecenter!
-Tem um pescador velho no centro pokémon!
-I dont even want to fight when a grove like this is playing!
-Eu nem quero lutar quando está tocando um som desses!
+This is my favorite club!
+Este é meu clube favorito!
 (It Speaks into your mind)
 (Ele fala dentro da sua mente)
 *I Have been traveling the world collecting cards like you do pokemon*
@@ -3842,12 +3842,14 @@ Haha with this new card Im even stronger!
 Haha, com esta carta nova estou ainda mais forte!
 Then Stop Following Me!
 Então pare de me seguir!
-Im the head of this club! Lets have a battle!
-Eu sou o chefe deste clube! Vamos batalhar!
 Wait you beat Falkner! I must test you!
 Espere, você venceu o Falkner! Preciso testar você!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
 Wow I cannot believe you beat Falkner!
 Uau, não acredito que você venceu o Falkner!
+Im the head of this club! Lets have a battle!
+Eu sou o chefe deste clube! Vamos batalhar!
 Hey your a member of the club?
 Ei, você é membro do clube?
 Ok welcome to this place...
@@ -3856,18 +3858,22 @@ Your not a member so I cant let you up here!
 Você não é membro, então não posso deixar você subir!
 No one catches fish as big as I do!
 Ninguém pega peixes tão grandes quanto eu!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
 Ok my fish was pretty small...
 Tá, meu peixe era bem pequeno...
 Ah so we have a younger member here! ok ill battle you!
 Ah, então temos um membro mais jovem aqui! Tá bom, vou batalhar com você!
-When you get old like me you stop wanting to see pokemon battle all the time.
-Quando você fica velho como eu, para de querer ver batalhas pokémon o tempo todo.
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 Oh? I'm on the phone... What a battle? Ok!
 Hã? Estou no telefone... O quê, uma batalha? Tá bom!
 Oh? I'm on the phone... What a rematch? Ok!
 Hã? Estou no telefone... O quê, uma revanche? Tá bom!
 Let me finish my call now!
 Deixe-me terminar minha ligação agora!
+When you get old like me you stop wanting to see pokemon battle all the time.
+Quando você fica velho como eu, para de querer ver batalhas pokémon o tempo todo.
 Hi im Frieda of friday!
 Oi, eu sou a Frieda da Sexta!
 Please accept this gift!
@@ -4150,8 +4156,8 @@ Were on the look out for a criminal!
 Estamos de olho num criminoso!
 Im on duty right now!
 Estou de serviço agora!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Not my day. Not my week, either.
+Não é meu dia. Nem minha semana.
 I might need to take them back to the daycare!
 Talvez eu precise levá-los de volta para a creche!
 Oh man what a grove! Where is it comming from!
@@ -4160,10 +4166,14 @@ Nossa, que som! De onde está vindo!
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 Get ready for a fight!
 Prepare-se para a luta!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Goldenrod is just ahead!
 Goldenrod fica logo à frente!
 Did you come through Ilex forrest?
 Você veio pela floresta de Ilex?
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
 Maybe I should take my pokemon to the daycare!
 Talvez eu deva levar meus pokémon para a creche!
 Hmm the other day I was out here and wow what do you know an egg!
@@ -4228,12 +4238,18 @@ A Loss is a Loss...
 Derrota é derrota...
 It was a good fight!
 Foi uma boa luta!
+Rematch? You bet!
+Revanche? Pode apostar!
 Im more of a fan than a fighter.
 Sou mais fã do que lutador.
 Ok then Ill keep it!
 Tá bom, então eu fico com ele!
 Well I thought we couldnt lose...
 Bom, eu achei que a gente não podia perder...
+Sandwiches later. Battle now!
+Sanduíches depois. Batalha agora!
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
 Im just here to enjoy the day!
 Só estou aqui para aproveitar o dia!
 Have you played the bug contest yet?
@@ -4242,6 +4258,8 @@ I hear theres a guy there that is cataloging all the bugs and will give a really
 Ouvi dizer que tem um cara lá catalogando todos os insetos e que vai dar um item muito bom a quem ajudar!
 I just got my pokemon back from the daycare!
 Acabei de pegar meu pokémon de volta na creche!
+Let's run it back!
+Bora de novo!
 YES
 SIM
 NO
@@ -4394,8 +4412,8 @@ Não
 \sign[ui_sign]EM BREVE!
 Kekekekeke!
 Kekekekeke!
-(she faded from this world passing through you as she did)
-(ela sumiu deste mundo, atravessando você enquanto sumia)
+(he faded from this world passing through you as he did)
+(ele sumiu deste mundo, atravessando você enquanto sumia)
 #-------------------------------
 [Map129]
 You wont beat this gym!
@@ -4404,6 +4422,10 @@ You wont win this twice!
 Você não vai vencer isso duas vezes!
 Good job watch out for our leaders miltank!
 Bom trabalho, cuidado com a miltank da nossa líder!
+This gym's toughest trainer is me. Well, after the Leader.
+O treinador mais durão deste ginásio sou eu. Bom, depois do Líder.
+I'll get you next time!
+Da próxima vez eu te pego!
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -4436,6 +4458,10 @@ Here, I suppose you get this TM too...
 Tome, acho que você ganha esta MT também...
 That move is Rollout, its how I always win!
 Esse golpe é Rolagem, é assim que eu sempre venço!
+You want a badge? Earn it!
+Quer uma insígnia? Faça por merecer!
+You're stronger than you look!
+Você é mais forte do que parece!
 Yes
 Sim
 No
@@ -4554,10 +4580,10 @@ Your about to catch these hands!
 Você vai levar uma surra!
 Your on a roll.
 Você está numa boa fase.
-Get ready for a fight!
-Prepare-se para a luta!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+You interrupted my picnic! That means battle!
+Você interrompeu meu piquenique! Isso significa batalha!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Its a great day to be alive!
 É um ótimo dia para estar vivo!
 Where did sonic go?
@@ -4580,6 +4606,8 @@ My girlfriend wanted to dance rather than question why music was playing!
 Minha namorada preferiu dançar a perguntar por que estava tocando música!
 Let our fight soar to new heights!
 Que nossa luta voe a novas alturas!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
 Wow I cannot believe you beat Falkner!
 Uau, não acredito que você venceu o Falkner!
 I cant rely on my boyfriend!
@@ -4600,10 +4628,14 @@ Were on the look out for a criminal!
 Estamos de olho num criminoso!
 Im on duty right now!
 Estou de serviço agora!
+That was over fast. Too fast.
+Essa acabou rápido. Rápido demais.
 I guess your not that suspicious.
 Acho que você não é tão suspeito assim.
 I just caught a new pokemon!
 Acabei de capturar um pokémon novo!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 Aw man your really good!
 Poxa, você é muito bom!
 #-------------------------------
@@ -4636,10 +4668,10 @@ If you go south you will end up in the mysterious ruins of Alph!
 Se você for para o sul, vai acabar nas misteriosas ruínas de Alph!
 What a strange place!
 Que lugar estranho!
-Get ready for a fight!
-Prepare-se para a luta!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Battle me! It counts as homework!
+Batalhe comigo! Conta como lição de casa!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 I cant believe I lost!
 Não acredito que perdi!
 I cant stop!!!
@@ -4650,6 +4682,10 @@ Spray the tree?
 Borrifar a árvore?
 I can already see the victor!
 Já consigo ver o vencedor!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+I'm telling everyone I almost won.
+Vou contar pra todo mundo que quase ganhei.
 Wow what a song Is this how you win?
 Uau, que música, é assim que você vence?
 Yes
@@ -4666,20 +4702,24 @@ Come find me on Sundays!
 Venha me encontrar aos domingos!
 We will fight you!
 Vamos lutar com você!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 I cant believe we lost!
 Não acredito que perdemos!
 I can already see the victor!
 Já consigo ver o vencedor!
-I cant believe I lost!
-Não acredito que perdi!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
+Minigame Jack ran past me earlier. Winked at my Pokemon. My POKEMON.
+O Minigame Jack passou correndo por mim agora há pouco. Piscou para o meu Pokémon. Meu POKÉMON.
 It's a fruit-bearing tree.
 É uma árvore frutífera.
 Hey! It's a BERRY!
 Ei! É uma FRUTINHA!
 There's nothing here...
 Não há nada aqui...
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 I dont know how to return!
 Não sei como voltar!
 (she faded from this world passin through you as she did)
@@ -4728,8 +4768,8 @@ Não
 [Map135]
 Ew get away!
 Eca, sai daqui!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
 Im too pretty for you!
 Sou bonita demais para você!
 Im not a pokemon!
@@ -4738,12 +4778,14 @@ Eu não sou um pokémon!
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 Get ready for some birds!
 Prepare-se para uns pássaros!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 Birds of a feather flock togther!
 Pássaros da mesma pena voam juntos!
 You wont win!
 Você não vai vencer!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 Im gonna beat you next time!
 Vou vencer você da próxima vez!
 It's a fruit-bearing tree.
@@ -4752,14 +4794,20 @@ Hey! It's a BERRY!
 Ei! É uma FRUTINHA!
 There's nothing here...
 Não há nada aqui...
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
 Too many boys come here!
 Vem garoto demais aqui!
+Rematch? You bet!
+Revanche? Pode apostar!
 Boys always give me stuff!
 Os garotos sempre me dão coisas!
 Wow what a jam keep it playing!
 Uau, que som, deixe tocando!
 Get ready to fight a man of the sea!
 Prepare-se para enfrentar um homem do mar!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
 Im not really a sailor any more...
 Na verdade, não sou mais marinheiro...
 Wow who made this song?
@@ -4782,12 +4830,14 @@ Then Stop Following Me!
 Então pare de me seguir!
 I traveld a long way to get here!
 Viajei um longo caminho para chegar aqui!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Let's run it back!
+Bora de novo!
 But my journey has only begun!
 Mas minha jornada mal começou!
 Get ready to fight a man of the sea!
 Prepare-se para enfrentar um homem do mar!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 Your close to my home town!
 Você está perto da minha cidade natal!
 Bangger Beat Bro!
@@ -4798,12 +4848,14 @@ Hey! It's a BERRY!
 Ei! É uma FRUTINHA!
 There's nothing here...
 Não há nada aqui...
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 It looks like Miltank wants to fight!
 Parece que a Miltank quer lutar!
 I cannot lose!
 Eu não posso perder!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 My cheatin... I mean Psycic powers didnt help...
 Minhas trapaç... digo, meus poderes Psíquicos não ajudaram...
 This must be sonics home world!
@@ -4812,6 +4864,8 @@ Este deve ser o mundo natal do sonic!
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 I love Pikachu!
 Eu amo o Pikachu!
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
 Woah is that a Pikachu? Here take this!
 Uau, isso é um Pikachu? Tome, fique com isto!
 If only you had a Pikachu with you...
@@ -4882,20 +4936,26 @@ Não
 [Map140]
 Im so good at swimming Its like I was born at in the sea!
 Sou tão bom nadando que parece que nasci no mar!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Ill need an HM for walking if I keep swimming like this!
 Vou precisar de uma MO para andar se continuar nadando assim!
 The water pokemon ar less abundant than I had hoped!
 Os pokémon de água são menos comuns do que eu esperava!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
 Just keep swimming, Just keep swimming!
 Continue a nadar, continue a nadar!
 I am the swim champion!
 Eu sou o campeão de natação!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 You hurt my water pokemon!
 Você machucou meu pokémon de água!
 I love water pokemon!
 Eu amo pokémon de água!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 Do you know Misty? she is my idol!
 Você conhece a Misty? Ela é meu ídolo!
 Hi im Monica of Monday!
@@ -4908,32 +4968,42 @@ Venha me encontrar às segundas!
 [Map142]
 I got a rare pokemon!
 Peguei um pokémon raro!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
 But its not that strong!
 Mas ele não é tão forte!
 Im lost!
 Estou perdido!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
 Right just leave not like i need help or anything!
 Isso, vá embora, não é como se eu precisasse de ajuda nem nada!
 Theres a switch here, do you press it?
 Tem um interruptor aqui. Você aperta?
 Deltaray would be proud of you!
 Deltaray ficaria orgulhoso de você!
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 I am the swim champion!
 Eu sou o campeão de natação!
 You hurt my water pokemon!
 Você machucou meu pokémon de água!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
 (It sounded like it said Grovyle?)
 (Parece que ele disse Grovyle?)
 (it faded from this world passin through you as it did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
 Do you hear that strange song?
 Você ouve essa música estranha?
+My team's been waiting for you!
+Meu time estava esperando por você!
 I swear I hear a song comming from the caves!
 Eu juro que ouço uma música vindo das cavernas!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 (It Speaks into your mind)
 (Ele fala dentro da sua mente)
 *I Have been traveling the world collecting cards like you do pokemon*
@@ -4948,10 +5018,14 @@ Then Stop Following Me!
 Então pare de me seguir!
 You must be a good swimmer to make it here!
 Você deve nadar bem para chegar até aqui!
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
 I guess your cheating and riding a pokemon!
 Acho que você está trapaceando e montando num pokémon!
 What happens when Magikarp evolve?
 O que acontece quando o Magikarp evolui?
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
 I guess you still end up losing
 Acho que você ainda acaba perdendo
 Yes
@@ -4998,8 +5072,8 @@ Como viemos parar aqui... estávamos na câmara de rimas do hype ebola...
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 The rock over there is a great spot to throw a line!
 Aquela pedra ali é um ótimo lugar para jogar a linha!
-You want a rematch? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
 The Fishings just so good here!
 A pesca aqui é boa demais!
 Oh when I see a trainer I beg them to whip out his pokemon!
@@ -5042,12 +5116,14 @@ You do have cool pokemon!
 Você tem pokémon maneiros mesmo!
 Let me see your team!
 Deixe-me ver sua equipe!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
 Wow your really good, try visiting the lake of rage!
 Uau, você é muito bom, tente visitar o lago da fúria!
 You wont find trainers stronger than the ones at the lake of rage!
 Você não vai achar treinadores mais fortes do que os do lago da fúria!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Let's run it back!
+Bora de novo!
 Aw man your really good!
 Poxa, você é muito bom!
 You cant beat me!
@@ -5058,12 +5134,14 @@ Oh wow you won!
 Nossa, você ganhou!
 These fish are not like the ones at the lake!
 Estes peixes não são como os do lago!
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
 Good job!
 Bom trabalho!
 You think you can win against me?
 Você acha que pode ganhar de mim?
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
 You beat me good!
 Você me venceu direitinho!
 #-------------------------------
@@ -5086,16 +5164,20 @@ Come find me on Wednessday's!
 Venha me encontrar às quartas!
 Im seeing red!
 Estou vendo vermelho!
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 Im after the red Gyarados I saw the other day!
 Estou atrás do Gyarados vermelho que vi outro dia!
 Oh your looking for a fight!
 Ah, você está procurando briga!
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
 What did you think of my catch!
 O que achou da minha pescaria!
 Get ready for a battle!
 Prepare-se para uma batalha!
+Let's run it back!
+Bora de novo!
 It was a good fight.
 Foi uma boa luta.
 I've never seen so many Gyrados in the lake!
@@ -5106,6 +5188,8 @@ Preciso achar meus amigos para proteger a fronteira do mundo!
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 And now we have to have a battle!
 E agora temos que batalhar!
+Rematch? You bet!
+Revanche? Pode apostar!
 I didnt expect that!
 Eu não esperava por essa!
 #-------------------------------
@@ -5122,8 +5206,8 @@ But mark my words, if you keep showing up at crime scenes then im gonna have to 
 Mas guarde minhas palavras: se você continuar aparecendo em cenas de crime, vou ter que levar você para interrogatório.
 Were you trying to sneak past me?
 Você estava tentando passar escondido por mim?
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 I didnt expect that!
 Eu não esperava por essa!
 It's a fruit-bearing tree.
@@ -5134,12 +5218,12 @@ There's nothing here...
 Não há nada aqui...
 Get ready for a battle!
 Prepare-se para uma batalha!
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
 It was a good fight.
 Foi uma boa luta.
 Im excited to fight you!
 Estou animado para lutar com você!
-Fight me!
-Lute comigo!
 Your comming up on the Ice cave, Its full of Ice!
 Você está chegando à caverna de Gelo, ela é cheia de Gelo!
 Gred...
@@ -5148,18 +5232,24 @@ Gred...
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 I can catch bigger fish than you!
 Consigo pegar peixes maiores que você!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 Maybe you can catch big fish!
 Talvez você consiga pegar peixes grandes!
 Im gonna win
 Eu vou ganhar
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
-I cant believe I lost!
-Não acredito que perdi!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
+My Pokemon need a nap after that.
+Meus Pokémon precisam de uma soneca depois dessa.
 Get ready for some birds!
 Prepare-se para uns pássaros!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 Birds of a feather flock togther!
 Pássaros da mesma pena voam juntos!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 #-------------------------------
 [Map149]
 Only someone who proves themselves may enter here!
@@ -5192,10 +5282,10 @@ No
 Não
 #-------------------------------
 [Map150]
-And now we have to have a battle!
-E agora temos que batalhar!
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
+My team's been itching for a fight. Lucky you!
+Meu time estava louco por uma briga. Sorte sua!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
 I didnt expect that!
 Eu não esperava por essa!
 It's a fruit-bearing tree.
@@ -5204,28 +5294,44 @@ Hey! It's a BERRY!
 Ei! É uma FRUTINHA!
 There's nothing here...
 Não há nada aqui...
-Did you come from that cave?
-Você veio daquela caverna?
-Want a rematch?
-Quer uma revanche?
+Don't go easy on me. I won't on you!
+Não pegue leve comigo. Eu não vou pegar leve com você!
+Let's run it back!
+Bora de novo!
 I tryed going into that cave but I saw a strange colored zubat so I left!
 Tentei entrar naquela caverna, mas vi um zubat de cor estranha, então fui embora!
+Hey! You look like you know what you're doing. Prove it!
+Ei! Você parece saber o que está fazendo. Prove!
+Rematch? You bet!
+Revanche? Pode apostar!
 I feel like I've been stuck here forever!
 Sinto que estou preso aqui desde sempre!
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+Ho ho! Caves are my home! Battle me!
+Ho ho! Cavernas são meu lar! Batalhe comigo!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 Hmm.
 Hmm.
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
-Get ready for a battle!
-Prepare-se para uma batalha!
-It was a good fight.
-Foi uma boa luta.
+Rocks and rumbles! Let's go!
+Pedras e estrondos! Vamos lá!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
+I've been waiting all day for someone strong to walk by!
+Passei o dia inteiro esperando alguém forte passar por aqui!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Show me what got you this far!
+Mostre o que te trouxe até aqui!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+I lost, but I had fun. That counts, right?
+Perdi, mas me diverti. Isso conta, né?
 I just caught a new pokemon!
 Acabei de capturar um pokémon novo!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
 Aw man your really good!
 Poxa, você é muito bom!
 #-------------------------------
@@ -5242,32 +5348,46 @@ There's nothing here...
 Não há nada aqui...
 #-------------------------------
 [Map153]
-And now we have to have a battle!
-E agora temos que batalhar!
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
+Finally, a real challenge! Let's go!
+Finalmente, um desafio de verdade! Vamos lá!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
 Do you have the move waterfall by chance?
 Por acaso você tem o golpe cachoeira?
+Battle me! Win or lose, it'll be fun!
+Batalhe comigo! Ganhando ou perdendo, vai ser divertido!
+Let's run it back!
+Bora de novo!
+Good battle. I'm gonna go rethink my whole team.
+Boa batalha. Vou repensar meu time inteiro.
 Hmm?
 Hum?
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
-Get ready for a battle!
-Prepare-se para uma batalha!
-It was a good fight.
-Foi uma boa luta.
+I've beaten every trainer on this route. You're next.
+Derrotei todos os treinadores desta rota. Você é o próximo.
+Rematch! No holding back!
+Revanche! Sem me segurar!
+You make it look easy. It's not easy!
+Você faz parecer fácil. E não é!
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 Let our fight soar to new heights!
 Que nossa luta voe a novas alturas!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 Wow I cannot believe you beat Falkner!
 Uau, não acredito que você venceu o Falkner!
+Don't go easy on me. I won't on you!
+Não pegue leve comigo. Eu não vou pegar leve com você!
+Blood Mewtwo flew over here last week. Snapped trees like twigs. Then Blood Celebi floated by and fixed it all.
+O Mewtwo Sangrento passou voando por aqui semana passada. Quebrava árvores como gravetos. Depois o Celebi Sangrento veio flutuando e consertou tudo.
 I can already see the victor!
 Já consigo ver o vencedor!
-I cant believe I lost!
-Não acredito que perdi!
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
+That was the best battle I've had all week!
+Foi a melhor batalha que tive a semana toda!
 #-------------------------------
 [Map154]
 It's a fruit-bearing tree.
@@ -5276,18 +5396,22 @@ Hey! It's a BERRY!
 Ei! É uma FRUTINHA!
 There's nothing here...
 Não há nada aqui...
-Get ready for a battle!
-Prepare-se para uma batalha!
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
-It was a good fight.
-Foi uma boa luta.
-And now we have to have a battle!
-E agora temos que batalhar!
-Do you have the move waterfall by chance?
-Por acaso você tem o golpe cachoeira?
+Battle me! Win or lose, it'll be fun!
+Batalhe comigo! Ganhando ou perdendo, vai ser divertido!
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
+Good battle. I'm gonna go rethink my whole team.
+Boa batalha. Vou repensar meu time inteiro.
+You're not getting past without a battle!
+Você não passa sem uma batalha!
+Rematch? You bet!
+Revanche? Pode apostar!
+Next time I see you, I'll be ready.
+Da próxima vez que eu te ver, vou estar pronto.
 No one catches fish as big as I do!
 Ninguém pega peixes tão grandes quanto eu!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
 Ok my fish was pretty small...
 Tá, meu peixe era bem pequeno...
 Save Me Mario!
@@ -5296,10 +5420,18 @@ Me salva, Mario!
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 I can already see the victor!
 Já consigo ver o vencedor!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
-I cant believe I lost!
-Não acredito que perdi!
+The Ghost Girl uses Shadow Pokemon. And if she's mad at you, something with blood in it.
+A Ghost Girl usa Pokémon Sombrios. E se ela estiver brava com você, algo com sangue.
+Our eyes met. You know the rules!
+Nossos olhares se cruzaram. Você conhece as regras!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+I lost, but I had fun. That counts, right?
+Perdi, mas me diverti. Isso conta, né?
+Finally, a real challenge! Let's go!
+Finalmente, um desafio de verdade! Vamos lá!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 #-------------------------------
 [Map155]
 Welcome to victory road!
@@ -5330,24 +5462,54 @@ Você me achou!
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 #-------------------------------
 [Map157]
+Campfire's out, battle's on!
+A fogueira apagou, a batalha começou!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Someone finished the Shadow Lugia hunt and something red woke up in the sea. Blood Lugia, they call it.
+Alguém terminou a caça ao Lugia Sombrio e algo vermelho acordou no mar. Chamam de Lugia Sangrento.
 Im not afraid of the darkness!
 Não tenho medo da escuridão!
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Aren't my Pokemon adorable? They're also very strong!
+Meus Pokémon não são adoráveis? Eles também são muito fortes!
+Some people say they've seen Blood Kyogre out at sea. Only some people can see it, though. Creepy.
+Tem gente que diz que viu o Kyogre Sangrento no mar. Mas só algumas pessoas conseguem vê-lo. Assustador.
 Im up for a match!
 Topo uma partida!
-I might need to take them back to the daycare!
-Talvez eu precise levá-los de volta para a creche!
-And now we have to have a battle!
-E agora temos que batalhar!
-Do you have the move waterfall by chance?
-Por acaso você tem o golpe cachoeira?
+Hoothoot only come out here at night. They stare at you. Every time.
+Os Hoothoot só aparecem aqui à noite. Eles ficam te encarando. Sempre.
+Training on the road toughens the spirit! Fight me!
+Treinar na estrada fortalece o espírito! Lute comigo!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+You've got good eyes. Let's see your team!
+Você tem bom olho. Vamos ver seu time!
+Jack rides the train between Johto and Kanto all day. Doesn't that guy have a job?
+O Jack passa o dia inteiro no trem entre Johto e Kanto. Esse cara não trabalha?
 #-------------------------------
 [Map158]
+Nothing's biting. Guess I'll battle you instead!
+Nada está mordendo. Então vou batalhar com você!
+Rematch? You bet!
+Revanche? Pode apostar!
+Cast a Super Rod in the pond here. I pulled out a Gyarados once. Once.
+Jogue uma Super Vara no lago aqui. Uma vez eu tirei um Gyarados. Uma vez.
 KEKEKEKEKEKE!
 KEKEKEKEKEKE!
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+My birds saw you coming from a mile away!
+Meus pássaros te viram chegando de longe!
+A huge Pokemon was just standing in the grass yesterday. Everybody was hitting it at once. A mini boss!
+Ontem tinha um Pokémon enorme parado no mato. Todo mundo batendo nele ao mesmo tempo. Um minichefe!
+Ah, a young trainer! Shall we have a civilized battle?
+Ah, um jovem treinador! Que tal uma batalha civilizada?
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Nidoran of both kinds live in the grass here. Cute now. Not later.
+Nidoran dos dois tipos vivem no mato aqui. Fofos agora. Depois, nem tanto.
 #-------------------------------
 [Map159]
 Please dont throw any balls at me!
@@ -5368,6 +5530,12 @@ ALAKAZAM TELEPORT!
 ALAKAZAM, TELETRANSPORTE!
 #-------------------------------
 [Map160]
+Look how happy my Pokemon are! They'll still beat you!
+Olha como meus Pokémon estão felizes! E mesmo assim vão te vencer!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+Bugs everywhere on this route. Caterpie, Weedle, Kakuna... bring a Fire type.
+Insetos por toda esta rota. Caterpie, Weedle, Kakuna... traga um Pokémon do tipo Fogo.
 KEKEKEKEKEKE!
 KEKEKEKEKEKE!
 (she faded from this world passing through you as she did)
@@ -5376,16 +5544,36 @@ What is bowser up to this time!
 O que o bowser está aprontando desta vez!
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+Don't let the outfit fool you. I bite.
+Não se deixe enganar pela roupa. Eu mordo.
+Rematch? You bet!
+Revanche? Pode apostar!
+This route has little cut-off paths everywhere. Look for the back ways.
+Esta rota tem caminhos escondidos por todo lado. Procure os atalhos.
+My sea legs are itching for a fight!
+Minhas pernas de marinheiro estão loucas por uma briga!
+See that cave mouth? Diglett's Cave. It runs all the way under the mountains.
+Está vendo a entrada daquela caverna? É a Caverna do Diglett. Ela passa por baixo das montanhas de ponta a ponta.
+Class is in session! Today's lesson: battling!
+A aula vai começar! A lição de hoje: batalhar!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Jack rides the train between Johto and Kanto all day. Doesn't that guy have a job?
+O Jack passa o dia inteiro no trem entre Johto e Kanto. Esse cara não trabalha?
 #-------------------------------
 [Map161]
 I wont lose!
 Eu não vou perder!
-Im on a real bad losing streak!
-Estou numa maré de derrotas terrível!
+Keep that up and you'll be a legend.
+Continue assim e você vai virar uma lenda.
+Hey, good luck out there!
+Ei, boa sorte por aí!
 The moon... Its nice...
 A lua... Ela é bonita...
 (he faded from this world passing through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+You make it look easy. It's not easy!
+Você faz parecer fácil. E não é!
 #-------------------------------
 [Map162]
 Where did jessie and james go?
@@ -5416,28 +5604,78 @@ No
 Não
 #-------------------------------
 [Map164]
-Im up for a match!
-Topo uma partida!
-I might need to take them back to the daycare!
-Talvez eu precise levá-los de volta para a creche!
+I just evolved my partner! Let's test it!
+Acabei de evoluir meu parceiro! Vamos testá-lo!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+The Ghost Guy's whole team is level 100. I lasted two turns. TWO.
+O time inteiro do Ghost Guy é nível 100. Aguentei dois turnos. DOIS.
 Fire Is so much fun!
 Fogo é tão divertido!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 Burnt out!
 Me queimei todo!
+Feel the heat!
+Sinta o calor!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 (he faded from this world passing through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 Did you see where my digimon went?
 Você viu para onde foi meu digimon?
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+My team's in the top percentage of all Pokemon! Probably!
+Meu time está entre os melhores Pokémon que existem! Provavelmente!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Mt. Moon's entrance is at the east end of this route.
+A entrada do Monte Lua fica no extremo leste desta rota.
+My bugs are way bigger than they used to be. Wanna see?
+Meus insetos estão bem maiores do que antes. Quer ver?
+If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
+Se um Chefe Sangrento aparecer, juntem-se. A vida dele é compartilhada por todos que lutam contra ele.
+Halt! Routine Pokemon inspection! By battle!
+Alto! Inspeção de rotina de Pokémon! Por batalha!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Clefairy come down from Mt. Moon at night. Only at night. I've checked.
+Os Clefairy descem do Monte Lua à noite. Só à noite. Eu conferi.
 #-------------------------------
 [Map165]
+My flames are hotter than ever. Step right up!
+Minhas chamas estão mais quentes do que nunca. Pode chegar!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+There's a Ho-Oh in the Bell Tower that only shows up while Shadow Lugia is flying. And it's not friendly.
+Tem um Ho-Oh na Torre do Sino que só aparece enquanto o Lugia Sombrio está voando. E ele não é amigável.
+Battle me and watch my darlings shine!
+Batalhe comigo e veja meus queridinhos brilharem!
+You came out of Mt. Moon? Respect. Cerulean City is east.
+Você saiu do Monte Lua? Respeito. A Cidade de Cerulean fica a leste.
 Now where is that KeyHole?
 E agora, onde está aquele Buraco da Fechadura?
 (he faded from this world passing through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+I don't catch Caterpie anymore. I raise monsters.
+Não pego mais Caterpie. Eu crio monstros.
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+There's a red Suicune that lives in the caves. Get too close and it just blinks away to another one.
+Tem um Suicune vermelho que vive nas cavernas. Chegue perto demais e ele some para outra.
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Ahoy! A landlubber! Let's battle!
+Ahoy! Um marinheiro de primeira viagem! Vamos batalhar!
+My team's been waiting for you!
+Meu time estava esperando por você!
+There's water by the cliffs. Super Rod people swear there are Staryu in it.
+Tem água perto dos penhascos. O pessoal da Super Vara jura que tem Staryu lá.
+My collection is the best in Kanto! Battle me!
+Minha coleção é a melhor de Kanto! Batalhe comigo!
+Meowth on this route steal snacks. Hold your bag tight.
+Os Meowth desta rota roubam lanches. Segure bem a mochila.
 #-------------------------------
 [Map166]
 Stop throwing balls at me!
@@ -5458,8 +5696,24 @@ Im up for a match!
 Topo uma partida!
 Ok fine we left the part for the powerplant in mistys gym... its in the pool of water...
 Tá bom... deixamos a peça da usina no ginásio da Misty... está na piscina...
+Hey, you didn't see me here. Unless you want to battle.
+Ei, você não me viu aqui. A não ser que queira batalhar.
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Keep going north and you'll hit Route 25 and the cape.
+Continue para o norte e você chega à Rota 25 e ao cabo.
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+I train harder than anyone in Kanto. Let's prove it!
+Treino mais duro que qualquer um em Kanto. Vamos provar!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Everyone calls the bridge here Nugget Bridge. Nobody remembers why.
+Todo mundo chama esta ponte de Ponte da Pepita. Ninguém lembra por quê.
+I've already seen how this battle ends. Want to find out?
+Já vi como esta batalha termina. Quer descobrir?
+Minigame Jack ran past me earlier. Winked at my Pokemon. My POKEMON.
+O Minigame Jack passou correndo por mim agora há pouco. Piscou para o meu Pokémon. Meu POKÉMON.
 I hid something somewhere and no one can know where it is!
 Eu escondi algo em algum lugar e ninguém pode saber onde está!
 #-------------------------------
@@ -5468,28 +5722,90 @@ Wario!!!
 Wario!!!
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Racing you is boring. Let's battle instead!
+Apostar corrida com você é chato. Vamos batalhar!
+Rematch? You bet!
+Revanche? Pode apostar!
+Bill lives out on the cape. Weird guy. Nice cottage.
+O Bill mora lá no cabo. Cara esquisito. Chalé bonito.
+Stay where you are! ...and battle me!
+Fique onde está! ...e batalhe comigo!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Venonat in this grass. Bellsprout too. Bring antidotes.
+Tem Venonat neste mato. Bellsprout também. Traga antídotos.
 Go EEVEE!
 Vai, EEVEE!
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+Hey! You look like you know what you're doing. Prove it!
+Ei! Você parece saber o que está fazendo. Prove!
+My team's been waiting for you!
+Meu time estava esperando por você!
+At the very end of this route there's a secret garden. Bill's, I think. Go look.
+Bem no fim desta rota tem um jardim secreto. Do Bill, eu acho. Vai dar uma olhada.
+HAAAH! My fists and my Pokemon are one!
+HAAAH! Meus punhos e meus Pokémon são um só!
+Ask the Ghost Guy nicely in chat and he'll come fix things. Ask him rudely and... good luck.
+Peça com educação ao Ghost Guy no chat e ele vem consertar as coisas. Peça com grosseria e... boa sorte.
 #-------------------------------
 [Map169]
+The path is long. Let our battle light it.
+O caminho é longo. Que nossa batalha o ilumine.
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Doors keep vanishing around Kanto. People say Blood Deoxys eats them. Doors!
+Portas vivem sumindo por Kanto. Dizem que o Deoxys Sangrento come elas. Portas!
+Our eyes met. You know the rules!
+Nossos olhares se cruzaram. Você conhece as regras!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+If you ever see Blood Deoxys, KEEP MOVING. He circles anyone who stands still too long.
+Se você vir o Deoxys Sangrento, CONTINUE ANDANDO. Ele fica rodeando quem fica parado por muito tempo.
+Allow me to demonstrate my research!
+Permita-me demonstrar minha pesquisa!
+Blood Mewtwo flew over here last week. Snapped trees like twigs. Then Blood Celebi floated by and fixed it all.
+O Mewtwo Sangrento passou voando por aqui semana passada. Quebrava árvores como gravetos. Depois o Celebi Sangrento veio flutuando e consertou tudo.
+Let's make some noise!
+Vamos fazer barulho!
+Rematch? You bet!
+Revanche? Pode apostar!
+The Ghost Girl uses Shadow Pokemon. And if she's mad at you, something with blood in it.
+A Ghost Girl usa Pokémon Sombrios. E se ela estiver brava com você, algo com sangue.
 It looks Like it lost its trainer!
 Parece que ele perdeu seu treinador!
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Nice bag you got there. Let's battle for it. Kidding! Mostly.
+Bela mochila essa sua. Vamos batalhar por ela. Brincadeira! Quase.
+If Minigame Jack teases the Ghost Guy at night, he goes Super. Stay inside when that happens.
+Se o Minigame Jack provocar o Ghost Guy à noite, ele vira Super. Fique em casa quando isso acontecer.
 Its time to d.d.dddd.Do battle!
 É hora do d.d.dddd.Duelo!
+Let's see if you're as strong as you look!
+Vamos ver se você é tão forte quanto parece!
+When Blood Mewtwo wakes up, Blood Celebi starts breaking things too. When he sleeps, it fixes them. Weird pair.
+Quando o Mewtwo Sangrento acorda, o Celebi Sangrento também começa a quebrar coisas. Quando ele dorme, ele conserta. Dupla estranha.
 #-------------------------------
 [Map170]
 Why didnt we get the wish!
 Por que não ganhamos o desejo!
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+My experiments need data. You'll do!
+Meus experimentos precisam de dados. Você serve!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Electabuzz wander this route in the morning. Only in the morning.
+Electabuzz andam por esta rota de manhã. Só de manhã.
 Hmm.
 Hmm.
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+This battle's gonna be a hit! Ready, set, ROCK!
+Esta batalha vai ser um sucesso! Preparar, apontar, ROCK!
+Find all the Shadow Pokemon in the scavenger hunt and Shadow Lugia comes out. Catch it if you can.
+Encontre todos os Pokémon Sombrios da caça ao tesouro e o Lugia Sombrio aparece. Capture se puder.
 #-------------------------------
 [Map172]
 Show me your pokemon!
@@ -5518,6 +5834,30 @@ Harris is weird, how he joind our gang... we dont remember...
 O Harris é estranho, como ele entrou na nossa gangue... a gente não lembra...
 #-------------------------------
 [Map173]
+I knew you'd come this way. I saw it.
+Eu sabia que você viria por aqui. Eu vi.
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+There are Ditto in this grass. They look like whatever you are. Rude.
+Tem Ditto neste mato. Eles ficam parecidos com o que você for. Que falta de educação.
+I've been waiting all day for someone strong to walk by!
+Passei o dia inteiro esperando alguém forte passar por aqui!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+Drowzee come out at night here. Don't fall asleep near them.
+Os Drowzee aparecem aqui à noite. Não durma perto deles.
+You're not getting past without a battle!
+Você não passa sem uma batalha!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Saffron City is right through the gate. The guards check everyone.
+A Cidade de Saffron fica logo depois do portão. Os guardas revistam todo mundo.
+Shall we dance, trainer?
+Vamos dançar, treinador?
+Rematch? You bet!
+Revanche? Pode apostar!
+Two ghosts were sitting at a table in the Olivine restaurant. On a date. Ghosts. On a DATE.
+Dois fantasmas estavam sentados a uma mesa no restaurante da Cidade de Olivine. Num encontro. Fantasmas. Num ENCONTRO.
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 #-------------------------------
@@ -5528,6 +5868,12 @@ O Harris é estranho, como ele entrou na nossa gangue... a gente não lembra...
 \sign[ui_sign]Ginásio de Cartas!
 #-------------------------------
 [Map175]
+Strong AND stylish. Try to keep up!
+Forte E estiloso. Tente acompanhar!
+Rematch? You bet!
+Revanche? Pode apostar!
+Celadon is west. Best shopping in Kanto, worst parking.
+A Cidade de Celadon fica a oeste. As melhores lojas de Kanto, o pior estacionamento.
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 #-------------------------------
@@ -5556,6 +5902,20 @@ No
 Não
 #-------------------------------
 [Map177]
+This is OUR road. Pay the toll, in battle!
+Esta estrada é NOSSA. Pague o pedágio, em batalha!
+Rematch? You bet!
+Revanche? Pode apostar!
+The gate south is the start of Cycling Road. No bike, no road.
+O portão ao sul é o começo da Ciclovia. Sem bicicleta, sem estrada.
+Nice wheels. Too bad you're walking.
+Belas rodas. Pena que você está a pé.
+Doduo race through this grass. Two heads, zero manners.
+Os Doduo correm por este mato. Duas cabeças, zero educação.
+Show me what got you this far!
+Mostre o que te trouxe até aqui!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 Bzzt Bzzt.
 Bzzt Bzzt.
 (it faded from this world passing through you as it did)
@@ -5566,22 +5926,62 @@ Whats up Doc.
 E aí, doutor.
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Don't go easy on me. I won't on you!
+Não pegue leve comigo. Eu não vou pegar leve com você!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+This is the best fishing spot in Kanto. Ask anyone on the pier.
+Este é o melhor ponto de pesca de Kanto. Pergunte a qualquer um no píer.
+I love rare Pokemon! Do you have any? Show me!
+Eu amo Pokémon raros! Você tem algum? Me mostre!
+Rematch? You bet!
+Revanche? Pode apostar!
+Haunter come out of the grass here at night. Lavender's ghosts wander far.
+Os Haunter saem do mato aqui à noite. Os fantasmas de Lavender vão longe.
 You found me!
 Você me achou!
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+The water's great! The battle will be better!
+A água está ótima! A batalha vai ser ainda melhor!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+You scared the fish away! Now you owe me a battle!
+Você espantou os peixes! Agora me deve uma batalha!
+Gloom and Weepinbell grow in the grass here. Smells... interesting.
+Gloom e Weepinbell crescem no mato aqui. Tem um cheiro... interessante.
 #-------------------------------
 [Map179]
-What?!
-O quê?!
-(she faded from this world passing through you as she did)
-(ela sumiu deste mundo, atravessando você enquanto sumia)
+The water's great! The battle will be better!
+A água está ótima! A batalha vai ser ainda melhor!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+This maze of fences confuses everyone. Hug the water and keep going.
+Este labirinto de cercas confunde todo mundo. Siga junto da água e continue.
+I've been waiting all day for someone strong to walk by!
+Passei o dia inteiro esperando alguém forte passar por aqui!
+Rematch? You bet!
+Revanche? Pode apostar!
+Venomoth flutter around here at night. Their powder makes you sneeze for days.
+Os Venomoth voam por aqui à noite. O pó deles te faz espirrar por dias.
+Our eyes met. You know the rules!
+Nossos olhares se cruzaram. Você conhece as regras!
 This place is awesome!
 Este lugar é incrível!
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Something follows you. Let's see if it battles too.
+Algo está te seguindo. Vamos ver se também batalha.
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 #-------------------------------
 [Map180]
+Watch closely! Now you see my Pokemon...
+Preste atenção! Agora você vê meus Pokémon...
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Vermilion City is just south. You can smell the sea from here.
+A Cidade de Vermilion fica logo ao sul. Dá pra sentir o cheiro do mar daqui.
 I love Pokemon!
 Eu amo Pokémon!
 Pikachu is the best!
@@ -5590,10 +5990,40 @@ Do you have a Pikachu?
 Você tem um Pikachu?
 #-------------------------------
 [Map181]
+If I had the money to build this house I would totally fix it up!
+Se eu tivesse dinheiro para construir esta casa, eu deixaria ela linda!
+Wow your really giving me this! Yes now I can build my house!
+Uau, você está mesmo me dando isso! Sim, agora posso construir minha casa!
+Wow its my dream house!
+Uau, é a casa dos meus sonhos!
+Thank you so much for helping me! why dont you look inside!
+Muito obrigado por me ajudar! Por que você não dá uma olhada lá dentro?
+If only...
+Se ao menos...
+Check out my new house!
+Venha ver minha casa nova!
+My house blew up! well there goes a hundred..... er I mean a million dollars!
+Minha casa explodiu! Lá se vão cem..... quer dizer, um milhão de dólares!
+GYROOOOOOOO!!!!
+GYROOOOOOOO!!!!
 \sign[ui_sign]Sheen Contest!
 \sign[ui_sign]Concurso de Brilho!
+Give 999,999?
+Dar 999.999?
+No
+Não
 #-------------------------------
 [Map182]
+Finally, a real challenge! Let's go!
+Finalmente, um desafio de verdade! Vamos lá!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Vermilion City is just west of here. Smell that sea air?
+A Cidade de Vermilion fica logo a oeste daqui. Sente o ar do mar?
+Don't go easy on me. I won't on you!
+Não pegue leve comigo. Eu não vou pegar leve com você!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 I dont know how I got here but its a pretty spot!
 Não sei como vim parar aqui, mas é um lugar bonito!
 (she faded from this world passing through you as she did)
@@ -5602,8 +6032,40 @@ Não sei como vim parar aqui, mas é um lugar bonito!
 (O que é aquilo)
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+The spirits told me you'd come...
+Os espíritos me disseram que você viria...
+So much tall grass on this route. Bring Repels or bring patience.
+Quanto mato alto nesta rota. Traga Repelentes ou traga paciência.
+Feathers up, everyone! We've got company!
+Penas para cima, pessoal! Temos visita!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Drowzee in the tall grass. Hypno at night. Keep your eyes open.
+Drowzee no mato alto. Hypno à noite. Fique de olho.
+#-------------------------------
+[Map183]
+My team's been itching for a fight. Lucky you!
+Meu time estava louco por uma briga. Sorte sua!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Haunter float out of the grass here at night. Ask me how I know.
+Os Haunter saem flutuando do mato aqui à noite. Pergunte como eu sei.
+You're not getting past without a battle!
+Você não passa sem uma batalha!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Weepinbell everywhere on this route. They hang from the trees.
+Weepinbell por toda esta rota. Eles ficam pendurados nas árvores.
+My team's in the top percentage of all Pokemon! Probably!
+Meu time está entre os melhores Pokémon que existem! Provavelmente!
 #-------------------------------
 [Map184]
+Feel the heat!
+Sinta o calor!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+This is one of the longest routes in Kanto. Pace yourself.
+Esta é uma das rotas mais longas de Kanto. Vá com calma.
 Would you like to join the baldmans club?
 Quer entrar para o clube dos carecas?
 Ok heres my pass!
@@ -5612,14 +6074,36 @@ You can now join the club!
 Agora você pode entrar no clube!
 oh.. ok..
 ah.. tá..
+I love rare Pokemon! Do you have any? Show me!
+Eu amo Pokémon raros! Você tem algum? Me mostre!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Fuchsia City is just west. The Safari Zone is worth it.
+A Cidade de Fuchsia fica logo a oeste. A Zona Safári vale a pena.
 Have you ever come here on a tuesday? Lets have a battle!
 Você já veio aqui numa terça-feira? Vamos batalhar!
 Better Luck next time!
 Mais sorte da próxima vez!
+I can juggle six Poke Balls at once! Wanna see?
+Consigo fazer malabarismo com seis Poké Bolas ao mesmo tempo! Quer ver?
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 Im looking for the chaos emeralds!
 Estou procurando as esmeraldas do caos!
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+Aren't my Pokemon adorable? They're also very strong!
+Meus Pokémon não são adoráveis? Eles também são muito fortes!
+Rematch? You bet!
+Revanche? Pode apostar!
+You're cute, but my team's cuter!
+Você é fofo, mas meu time é mais!
+Vileplume bloom in the grass here at night. Gorgeous. Toxic.
+Os Vileplume florescem no mato aqui à noite. Lindos. Tóxicos.
+Hey! You look like you know what you're doing. Prove it!
+Ei! Você parece saber o que está fazendo. Prove!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Yes
 Sim
 No
@@ -5628,18 +6112,56 @@ Duel
 Duelar
 #-------------------------------
 [Map186]
+I've beaten every trainer on this route. You're next.
+Derrotei todos os treinadores desta rota. Você é o próximo.
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Cycling Road ends here. Bikers hang out at the bottom.
+A Ciclovia termina aqui. Os motoqueiros ficam lá embaixo.
+Campfire's out, battle's on!
+A fogueira apagou, a batalha começou!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 Eww...
 Eca...
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+This is OUR road. Pay the toll, in battle!
+Esta estrada é NOSSA. Pague o pedágio, em batalha!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Ditto hide in this grass too. Keep an eye out for a weird Rattata.
+Os Ditto também se escondem neste mato. Fique de olho num Rattata estranho.
 #-------------------------------
 [Map187]
+Feathers up, everyone! We've got company!
+Penas para cima, pessoal! Temos visita!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Bikers rule this road. Don't make eye contact. Too late.
+Os motoqueiros mandam nesta estrada. Não olhe nos olhos deles. Tarde demais.
+Racing you is boring. Let's battle instead!
+Apostar corrida com você é chato. Vamos batalhar!
+Ditto pretend to be Doduo down here. You'll never know.
+Aqui embaixo os Ditto fingem ser Doduo. Você nunca vai saber.
 I think Im lost!?
 Acho que estou perdido!?
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+Nice wheels. Too bad you're walking.
+Belas rodas. Pena que você está a pé.
+Cycling Road is all downhill. Going up is a nightmare.
+A Ciclovia é toda ladeira abaixo. Subir é um pesadelo.
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+My team's been itching for a fight. Lucky you!
+Meu time estava louco por uma briga. Sorte sua!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+I've beaten every trainer on this route. You're next.
+Derrotei todos os treinadores desta rota. Você é o próximo.
+Rematch? You bet!
+Revanche? Pode apostar!
 #-------------------------------
 [Map189]
 Door is locked!
@@ -5648,22 +6170,70 @@ You used the secret key on this door and it unlocks!
 Você usou a chave secreta nesta porta e ela se destranca!
 #-------------------------------
 [Map190]
+Swim by me? That's a battle!
+Nadando perto de mim? Isso é uma batalha!
+My team's been waiting for you!
+Meu time estava esperando por você!
+The water's deep here. Corsola and Staryu bite on a Super Rod.
+A água é funda aqui. Corsola e Staryu mordem a Super Vara.
 (Is this a pokemon?)
 (Isso é um pokémon?)
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Out here it's just me, the waves, and my team!
+Aqui fora somos só eu, as ondas e meu time!
+Tentacruel drift up onto the shore here at night. Watch your step.
+Os Tentacruel vêm parar na praia aqui à noite. Cuidado onde pisa.
+Racing you is boring. Let's battle instead!
+Apostar corrida com você é chato. Vamos batalhar!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+Pallet Town's north. Cinnabar's south, if you can swim that far.
+A Cidade de Pallet fica ao norte. A Ilha Cinnabar, ao sul, se você conseguir nadar até lá.
 #-------------------------------
 [Map191]
 Hey!
 Ei!
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+Out here it's just me, the waves, and my team!
+Aqui fora somos só eu, as ondas e meu time!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Fuchsia's beach is just north. Swim south and it's open sea.
+A praia de Fuchsia fica logo ao norte. Nade para o sul e é mar aberto.
+Swim by me? That's a battle!
+Nadando perto de mim? Isso é uma batalha!
+Swimmers train out here because nobody can follow them.
+Os nadadores treinam aqui porque ninguém consegue segui-los.
+Battle me! Win or lose, it'll be fun!
+Batalhe comigo! Ganhando ou perdendo, vai ser divertido!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Horsea and Shellder bite on a Good Rod out here.
+Horsea e Shellder mordem a Vara Boa por aqui.
 #-------------------------------
 [Map192]
+Finally, a real challenge! Let's go!
+Finalmente, um desafio de verdade! Vamos lá!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Starmie live in these waters. Their cores glow at night.
+Os Starmie vivem nestas águas. Os núcleos deles brilham à noite.
 How do I get off this Island?
 Como eu saio desta Ilha?
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
+I've been waiting all day for someone strong to walk by!
+Passei o dia inteiro esperando alguém forte passar por aqui!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Seafoam Islands are right out here. Cold inside. REALLY cold.
+As Ilhas Seafoam ficam bem ali. Lá dentro é frio. MUITO frio.
+You're not getting past without a battle!
+Você não passa sem uma batalha!
+Nobody comes out this far without a reason. What's yours?
+Ninguém vem tão longe sem motivo. Qual é o seu?
 #-------------------------------
 [Map193]
 Hmm.
@@ -6100,6 +6670,10 @@ Please come back tomorrow for the next LUCKY NUMBER.
 Volte amanhã para o próximo NÚMERO DA SORTE.
 I've been waiting for you. Here's the item you won.
 Eu estava esperando você. Aqui está o item que você ganhou.
+You shouldn't have come down here.
+Você não devia ter descido até aqui.
+This never happened, got it?
+Isso nunca aconteceu, entendeu?
 What who are you?
 O quê, quem é você?
 Your not going upstairs are you?
@@ -6134,6 +6708,14 @@ Executivo-Chefe: Demos a você todas as oportunidades de se juntar a nós e aind
 \v[12]: Vocês me ajudaram ao tomar esta torre, porque agora nunca vão se recuperar. Seu nome virou pó.
 Head Executive: I never should have taken that interview, How will we ever get Giovanni to rejoin us now...
 Executivo-Chefe: Eu nunca devia ter dado aquela entrevista. Como vamos fazer o Giovanni voltar para nós agora...
+You picked the wrong hideout, kid.
+Você escolheu o esconderijo errado, garoto.
+Team Rocket will be back! ...probably.
+A Equipe Rocket vai voltar! ...provavelmente.
+Hey! This area's off limits, kid!
+Ei! Esta área é proibida, garoto!
+Ugh. Back to guard duty.
+Ugh. De volta à guarda.
 Do you want to claim a prize?
 Quer resgatar um prêmio?
 Please save us from team rocket!
@@ -6144,6 +6726,10 @@ Team rocket is taking over everything!
 A equipe rocket está tomando conta de tudo!
 The radio is back to normal!
 O rádio voltou ao normal!
+Team Rocket doesn't take visitors!
+A Equipe Rocket não recebe visitas!
+The boss is gonna kill me...
+O chefe vai me matar...
 You wont be able to beat us!
 Você não vai conseguir nos vencer!
 Haha you lost the key?
@@ -6152,12 +6738,20 @@ Well we threw another one in the lake of rage if you can find it!
 Bom, jogamos outra no lago da fúria, se você conseguir achar!
 You found team Rockets Radio Broadcast!
 Você encontrou a Transmissão de Rádio da Equipe Rocket!
+Team Rocket's gonna teach you a lesson!
+A Equipe Rocket vai te dar uma lição!
+I'm getting demoted for this.
+Vou ser rebaixado por isso.
 Use Key?
 Usar Chave?
 The light turns green!
 A luz fica verde!
 Requires a key!
 Precisa de uma chave!
+Oh great, another hero. Let's go.
+Ótimo, mais um herói. Vamos lá.
+Forgive me, boss!
+Me perdoe, chefe!
 Oh you came to save me!
 Ah, você veio me salvar!
 HAHA at least thats what I would say if I was the real manager!
@@ -6166,6 +6760,8 @@ Alright fine the real Manager for the tower is locked in the underground basemen
 Tá bom, tá bom, o verdadeiro Gerente da torre está trancado no porão subterrâneo!
 Here you need this key!
 Tome, você precisa desta chave!
+The boss said nobody gets through. NOBODY.
+O chefe disse que ninguém passa. NINGUÉM.
 Wow you really chased them out of here!
 Uau, você realmente os expulsou daqui!
 And all by yourself! Your a hero!
@@ -6182,6 +6778,8 @@ Thank you for saving us! Here!
 Obrigado por nos salvar! Tome!
 Oh no its team rocket!
 Ah, não, é a equipe rocket!
+Intruder! Somebody get the boss!
+Intruso! Alguém chame o chefe!
 Its you again?!? When will you learn to mind your own business?
 Você de novo?!? Quando você vai aprender a cuidar da sua vida?
 You cant destract me from this broadcast!
@@ -6354,8 +6952,8 @@ Não
 [Map216]
 Perfect! A kid to train with!
 Perfeito! Um garoto para treinar comigo!
-Want a rematch?
-Quer uma revanche?
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 Life can be like that sometimes!
 A vida às vezes é assim!
 I am fire you are rain, now its time to show you pain!
@@ -6366,12 +6964,14 @@ I guess fire can't beat rain...
 Acho que fogo não vence chuva...
 I love pokemon more than you!
 Eu amo pokémon mais do que você!
-Fight me!
-Lute comigo!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
 Every friday I hear a beautiful song comming from the ladder!
 Toda sexta eu ouço uma música linda vindo da escada!
 I didnt expect anyone to follow me in here!
 Eu não esperava que ninguém me seguisse até aqui!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 Well your probably ready for this place!
 Bom, você provavelmente está pronto para este lugar!
 #-------------------------------
@@ -6384,10 +6984,12 @@ Vou usar a equipe rocket para conseguir o que quero!
 [Map219]
 How did you get here!
 Como você chegou aqui!
-Forgive me boss!
-Perdão, chefe!
-We cant have a kid like you medeling in our affairs!
-Não podemos deixar um garoto como você se meter nos nossos assuntos!
+Ugh. Back to guard duty.
+Ugh. De volta à guarda.
+Oh great, another hero. Let's go.
+Ótimo, mais um herói. Vamos lá.
+This never happened, got it?
+Isso nunca aconteceu, entendeu?
 What are you doing here?
 O que você está fazendo aqui?
 We have some business here so you need to leave!
@@ -6406,6 +7008,10 @@ Up ahead there are a lot of rockets and they want to cut off the slowpoke tails!
 Mais à frente há muitos rockets e eles querem cortar as caudas dos slowpoke!
 They need help!
 Eles precisam de ajuda!
+Team Rocket's gonna teach you a lesson!
+A Equipe Rocket vai te dar uma lição!
+Team Rocket will be back! ...probably.
+A Equipe Rocket vai voltar! ...provavelmente.
 #-------------------------------
 [Map220]
 Look its the rockets badge case!
@@ -6504,10 +7110,14 @@ Hey what are you doing down here?
 Ei, o que você está fazendo aqui embaixo?
 #-------------------------------
 [Map226]
-We cant have a kid like you medeling in our affairs!
-Não podemos deixar um garoto como você se meter nos nossos assuntos!
-Forgive me boss!
-Perdão, chefe!
+You picked the wrong hideout, kid.
+Você escolheu o esconderijo errado, garoto.
+I'm getting demoted for this.
+Vou ser rebaixado por isso.
+The boss said nobody gets through. NOBODY.
+O chefe disse que ninguém passa. NINGUÉM.
+Forgive me, boss!
+Me perdoe, chefe!
 Wait you dont look like a team rocket member?
 Espere, você não parece um membro da equipe rocket?
 Are you here to save me?
@@ -6524,6 +7134,18 @@ Here dont lose it again!
 Tome, não perca de novo!
 The red hair guy has the key...
 O cara de cabelo vermelho está com a chave...
+Intruder! Somebody get the boss!
+Intruso! Alguém chame o chefe!
+The boss is gonna kill me...
+O chefe vai me matar...
+You shouldn't have come down here.
+Você não devia ter descido até aqui.
+Ugh. Back to guard duty.
+Ugh. De volta à guarda.
+Team Rocket doesn't take visitors!
+A Equipe Rocket não recebe visitas!
+This never happened, got it?
+Isso nunca aconteceu, entendeu?
 \v[12]: Ill take that card key oldtimer!
 \v[12]: Vou levar esse cartão-chave, vovô!
 MANAGER: Are you here to save us?
@@ -6554,18 +7176,32 @@ I keep telling you that Power beats love and hugs but you just dont get it!
 Vivo dizendo que o Poder vence o amor e os abraços, mas você simplesmente não entende!
 Now get out of my way Im going to stop this team rocket radio show my way!
 Agora saia do meu caminho, vou acabar com esse programa de rádio da equipe rocket do meu jeito!
-We cant have a kid like you medeling in our affairs!
-Não podemos deixar um garoto como você se meter nos nossos assuntos!
-Forgive me boss!
-Perdão, chefe!
+Hey! This area's off limits, kid!
+Ei! Esta área é proibida, garoto!
+I'm getting demoted for this.
+Vou ser rebaixado por isso.
+Team Rocket's gonna teach you a lesson!
+A Equipe Rocket vai te dar uma lição!
+Team Rocket will be back! ...probably.
+A Equipe Rocket vai voltar! ...provavelmente.
 Theres a switch here flip it?
 Há um interruptor aqui. Acionar?
-Get ready for a fight!
-Prepare-se para a luta!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+The boss said nobody gets through. NOBODY.
+O chefe disse que ninguém passa. NINGUÉM.
+The boss is gonna kill me...
+O chefe vai me matar...
+Hey, you didn't see me here. Unless you want to battle.
+Ei, você não me viu aqui. A não ser que queira batalhar.
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
 You can find alot of goods here!
 Você encontra muitas mercadorias aqui!
+Nice bag you got there. Let's battle for it. Kidding! Mostly.
+Bela mochila essa sua. Vamos batalhar por ela. Brincadeira! Quase.
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+You picked the wrong hideout, kid.
+Você escolheu o esconderijo errado, garoto.
 Yes
 Sim
 No
@@ -6866,8 +7502,8 @@ You better not snitch on us!
 É melhor você não nos dedurar!
 I love this place!
 Eu adoro este lugar!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Maybe we can fight again some time!
 Talvez a gente possa lutar de novo qualquer dia!
 Looking for bugs right now let me be!
@@ -6900,6 +7536,8 @@ A path opens before you!
 Um caminho se abre diante de você!
 Lets go!
 Vamos lá!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
 Im like a frog... Im chasing bugs!
 Sou como um sapo... Estou caçando insetos!
 Hey sometimes I come out here to see if anyone is willing to give away their pokemon!
@@ -6930,6 +7568,8 @@ Im sorry but due to the event rules I have to charge for this... If you are in d
 Desculpe, mas pelas regras do evento tenho que cobrar por isso... Se estiver desesperado, vá ao centro pokémon de Goldenrod!
 This place bugs me!
 Este lugar me deixa com a pulga atrás da orelha!
+Let's run it back!
+Bora de novo!
 Im not really bugged by thins place...
 Este lugar não me incomoda tanto...
 Is that a Pineco!
@@ -7066,6 +7706,8 @@ Ok I guess your probably cool enough to let in!
 Tá bom, acho que você é legal o bastante para entrar!
 I hope they do another bug contest soon!
 Espero que façam outro concurso de insetos logo!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 Im more of a fan than a fighter.
 Sou mais fã do que lutador.
 Lets catch some bugs!
@@ -7308,10 +7950,14 @@ NÃO
 [Map236]
 You will never solve the maze of this Gym!
 Você nunca vai resolver o labirinto deste Ginásio!
-You wont win this twice!
-Você não vai vencer isso duas vezes!
+I need to rethink my whole team.
+Preciso repensar meu time inteiro.
 The maze requires you to pas in front of each trainer!
 O labirinto exige que você passe na frente de cada treinador!
+That was a good battle!
+Foi uma boa batalha!
+Well... that went badly.
+Bom... isso deu errado.
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -7340,6 +7986,8 @@ You have done well!
 Você se saiu bem!
 I forsee a good future for you!
 Prevejo um bom futuro para você!
+Wow. Nice battle!
+Uau. Bela batalha!
 Yes
 Sim
 No
@@ -7596,14 +8244,16 @@ NÃO
 [Map261]
 Im a man of the sea!
 Sou um homem do mar!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 Im a sea man!
 Sou um marujo!
 Bangger Beat Bro!
 Que batida pesada, mano!
 If your here to bug Amphy shes sick right now!
 Se você veio incomodar a Amphy, ela está doente agora!
+Ready for another one? Because I am!
+Pronto para mais uma? Porque eu estou!
 Well your unstoppable!
 Bom, você é imparável!
 Wow these are the jams from my day!
@@ -7612,20 +8262,24 @@ Uau, essas são as músicas da minha época!
 [Map262]
 Feathers will fly!
 Penas vão voar!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+This time's different. I can feel it!
+Desta vez vai ser diferente. Eu sinto!
 and Wings will break!
 e Asas vão quebrar!
 Feather Flying jam bro!
 Som de penas voando, mano!
 The Light house is very important!
 O farol é muito importante!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
 Dont cause trouble while your up there!
 Não arrume confusão lá em cima!
 Wow these are the jams from my day!
 Uau, essas são as músicas da minha época!
 Sailers need this light house to sail!
 Os marinheiros precisam deste farol para navegar!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
 Lets hope Amphy stays strong!
 Vamos torcer para a Amphy continuar forte!
 Nice song!
@@ -7634,14 +8288,16 @@ Que música boa!
 [Map263]
 Sailers need this light house to sail!
 Os marinheiros precisam deste farol para navegar!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Lets hope Amphy stays strong!
 Vamos torcer para a Amphy continuar forte!
 Nice song!
 Que música boa!
 Poor Amphy got sick!
 Coitada da Amphy, ficou doente!
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 Im sure Amphy will always get better!
 Tenho certeza de que a Amphy sempre vai melhorar!
 Wow what a jam keep it playing!
@@ -7650,8 +8306,8 @@ Uau, que som, deixe tocando!
 [Map264]
 My beaks are sharp!
 Meus bicos são afiados!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Let's run it back!
+Bora de novo!
 You bent their beaks!
 Você entortou os bicos deles!
 Feather Flying jam bro!
@@ -7844,12 +8500,20 @@ NO
 NÃO
 #-------------------------------
 [Map293]
-You wont beat this gym!
-Você não vai vencer este ginásio!
-You wont win this twice!
-Você não vai vencer isso duas vezes!
+The Leader trained me personally!
+O Líder me treinou pessoalmente!
+I need to train more...
+Preciso treinar mais...
 Watch out the leader is tough!
 Cuidado, o líder é durão!
+Gym rules: beat me first!
+Regra do ginásio: primeiro, me vença!
+Hmph. Next time!
+Hmpf. Da próxima vez!
+You'll never reach the Leader!
+Você nunca vai chegar ao Líder!
+Okay, okay, you win!
+Tá bom, tá bom, você venceu!
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -7878,6 +8542,8 @@ You have done well!
 Você se saiu bem!
 Your strength is top notch but still do some pushups, you look like a gamer!
 Sua força é de primeira, mas ainda assim faça umas flexões, você parece um gamer!
+Wow. Okay. Wow.
+Uau. Tá. Uau.
 Yes
 Sim
 No
@@ -7934,16 +8600,20 @@ Não
 [Map295]
 Lets go!
 Vamos lá!
-Fight me!
-Lute comigo!
-You beat me good!
-Você me venceu direitinho!
+I studied our last battle. Let's go!
+Estudei nossa última batalha. Vamos lá!
+Blood Meloetta never fights alone. She follows the other blood bosses around like a fan.
+O Meloetta Sangrento nunca luta sozinho. Ele segue os outros chefes sangrentos como um fã.
 This is a scarry place!
 Este lugar dá medo!
 (she faded from this world passin through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Back again? I like your style!
+De volta? Gosto do seu estilo!
+I'm gonna stand here and think about my choices.
+Vou ficar aqui pensando nas minhas escolhas.
 #-------------------------------
 [Map296]
 How did I get here?
@@ -7952,10 +8622,10 @@ Como vim parar aqui?
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 Lets go!
 Vamos lá!
-Fight me!
-Lute comigo!
-You beat me good!
-Você me venceu direitinho!
+Rematch? You bet!
+Revanche? Pode apostar!
+Hey, good luck out there!
+Ei, boa sorte por aí!
 #-------------------------------
 [Map297]
 I use to run the fighting gym in kanto but I retired to train out here!
@@ -7964,8 +8634,8 @@ Let me show you my training so far!
 Deixe-me mostrar meu treino até agora!
 Rematch!
 Revanche!
-You beat me good!
-Você me venceu direitinho!
+The Ghost Girl uses Shadow Pokemon. And if she's mad at you, something with blood in it.
+A Ghost Girl usa Pokémon Sombrios. E se ela estiver brava com você, algo com sangue.
 I know that Tyrogue is in good hands!
 Sei que esse Tyrogue está em boas mãos!
 Hey maybe you should be the one to train this pokemon!
@@ -8026,10 +8696,14 @@ NÃO
 [Map300]
 Try not to freeze!
 Tente não congelar!
-You wont win this twice!
-Você não vai vencer isso duas vezes!
+You battle like a pro.
+Você batalha como um profissional.
 This place is fun to run around in!
 É divertido correr por aqui!
+Okay, you got me.
+Tá, você me pegou.
+My team gave it everything. So did yours.
+Meu time deu tudo de si. O seu também.
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -8060,6 +8734,10 @@ Chill out man you won!
 Fica frio, cara, você venceu!
 Cold enough for you?
 Frio o bastante para você?
+You're the real deal.
+Você é o verdadeiro.
+Wow. Nice battle!
+Uau. Bela batalha!
 Yes
 Sim
 No
@@ -8100,8 +8778,10 @@ Forgive me boss!
 Perdão, chefe!
 Theres a camera here!
 Tem uma câmera aqui!
-We cant have a kid like you medeling in our affairs!
-Não podemos deixar um garoto como você se meter nos nossos assuntos!
+Team Rocket doesn't take visitors!
+A Equipe Rocket não recebe visitas!
+This never happened, got it?
+Isso nunca aconteceu, entendeu?
 Hmm?
 Hum?
 (she faded from this world passin through you as she did)
@@ -8144,10 +8824,10 @@ The door requires a password!
 A porta exige uma senha!
 The door opens!
 A porta se abre!
-We cant have a kid like you medeling in our affairs!
-Não podemos deixar um garoto como você se meter nos nossos assuntos!
-Forgive me boss!
-Perdão, chefe!
+You shouldn't have come down here.
+Você não devia ter descido até aqui.
+Forgive me, boss!
+Me perdoe, chefe!
 Hold it right there!
 Parado aí!
 Who do you think you are trying to break into oru transmitter room!
@@ -8178,6 +8858,12 @@ If you take one side Ill take the other!
 Se você pegar um lado, eu pego o outro!
 You dont look as tough as that dragonite dude who just passed by!
 Você não parece tão durão quanto aquele cara do dragonite que acabou de passar!
+Ugh. Back to guard duty.
+Ugh. De volta à guarda.
+Intruder! Somebody get the boss!
+Intruso! Alguém chame o chefe!
+I'm getting demoted for this.
+Vou ser rebaixado por isso.
 Enter Password
 Digite a Senha
 Leave
@@ -8330,8 +9016,8 @@ NÃO
 [Map315]
 Get ready for a fight but watch out my dragons bite!
 Prepare-se para a luta, mas cuidado, meus dragões mordem!
-You wont win this twice!
-Você não vai vencer isso duas vezes!
+Okay, okay, you win!
+Tá bom, tá bom, você venceu!
 I hope your good at strength puzzles!
 Espero que você seja bom em quebra-cabeças de força!
 I am Clair and I love dragons!
@@ -8356,6 +9042,8 @@ Good fight keep it up!
 Boa luta, continue assim!
 Clair is right there but your against me!
 A Clair está logo ali, mas você vai me enfrentar!
+That was a good battle!
+Foi uma boa batalha!
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -8366,8 +9054,12 @@ You dont have the badges needed for this!
 Você não tem as insígnias necessárias para isso!
 You got caught by me!
 Você foi pego por mim!
+Not my day. Not my week, either.
+Não é meu dia. Nem minha semana.
 Lava is red, the floor is blue! My dragons are gonna get you!
 A lava é vermelha, o chão é azul! Meus dragões vão pegar você!
+My team gave it everything. So did yours.
+Meu time deu tudo de si. O seu também.
 Pokemon poke... Im just kidding...
 Pokémon poke... Brincadeira...
 (he faded from this world passin through you as he did)
@@ -8390,22 +9082,28 @@ I was once Just hanging out in chat and Items just started falling from the sky!
 Uma vez eu estava só de bobeira no chat e começaram a cair itens do céu!
 #-------------------------------
 [Map318]
-Get ready for a battle!
-Prepare-se para uma batalha!
-Well if your up for a rematch then so am I!
-Bom, se você topa uma revanche, eu também topo!
-It was a good fight.
-Foi uma boa luta.
+I train harder than anyone in Kanto. Let's prove it!
+Treino mais duro que qualquer um em Kanto. Vamos provar!
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
+If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
+Se um Chefe Sangrento aparecer, juntem-se. A vida dele é compartilhada por todos que lutam contra ele.
 We will fight you!
 Vamos lutar com você!
-You want a retach? Ok lets go!
-Quer uma revanche? Tá bom, vamos lá!
+Rematch! No holding back!
+Revanche! Sem me segurar!
 I cant believe we lost!
 Não acredito que perdemos!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 I like this world!
 Eu gosto deste mundo!
 (he faded from this world passing through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+My team's been itching for a fight. Lucky you!
+Meu time estava louco por uma briga. Sorte sua!
+You're going places. I can tell.
+Você vai longe. Dá pra sentir.
 #-------------------------------
 [Map319]
 Are you here to take the test?
@@ -8589,7 +9287,27 @@ você pode me ajudar?
 (she faded from this world passing through you as she did)
 (ela sumiu deste mundo, atravessando você enquanto sumia)
 #-------------------------------
+[Map332]
+Nice bag you got there. Let's battle for it. Kidding! Mostly.
+Bela mochila essa sua. Vamos batalhar por ela. Brincadeira! Quase.
+Rematch? You bet!
+Revanche? Pode apostar!
+Only the strongest trainers make it through Victory Road.
+Só os treinadores mais fortes conseguem atravessar a Estrada Vitória.
+#-------------------------------
 [Map333]
+Our eyes met. You know the rules!
+Nossos olhares se cruzaram. Você conhece as regras!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+This is where dreams of the League go to train. Or die trying.
+É aqui que os sonhos da Liga vêm treinar. Ou morrer tentando.
+My experiments need data. You'll do!
+Meus experimentos precisam de dados. Você serve!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Graveler roll around this floor. Don't stand in the way.
+Os Graveler rolam por este andar. Não fique no caminho.
 Grovyle?
 Grovyle?
 (he faded from this world passing through you as he did)
@@ -8612,6 +9330,12 @@ I went easy on you because I thought victory road might have weakend you...
 Peguei leve com você porque achei que a estrada vitória podia ter enfraquecido você...
 But if you think you stand a chance you have another thing comming!
 Mas se você acha que tem chance, está muito enganado!
+Splendid! A test subject! I mean, opponent!
+Esplêndido! Uma cobaia! Quer dizer, um oponente!
+Back for round two? I've been training since you left!
+Voltou para a revanche? Treinei desde que você foi embora!
+Almost to the top. The air feels different up here.
+Quase no topo. O ar é diferente aqui em cima.
 #-------------------------------
 [Map335]
 I came here to fight the champion... I couldnt even beat the first member tho...
@@ -8938,8 +9662,8 @@ Great job!
 Ótimo trabalho!
 You wont ever get to brock!
 Você nunca vai chegar até o brock!
-Good job!
-Bom trabalho!
+Blood Mewtwo flew over here last week. Snapped trees like twigs. Then Blood Celebi floated by and fixed it all.
+O Mewtwo Sangrento passou voando por aqui semana passada. Quebrava árvores como gravetos. Depois o Celebi Sangrento veio flutuando e consertou tudo.
 Yes
 Sim
 No
@@ -8952,6 +9676,40 @@ They give a gift to those who have fought the greatest beasts of solo play!
 Eles dão um presente a quem enfrentou as maiores feras do modo solo!
 I once saw a suicune in jhoto... I cant wait to go back...
 Uma vez vi um suicune em johto... Mal posso esperar para voltar...
+#-------------------------------
+[Map358]
+Splendid! A test subject! I mean, opponent!
+Esplêndido! Uma cobaia! Quer dizer, um oponente!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+People dig fossils out of Mt. Moon. I found a rock. Just a rock.
+As pessoas desenterram fósseis no Monte Lua. Eu achei uma pedra. Só uma pedra.
+My collection is the best in Kanto! Battle me!
+Minha coleção é a melhor de Kanto! Batalhe comigo!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+Clefairy dance somewhere deep in here. On full moon nights, they say.
+Os Clefairy dançam em algum lugar bem lá no fundo. Nas noites de lua cheia, dizem.
+Rocks and rumbles! Let's go!
+Pedras e estrondos! Vamos lá!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Zubat everywhere. Bring Repels. Bring a lot of Repels.
+Zubat por todo lado. Traga Repelentes. Muitos Repelentes.
+#-------------------------------
+[Map359]
+Allow me to demonstrate my research!
+Permita-me demonstrar minha pesquisa!
+You again! This time I'm ready!
+Você de novo! Desta vez estou pronto!
+Paras grow mushrooms on their backs down here. Don't eat them.
+Aqui embaixo os Paras cultivam cogumelos nas costas. Não coma.
+I knew you'd come this way. I saw it.
+Eu sabia que você viria por aqui. Eu vi.
+Rematch? You bet!
+Revanche? Pode apostar!
+The ladders in here all look the same. Count them as you go.
+As escadas aqui são todas iguais. Conte enquanto anda.
 #-------------------------------
 [Map361]
 Good morning!
@@ -8996,8 +9754,10 @@ You have to beat me if you wanna fight misty!
 Você tem que me vencer se quiser lutar com a misty!
 I stand between you and Misty!
 Eu estou entre você e a Misty!
-Good job!
-Bom trabalho!
+I'm telling everyone I almost won.
+Vou contar pra todo mundo que quase ganhei.
+I'm gonna stand here and think about my choices.
+Vou ficar aqui pensando nas minhas escolhas.
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -9026,6 +9786,8 @@ Great job!
 Ótimo trabalho!
 James: What are you doing twerp get out of my way!
 James: O que você está fazendo, pirralho? Sai da minha frente!
+My Pokemon need a nap after that.
+Meus Pokémon precisam de uma soneca depois dessa.
 You found the powerplant part!
 Você encontrou a peça da usina!
 Yes
@@ -9079,11 +9841,43 @@ Onde está a esmeralda?
 (he faded from this world passing through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 #-------------------------------
+[Map371]
+Ho ho! Caves are my home! Battle me!
+Ho ho! Cavernas são meu lar! Batalhe comigo!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Lavender Town is near the far end. Bring a ghost-proof attitude.
+A Cidade de Lavender fica perto da outra ponta. Leve uma atitude à prova de fantasmas.
+Don't go easy on me. I won't on you!
+Não pegue leve comigo. Eu não vou pegar leve com você!
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
+Machop train down here. You can hear them grunting in the dark.
+Os Machop treinam aqui embaixo. Dá pra ouvir eles grunhindo no escuro.
+I've calculated a 94 percent chance of victory!
+Calculei 94 por cento de chance de vitória!
+You can barely see a thing in here. Flash helps. A lot.
+Quase não dá pra ver nada aqui dentro. Flash ajuda. Muito.
+#-------------------------------
 [Map372]
 Woof!
 Au!
 (he faded from this world passing through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
+Allow me to demonstrate my research!
+Permita-me demonstrar minha pesquisa!
+Let's see if you're still that good!
+Vamos ver se você ainda é tão bom!
+Two floors of rock and darkness. Keep the wall on your right.
+Dois andares de pedra e escuridão. Mantenha a parede à sua direita.
+Rocks and rumbles! Let's go!
+Pedras e estrondos! Vamos lá!
+My team's been waiting for you!
+Meu time estava esperando por você!
+Onix tunnel through here. That's why the floor's so bumpy.
+Os Onix cavam túneis por aqui. É por isso que o chão é tão esburacado.
+Training on the road toughens the spirit! Fight me!
+Treinar na estrada fortalece o espírito! Lute comigo!
 #-------------------------------
 [Map373]
 Good morning!
@@ -9270,8 +10064,24 @@ Oi
 [Map393]
 You cant win this!
 Você não pode vencer isto!
-Good job!
-Bom trabalho!
+If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
+Se um Chefe Sangrento aparecer, juntem-se. A vida dele é compartilhada por todos que lutam contra ele.
+The spirits told me you'd come...
+Os espíritos me disseram que você viria...
+The spirits are laughing at me...
+Os espíritos estão rindo de mim...
+I'll train harder. Watch me.
+Vou treinar mais duro. Você vai ver.
+Something follows you. Let's see if it battles too.
+Algo está te seguindo. Vamos ver se também batalha.
+Hmph. Next time!
+Hmpf. Da próxima vez!
+You're going places. I can tell.
+Você vai longe. Dá pra sentir.
+I'll get you next time!
+Da próxima vez eu te pego!
+Someone finished the Shadow Lugia hunt and something red woke up in the sea. Blood Lugia, they call it.
+Alguém terminou a caça ao Lugia Sombrio e algo vermelho acordou no mar. Chamam de Lugia Sangrento.
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -9388,10 +10198,18 @@ Duel
 Duelar
 #-------------------------------
 [Map396]
-You cant win this!
-Você não pode vencer isto!
-Good job!
-Bom trabalho!
+You're cute, but my team's cuter!
+Você é fofo, mas meu time é mais!
+Hmph. You're kinda good.
+Hmpf. Você é bom até.
+If Minigame Jack teases the Ghost Guy at night, he goes Super. Stay inside when that happens.
+Se o Minigame Jack provocar o Ghost Guy à noite, ele vira Super. Fique em casa quando isso acontecer.
+I've been waiting all day for someone strong to walk by!
+Passei o dia inteiro esperando alguém forte passar por aqui!
+My sandwich is ruined AND I lost!
+Meu sanduíche estragou E eu perdi!
+When Blood Mewtwo wakes up, Blood Celebi starts breaking things too. When he sleeps, it fixes them. Weird pair.
+Quando o Mewtwo Sangrento acorda, o Celebi Sangrento também começa a quebrar coisas. Quando ele dorme, ele conserta. Dupla estranha.
 Ah, looks like a challenging trainer. Ready, Zoe?
 Ah, parece um treinador desafiador. Pronta, Zoe?
 Ah, looks like a challenging trainer. Ready, Jo?
@@ -9424,6 +10242,12 @@ You have done well!
 Você se saiu bem!
 Great job!
 Ótimo trabalho!
+Don't let the outfit fool you. I bite.
+Não se deixe enganar pela roupa. Eu mordo.
+Ugh, my hair!
+Ugh, meu cabelo!
+There's a Ho-Oh in the Bell Tower that only shows up while Shadow Lugia is flying. And it's not friendly.
+Tem um Ho-Oh na Torre do Sino que só aparece enquanto o Lugia Sombrio está voando. E ele não é amigável.
 Yes
 Sim
 No
@@ -9460,10 +10284,18 @@ That abra can tak you tho!
 Mas aquele Abra pode te levar!
 #-------------------------------
 [Map404]
-You cant win this!
-Você não pode vencer isto!
-Good job!
-Bom trabalho!
+I can juggle six Poke Balls at once! Wanna see?
+Consigo fazer malabarismo com seis Poké Bolas ao mesmo tempo! Quer ver?
+I dropped everything...
+Deixei tudo cair...
+Some people say they've seen Blood Kyogre out at sea. Only some people can see it, though. Creepy.
+Tem gente que diz que viu o Kyogre Sangrento no mar. Mas só algumas pessoas conseguem vê-lo. Assustador.
+Watch closely! Now you see my Pokemon...
+Preste atenção! Agora você vê meus Pokémon...
+You're stronger than you look!
+Você é mais forte do que parece!
+The Ghost Girl logs off whenever she feels like it. Free spirit, I guess.
+A Ghost Girl sai do jogo quando dá vontade. Espírito livre, acho.
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -9490,6 +10322,12 @@ You have done well!
 Você se saiu bem!
 Great job!
 Ótimo trabalho!
+You're not getting past without a battle!
+Você não passa sem uma batalha!
+Well... that went badly.
+Bom... isso deu errado.
+Blood Meloetta never fights alone. She follows the other blood bosses around like a fan.
+O Meloetta Sangrento nunca luta sozinho. Ele segue os outros chefes sangrentos como um fã.
 Yes
 Sim
 No
@@ -9592,10 +10430,24 @@ Would you get out of my house!
 Quer sair da minha casa!
 #-------------------------------
 [Map413]
-You cant win this!
-Você não pode vencer isto!
-Good job!
-Bom trabalho!
+I train harder than anyone in Kanto. Let's prove it!
+Treino mais duro que qualquer um em Kanto. Vamos provar!
+Wow. Okay. Wow.
+Uau. Tá. Uau.
+That was the best battle I've had all week!
+Foi a melhor batalha que tive a semana toda!
+You've got good eyes. Let's see your team!
+Você tem bom olho. Vamos ver seu time!
+I need to train more...
+Preciso treinar mais...
+I saw a ghost girl flirting with a sailor. Then a ghost guy showed up. It got AWKWARD.
+Vi uma garota fantasma flertando com um marinheiro. Aí apareceu um cara fantasma. Ficou CONSTRANGEDOR.
+Hey! You look like you know what you're doing. Prove it!
+Ei! Você parece saber o que está fazendo. Prove!
+You're the real deal.
+Você é o verdadeiro.
+There's a red Suicune that lives in the caves. Get too close and it just blinks away to another one.
+Tem um Suicune vermelho que vive nas cavernas. Chegue perto demais e ele some para outra.
 Do you wish to refight this gym?
 Você quer lutar de novo neste ginásio?
 There is already a refight in progress do you wish to continue?
@@ -9604,6 +10456,12 @@ Choose a destination.\ch[1,-1,None, Gym 1,Gym 2,Gym 3,Gym 4,Gym 5, Gym 6, Gym 7,
 Escolha um destino.\ch[1,-1,Nenhum, Ginásio 1,Ginásio 2,Ginásio 3,Ginásio 4,Ginásio 5, Ginásio 6, Ginásio 7, Ginásio 8, Ginásio 9,Ginásio 10,Ginásio 11,Ginásio 12,Ginásio 13,Ginásio14,Ginásio 15,Ginásio 16]
 You dont have the badges needed for this!
 Você não tem as insígnias necessárias para isso!
+Our eyes met. You know the rules!
+Nossos olhares se cruzaram. Você conhece as regras!
+I need to rethink my whole team.
+Preciso repensar meu time inteiro.
+A huge Pokemon was just standing in the grass yesterday. Everybody was hitting it at once. A mini boss!
+Ontem tinha um Pokémon enorme parado no mato. Todo mundo batendo nele ao mesmo tempo. Um minichefe!
 I am Janine and im gonna poisen you
 Eu sou a Janine e vou envenenar você
 I have advanced training so lets go!
@@ -9622,6 +10480,12 @@ You have done well!
 Você se saiu bem!
 Great job!
 Ótimo trabalho!
+Battle me! Win or lose, it'll be fun!
+Batalhe comigo! Ganhando ou perdendo, vai ser divertido!
+You battle like a pro.
+Você batalha como um profissional.
+Find all the Shadow Pokemon in the scavenger hunt and Shadow Lugia comes out. Catch it if you can.
+Encontre todos os Pokémon Sombrios da caça ao tesouro e o Lugia Sombrio aparece. Capture se puder.
 Yes
 Sim
 No
@@ -9688,8 +10552,8 @@ Answer the question wrong and we fight!
 Responda errado e a gente luta!
 Lets go again!
 Vamos de novo!
-Good job!
-Bom trabalho!
+Ask the Ghost Guy nicely in chat and he'll come fix things. Ask him rudely and... good luck.
+Peça com educação ao Ghost Guy no chat e ele vem consertar as coisas. Peça com grosseria e... boa sorte.
 Wrong answer!
 Resposta errada!
 There are 9 certified Pokémon League Badges?
@@ -9700,8 +10564,12 @@ Correct!
 Correto!
 Are thunder moves effective against ground element-type Pokémon?
 Golpes de trovão são eficazes contra Pokémon do tipo terrestre?
+If you ever see Blood Deoxys, KEEP MOVING. He circles anyone who stands still too long.
+Se você vir o Deoxys Sangrento, CONTINUE ANDANDO. Ele fica rodeando quem fica parado por muito tempo.
 Shiny pokemon are determined by their IV's?
 Pokémon shiny são determinados pelos seus IVs?
+There's a ghost who goes around fixing broken doors at night. Calls himself the Ghost Guy.
+Tem um fantasma que anda por aí consertando portas quebradas à noite. Ele se chama Ghost Guy.
 Poliwag evolves 3 times?
 O Poliwag evolui 3 vezes?
 Do you wish to refight this gym?
@@ -9712,6 +10580,8 @@ Choose a destination.\ch[1,-1,None, Gym 1,Gym 2,Gym 3,Gym 4,Gym 5, Gym 6, Gym 7,
 Escolha um destino.\ch[1,-1,Nenhum, Ginásio 1,Ginásio 2,Ginásio 3,Ginásio 4,Ginásio 5, Ginásio 6, Ginásio 7, Ginásio 8, Ginásio 9,Ginásio 10,Ginásio 11,Ginásio 12,Ginásio 13,Ginásio14,Ginásio 15,Ginásio 16]
 You dont have the badges needed for this!
 Você não tem as insígnias necessárias para isso!
+The Ghost Girl logs off whenever she feels like it. Free spirit, I guess.
+A Ghost Girl sai do jogo quando dá vontade. Espírito livre, acho.
 I am Blaine lord of the flame!
 Eu sou o Blaine, senhor das chamas!
 Lets battle!
@@ -9732,8 +10602,12 @@ Great job!
 Ótimo trabalho!
 Pokémon of the same kind and level are not identical?
 Pokémon da mesma espécie e nível não são idênticos?
+Two ghosts were sitting at a table in the Olivine restaurant. On a date. Ghosts. On a DATE.
+Dois fantasmas estavam sentados a uma mesa no restaurante da Cidade de Olivine. Num encontro. Fantasmas. Num ENCONTRO.
 Caterpie evolves into Butterfree?
 O Caterpie evolui para Butterfree?
+Doors keep vanishing around Kanto. People say Blood Deoxys eats them. Doors!
+Portas vivem sumindo por Kanto. Dizem que o Deoxys Sangrento come elas. Portas!
 Yes
 Sim
 No
@@ -9788,18 +10662,22 @@ Não
 [Map426]
 ATK is the most important stat!
 ATQ é o atributo mais importante!
-Want a rematch?
-Quer uma revanche?
+You're back! My team's stronger now!
+Você voltou! Meu time está mais forte agora!
 I tryed going into that cave but I saw a strange colored zubat so I left!
 Tentei entrar naquela caverna, mas vi um zubat de cor estranha, então fui embora!
 DEF is the most important stat!
 DEF é o atributo mais importante!
+Rematch? You bet!
+Revanche? Pode apostar!
 Where is the emerald!
 Onde está a esmeralda!
 (he faded from this world passin through you as he did)
 (ele sumiu deste mundo, atravessando você enquanto sumia)
 HP is the most important stat!
 PS é o atributo mais importante!
+Round two? I've been waiting!
+Segunda rodada? Eu estava esperando!
 #-------------------------------
 [Map428]
 I'm ready to duel with you.
@@ -9856,14 +10734,18 @@ Who wouldn't?
 Quem não apertaria?
 SP. ATK is the most important stat!
 ATQ. ESP. é o atributo mais importante!
-Want a rematch?
-Quer uma revanche?
+I knew you'd come back. Let's go again!
+Eu sabia que você ia voltar. De novo!
 I tryed going into that cave but I saw a strange colored zubat so I left!
 Tentei entrar naquela caverna, mas vi um zubat de cor estranha, então fui embora!
 SP. DEF is the most important stat!
 DEF. ESP. é o atributo mais importante!
+My team's been waiting for you!
+Meu time estava esperando por você!
 Speed is the most important stat!
 Velocidade é o atributo mais importante!
+Back again? I like your style!
+De volta? Gosto do seu estilo!
 Yes
 Sim
 No
@@ -10892,3 +11774,111 @@ Yes
 Sim
 No
 Não
+#-------------------------------
+[Map510]
+Some say they fell through holes in the sky. Some say they were always down there.
+Uns dizem que eles caíram por buracos no céu. Outros, que sempre estiveram lá embaixo.
+Nobody knows what they were. Only that nothing like them should exist.
+Ninguém sabe o que eles eram. Só que nada assim deveria existir.
+A clown, with its head on fire! It threw its HEAD! The head blew up!
+Um palhaço com a cabeça pegando fogo! Ele jogou a CABEÇA! E a cabeça explodiu!
+And it laughed the whole time the fireworks went off around it.
+E ele riu o tempo todo enquanto os fogos de artifício estouravam ao redor.
+Every year we held the Lantern Festival. Drums, dancing, fireworks till dawn.
+Todo ano a gente fazia o Festival das Lanternas. Tambores, danças, fogos de artifício até o amanhecer.
+That last year we went bigger than ever. The whole town stomping and singing all night long...
+Naquele último ano, a gente fez maior do que nunca. A cidade inteira batendo os pés e cantando a noite toda...
+We never knew anything slept beneath our feet. Not one of us. And we woke it.
+Nunca soubemos que algo dormia sob nossos pés. Nem um de nós. E a gente acordou aquilo.
+No... we woke THEM.
+Não... a gente acordou ELES.
+There was a tree made of wires. It stood in the square and the whole sky turned white.
+Tinha uma árvore feita de fios. Ela ficou parada na praça e o céu inteiro ficou branco.
+Every lantern from the festival burst at once. Then the thunder came.
+Todas as lanternas do festival estouraram de uma vez. Depois veio o trovão.
+HERE STOOD THE TOWN OF THE LANTERN FESTIVAL.
+AQUI FICAVA A CIDADE DO FESTIVAL DAS LANTERNAS.
+WHAT SLEPT BENEATH US WOKE, AND WAR CAME WITH IT. ONE MAN PUT IT BACK TO REST.
+O QUE DORMIA SOB NÓS DESPERTOU, E A GUERRA VEIO COM ELE. UM HOMEM O FEZ DESCANSAR DE NOVO.
+LET NO LIVING SOUL SET FOOT HERE AGAIN. LET NOTHING BREAK THE SILENCE.
+QUE NENHUMA ALMA VIVA VOLTE A PISAR AQUI. QUE NADA QUEBRE O SILÊNCIO.
+A little purple one came first. Cute, almost. It just wanted to play.
+Primeiro veio um roxinho. Quase fofo. Só queria brincar.
+Then it grew a stinger as long as I am tall, and the sky went purple with poison.
+Depois cresceu nele um ferrão do meu tamanho, e o céu ficou roxo de veneno.
+They didn't come for us, you know. They came for EACH OTHER.
+Eles não vieram atrás da gente, sabia? Vieram atrás UNS DOS OUTROS.
+A war like that hasn't been seen in a thousand years. We were just... in the way.
+Uma guerra assim não era vista havia mil anos. A gente só estava... no caminho.
+Something huge burst out of the ground like a rocket. Arms like bamboo.
+Uma coisa enorme saiu do chão como um foguete. Braços como bambu.
+It flew up, up, up... and then it came down on the market.
+Subiu, subiu, subiu... e depois caiu em cima do mercado.
+...A living one? Here?
+...Um vivo? Aqui?
+Turn back, traveler. This town was hidden for a reason. No human is meant to set foot here again.
+Volte, viajante. Esta cidade foi escondida por um motivo. Nenhum humano deve pisar aqui de novo.
+...But you came anyway. Then walk softly. The ground here has ears.
+...Mas você veio mesmo assim. Então ande com cuidado. O chão aqui tem ouvidos.
+Fire. Smoke. Screaming. That's all I have left of it.
+Fogo. Fumaça. Gritos. É tudo o que me resta daquilo.
+I don't even remember my own name.
+Nem lembro meu próprio nome.
+One man stood in the square while it all burned. Just one.
+Um homem ficou na praça enquanto tudo queimava. Só um.
+He put the beasts back to sleep, one by one, right back under the earth.
+Ele fez as feras dormirem de novo, uma por uma, de volta sob a terra.
+Then he hid the whole town, so nobody would ever find it again.
+Depois escondeu a cidade inteira, para que ninguém nunca mais a encontrasse.
+We never learned his name. ...Do you think he's still out there?
+Nunca soubemos o nome dele. ...Você acha que ele ainda está por aí?
+A scrap of paper. That's all it was. A little scrap of paper...
+Um pedaço de papel. Era só isso. Um pedacinho de papel...
+...that cut the mayor's house clean in half.
+...que cortou a casa do prefeito ao meio.
+Oh! You're warm. Nobody's been warm here in a thousand years.
+Oh! Você é quentinho. Ninguém é quentinho aqui há mil anos.
+Shh... don't stomp. Don't shout. And whatever you do, don't celebrate.
+Shh... não bata os pés. Não grite. E, acima de tudo, não comemore.
+I was dancing. Then the ground opened up, and everything was orange.
+Eu estava dançando. Aí o chão se abriu e tudo ficou laranja.
+...Then nothing.
+...Depois, nada.
+I remember a jellyfish made of glass, drifting through the smoke like it owned the sky.
+Lembro de uma água-viva de vidro flutuando pela fumaça como se o céu fosse dela.
+Anyone it touched... wasn't themselves anymore. They laughed at the fire. LAUGHED.
+Quem ela tocava... não era mais a mesma pessoa. Riam do fogo. RIAM.
+They're still down there. Sleeping. When it's quiet you can hear them breathing.
+Eles ainda estão lá embaixo. Dormindo. Quando está tudo quieto, dá pra ouvi-los respirar.
+Big noises stir them. Fights. Brawls. If anything ever battles in this town again...
+Barulhos altos os agitam. Lutas. Brigas. Se alguma coisa batalhar nesta cidade de novo...
+...run.
+...corra.
+It ATE the bridge. Then the well. Then the festival stage.
+Ele COMEU a ponte. Depois o poço. Depois o palco do festival.
+It never stopped eating. I don't think it ever CAN stop.
+Nunca parou de comer. Acho que ele não CONSEGUE parar.
+Smoke so thick you couldn't see your own hand... and shapes moving in it.
+Fumaça tão grossa que não dava pra ver a própria mão... e formas se mexendo dentro dela.
+Big shapes. Wrong shapes. Shapes that don't belong in this world.
+Formas grandes. Formas erradas. Formas que não pertencem a este mundo.
+A giant. All muscle, red as a wound. It flexed... and the bell tower just fell over.
+Um gigante. Só músculo, vermelho como uma ferida. Ele flexionou os músculos... e o campanário simplesmente caiu.
+It posed afterwards. I swear on my grave, it posed.
+Depois ele fez pose. Juro pelo meu túmulo, ele fez pose.
+Mama says don't stomp. The ground has ears.
+A mamãe diz para não bater os pés. O chão tem ouvidos.
+I asked what the monsters were called. Nobody knows. Grandpa calls them the Beasts from Beyond.
+Perguntei como os monstros se chamavam. Ninguém sabe. O vovô chama eles de Feras do Além.
+The old wall at the south end stood up and walked.
+A velha muralha do lado sul se levantou e saiu andando.
+It was never a wall. It was THEM, stacked up on each other, waiting.
+Nunca foi uma muralha. Eram ELES, empilhados uns sobre os outros, esperando.
+I heard roaring from under the floor. I thought it was the festival drums.
+Ouvi rugidos debaixo do chão. Achei que eram os tambores do festival.
+It wasn't the drums.
+Não eram os tambores.
+Something white and so thin, and so FAST. I blinked and the fountain was in pieces.
+Uma coisa branca, tão fina e tão RÁPIDA. Pisquei e a fonte estava em pedaços.
+It looked at us like we were dirt on its shoe.
+Ela olhou pra gente como se fôssemos lama no sapato dela.

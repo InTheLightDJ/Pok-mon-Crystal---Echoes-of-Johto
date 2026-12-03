@@ -456,6 +456,14 @@ class Battle::BloodMewtwoEncounter < Battle
   def to_units(local); (local.to_f * @max_units / local_max).ceil; end
   def to_local(units); (units.to_f / @max_units * local_max).round.clamp(0, local_max); end
 
+  # the "Enemy HP" numbers (databox): the boss's real shared HP, not his
+  # scaled-down local HP (250,000 shows "250k", not "312")
+  def shown_hp(battler, hp)
+    return hp unless battler.index == 1 && @max_units.to_i > 0
+    return 0 if hp.to_i <= 0
+    [(hp.to_f * @max_units / local_max).ceil, 1].max
+  end
+
   # what its weaknesses did to it
   def add_self_damage(amt); @self_damage += amt if amt > 0; end
 

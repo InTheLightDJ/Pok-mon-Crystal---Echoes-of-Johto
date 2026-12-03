@@ -435,14 +435,19 @@ module NetworkBoss
 
   # ── Called from on_frame_update ───────────────────────────────────────────────
   def self.tick
-    return unless @active && NetworkAuth.logged_in?
+    return unless NetworkAuth.logged_in?
     return if $scene.is_a?(Battle::Scene)
-    # Defensive: if the sprite leaked to the wrong map (e.g. on_enter_map fired
-    # before viewport was ready), destroy it now rather than letting it render.
-    if $game_map&.map_id != @map_id
-      _destroy_sprite
+    # The sprite only ever shows on the boss's own map: anywhere else (a
+    # Pokémon Center after a blackout...), or once the boss is gone, it goes,
+    # whatever left it behind. (Spriteset_Map's viewport is static: a sprite
+    # nobody disposes stays on screen through map changes.)
+    if !@active || $game_map&.map_id != @map_id
+      _destroy_sprite if @char_sprite || @char_obj
       return
     end
+    # on its map with no sprite (it was cleared on the way in): draw it, so it's
+    # never an invisible tile that still starts the battle
+    _rebuild_sprite if !@char_sprite || @char_sprite.disposed?
     _update_sprite
     _check_trigger
   end
@@ -467,9 +472,10 @@ module NetworkBoss
   end
 
   # ── Overworld sprite ──────────────────────────────────────────────────────────
-  def self.on_map_enter(map_id)
+  # (on_enter_map hands over the map we LEFT: the one we're on is $game_map)
+  def self.on_map_enter(_old_map_id = nil)
     _destroy_sprite
-    _rebuild_sprite if @active && map_id == @map_id
+    _rebuild_sprite if @active && $game_map&.map_id == @map_id
   end
 
   # ── Called after catching the boss ───────────────────────────────────────────
@@ -620,8 +626,14 @@ end
 
 # Status response — sent on login and when arriving to the boss map.
 NetworkClient.on('boss_status') do |d|
-  next unless d['active']
-  NetworkBoss.activate(d)
+  # no boss on the server (it restarted, or everyone logged off and it reset):
+  # drop the one we remember, or it stays a phantom you can "fight" whose
+  # damage the server ignores (global HP stuck at 100%)
+  if d['active']
+    NetworkBoss.activate(d)
+  else
+    NetworkBoss.deactivate
+  end
 end
 
 # Boss defeated or caught by someone — remove the overworld sprite.
@@ -640,7 +652,7 @@ end
 # Hooks
 #===============================================================================
 EventHandlers.add(:on_enter_map, :network_boss_enter,
-  proc { |map_id| NetworkBoss.on_map_enter(map_id) if NetworkAuth.logged_in? }
+  proc { |old_map_id| NetworkBoss.on_map_enter(old_map_id) if NetworkAuth.logged_in? }
 )
 
 EventHandlers.add(:on_frame_update, :network_boss_tick,

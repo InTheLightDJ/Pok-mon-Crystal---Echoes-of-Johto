@@ -282,6 +282,28 @@ A Meloetta soaked in blood. Its song wounds everything that hears it. Only somet
 Un Meloetta couvert de sang. Son chant blesse tous ceux qui l'entendent. Seul ce qui porte son propre visage peut le blesser.
 A Deoxys soaked in blood. It tears doors from their frames and circles anyone who stands still too long. Only a blow meant to end a fight in one hit can wound it.
 Un Deoxys couvert de sang. Il arrache les portes de leurs cadres et tourne autour de quiconque reste immobile trop longtemps. Seul un coup censé finir un combat d'un seul coup peut le blesser.
+A Cresselia soaked in blood. It hunts one trainer at a time and throws Poke Balls at them. Those it catches are carried off to another dimension. Only a Blood Ball can stop it.
+Un Cresselia trempé de sang. Il traque un dresseur à la fois et lui lance des Poké Balls. Ceux qu'il attrape sont emportés dans une autre dimension. Seule une Sang Ball peut l'arrêter.
+A Suicune stained with blood that haunts the deepest caves. It vanishes the instant it senses anyone near, and its body shrugs off every blow, unless it's been stopped in its tracks.
+Un Suicune taché de sang qui hante les grottes les plus profondes. Il disparaît dès qu'il sent quelqu'un approcher, et son corps encaisse tous les coups, à moins d'avoir été arrêté net.
+A Lugia drenched in blood that rose from the deep after a shadow was sealed away. It hunts anyone who wanders into its cave. Nothing a trainer does can wound it; only Blood Suicune can.
+Un Lugia trempé de sang, sorti des profondeurs après qu'une ombre a été scellée. Il traque quiconque s'aventure dans sa grotte. Rien de ce que fait un dresseur ne peut le blesser ; seul Suicune Sanglant le peut.
+A Darkrai soaked in blood. Wherever it lingers the light drains away, and it haunts one trainer at a time from the edge of sight until the dark is complete. Then it strikes.
+Un Darkrai trempé de sang. Là où il s'attarde, la lumière s'éteint, et il hante un dresseur à la fois depuis le bord du regard jusqu'à ce que l'obscurité soit totale. Alors, il frappe.
+A Rotom whose plasma ran red. It crawled out of a jackpot machine as the coins fell. Only a jolt of lightning can hurt it.
+Un Motisma dont le plasma est devenu rouge. Il est sorti d'une machine à sous quand les jetons sont tombés. Seule une décharge de foudre peut le blesser.
+A Ho-Oh whose rainbow burned to red. It circles the sky only while the shadowed Lugia flies, and is gone the moment the shadow falls. Only darkness can smother it.
+Un Ho-Oh dont l'arc-en-ciel a brûlé jusqu'au rouge. Il ne tournoie dans le ciel que tant que le Lugia de l'ombre vole, et disparaît dès que l'ombre tombe. Seules les ténèbres peuvent l'étouffer.
+A Groudon whose magma ran red. The ground splits wherever it walks and the sea dries to dust. Only the sea itself can wound it.
+Un Groudon dont le magma est devenu rouge. Le sol se fend sous ses pas et la mer se dessèche en poussière. Seule la mer elle-même peut le blesser.
+A Kyogre stained by a sea of blood. Wherever it swims the land drowns beneath red water. Only the land itself can wound it.
+Un Kyogre taché par une mer de sang. Là où il nage, la terre se noie sous une eau rouge. Seule la terre elle-même peut le blesser.
+A Rayquaza driven mad by the war of land and sea. It tears every blood-soaked thing from the sky and sleeps only when none are left. Only Blood Deoxys can wound it.
+Un Rayquaza rendu fou par la guerre entre la terre et la mer. Il arrache du ciel tout ce qui est trempé de sang et ne dort que lorsqu'il n'en reste plus. Seul Deoxys Sanglant peut le blesser.
+A Jirachi that woke to a red sky on a Sunday. It plays among the clouds and means no harm, but every move it makes costs it a little of itself. Whoever holds it is granted three wishes.
+Un Jirachi qui s'est réveillé un dimanche sous un ciel rouge. Il joue parmi les nuages sans vouloir de mal, mais chaque capacité qu'il utilise lui coûte un peu de lui-même. Celui qui le possède obtient trois voeux.
+The black sheep of the Eon family, said to be Latios and Latias's long-lost brother. It only shows itself when the world is crawling with blood, and it will not stand for Rayquaza.
+Le mouton noir de la famille Éon, qu'on dit être le frère perdu de Latios et Latias. Il ne se montre que lorsque le monde grouille de sang, et ne supporte pas Rayquaza.
 The form Venusaur takes in another dimension. The flower on its back has grown into a jungle that drinks the light. It steps back, then lunges.
 La forme que prend Florizarre dans une autre dimension. La fleur sur son dos est devenue une jungle qui boit la lumière. Il recule d'un pas, puis bondit.
 The form Charizard takes in another dimension. Its flames burn as black as charcoal. Once it lines up with its prey, it charges straight through.

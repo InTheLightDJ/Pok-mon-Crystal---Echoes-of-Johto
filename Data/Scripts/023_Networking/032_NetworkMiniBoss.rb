@@ -242,9 +242,12 @@ module NetworkMiniBoss
     return if $scene.is_a?(Battle::Scene)
     @bosses.each_value do |b|
       if $game_map&.map_id != b[:map_id]
-        _destroy_sprite(b)
+        _destroy_sprite(b) if b[:char_sprite] || b[:char_obj]
         next
       end
+      # on its map with no sprite (cleared on the way in): draw it, so it's
+      # never an invisible tile that still starts the battle
+      _rebuild_sprite(b) if !b[:char_sprite] || b[:char_sprite].disposed?
       _update_sprite(b)
     end
     _check_trigger
@@ -279,9 +282,10 @@ module NetworkMiniBoss
     (list || []).each { |d| activate(d) }
   end
 
-  def self.on_map_enter(map_id)
+  # (on_enter_map hands over the map we LEFT: the one we're on is $game_map)
+  def self.on_map_enter(_old_map_id = nil)
     @bosses.each_value { |b| _destroy_sprite(b) }
-    @bosses.each_value { |b| _rebuild_sprite(b) if b[:map_id] == map_id }
+    @bosses.each_value { |b| _rebuild_sprite(b) if b[:map_id] == $game_map&.map_id }
   end
 
   private

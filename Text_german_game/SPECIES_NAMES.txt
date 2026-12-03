@@ -282,6 +282,28 @@ Blood Meloetta
 Blut-Meloetta
 Blood Deoxys
 Blut-Deoxys
+Blood Cresselia
+Blut-Cresselia
+Blood Suicune
+Blut-Suicune
+Blood Lugia
+Blut-Lugia
+Blood Darkrai
+Blut-Darkrai
+Blood Rotom
+Blut-Rotom
+Blood Ho-Oh
+Blut-Ho-Oh
+Blood Groudon
+Blut-Groudon
+Blood Kyogre
+Blut-Kyogre
+Blood Rayquaza
+Blut-Rayquaza
+Blood Jirachi
+Blut-Jirachi
+Blacktose
+Blacktose
 Sapusaur
 Sapusaur
 Charcolt

@@ -5074,6 +5074,8 @@ Les Boîtes Pokémon sont pleines et ne peuvent plus en accepter !
 {1} a reçu un Pokémon.
 The Pokémon's data was added to the Pokédex.
 Les données du Pokémon ont été ajoutées au Pokédex.
+Shiny
+Chromatique
 Shadow
 Shadow
 Ability
@@ -5088,6 +5090,8 @@ Right
 Droite
 Up
 Haut
+Badge {1}
+Badge {1}
 Deposit
 Déposer
 \GYou don't have enough money.
@@ -5886,6 +5890,8 @@ Trade
 Échange
 Triad
 Triad
+Team Up
+En équipe
 Chat
 Chat
 Single or Double battle?
@@ -5978,8 +5984,6 @@ Enter your bid (min #{min_bid}).<<n>>Use arrows to change digits, Z to confirm, 
 Enter your bid (min #{min_bid}).<<n>>Use arrows to change digits, Z to confirm, X to cancel.
 Your bid of #{amount} is too low — must be at least #{min_bid}.
 Your bid of #{amount} is too low — must be at least #{min_bid}.
-You only have #{tokens} tokens — that bid is too high.
-You only have #{tokens} tokens — that bid is too high.
 Your bid of #{amount} tokens has been placed!
 Your bid of #{amount} tokens has been placed!
 Couldn't reach the server. Try again in a moment.
@@ -5988,8 +5992,6 @@ You have no prizes waiting to be claimed.
 Tu n'as aucun lot à réclamer.
 You were outbid on #{item}!<<n>>#{by} bid #{new_bid} tokens.<<n>>Head back to the Auction House to rebid!
 You were outbid on #{item}!<<n>>#{by} bid #{new_bid} tokens.<<n>>Head back to the Auction House to rebid!
-Congratulations! You won the auction for #{item} at #{cost} tokens!<<n>>Visit the Auction House NPC to claim your prize.
-Congratulations! You won the auction for #{item} at #{cost} tokens!<<n>>Visit the Auction House NPC to claim your prize.
 You need to be connected online to duel.
 Tu dois être connecté en ligne pour faire un duel.
 You don't have enough cards to duel.
@@ -6074,58 +6076,100 @@ Searching for a Wonder Trade partner...<<n>>(Press B to cancel)
 Recherche d'un partenaire d'Échange Miracle...<<n>>(Appuie sur B pour annuler)
 The Wonder Trade was cancelled.
 L'Échange Miracle a été annulé.
-You received a {1} Egg from the tournament!
-Tu as reçu un Oeuf {1} du tournoi !
-Your party was full — the egg was sent to Box {1}!
-Ton équipe était pleine : l'oeuf a été envoyé dans la Boîte {1} !
-Your party and PC are full! Contact an admin for your prize.
-Ton équipe et ton PC sont pleins ! Contacte un admin pour ton lot.
-There was a problem with your prize. Contact an admin.
-Il y a eu un problème avec ton lot. Contacte un admin.
+{1} Tournament
+Tournoi {1}
+Prize: {1}
+Prix : {1}
+WINNER
+VAINQUEUR
+{1} is the champion!
+{1} est le champion !
+Press a key to close
+Appuie sur une touche pour fermer
+You're out - good games! Watch the rest here.
+Tu es éliminé. Beaux combats ! Regarde la suite ici.
+{1}: you vs {2} - FIGHT!
+{1} : toi contre {2} - COMBAT !
+Next: {1} vs {2}
+Ensuite : {1} contre {2}
+You're through! Waiting for your next opponent...
+Tu es qualifié ! En attente de ton prochain adversaire...
+Waiting for your next opponent...
+En attente de ton prochain adversaire...
+Signed up: {1}/8
+Inscrits : {1}/8
+Closes in {1}:{2}
+Clôture dans {1}:{2}
+Needs {1} more to start (4-8 players)
+Encore {1} pour commencer (4-8 joueurs)
+Starts when signups close (or at 8)
+Commence à la clôture des inscriptions (ou à 8)
+{1}: you vs {2}!
+{1} : toi contre {2} !
+{1}: you vs {2}! Get ready...
+{1} : toi contre {2} ! Prépare-toi...
 Tournament match ready!<<n>>{1}: {2} vs {3}<<n>>Get ready!
 Match de tournoi prêt !<<n>>{1} : {2} vs {3}<<n>>Prépare-toi !
-Waiting for opponent to ready up...
-En attente que l'adversaire soit prêt...
-Could not load {1}'s team. Match cancelled.
-Impossible de charger l'équipe de {1}. Match annulé.
+Could not load {1}'s team. The match goes by what's left of each team.
+Impossible de charger l'équipe de {1}. Le match se joue avec ce qu'il reste à chaque équipe.
 You need to be online to use the Tournament Host.
 Tu dois être en ligne pour utiliser l'Organisateur du Tournoi.
 The Tournament Host is offline. Try again in a moment.
 L'Organisateur du Tournoi est hors ligne. Réessaie dans un instant.
-No tournament is scheduled right now.<<n>>Next tournament: Monday at noon (~{1} min).
-Aucun tournoi n'est prévu pour l'instant.<<n>>Prochain tournoi : lundi à midi (~{1} min).
+Last tournament's results
+Résultats du dernier tournoi
+{1} day(s), {2} hr
+{1} jour(s), {2} h
+{1} hr {2} min
+{1} h {2} min
+{1} min
+{1} min
+No tournament right now.<<n>>The next one can start Monday at noon (in {1}).
+Aucun tournoi en ce moment.<<n>>Le prochain peut commencer lundi à midi (dans {1}).
 A tournament signup just opened! Talk to me again in a moment.
 Les inscriptions à un tournoi viennent d'ouvrir ! Reparle-moi dans un instant.
-You're already registered!<<n>>Prize: {1}<<n>>Players: {2}/8 Time left: {3} min
-Tu es déjà inscrit !<<n>>Prix : {1}<<n>>Joueurs : {2}/8 Temps restant : {3} min
-A {1} Bracket Tournament is underway!<<n>>Prize: {2}<<n>>Players signed up: {3}/8<<n>>Time to sign up: {4} min
-Un Tournoi à élimination {1} est en cours !<<n>>Prix : {2}<<n>>Joueurs inscrits : {3}/8<<n>>Temps pour s'inscrire : {4} min
-Register for the tournament?
-S'inscrire au tournoi ?
-You've entered! You're player {1}.<<n>>Stand by - the tournament starts when 4+ players are registered or time runs out.
-Tu es inscrit ! Tu es le joueur {1}.<<n>>Patiente : le tournoi commence quand 4 joueurs ou plus sont inscrits ou quand le temps est écoulé.
+You're registered! Stay online - your first match starts when signups close.
+Tu es inscrit ! Reste en ligne : ton premier match commence à la clôture des inscriptions.
+Register for the {1} tournament?
+T'inscrire au tournoi {1} ?
+You need at least one Pokémon to enter.
+Il te faut au moins un Pokémon pour participer.
+You're in! You're trainer #{1}.<<n>>Stay online - the bracket is drawn when signups close (4-8 players).
+Tu es inscrit ! Tu es le dresseur n° {1}.<<n>>Reste en ligne : le tableau est tiré à la clôture des inscriptions (4-8 joueurs).
+Registration failed. Try again in a moment.
+L'inscription a échoué. Réessaie dans un instant.
 The tournament is in progress!<<n>>{1}
 Le tournoi est en cours !<<n>>{1}
 Forfeit this tournament match?
 Abandonner ce match de tournoi ?
-Time's up! The match has ended.
-Temps écoulé ! Le match est terminé.
+Time's up! The match goes to whoever has more left.
+Temps écoulé ! Le match revient à celui à qui il reste le plus.
+Your opponent is out - you win the match!
+Ton adversaire est éliminé : tu gagnes le match !
 Match over!
 Match terminé !
-Tournament Bracket:<<n>>{1}
-Tableau du tournoi :<<n>>{1}
-You won the match!<<n>>Your party will be healed for the next battle.
-Tu as gagné le match !<<n>>Ton équipe va être soignée pour le prochain combat.
-You lost the match.<<n>>{1} wins!<<n>>Hanging around for the bracket results...
-Tu as perdu le match.<<n>>{1} gagne !<<n>>Reste dans le coin pour les résultats du tableau...
-Your Pokemon have been healed for the next round!
-Tes Pokémon ont été soignés pour le prochain tour !
-You won the tournament!<<n>>You earned: {1}!<<n>>Claim your prize here at the Tournament Host.
-Tu as gagné le tournoi !<<n>>Tu remportes : {1} !<<n>>Réclame ton prix ici, auprès de l'Organisateur du Tournoi.
+Tournament signups: {1}/8
+Inscriptions au tournoi : {1}/8
+The tournament was cancelled - not enough players signed up.<<n>>The next one can start Monday at noon.
+Le tournoi a été annulé : pas assez de joueurs inscrits.<<n>>Le prochain peut commencer lundi à midi.
+The {1} tournament has started!
+Le tournoi {1} a commencé !
+The bracket is set! Good luck!
+Le tableau est prêt ! Bonne chance !
+You won {1}!<<n>>Your party is healed for the next round.
+Tu as gagné {1} !<<n>>Ton équipe a été soignée pour la prochaine manche.
+the match
+le match
+You lost {1}. {2} moves on!<<n>>Talk to a Tournament Host to watch the bracket.
+Tu as perdu {1}. {2} passe au tour suivant !<<n>>Parle à un Organisateur du Tournoi pour suivre le tableau.
+You won the tournament!<<n>>You earned: {1}!<<n>>Claim it from any prize-claim NPC.
+Tu as gagné le tournoi !<<n>>Tu remportes : {1} !<<n>>Récupère-le auprès de n'importe quel PNJ des prix.
 Tournament over!<<n>>{1} wins and takes home {2}!<<n>>Better luck next time!
 Tournoi terminé !<<n>>{1} gagne et remporte {2} !<<n>>Plus de chance la prochaine fois !
-You have been disqualified from the tournament!<<n>>Reason: {1}
-Tu as été disqualifié du tournoi !<<n>>Raison : {1}
+You were disqualified from the tournament.<<n>>Reason: {1}
+Tu as été disqualifié du tournoi.<<n>>Raison : {1}
+unknown
+inconnue
 You need to be online to claim prizes.
 Tu dois être en ligne pour réclamer des lots.
 Could not reach the server. Try again in a moment.
@@ -6234,6 +6278,50 @@ Other trainers dealt {1} damage to it!
 D'autres dresseurs lui ont infligé {1} dégâts !
 {1} {2} has appeared at {3}!
 {1} {2} est apparu à {3} !
+You're leading a team with {1}.
+Tu mènes une équipe avec {1}.
+You're in {1}'s team.
+Tu es dans l'équipe de {1}.
+Leave team
+Quitter l'équipe
+No response from the server.
+Pas de réponse du serveur.
+There's nobody on this map to team up with.
+Il n'y a personne sur cette carte avec qui faire équipe.
+Who should lead the team?
+Qui doit mener l'équipe ?
+Waiting for {1}... (B to stop)
+En attente de {1}... (B pour arrêter)
+{1} is your team leader now!
+{1} est maintenant ton chef d'équipe !
+{1} said no.
+{1} a dit non.
+{1} didn't answer.
+{1} n'a pas répondu.
+{1} wants to team up with you as the leader!
+{1} veut faire équipe avec toi comme chef !
+Joining {1} in {2}...
+Tu rejoins {1} à {2}...
+{1} Badge
+Badge {1}
+\me[Badge get]You got the {1} too, for helping {2}!
+\me[Badge get]Tu as aussi obtenu le {1} pour avoir aidé {2} !
+Team up: {1} leads, {2} helps!
+En équipe : {1} mène, {2} aide !
+Follow the Leader
+Suivre le chef
+In a team, walk behind your team leader automatically.
+En équipe, marche automatiquement derrière le chef d'équipe.
+Partner
+Partenaire
+{1} left the battle. The AI will play their Pokémon.
+{1} a quitté le combat. L'IA jouera ses Pokémon.
+Autopilot is on. Press a button to take over.
+Le pilote automatique est activé. Appuie sur un bouton pour reprendre la main.
+You're back in control!
+Tu reprends la main !
+That can't be used in a team battle.
+Impossible d'utiliser ça dans un combat en équipe.
 You are missing the graphic for this UI. Make sure the image is in your Graphics/UI folder and that it is named appropriately.
 Il manque le graphisme de cette interface. Vérifie que l'image se trouve dans ton dossier Graphics/UI et qu'elle porte le bon nom.
 <ac><c2=43F022E8>{1}: {2}</c2></ac>
@@ -6272,14 +6360,24 @@ TCG Pack (new)
 Booster TCG (nouveau)
 {1} Holo {2}
 {2} Holo {1}
+Jackpot Machine {1} paid out the jackpot it owed you: {2} Coins!<<n>>Your Coin Case is full, so {3} of them didn't fit.
+La Machine Jackpot {1} t'a versé le jackpot qu'elle te devait : {2} jetons !<<n>>Ta Boîte Jetons est pleine, alors {3} n'ont pas pu y entrer.
+Jackpot Machine {1} paid out the jackpot it owed you: {2} Coins!
+La Machine Jackpot {1} t'a versé le jackpot qu'elle te devait : {2} jetons !
+Jackpot Machine {1} couldn't pay the jackpot it owed you: someone else played it before the game got back online.
+La Machine Jackpot {1} n'a pas pu verser le jackpot qu'elle te devait : quelqu'un d'autre y a joué avant que le jeu ne revienne en ligne.
 JACKPOT
 JACKPOT
 A spin costs {1} Coins.<<n>>You don't have enough Coins to keep playing!
 Un tour coûte {1} jetons.<<n>>Tu n'as plus assez de jetons pour continuer !
 JACKPOT!!!<<n>>You won {1} Coins!
 JACKPOT !!!<<n>>Tu as gagné {1} jetons !
-JACKPOT!!!<<n>>But the machine lost its link to the server, so it couldn't pay out...
-JACKPOT !!!<<n>>Mais la machine a perdu sa connexion au serveur et n'a pas pu payer...
+Something else rattled out of the machine...
+Autre chose est tombé de la machine en cliquetant...
+JACKPOT!!!<<n>>The machine can't reach the server right now, so your win has been written down.<<n>>It'll be paid out as soon as you're back online. Save your game to keep it!
+JACKPOT !!!<<n>>La machine ne peut pas joindre le serveur pour l'instant, alors ton gain a été noté.<<n>>Il sera versé dès que tu seras de nouveau en ligne. Sauvegarde ta partie pour le garder !
+JACKPOT!!!<<n>>But the server says this machine was taken over by someone else, so it couldn't pay out...
+JACKPOT !!!<<n>>Mais le serveur dit que quelqu'un d'autre a pris cette machine, alors le gain n'a pas pu être versé...
 You won a TCG card:<<n>>{1}!
 Tu as gagné une carte TCG :<<n>>{1} !
 You won a TCG Booster Pack!<<n>>You'll open it when you leave the machine.
@@ -6436,6 +6534,86 @@ Each player starts with {1} chips, the value of the blind is {2} chips.
 Chaque joueur commence avec {1} jetons, la blinde vaut {2} jetons.
 Happy gaming and may the odds be ever in your favor!
 Bon jeu, et puisse le sort t'être toujours favorable !
+It's a Blackjack table. You need a Coin Case to play.
+C'est une table de Blackjack. Il te faut une Boîte Jetons pour jouer.
+The smallest bet is {1} Coins.<<n>>You don't have enough Coins to play!
+La mise minimale est de {1} jetons.<<n>>Tu n'as pas assez de jetons pour jouer !
+The dealer only deals to players who are online.
+Le croupier ne distribue qu'aux joueurs en ligne.
+The table couldn't reach the server.
+La table n'a pas pu joindre le serveur.
+Someone is already sitting in that seat.
+Quelqu'un est déjà assis à cette place.
+WIN
+GAGNÉ
+BLACKJACK!
+BLACKJACK !
+PUSH
+ÉGALITÉ
+LOSE
+PERDU
+BUST
+SAUTÉ
+Lost the connection to the table.
+La connexion avec la table a été perdue.
+Time's up! {1} Coins were bet for you.
+Temps écoulé ! {1} jetons ont été misés pour toi.
+That bet can't be made now.
+Cette mise est impossible pour l'instant.
+You can't split that.
+Tu ne peux pas séparer ça.
+You won {1} Coins!
+Tu as gagné {1} jetons !
+You got your bet back.
+Tu récupères ta mise.
+You lost {1} Coins.
+Tu as perdu {1} jetons.
+Hit
+Carte
+Stand
+Rester
+Split
+Divisée
+HOUSE
+BANQUE
+Table {1}
+Table {1}
+Seat {1}: empty
+Place {1} : libre
+Bet {1}
+Mise {1}
+Waiting for the next round
+En attente de la prochaine manche
+Bet placed
+Mise placée
+Betting...
+Mise en cours...
+Sitting out
+Ne joue pas
+21 BJ
+21 BJ
+Coins {1}
+Jetons {1}
+Leave? Your bet is lost. C:Yes B:No
+Partir ? Ta mise est perdue. C:Oui B:Non
+Leave the table? C:Yes B:No
+Quitter la table ? C:Oui B:Non
+Bet: < {1} > C:Bet B:Leave
+Mise : < {1} > C:Miser B:Partir
+Waiting for players...
+En attente de joueurs...
+Waiting for the other bets...
+En attente des autres mises...
+You need {1} Coins to bet.
+Il te faut {1} jetons pour miser.
+Waiting for the others...
+En attente des autres...
+Waiting for the next round...
+En attente de la prochaine manche...
+The house is drawing...
+La banque tire...
+Next round soon...
+Prochaine manche bientôt...
 Can't ride here.
 Impossible de monter ici.
 You can't ride while someone is with you.
@@ -6454,6 +6632,38 @@ The Exp. All was turned off.
 Le Multi Exp Équipe a été désactivé.
 The Exp. All was turned on.
 Le Multi Exp Équipe a été activé.
+Where the Ditto fell, something is glowing...\<<1>>
+Là où le Métamorph est tombé, quelque chose brille...\<<1>>
+It wasn't pretending to be anything at all. A true Ditto!\<<1>>
+Il n'imitait rien du tout. Un vrai Métamorph !\<<1>>
+The legendary Exp. All! Every Pokémon in your party will now gain Exp. from battles.
+Le légendaire Multi Exp Équipe ! Tous les Pokémon de ton équipe gagneront maintenant de l'Exp. en combat.
+Tired...
+Fatigué...
+Go, {1}!
+Vas-y, {1} !
+{1} fainted!
+{1} est K.O. !
+\se[Pkmn level up]{1} grew to Lv. {2}!
+\se[Pkmn level up]{1} monte au N. {2} !
+Too strong!
+Trop fort !
++{1} Exp.
++{1} Exp.
+Win!
+Victoire !
+Auto Battle
+Combat auto
+Your following Pokémon battles nearby overworld Pokémon by itself for Exp.
+Ton Pokémon qui te suit combat tout seul les Pokémon proches sur la carte pour gagner de l'Exp.
+Tired Style
+Si fatigué
+Heal
+Soigner
+Death
+Mort
+Auto Battle, when your follower gets tired: None rests it, Heal uses your bag's healing items, Shift sends the next healthy Pokémon, Death fights on until it faints.
+Combat auto, quand ton compagnon est fatigué : Aucun le laisse se reposer, Soigner utilise les objets de soin de ton sac, Changer envoie le Pokémon en forme suivant, Mort continue jusqu'au K.O.
 Choose the language of the game's text.
 Choisis la langue des textes du jeu.
 Set season
@@ -6466,6 +6676,24 @@ Fall
 Automne
 Which season?
 Quelle saison ?
+Shadow {1}
+{1} Obscur
+Make a footprint here
+Mettre une empreinte ici
+Put a random footprint on the grass / path tile under the player (Johto tileset, day, summer/fall/winter picture).
+Met une empreinte au hasard sur la case d'herbe / de chemin sous le joueur (tileset de Johto, jour, image été/automne/hiver).
+Random
+Au hasard
+Today's event
+Événement du jour
+Whose footprint?
+L'empreinte de qui ?
+There's none of that kind today.
+Il n'y en a aucune de ce genre aujourd'hui.
+A footprint is under the player.
+Une empreinte est sous le joueur.
+Can't put one here (needs a grass or path tile, the Johto tileset in the day, and a picture with the footprint tiles).
+Impossible d'en mettre une ici (il faut une case d'herbe ou de chemin, le tileset de Johto de jour et une image avec les cases d'empreintes).
 Scavenger Hunt Complete!
 Chasse au trésor réussie !
 Everyone gets a prize!
@@ -6512,8 +6740,6 @@ You found Shadow {1} for the Scavenger Hunt!
 Tu as trouvé {1} Obscur pour la chasse au trésor !
 The Scavenger Hunt is over... {1} Shadow Pokémon were never found.
 La chasse au trésor est terminée... {1} Pokémon Obscurs n'ont jamais été trouvés.
-Shadow {1}
-{1} Obscur
 {1} left
 Encore {1}
 You got a prize!
@@ -6564,6 +6790,18 @@ Trop tard ! {1} a capturé {2} en premier !
 {1} a capturé {2} ! La course est terminée.
 {1} flew off!
 {1} s'est envolé !
+{1} caught you!
+{1} t'a attrapé !
+({1} min left)
+(encore {1} min)
+(wrapping up)
+(ça se termine)
+Wandering
+En balade
+Super Ghost
+Super Fantôme
+...no... NO! ...fine. You win. This time.
+...non... NON ! ...bon. Tu as gagné. Cette fois.
 {1} drifts right through you...<<n>>Come back for a battle in {2} min.
 {1} passe à travers toi...<<n>>Reviens pour un combat dans {2} min.
 {1} vanished before you could reach it!
@@ -6628,6 +6866,256 @@ Fuse a Blood Ball Top, a Blood Ball Bottom and a Blood Shard into a Blood Ball?
 Fusionner un Haut de Sang Ball, un Bas de Sang Ball et un Éclat de Sang en une Sang Ball ?
 The pieces fused together in a flash of red!
 Les morceaux ont fusionné dans un éclair rouge !
+{1}'s Poké Ball caught you!<<n>>She's carrying you away...
+La Poké Ball de {1} t'a attrapé !<<n>>Elle t'emporte au loin...
+{1} dropped you into another dimension...
+{1} t'a fait tomber dans une autre dimension...
+{1} was caught! You're free!
+{1} a été attrapée ! Tu es libre !
+{1} is untouchable!
+{1} est intouchable !
+{1} has been wounded elsewhere!
+{1} a été blessé ailleurs !
+Water can't reach {1} while it moves so freely!
+L'eau ne peut pas atteindre {1} tant qu'il se déplace aussi librement !
+{1}'s wounds close instantly! Only water can hurt it now!
+Les blessures de {1} se referment aussitôt ! Désormais, seule l'eau peut le blesser !
+{1} is untouchable! Only Blood Suicune can wound it... throw a Blood Ball!
+{1} est intouchable ! Seul Suicune Sanglant peut le blesser... lance une Sang Ball !
+The darkness closed around you...<<n>>{1} is carrying you away...
+Les ténèbres se sont refermées sur toi...<<n>>{1} t'emporte au loin...
+You woke up somewhere else entirely... {1} left you in another dimension.
+Tu t'es réveillé dans un endroit complètement différent... {1} t'a laissé dans une autre dimension.
+{1} is gone! You're free!
+{1} est parti ! Tu es libre !
+The light burned {1}!
+La lumière a brûlé {1} !
+{1} overloaded {2}!
+{1} a surchargé {2} !
+Lightning has struck {1} elsewhere too!
+La foudre a aussi frappé {1} ailleurs !
+{1} smothered {2}'s flames!
+{1} a étouffé les flammes de {2} !
+Darkness has wounded {1} elsewhere too!
+Les ténèbres ont aussi blessé {1} ailleurs !
+{1} drowned {2}!
+{1} a noyé {2} !
+The sea has struck {1} elsewhere too!
+La mer a aussi frappé {1} ailleurs !
+{1} buried {2}!
+{1} a enseveli {2} !
+The land has struck {1} elsewhere too!
+La terre a aussi frappé {1} ailleurs !
+{1} brought {2} out of the sky!
+{1} a fait tomber {2} du ciel !
+Blood Deoxys has wounded {1} elsewhere too!
+Deoxys Sanglant a aussi blessé {1} ailleurs !
+{1}'s wish won't let you use items here!
+Le voeu de {1} t'empêche d'utiliser des objets ici !
+{1} wore {2} out!
+{1} a épuisé {2} !
+{1} has worn itself out elsewhere too!
+{1} s'est aussi épuisé ailleurs !
+{1}'s power drained away with the move!
+La puissance de {1} s'est envolée avec la capacité !
+{1} won't leave you alone with no one by your side.<<n>>Put another Pokémon in your party first.
+{1} ne te laissera pas seul sans personne à tes côtés.<<n>>Mets d'abord un autre Pokémon dans ton équipe.
+Blood Boss
+Boss Sanglant
+HM
+CS
+Server Tokens
+Jetons Serveur
+Money/Coins
+Argent/Jetons
+New Skin
+Nouvelle tenue
+TM
+CT
+Card
+Cartes
+Ribbon
+Ruban
+Glitch Hurt
+Dégât Glitch
+{1} can grant {2} more wish(es).
+{1} peut encore exaucer {2} voeu(x).
+Every blood boss is already awake!
+Tous les boss sanglants sont déjà réveillés !
+Wake which blood boss?
+Quel boss sanglant réveiller ?
+{1} is already awake.
+{1} est déjà réveillé.
+The wish was granted...<<n>>{1} has awoken!
+Le voeu a été exaucé...<<n>>{1} s'est réveillé !
+Use which move?
+Utiliser quelle capacité ?
+Wish for which Ball?
+Quelle Ball souhaites-tu ?
+There's no room in the Bag.
+Il n'y a plus de place dans le Sac.
+The wish was granted...<<n>>You got {1}x {2}!
+Le voeu a été exaucé...<<n>>Tu as reçu {1}x {2} !
+Your party is full. Make room for the Egg first.
+Ton équipe est pleine. Fais d'abord de la place pour l'Oeuf.
+A wish on Blood Jirachi
+Un voeu à Jirachi Sanglant
+The wish was granted...<<n>>An Egg appeared in your party!
+Le voeu a été exaucé...<<n>>Un Oeuf est apparu dans ton équipe !
+The wish was granted...<<n>>You got {1} Server Tokens!
+Le voeu a été exaucé...<<n>>Tu as reçu {1} Jetons Serveur !
+The wish was granted...<<n>>You got ${1} and {2} Coins!
+Le voeu a été exaucé...<<n>>Tu as reçu {1} $ et {2} jetons !
+You already have every skin!
+Tu as déjà toutes les tenues !
+The wish was granted...<<n>>✨ {1} has been added to your wardrobe!
+Le voeu a été exaucé...<<n>>✨ {1} a été ajouté à ta garde-robe !
+Which TM? (1-{1})
+Quelle CT ? (1-{1})
+Wish for {1} {2}?
+Souhaiter {1} {2} ?
+The wish was granted...<<n>>You got {1} {2}!
+Le voeu a été exaucé...<<n>>Tu as reçu {1} {2} !
+The wish was granted...<<n>>{1} PSA 10 holo cards!
+Le voeu a été exaucé...<<n>>{1} cartes holo PSA 10 !
+You already have one of everything!<<n>>The wish brought one of each Exp. Candy instead.
+Tu as déjà un exemplaire de tout !<<n>>Le voeu t'a apporté un Bonbon Exp. de chaque taille à la place.
+The wish was granted...<<n>>You got {1}!
+Le voeu a été exaucé...<<n>>Tu as reçu {1} !
+The wish couldn't be granted.
+Le voeu n'a pas pu être exaucé.
+The wish was granted...<<n>>{1}
+Le voeu a été exaucé...<<n>>{1}
+That wish needs you to be online.
+Pour ce voeu, tu dois être en ligne.
+The wish couldn't reach the server. Try again in a moment.
+Le voeu n'a pas pu joindre le serveur. Réessaie dans un instant.
+That was {1}'s last wish...<<n>>It scattered into stardust and was gone.
+C'était le dernier voeu de {1}...<<n>>Il s'est dispersé en poussière d'étoile et a disparu.
+Wish
+Voeu
+Blood Mewtwo
+Mewtwo Sanglant
+Only those marked by its blood can see it. It tears through the routes and towns, breaking everything it finds.
+Seuls ceux marqués par son sang peuvent le voir. Il ravage les routes et les villes, et brise tout ce qu'il trouve.
+Nothing can hurt it... except its own confused mind.
+Rien ne peut le blesser... sauf son propre esprit confus.
+Blood Celebi
+Celebi Sanglant
+Lose the Bug-Catching Contest, and something stirs in the grass. It undoes what Blood Mewtwo breaks.
+Perds le Concours de Capture d'Insectes, et quelque chose remue dans les herbes. Il répare ce que casse Mewtwo Sanglant.
+Seeds that drain its life are the only thing that weakens it.
+Les graines qui drainent sa vie sont la seule chose qui l'affaiblit.
+Blood Meloetta
+Meloetta Sanglant
+Play a song in the Rhythm Game without missing a single note, and she sings back. She follows the other blood bosses.
+Joue une chanson au Jeu de Rythme sans rater une seule note, et elle te répondra en chantant. Elle suit les autres boss sanglants.
+Only a mirror image can touch her: a Pokémon that has transformed.
+Seul un reflet peut la toucher : un Pokémon qui s'est transformé.
+Blood Deoxys
+Deoxys Sanglant
+It comes for those who have beaten the Elite Four, tearing doors from their frames. Don't stand still around it.
+Il vient pour ceux qui ont vaincu le Conseil 4, en arrachant les portes de leurs cadres. Ne reste pas immobile près de lui.
+Moves that end a fight in a single blow cut deep into it.
+Les capacités qui mettent fin à un combat d'un seul coup le blessent profondément.
+Blood Cresselia
+Cresselia Sanglant
+She is sent to hunt someone with 8 badges or more. If her throw catches you, she carries you away.
+Elle est envoyée traquer quelqu'un qui a 8 badges ou plus. Si son lancer t'attrape, elle t'emporte au loin.
+Only another blood nightmare can wound her: a Blood Darkrai of your own.
+Seul un autre cauchemar sanglant peut la blesser : un Darkrai Sanglant à toi.
+Blood Darkrai
+Darkrai Sanglant
+He is sent after one trainer, and their world goes dark wherever they go. When it's pitch black, he strikes.
+Il est envoyé après un dresseur, et son monde s'assombrit partout où il va. Quand il fait nuit noire, il frappe.
+Light burns him, and so does feeding on his dreams while he sleeps.
+La lumière le brûle, et aussi qu'on se nourrisse de ses rêves pendant qu'il dort.
+Blood Suicune
+Suicune Sanglant
+It roams the caves for those with all 16 badges, vanishing when anyone comes near. Sometimes it raids the Game Corner.
+Il arpente les grottes à la recherche de ceux qui ont les 16 badges, et disparaît dès qu'on s'approche. Parfois, il pille le Casino.
+Water only reaches it once it can't move.
+L'eau ne l'atteint que lorsqu'il ne peut plus bouger.
+Blood Lugia
+Lugia Sanglant
+Seal the Shadow Lugia away, and something far worse rises beneath the earth. It hunts in the caves.
+Scelle Lugia Obscur, et quelque chose de bien pire se lève sous la terre. Il chasse dans les grottes.
+Only a Blood Suicune of your own can wound it.
+Seul un Suicune Sanglant à toi peut le blesser.
+Blood Ho-Oh
+Ho-Oh Sanglant
+It burns atop the Bell Tower while the Shadow Lugia darkens the sky, and leaves with it.
+Il brûle au sommet de la Tour Carillon tant que Lugia Obscur assombrit le ciel, et repart avec lui.
+Only darkness can smother its flames.
+Seules les ténèbres peuvent étouffer ses flammes.
+Blood Rotom
+Motisma Sanglant
+A jackpot on the Game Corner machines can short them out... and let it loose on the routes.
+Un jackpot aux machines du Casino peut les faire griller... et le lâcher sur les routes.
+Only lightning hurts it.
+Seule la foudre le blesse.
+Blood Groudon
+Groudon Sanglant
+The earth only quakes for those who carry an old, red mark. Wherever it walks, the sea dries into land.
+La terre ne tremble que pour ceux qui portent une vieille marque rouge. Là où il passe, la mer se dessèche en terre.
+Only a Kyogre can wound it... or the sky itself.
+Seul un Kyogre peut le blesser... ou le ciel lui-même.
+Blood Kyogre
+Kyogre Sanglant
+Blood Groudon's rampage along the coast wakes it. Wherever it swims, the land drowns.
+Le saccage de Groudon Sanglant le long de la côte le réveille. Là où il nage, la terre se noie.
+Only a Groudon can wound it... or the sky itself.
+Seul un Groudon peut le blesser... ou le ciel lui-même.
+Blood Rayquaza
+Rayquaza Sanglant
+When land and sea clash in the great towns, the sky answers. It hunts every blood boss there is, even in the caves.
+Quand la terre et la mer s'affrontent dans les grandes villes, le ciel répond. Il traque chaque boss sanglant, même dans les grottes.
+Only a visitor from space, bathed in blood, can hurt it: a Blood Deoxys of your own.
+Seul un visiteur de l'espace, baigné de sang, peut le blesser : un Deoxys Sanglant à toi.
+Blood Jirachi
+Jirachi Sanglant
+On a Sunday afternoon, if someone stands on Mt. Silver, magic happens somewhere on the routes. It means no harm.
+Un dimanche après-midi, si quelqu'un se tient sur le Mont Argenté, la magie opère quelque part sur les routes. Il ne veut de mal à personne.
+Every move it makes costs it a little of itself. Catch it, and it will grant you wishes.
+Chaque capacité qu'il utilise lui coûte un peu de lui-même. Attrape-le, et il exaucera tes voeux.
+The Blood Gods
+Les Dieux Sanglants
+Three supreme beings walk the New Dimension, one at a time, and they don't like visitors.
+Trois êtres suprêmes arpentent la Nouvelle Dimension, un à la fois, et ils n'aiment pas les visiteurs.
+Everything hurts them... just never too much at once.
+Tout les blesse... mais jamais trop d'un coup.
+There are things out there soaked in blood... I've seen them all.
+Il y a des choses dehors trempées de sang... Je les ai toutes vues.
+That's all
+C'est tout
+Which one do you want to hear about?
+Duquel veux-tu entendre parler ?
+Be careful out there. They don't forgive.
+Sois prudent là-dehors. Ils ne pardonnent pas.
+{1} splashed {2} into defeat!
+{1} a vaincu {2} à coups de Trempette !
+Someone's Splash has hit {1} elsewhere too!
+La Trempette de quelqu'un a aussi touché {1} ailleurs !
+The Splash somehow hurt {1}!
+Trempette a blessé {1}, on ne sait comment !
+The ground is splitting open under your feet!
+Le sol s'ouvre sous tes pieds !
+The ground is shaking...!
+Le sol tremble... !
+Something that slept beneath Ghost Town for a thousand years has woken up!
+Quelque chose qui dormait sous Ghost Town depuis mille ans s'est réveillé !
+{1}... they're loose!
+{1}... ils sont lâchés !
+{1} tore away before you could reach it!
+{1} s'est enfui avant que tu puisses l'atteindre !
+Only a Beast Ball can hold {1}!
+Seule une Ultra Ball peut retenir {1} !
+{1} shrugs it off! It can't be hurt any more this turn!
+{1} n'a rien senti ! Il ne peut plus être blessé ce tour-ci !
+{1} brought {2} down!
+{1} a terrassé {2} !
+{1} is overflowing with a strange power from beyond!
+{1} déborde d'une étrange puissance venue d'ailleurs !
 Lost connection to the server.<<n>>Visit a PC to reconnect.
 Connexion au serveur perdue.<<n>>Va à un PC pour te reconnecter.
 an extra life
@@ -6637,51 +7125,97 @@ points doublés
 quick throws
 lancers rapides
 {1} got {2}!
-{1} a obtenu {2} !
+{1} a obtenu {2} !
 You knocked out {1}!
-Tu as éliminé {1} !
+Tu as éliminé {1} !
 {1} knocked out {2}!
-{1} a éliminé {2} !
+{1} a éliminé {2} !
 You hit {1}! Bonus points!
-Tu as touché {1} ! Points bonus !
+Tu as touché {1} ! Points bonus !
 {1} hit {2}!
-{1} a touché {2} !
+{1} a touché {2} !
 {1} hit you! You're out!
-{1} t'a touché ! Tu es éliminé !
+{1} t'a touché ! Tu es éliminé !
 {1} hit you!
-{1} t'a touché !
+{1} t'a touché !
 You hit {1}!
-Tu as touché {1} !
-Lazor Ball is about to start! Join in?
-Lazor Ball va commencer ! Tu participes ?
-Everyone (PvP)
-Tout le monde (PvP)
-NPCs only
-PNJ seulement
-Just watch
-Juste regarder
+Tu as touché {1} !
+You're out! You scored {1} points.
+Tu es éliminé ! Tu as marqué {1} points.
+You can play again when this round is over.
+Tu pourras rejouer quand cette manche sera terminée.
+You need to be online to play Lazor Ball.
+Tu dois être en ligne pour jouer à Lazor Ball.
+Welcome to Lazor Ball!
+Bienvenue au Lazor Ball !
+Score Board
+Tableau des scores
+No answer from the server. Try again in a moment.
+Pas de réponse du serveur. Réessaie dans un instant.
+Lazor Ball - {1}<<n>>No scores yet this month. Be the first!
+Lazor Ball - {1}<<n>>Pas encore de scores ce mois-ci. Sois le premier !
+Lazor Ball - {1}
+Lazor Ball - {1}
+At the end of the month, 1st place gets {1} Server Tokens, 2nd gets {2} and 3rd gets {3}!
+À la fin du mois, le 1er reçoit {1} Jetons Serveur, le 2e {2} et le 3e {3} !
+This round of Lazor Ball started more than 5 minutes ago. Wait for the next one!
+Cette manche de Lazor Ball a commencé il y a plus de 5 minutes. Attends la suivante !
+You've already played this round. Wait for it to end!
+Tu as déjà joué cette manche. Attends qu'elle se termine !
+A round just ended. Try again in a moment!
+Une manche vient de se terminer. Réessaie dans un instant !
+Lazor Ball isn't open right now.
+Lazor Ball n'est pas ouvert pour le moment.
 You're in! Space throws a ball. Three hits and you're out!
-Tu participes ! Espace lance une balle. Trois touches et tu es éliminé !
+Tu participes ! Espace lance une balle. Trois touches et tu es éliminé !
 Lazor Ball is over!
-Lazor Ball est fini !
+Lazor Ball est fini !
 Your score: {1} points.
-Ton score : {1} points.
-Lazor Ball starts in {1}
-Lazor Ball commence dans {1}
-Lazor Ball {1} NPCs: {2}
-Lazor Ball {1} PNJ : {2}
+Ton score : {1} points.
+Lazor Ball NPCs: {1}
+PNJ de Lazor Ball : {1}
 Lazor Ball is over
 Lazor Ball est fini
 Lazor Ball
 Lazor Ball
 Out! {1} pts
-Éliminé ! {1} pts
+Éliminé ! {1} pts
 {1} pts
 {1} pts
 Quick {1}s
 Rapide {1}s
 Watching
 Spectateur
+-{1} Stardust
+-{1} Poussière Étoile
+Sparkle Trail
+Traînée scintillante
+TCG Holo Upgrade
+Amélioration Holo JCC
+Night Spawn
+Apparition nocturne
+What do you want to use the Stardust for?
+À quoi veux-tu utiliser la Poussière Étoile ?
+The Stardust only shimmers under the night sky... Try again after dark.
+La Poussière Étoile ne brille que sous le ciel nocturne... Réessaie à la tombée de la nuit.
+Use how many? ({1} min each)
+Combien en utiliser ? ({1} min chacune)
+Your Pokémon is sparkling! The trail lasts {1} minutes.
+Ton Pokémon scintille ! La traînée dure {1} minutes.
+You don't have any cards that can be made holo.
+Tu n'as aucune carte pouvant devenir holo.
+{1} ({2} holo) x{3}
+{1} (holo {2}) x{3}
+Sprinkle Stardust on which card?
+Sur quelle carte saupoudrer la Poussière Étoile ?
+The Stardust sparkled... but {1} stayed {2} holo.
+La Poussière Étoile a scintillé... mais {1} reste une holo {2}.
+✨ {1} became a {2} holo!
+✨ {1} est devenue une holo {2} !
+You tossed the Stardust into the night sky...\<<1>>
+Tu as lancé la Poussière Étoile dans le ciel nocturne...\<<1>>
+A shooting star fell nearby!
+Une étoile filante est tombée tout près !
 Loading Pokémon Pinball...
 Chargement de Flipper Pokémon...
 Quit Pokémon Pinball?
@@ -6694,14 +7228,28 @@ Pinball View
 Vue Flipper
 Scroll
 Défiler
-Split
-Divisée
 How Pokémon Pinball shows the Red and Blue Fields: one table that scrolls with the ball, or two screens.
 Comment Flipper Pokémon affiche les Zones Rouge et Bleue : une table qui défile avec la bille, ou deux écrans.
 Pokémon Pinball R&S
 Pokémon Pinball R&S
 Play Pokémon Pinball: Ruby & Sapphire. Left / Right arrows: flippers. Hold Back 2 s to quit.
 Jouer à Pokémon Pinball : Rubis & Saphir. Flèches gauche / droite : flippers. Maintenir Retour 2 s pour quitter.
+Pokémon Stadium
+Pokémon Stadium
+Pokémon Stadium couldn't be started ({1}).
+Impossible de lancer Pokémon Stadium ({1}).
+Pokémon Stadium isn't installed. Put the Stadium-mod folder next to the game's folder.
+Pokémon Stadium n'est pas installé. Place le dossier Stadium-mod à côté du dossier du jeu.
+None of your Pokémon can go to Pokémon Stadium. Only the original 151 can make the trip, so it'll be Rental Pokémon this time.
+Aucun de tes Pokémon ne peut aller dans Pokémon Stadium. Seuls les 151 originaux peuvent faire le voyage, alors ce seront des Pokémon de location cette fois.
+There's no Game Boy cartridge for the Transfer Pak, so your Pokémon will stay here. It'll be Rental Pokémon this time.
+Il n'y a pas de cartouche Game Boy pour le Transfer Pak, alors tes Pokémon resteront ici. Ce seront des Pokémon de location cette fois.
+{1} of your Pokémon can't make the trip. Only the original 151, in their usual forms, can go to Pokémon Stadium.
+{1} de tes Pokémon ne peuvent pas faire le voyage. Seuls les 151 originaux, sous leurs formes habituelles, peuvent aller dans Pokémon Stadium.
+{1} came back from Pokémon Stadium and was sent to Box "{2}"!
+{1} est revenu de Pokémon Stadium et a été envoyé dans la Boîte "{2}" !
+{1} came back from Pokémon Stadium!
+{1} est revenu de Pokémon Stadium !
 Decision...
 Décision...
 The duel was a draw!
@@ -8318,8 +8866,6 @@ STUN
 SONN
 A shiny {1}!
 Un {1} chromatique !
-{1} fainted!
-{1} est K.O. !
 PSN
 PSN
 X Attack! Towers hit harder.
@@ -8406,6 +8952,22 @@ Pokémon Tower Defense
 Défense de Tours Pokémon
 Play the Tower Defense minigame.
 Jouer au mini-jeu Défense de Tours.
+HALLOWEEN
+HALLOWEEN
+Halloween {1}
+{1} d'Halloween
+THANKSGIVING
+THANKSGIVING
+Thanksgiving {1}
+{1} de Thanksgiving
+EASTER
+PÂQUES
+Easter {1}
+{1} de Pâques
+CHRISTMAS
+NOËL
+Christmas {1}
+{1} de Noël
 Good battle!
 Beau combat !
 Pokémon Pinball - Red Field
@@ -8436,14 +8998,6 @@ Lake of Rage Fishing Contest
 Concours de Pêche du Lac Colère
 lazor
 lazor
-Halloween {1}
-{1} d'Halloween
-Thanksgiving {1}
-{1} de Thanksgiving
-Easter {1}
-{1} de Pâques
-Christmas {1}
-{1} de Noël
 Red & Blue
 Rouge et Bleu
 Green & Purple
@@ -8550,8 +9104,6 @@ The deck must include 55 to 65 cards.
 Le deck doit contenir de 55 à 65 cartes.
 You must include a Basic Pokémon in the deck.
 Le deck doit contenir un Pokémon de Base.
-Card
-Cartes
 Card Album
 Album de cartes
 Modify deck

@@ -22,6 +22,8 @@ You didn't have to win so convincingly!
 Non c'era bisogno di vincere in modo così netto!
 Our teamwork failed!
 Il nostro gioco di squadra ha fallito!
+Okay, you got me.
+Ok, mi hai preso.
 Not too shabby.
 Niente male.
 Not again!
@@ -30,5 +32,103 @@ Not Again!
 Di nuovo no!
 A good battle indeed!
 Davvero una bella lotta!
+Wow. Okay. Wow.
+Wow. Ok. Wow.
+Hmph. Next time!
+Hmpf. La prossima volta!
+My team gave it everything. So did yours.
+La mia squadra ha dato tutto. Anche la tua.
+I need to rethink my whole team.
+Devo ripensare tutta la mia squadra.
+Well... that went badly.
+Beh... è andata male.
+I'll get you next time!
+La prossima volta ti batto!
+Okay, okay, you win!
+Va bene, va bene, hai vinto!
+That was over fast. Too fast.
+È finita in fretta. Troppo in fretta.
+I need to train more...
+Devo allenarmi di più...
+That was a good battle!
+È stata una bella lotta!
+Not my day. Not my week, either.
+Non è la mia giornata. E neanche la mia settimana.
+Wow. Nice battle!
+Wow. Bella lotta!
+You're stronger than you look!
+Sei più forte di quanto sembri!
+You're the real deal.
+Sei quello vero.
+You battle like a pro.
+Lotti come un professionista.
+You walk the path well.
+Percorri bene la tua strada.
+Top percentage... of losers. Ugh.
+Tra i migliori... perdenti. Uff.
+My sandwich is ruined AND I lost!
+Il mio panino è rovinato E ho perso!
+The one that got away... again.
+Quello che mi è sfuggito... di nuovo.
+My birds got grounded...
+I miei uccelli sono rimasti a terra...
+I got rolled!
+Mi hanno travolto!
+Fizzled out...
+Fiasco totale...
+My precious collection!
+La mia preziosa collezione!
+My bugs got squashed...
+I miei insetti sono stati schiacciati...
+This never happened, got it?
+Questo non è mai successo, capito?
+Team Rocket will be back! ...probably.
+Il Team Rocket tornerà! ...probabilmente.
+I'm getting demoted for this.
+Mi degraderanno per questo.
+Forgive me, boss!
+Perdonatemi, capo!
 You did it! you waisted this much of your life!
 Ce l'hai fatta! Hai sprecato tutto questo tempo della tua vita!
+You're free to go.
+Puoi andare.
+Ugh, my hair!
+Uff, i miei capelli!
+Hmph. You're kinda good.
+Hmpf. Sei abbastanza bravo.
+I dropped everything...
+Mi è caduto tutto...
+I'm gonna fail this test...
+Lo boccerò, questo esame...
+I didn't foresee THAT.
+QUESTO non l'avevo previsto.
+The spirits are laughing at me...
+Gli spiriti ridono di me...
+What a beautiful battle.
+Che bella lotta.
+Sunk!
+Affondato!
+Splendid! A fine victory.
+Splendido! Una bella vittoria.
+I'm all washed up!
+Sono finito!
+Glub glub...
+Glu glu...
+My training... was not enough! OSU!
+Il mio allenamento... non è bastato! OSU!
+My calculations were wrong?!
+I miei calcoli erano sbagliati?!
+Ugh. Back to guard duty.
+Uff. Di nuovo di guardia.
+Fascinating. Infuriating, but fascinating.
+Affascinante. Irritante, ma affascinante.
+The boss is gonna kill me...
+Il capo mi ammazzerà...
+Fine, fine, keep your stuff.
+Va bene, va bene, tieniti la tua roba.
+Flat tire. Again.
+Gomma a terra. Di nuovo.
+You get an A+!
+Ti meriti un dieci e lode!
+My strings snapped!
+Mi si sono rotte le corde!

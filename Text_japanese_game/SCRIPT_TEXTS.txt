@@ -5074,6 +5074,8 @@ The Pokémon Boxes are full and can't accept any more!
 {1}は ポケモンを うけとった。
 The Pokémon's data was added to the Pokédex.
 ポケモンの データが ずかんに とうろく された。
+Shiny
+いろちがい
 Shadow
 シャドウ
 Ability
@@ -5088,6 +5090,8 @@ Right
 みぎ
 Up
 うえ
+Badge {1}
+{1}バッジ
 Deposit
 あずける
 \GYou don't have enough money.
@@ -5886,6 +5890,8 @@ Trade
 こうかん
 Triad
 トライアド
+Team Up
+チームを くむ
 Chat
 チャット
 Single or Double battle?
@@ -5978,8 +5984,6 @@ Enter your bid (min #{min_bid}).<<n>>Use arrows to change digits, Z to confirm, 
 にゅうさつがくを いれてください (さいてい #{min_bid})。<<n>>やじるしで けたを かえ Zで けってい Xで キャンセル。
 Your bid of #{amount} is too low — must be at least #{min_bid}.
 にゅうさつがく #{amount}は ひくすぎます — #{min_bid} いじょう ひつよう です。
-You only have #{tokens} tokens — that bid is too high.
-トークンは #{tokens}まい しか ありません — その にゅうさつは たかすぎます。
 Your bid of #{amount} tokens has been placed!
 トークン #{amount}まいで にゅうさつ しました!
 Couldn't reach the server. Try again in a moment.
@@ -5988,8 +5992,6 @@ You have no prizes waiting to be claimed.
 うけとっていない けいひんは ありません。
 You were outbid on #{item}!<<n>>#{by} bid #{new_bid} tokens.<<n>>Head back to the Auction House to rebid!
 #{item}の にゅうさつで ぬかれました!<<n>>#{by}が トークン #{new_bid}まいで にゅうさつ。<<n>>オークションハウスに もどって にゅうさつ しなおそう!
-Congratulations! You won the auction for #{item} at #{cost} tokens!<<n>>Visit the Auction House NPC to claim your prize.
-おめでとう! #{item}を トークン #{cost}まいで らくさつ しました!<<n>>オークションハウスの ひとに はなしかけて うけとってね。
 You need to be connected online to duel.
 デュエルには オンライン せつぞくが ひつよう です。
 You don't have enough cards to duel.
@@ -6074,58 +6076,100 @@ Searching for a Wonder Trade partner...<<n>>(Press B to cancel)
 ミラクルこうかんの あいてを さがしています…<<n>>(Bで キャンセル)
 The Wonder Trade was cancelled.
 ミラクルこうかんは ちゅうし されました。
-You received a {1} Egg from the tournament!
-トーナメントで {1}の タマゴを もらった!
-Your party was full — the egg was sent to Box {1}!
-てもちが いっぱい だったので タマゴを ボックス{1}へ おくりました!
-Your party and PC are full! Contact an admin for your prize.
-てもちも パソコンも いっぱい です! けいひんは かんりしゃに れんらく してください。
-There was a problem with your prize. Contact an admin.
-けいひんに もんだいが ありました。 かんりしゃに れんらく してください。
+{1} Tournament
+{1}トーナメント
+Prize: {1}
+しょうひん: {1}
+WINNER
+ゆうしょう
+{1} is the champion!
+{1}が ゆうしょう!
+Press a key to close
+キーを おして とじる
+You're out - good games! Watch the rest here.
+きみは だつらく。 おつかれさま! つづきは ここで みてね。
+{1}: you vs {2} - FIGHT!
+{1}: きみ たい {2} - しょうぶ!
+Next: {1} vs {2}
+つぎ: {1} たい {2}
+You're through! Waiting for your next opponent...
+かちあがり! つぎの あいてを まってるよ...
+Waiting for your next opponent...
+つぎの あいてを まってるよ...
+Signed up: {1}/8
+とうろく: {1}/8
+Closes in {1}:{2}
+うけつけ しめきりまで {1}:{2}
+Needs {1} more to start (4-8 players)
+かいしまで あと {1}にん (4-8にん)
+Starts when signups close (or at 8)
+うけつけが しまったら かいし (8にんでも)
+{1}: you vs {2}!
+{1}: きみ たい {2}!
+{1}: you vs {2}! Get ready...
+{1}: きみ たい {2}! じゅんびして...
 Tournament match ready!<<n>>{1}: {2} vs {3}<<n>>Get ready!
 トーナメントの しあいの じゅんびが できた!<<n>>{1}: {2} たい {3}<<n>>じゅんびを して!
-Waiting for opponent to ready up...
-あいての じゅんびを まっています…
-Could not load {1}'s team. Match cancelled.
-{1}の チームを よみこめませんでした。 しあいは ちゅうし です。
+Could not load {1}'s team. The match goes by what's left of each team.
+{1}の チームを よみこめなかった。 しあいは それぞれの のこりで きまる。
 You need to be online to use the Tournament Host.
 トーナメントの しかいしゃを つかうには オンラインで ある ひつようが あります。
 The Tournament Host is offline. Try again in a moment.
 トーナメントの しかいしゃは オフライン です。 すこし してから ためしてください。
-No tournament is scheduled right now.<<n>>Next tournament: Monday at noon (~{1} min).
-いまは トーナメントの よていは ありません。<<n>>つぎの トーナメント: げつようびの しょうご (やく{1}ふんご)。
+Last tournament's results
+まえの トーナメントの けっか
+{1} day(s), {2} hr
+{1}にち {2}じかん
+{1} hr {2} min
+{1}じかん {2}ふん
+{1} min
+{1}ふん
+No tournament right now.<<n>>The next one can start Monday at noon (in {1}).
+いまは トーナメントが ないよ。<<n>>つぎは げつようの しょうごに はじめられる (あと {1})。
 A tournament signup just opened! Talk to me again in a moment.
 トーナメントの うけつけが はじまった! すこし してから また はなしかけてね。
-You're already registered!<<n>>Prize: {1}<<n>>Players: {2}/8 Time left: {3} min
-もう さんか しているよ!<<n>>けいひん: {1}<<n>>さんかしゃ: {2}/8 のこり: {3}ふん
-A {1} Bracket Tournament is underway!<<n>>Prize: {2}<<n>>Players signed up: {3}/8<<n>>Time to sign up: {4} min
-{1} トーナメント かいさい ちゅう!<<n>>けいひん: {2}<<n>>さんかしゃ: {3}/8<<n>>うけつけ のこり: {4}ふん
-Register for the tournament?
-トーナメントに さんか しますか?
-You've entered! You're player {1}.<<n>>Stand by - the tournament starts when 4+ players are registered or time runs out.
-さんか しました! あなたは {1}ばんめの プレイヤー。<<n>>4にん いじょう あつまるか じかんに なると はじまります。
+You're registered! Stay online - your first match starts when signups close.
+とうろく したよ! オンラインの まま まってね。 うけつけが しまると さいしょの しあいが はじまる。
+Register for the {1} tournament?
+{1}トーナメントに とうろく する?
+You need at least one Pokémon to enter.
+さんか するには ポケモンが 1ぴき いじょう ひつよう。
+You're in! You're trainer #{1}.<<n>>Stay online - the bracket is drawn when signups close (4-8 players).
+さんか けってい! きみは {1}ばんめの トレーナーだ。<<n>>オンラインの まま まってね。 うけつけが しまると くみあわせが きまる (4-8にん)。
+Registration failed. Try again in a moment.
+とうろく できなかった。 すこし してから もう いちど。
 The tournament is in progress!<<n>>{1}
 トーナメント しんこう ちゅう!<<n>>{1}
 Forfeit this tournament match?
 この たいかいの しあいを こうさん しますか?
-Time's up! The match has ended.
-じかん ぎれ! しあい しゅうりょう。
+Time's up! The match goes to whoever has more left.
+じかんぎれ! のこりが おおい ほうの かち。
+Your opponent is out - you win the match!
+あいてが だつらく: きみの かち!
 Match over!
 しあい しゅうりょう!
-Tournament Bracket:<<n>>{1}
-トーナメントひょう:<<n>>{1}
-You won the match!<<n>>Your party will be healed for the next battle.
-しあいに かった!<<n>>つぎの バトルの ために てもちを かいふく します。
-You lost the match.<<n>>{1} wins!<<n>>Hanging around for the bracket results...
-しあいに まけた。<<n>>{1}の かち!<<n>>トーナメントの けっかを まっています…
-Your Pokemon have been healed for the next round!
-つぎの ラウンドの ために ポケモンを かいふく した!
-You won the tournament!<<n>>You earned: {1}!<<n>>Claim your prize here at the Tournament Host.
-トーナメント ゆうしょう!<<n>>{1}を かくとく!<<n>>トーナメントの しかいしゃから うけとってね。
+Tournament signups: {1}/8
+トーナメント とうろく: {1}/8
+The tournament was cancelled - not enough players signed up.<<n>>The next one can start Monday at noon.
+トーナメントは ちゅうし: さんかしゃが たりなかった。<<n>>つぎは げつようの しょうごに はじめられる。
+The {1} tournament has started!
+{1}トーナメントが はじまった!
+The bracket is set! Good luck!
+くみあわせが きまった! がんばって!
+You won {1}!<<n>>Your party is healed for the next round.
+{1}に かった!<<n>>つぎの しあいに むけて チームが かいふく した。
+the match
+しあい
+You lost {1}. {2} moves on!<<n>>Talk to a Tournament Host to watch the bracket.
+{1}に まけた。 {2}が かちあがり!<<n>>トーナメントの しかいしゃに はなしかけると くみあわせを みられるよ。
+You won the tournament!<<n>>You earned: {1}!<<n>>Claim it from any prize-claim NPC.
+トーナメントで ゆうしょう!<<n>>てにいれた もの: {1}!<<n>>しょうひん うけとりの NPCで うけとってね。
 Tournament over!<<n>>{1} wins and takes home {2}!<<n>>Better luck next time!
 トーナメント しゅうりょう!<<n>>{1}が ゆうしょうして {2}を てにいれた!<<n>>つぎは がんばって!
-You have been disqualified from the tournament!<<n>>Reason: {1}
-トーナメントで しっかくに なりました!<<n>>りゆう: {1}
+You were disqualified from the tournament.<<n>>Reason: {1}
+トーナメントで しっかく に なった。<<n>>りゆう: {1}
+unknown
+ふめい
 You need to be online to claim prizes.
 けいひんを うけとるには オンラインで ある ひつようが あります。
 Could not reach the server. Try again in a moment.
@@ -6234,6 +6278,50 @@ Other trainers dealt {1} damage to it!
 ほかの トレーナーが {1}の ダメージを あたえた!
 {1} {2} has appeared at {3}!
 {1} {2}が {3}に あらわれた!
+You're leading a team with {1}.
+{1}と チームを くんで ひきいてる。
+You're in {1}'s team.
+きみは {1}の チームに いる。
+Leave team
+チームを ぬける
+No response from the server.
+サーバーから へんじが ない。
+There's nobody on this map to team up with.
+この マップには チームを くめる ひとが いない。
+Who should lead the team?
+だれが チームを ひきいる?
+Waiting for {1}... (B to stop)
+{1}を まってる... (Bで やめる)
+{1} is your team leader now!
+{1}が きみの チームリーダーに なった!
+{1} said no.
+{1}に ことわられた。
+{1} didn't answer.
+{1}から へんじが なかった。
+{1} wants to team up with you as the leader!
+{1}が きみを リーダーに して チームを くみたい って!
+Joining {1} in {2}...
+{2}の {1}の ところへ むかってる...
+{1} Badge
+{1}バッジ
+\me[Badge get]You got the {1} too, for helping {2}!
+\me[Badge get]{2}を てつだった ので きみも {1}を もらった!
+Team up: {1} leads, {2} helps!
+チーム: {1}が リーダー {2}が サポート!
+Follow the Leader
+リーダーに ついていく
+In a team, walk behind your team leader automatically.
+チームでは リーダーの うしろを じどうで あるく。
+Partner
+パートナー
+{1} left the battle. The AI will play their Pokémon.
+{1}が しょうぶを ぬけた。 その ポケモンは AIが うごかす。
+Autopilot is on. Press a button to take over.
+じどうそうじゅう ちゅう。 ボタンを おすと そうさに もどる。
+You're back in control!
+そうさが もどった!
+That can't be used in a team battle.
+チームバトルでは それは つかえない。
 You are missing the graphic for this UI. Make sure the image is in your Graphics/UI folder and that it is named appropriately.
 この がめんの えが ありません。 Graphics/UIフォルダに ただしい なまえで えを いれてください。
 <ac><c2=43F022E8>{1}: {2}</c2></ac>
@@ -6272,14 +6360,24 @@ TCG Pack (new)
 カードパック (あたらしい)
 {1} Holo {2}
 {1}の ホロ {2}
+Jackpot Machine {1} paid out the jackpot it owed you: {2} Coins!<<n>>Your Coin Case is full, so {3} of them didn't fit.
+ジャックポットマシン{1}が かりていた ジャックポットを はらった: {2}コイン!<<n>>コインケースが いっぱい なので {3}まいは はいらなかった。
+Jackpot Machine {1} paid out the jackpot it owed you: {2} Coins!
+ジャックポットマシン{1}が かりていた ジャックポットを はらった: {2}コイン!
+Jackpot Machine {1} couldn't pay the jackpot it owed you: someone else played it before the game got back online.
+ジャックポットマシン{1}は かりていた ジャックポットを はらえなかった: ゲームが オンラインに もどる まえに ほかの だれかが あそんで しまった。
 JACKPOT
 ジャックポット
 A spin costs {1} Coins.<<n>>You don't have enough Coins to keep playing!
 スピンには コインが {1}まい いる。<<n>>コインが たりなくて つづけられない!
 JACKPOT!!!<<n>>You won {1} Coins!
 ジャックポット!!!<<n>>コインを {1}まい かくとく!
-JACKPOT!!!<<n>>But the machine lost its link to the server, so it couldn't pay out...
-ジャックポット!!!<<n>>でも きかいが サーバーとの つながりを うしなって はらいもどせなかった…
+Something else rattled out of the machine...
+マシンから なにか ほかの ものも ガラガラ でてきた...
+JACKPOT!!!<<n>>The machine can't reach the server right now, so your win has been written down.<<n>>It'll be paid out as soon as you're back online. Save your game to keep it!
+ジャックポット!!!<<n>>いま マシンが サーバーに つながらない ので かちは メモ された。<<n>>オンラインに もどったら すぐ はらわれる。 なくさない ように レポートを かいてね!
+JACKPOT!!!<<n>>But the server says this machine was taken over by someone else, so it couldn't pay out...
+ジャックポット!!!<<n>>でも この マシンは ほかの だれかに とられた と サーバーが いってる ので はらえなかった...
 You won a TCG card:<<n>>{1}!
 ポケモンカードを てにいれた:<<n>>{1}!
 You won a TCG Booster Pack!<<n>>You'll open it when you leave the machine.
@@ -6436,6 +6534,86 @@ Each player starts with {1} chips, the value of the blind is {2} chips.
 さいしょの チップは {1}まい。 ブラインドは チップ {2}まい。
 Happy gaming and may the odds be ever in your favor!
 たのしんで! うんが みかた しますように!
+It's a Blackjack table. You need a Coin Case to play.
+ブラックジャックの テーブルだ。 あそぶには コインケースが いる。
+The smallest bet is {1} Coins.<<n>>You don't have enough Coins to play!
+いちばん すくない かけきんは {1}コイン。<<n>>あそべる だけの コインが ない!
+The dealer only deals to players who are online.
+ディーラーは オンラインの プレイヤーにしか くばらない。
+The table couldn't reach the server.
+テーブルが サーバーに つながらなかった。
+Someone is already sitting in that seat.
+その せきには もう だれかが すわってる。
+WIN
+かち
+BLACKJACK!
+ブラックジャック!
+PUSH
+ひきわけ
+LOSE
+まけ
+BUST
+バースト
+Lost the connection to the table.
+テーブルとの せつぞくが きれた。
+Time's up! {1} Coins were bet for you.
+じかんぎれ! きみの かわりに {1}コイン かけた。
+That bet can't be made now.
+いまは その かけかたは できない。
+You can't split that.
+それは スプリット できない。
+You won {1} Coins!
+{1}コイン かった!
+You got your bet back.
+かけた コインが もどってきた。
+You lost {1} Coins.
+{1}コイン まけた。
+Hit
+ヒット
+Stand
+スタンド
+Split
+2がめん
+HOUSE
+ディーラー
+Table {1}
+テーブル{1}
+Seat {1}: empty
+せき{1}: あき
+Bet {1}
+かけ {1}
+Waiting for the next round
+つぎの ラウンドを まってる
+Bet placed
+かけた
+Betting...
+かけてる...
+Sitting out
+やすみ
+21 BJ
+21 BJ
+Coins {1}
+コイン {1}
+Leave? Your bet is lost. C:Yes B:No
+ぬける? かけきんは もどらない。 C:はい B:いいえ
+Leave the table? C:Yes B:No
+テーブルを はなれる? C:はい B:いいえ
+Bet: < {1} > C:Bet B:Leave
+かけ: < {1} > C:かける B:ぬける
+Waiting for players...
+プレイヤーを まってる...
+Waiting for the other bets...
+ほかの ひとの かけを まってる...
+You need {1} Coins to bet.
+かけるには {1}コイン いる。
+Waiting for the others...
+ほかの ひとを まってる...
+Waiting for the next round...
+つぎの ラウンドを まってる...
+The house is drawing...
+ディーラーが ひいてる...
+Next round soon...
+まもなく つぎの ラウンド...
 Can't ride here.
 ここでは のれない。
 You can't ride while someone is with you.
@@ -6454,6 +6632,38 @@ The Exp. All was turned off.
 ぜんいん がくしゅうそうちを オフにした!
 The Exp. All was turned on.
 ぜんいん がくしゅうそうちを オンにした!
+Where the Ditto fell, something is glowing...\<<1>>
+メタモンが たおれた ばしょで なにかが ひかってる...\<<1>>
+It wasn't pretending to be anything at all. A true Ditto!\<<1>>
+なにかに なりすまして いたん じゃない。 ほんものの メタモンだ!\<<1>>
+The legendary Exp. All! Every Pokémon in your party will now gain Exp. from battles.
+でんせつの ぜんいん がくしゅうそうち! てもちの ポケモン みんなが しょうぶで けいけんちを もらえる ように なった。
+Tired...
+つかれた...
+Go, {1}!
+いけっ! {1}!
+{1} fainted!
+{1}は たおれた!
+\se[Pkmn level up]{1} grew to Lv. {2}!
+\se[Pkmn level up]{1}は レベル{2}に あがった!
+Too strong!
+つよすぎる!
++{1} Exp.
++{1} けいけんち
+Win!
+かち!
+Auto Battle
+オートバトル
+Your following Pokémon battles nearby overworld Pokémon by itself for Exp.
+つれあるいてる ポケモンが ちかくの ポケモンと かってに たたかって けいけんちを かせぐ。
+Tired Style
+つかれたら
+Heal
+かいふく
+Death
+デス
+Auto Battle, when your follower gets tired: None rests it, Heal uses your bag's healing items, Shift sends the next healthy Pokémon, Death fights on until it faints.
+オートバトル で あいぼうが つかれたら: なし は やすませる かいふく は バッグの かいふくどうぐを つかう いれかえ は つぎの げんきな ポケモンを だす デス は ひんしに なるまで たたかう。
 Choose the language of the game's text.
 ゲームの もじの げんごを えらぶ。
 Set season
@@ -6466,6 +6676,24 @@ Fall
 あき
 Which season?
 どの きせつ?
+Shadow {1}
+ダーク{1}
+Make a footprint here
+ここに あしあとを つける
+Put a random footprint on the grass / path tile under the player (Johto tileset, day, summer/fall/winter picture).
+プレイヤーの したの くさ / みちの マスに ランダムな あしあとを つける (ジョウトの タイルセット ひる なつ/あき/ふゆの え)。
+Random
+ランダム
+Today's event
+きょうの イベント
+Whose footprint?
+だれの あしあと?
+There's none of that kind today.
+きょうは その しゅるいの ものは ない。
+A footprint is under the player.
+プレイヤーの したに あしあとが ある。
+Can't put one here (needs a grass or path tile, the Johto tileset in the day, and a picture with the footprint tiles).
+ここには つけられない (くさか みちの マス ひるの ジョウトの タイルセット あしあとの マスが ある えが ひつよう)。
 Scavenger Hunt Complete!
 たからさがし クリア!
 Everyone gets a prize!
@@ -6512,8 +6740,6 @@ You found Shadow {1} for the Scavenger Hunt!
 たからさがしの ダーク{1}を みつけた!
 The Scavenger Hunt is over... {1} Shadow Pokémon were never found.
 たからさがしは おわった... ダークポケモン {1}ひきは みつからなかった。
-Shadow {1}
-ダーク{1}
 {1} left
 のこり{1}
 You got a prize!
@@ -6564,6 +6790,18 @@ Too late! {1} caught {2} first!
 {1}が {2}を つかまえた! レースは おわった。
 {1} flew off!
 {1}は とびさった!
+{1} caught you!
+{1}に つかまった!
+({1} min left)
+(あと {1}ふん)
+(wrapping up)
+(まもなく おわり)
+Wandering
+さまよいちゅう
+Super Ghost
+スーパーゴースト
+...no... NO! ...fine. You win. This time.
+...そんな... いや! ...いいよ。 きみの かち。 こんかいは。
 {1} drifts right through you...<<n>>Come back for a battle in {2} min.
 {1}は あなたを すりぬけていった...<<n>>{2}ふんごに また しょうぶ しよう!
 {1} vanished before you could reach it!
@@ -6628,6 +6866,256 @@ Fuse a Blood Ball Top, a Blood Ball Bottom and a Blood Shard into a Blood Ball?
 ブラッドボールのうえと ブラッドボールのしたと ちのかけらを あわせて ブラッドボールを つくる?
 The pieces fused together in a flash of red!
 あかい ひかりと ともに パーツが ひとつに なった!
+{1}'s Poké Ball caught you!<<n>>She's carrying you away...
+{1}の モンスターボールに つかまった!<<n>>どこかへ はこばれていく...
+{1} dropped you into another dimension...
+{1}は きみを べつの じげんに おとした...
+{1} was caught! You're free!
+{1}は つかまった! きみは じゆうだ!
+{1} is untouchable!
+{1}には てが だせない!
+{1} has been wounded elsewhere!
+{1}は べつの ばしょで きずを おった!
+Water can't reach {1} while it moves so freely!
+{1}が じゆうに うごける あいだは みずが とどかない!
+{1}'s wounds close instantly! Only water can hurt it now!
+{1}の きずが すぐに ふさがる! もう みずしか ダメージを あたえられない!
+{1} is untouchable! Only Blood Suicune can wound it... throw a Blood Ball!
+{1}には てが だせない! きずつけられるのは ちのスイクンだけ... ブラッドボールを なげろ!
+The darkness closed around you...<<n>>{1} is carrying you away...
+やみが まわりを つつんだ...<<n>>{1}が きみを はこんでいく...
+You woke up somewhere else entirely... {1} left you in another dimension.
+まったく べつの ばしょで めが さめた... {1}は きみを べつの じげんに おいていった。
+{1} is gone! You're free!
+{1}は いなくなった! きみは じゆうだ!
+The light burned {1}!
+ひかりが {1}を やいた!
+{1} overloaded {2}!
+{1}は {2}を オーバーロード させた!
+Lightning has struck {1} elsewhere too!
+かみなりが べつの ばしょでも {1}を うった!
+{1} smothered {2}'s flames!
+{1}は {2}の ほのおを けした!
+Darkness has wounded {1} elsewhere too!
+やみが べつの ばしょでも {1}を きずつけた!
+{1} drowned {2}!
+{1}は {2}を おぼれさせた!
+The sea has struck {1} elsewhere too!
+うみが べつの ばしょでも {1}を うった!
+{1} buried {2}!
+{1}は {2}を うめた!
+The land has struck {1} elsewhere too!
+だいちが べつの ばしょでも {1}を うった!
+{1} brought {2} out of the sky!
+{1}は {2}を そらから うちおとした!
+Blood Deoxys has wounded {1} elsewhere too!
+ちのデオキシスが べつの ばしょでも {1}を きずつけた!
+{1}'s wish won't let you use items here!
+{1}の ねがいで ここでは どうぐが つかえない!
+{1} wore {2} out!
+{1}は {2}を つかれさせた!
+{1} has worn itself out elsewhere too!
+{1}は べつの ばしょでも つかれはてた!
+{1}'s power drained away with the move!
+わざと いっしょに {1}の ちからが ぬけていった!
+{1} won't leave you alone with no one by your side.<<n>>Put another Pokémon in your party first.
+そばに だれも いないと {1}は きみを ひとりに しない。<<n>>さきに ほかの ポケモンを てもちに いれて。
+Blood Boss
+ちのボス
+HM
+ひでんマシン
+Server Tokens
+トークン
+Money/Coins
+おかね/コイン
+New Skin
+あたらしい スキン
+TM
+わざマシン
+Card
+カード
+Ribbon
+リボン
+Glitch Hurt
+グリッチ ダメージ
+{1} can grant {2} more wish(es).
+{1}は あと {2}かい ねがいを かなえられる。
+Every blood boss is already awake!
+ちのボスは もう みんな めざめてる!
+Wake which blood boss?
+どの ちのボスを めざめさせる?
+{1} is already awake.
+{1}は もう めざめてる。
+The wish was granted...<<n>>{1} has awoken!
+ねがいが かなった...<<n>>{1}が めざめた!
+Use which move?
+どの わざを つかう?
+Wish for which Ball?
+どの ボールを ねがう?
+There's no room in the Bag.
+バッグに あきが ない。
+The wish was granted...<<n>>You got {1}x {2}!
+ねがいが かなった...<<n>>{1}x {2}を てにいれた!
+Your party is full. Make room for the Egg first.
+てもちが いっぱい。 さきに タマゴの ばしょを あけて。
+A wish on Blood Jirachi
+ちのジラーチへの ねがいごと
+The wish was granted...<<n>>An Egg appeared in your party!
+ねがいが かなった...<<n>>てもちに タマゴが あらわれた!
+The wish was granted...<<n>>You got {1} Server Tokens!
+ねがいが かなった...<<n>>{1}トークンを てにいれた!
+The wish was granted...<<n>>You got ${1} and {2} Coins!
+ねがいが かなった...<<n>>{1}えんと {2}コインを てにいれた!
+You already have every skin!
+スキンは もう ぜんぶ もってる!
+The wish was granted...<<n>>✨ {1} has been added to your wardrobe!
+ねがいが かなった...<<n>>★ {1}が クローゼットに くわわった!
+Which TM? (1-{1})
+どの わざマシン? (1-{1})
+Wish for {1} {2}?
+{1} {2}を ねがう?
+The wish was granted...<<n>>You got {1} {2}!
+ねがいが かなった...<<n>>{1} {2}を てにいれた!
+The wish was granted...<<n>>{1} PSA 10 holo cards!
+ねがいが かなった...<<n>>PSA 10 ホロカード {1}まい!
+You already have one of everything!<<n>>The wish brought one of each Exp. Candy instead.
+もう ぜんぶ 1こずつ もってる!<<n>>かわりに けいけんアメを しゅるいごとに 1こずつ もってきた。
+The wish was granted...<<n>>You got {1}!
+ねがいが かなった...<<n>>{1}を てにいれた!
+The wish couldn't be granted.
+ねがいは かなわなかった。
+The wish was granted...<<n>>{1}
+ねがいが かなった...<<n>>{1}
+That wish needs you to be online.
+その ねがいには オンラインで ある ひつようが ある。
+The wish couldn't reach the server. Try again in a moment.
+ねがいが サーバーに とどかなかった。 すこし してから もう いちど。
+That was {1}'s last wish...<<n>>It scattered into stardust and was gone.
+それが {1}の さいごの ねがいだった...<<n>>ほしくずに なって きえて いった。
+Wish
+ねがいごと
+Blood Mewtwo
+ちのミュウツー
+Only those marked by its blood can see it. It tears through the routes and towns, breaking everything it finds.
+その ちの しるしを もつ ものにしか みえない。 どうろや まちを あらし みつけた ものを すべて こわす。
+Nothing can hurt it... except its own confused mind.
+なにも きずつけられない... じぶんの こんらんした こころ いがいは。
+Blood Celebi
+ちのセレビィ
+Lose the Bug-Catching Contest, and something stirs in the grass. It undoes what Blood Mewtwo breaks.
+むしとりたいかいで まけると くさむらで なにかが うごきだす。 ちのミュウツーが こわした ものを もとに もどす。
+Seeds that drain its life are the only thing that weakens it.
+いのちを すいとる タネだけが よわらせる。
+Blood Meloetta
+ちのメロエッタ
+Play a song in the Rhythm Game without missing a single note, and she sings back. She follows the other blood bosses.
+リズムゲームで ひとつも ミスせずに うたを ひくと うたいかえして くる。 ほかの ちのボスに ついていく。
+Only a mirror image can touch her: a Pokémon that has transformed.
+ふれられるのは うつしみだけ... へんしん した ポケモン。
+Blood Deoxys
+ちのデオキシス
+It comes for those who have beaten the Elite Four, tearing doors from their frames. Don't stand still around it.
+してんのうを たおした ものの もとに あらわれ ドアを わくから ひきはがす。 その そばで じっと しては いけない。
+Moves that end a fight in a single blow cut deep into it.
+いちげきで しょうぶを つける わざが ふかく きずつける。
+Blood Cresselia
+ちのクレセリア
+She is sent to hunt someone with 8 badges or more. If her throw catches you, she carries you away.
+バッジ 8こ いじょうの ものを かりに おくられる。 その なげたものに つかまると どこかへ はこばれる。
+Only another blood nightmare can wound her: a Blood Darkrai of your own.
+きずつけられるのは べつの ちの あくむ... じぶんの ちのダークライだけ。
+Blood Darkrai
+ちのダークライ
+He is sent after one trainer, and their world goes dark wherever they go. When it's pitch black, he strikes.
+ひとりの トレーナーの もとへ おくられ その せかいを どこまでも くらくする。 まっくらに なった とき おそいかかる。
+Light burns him, and so does feeding on his dreams while he sleeps.
+ひかりに やかれる。 ねている あいだに ゆめを くわれても いたむ。
+Blood Suicune
+ちのスイクン
+It roams the caves for those with all 16 badges, vanishing when anyone comes near. Sometimes it raids the Game Corner.
+バッジを 16こ もつ ものを もとめて どうくつを さまよい だれかが ちかづくと きえる。 ときどき ゲームコーナーを おそう。
+Water only reaches it once it can't move.
+みずが とどくのは うごけなく なってから。
+Blood Lugia
+ちのルギア
+Seal the Shadow Lugia away, and something far worse rises beneath the earth. It hunts in the caves.
+ダークルギアを ふういん すると もっと おそろしい ものが ちの そこから あらわれる。 どうくつで かりを する。
+Only a Blood Suicune of your own can wound it.
+きずつけられるのは じぶんの ちのスイクンだけ。
+Blood Ho-Oh
+ちのホウオウ
+It burns atop the Bell Tower while the Shadow Lugia darkens the sky, and leaves with it.
+ダークルギアが そらを くらく している あいだ スズのとうの うえで もえさかり ルギアと ともに さる。
+Only darkness can smother its flames.
+その ほのおを けせるのは やみだけ。
+Blood Rotom
+ちのロトム
+A jackpot on the Game Corner machines can short them out... and let it loose on the routes.
+ゲームコーナーの マシンで ジャックポットが でると ショートして... どうろに はなたれる ことがある。
+Only lightning hurts it.
+きずつけられるのは かみなりだけ。
+Blood Groudon
+ちのグラードン
+The earth only quakes for those who carry an old, red mark. Wherever it walks, the sea dries into land.
+だいちが ゆれるのは ふるい あかい しるしを もつ ものの ためだけ。 あるいた ところは うみが ひあがって りくに なる。
+Only a Kyogre can wound it... or the sky itself.
+きずつけられるのは カイオーガだけ... あるいは そらそのもの。
+Blood Kyogre
+ちのカイオーガ
+Blood Groudon's rampage along the coast wakes it. Wherever it swims, the land drowns.
+ちのグラードンが かいがんで あばれると めを さます。 およいだ ところは りくが しずむ。
+Only a Groudon can wound it... or the sky itself.
+きずつけられるのは グラードンだけ... あるいは そらそのもの。
+Blood Rayquaza
+ちのレックウザ
+When land and sea clash in the great towns, the sky answers. It hunts every blood boss there is, even in the caves.
+だいちと うみが おおきな まちで ぶつかると そらが こたえる。 ちのボスを どうくつの なかまで のこらず かりたてる。
+Only a visitor from space, bathed in blood, can hurt it: a Blood Deoxys of your own.
+きずつけられるのは ちに そまった うちゅうからの きゃく... じぶんの ちのデオキシスだけ。
+Blood Jirachi
+ちのジラーチ
+On a Sunday afternoon, if someone stands on Mt. Silver, magic happens somewhere on the routes. It means no harm.
+にちようの ごご だれかが シロガネやまに たつと どこかの どうろで まほうが おきる。 わるぎは ない。
+Every move it makes costs it a little of itself. Catch it, and it will grant you wishes.
+わざを つかう たびに じぶんを すこしずつ けずる。 つかまえれば ねがいを かなえて くれる。
+The Blood Gods
+ちのかみがみ
+Three supreme beings walk the New Dimension, one at a time, and they don't like visitors.
+3はしらの しこうの そんざいが ひとりずつ ニューディメンションを あるいている。 きゃくは きらいだ。
+Everything hurts them... just never too much at once.
+なんでも ダメージに なる... ただし いっぺんに たくさんは ない。
+There are things out there soaked in blood... I've seen them all.
+ちに まみれた ものたちが この せかいには いる... ぜんぶ みてきた。
+That's all
+それだけ
+Which one do you want to hear about?
+どれの はなしを ききたい?
+Be careful out there. They don't forgive.
+きを つけてな。 あいつらは ゆるさない。
+{1} splashed {2} into defeat!
+{1}は はねるで {2}を たおした!
+Someone's Splash has hit {1} elsewhere too!
+だれかの はねるが べつの ばしょでも {1}に あたった!
+The Splash somehow hurt {1}!
+なぜか はねるが {1}に きいた!
+The ground is splitting open under your feet!
+あしもとの じめんが さけていく!
+The ground is shaking...!
+じめんが ゆれている...!
+Something that slept beneath Ghost Town for a thousand years has woken up!
+ゴーストタウンの したで せんねん ねむっていた なにかが めざめた!
+{1}... they're loose!
+{1}... はなたれた!
+{1} tore away before you could reach it!
+{1}は とどく まえに にげていった!
+Only a Beast Ball can hold {1}!
+{1}を とらえられるのは ウルトラボールだけ!
+{1} shrugs it off! It can't be hurt any more this turn!
+{1}は びくとも しない! この ターンは もう ダメージを うけない!
+{1} brought {2} down!
+{1}は {2}を たおした!
+{1} is overflowing with a strange power from beyond!
+{1}は かなたからの ふしぎな ちからに みちあふれている!
 Lost connection to the server.<<n>>Visit a PC to reconnect.
 サーバーとの せつぞくが きれました。<<n>>パソコンで さいせつぞく してください。
 an extra life
@@ -6652,24 +7140,40 @@ You hit {1}! Bonus points!
 {1}に あてられた!
 You hit {1}!
 {1}に あてた!
-Lazor Ball is about to start! Join in?
-レイザーボールが はじまるよ! さんかする?
-Everyone (PvP)
-みんなと たいせん(PvP)
-NPCs only
-NPCだけ
-Just watch
-みるだけ
+You're out! You scored {1} points.
+だつらく! {1}ポイント とった。
+You can play again when this round is over.
+この ラウンドが おわったら また あそべる。
+You need to be online to play Lazor Ball.
+レイザーボールで あそぶには オンラインで ある ひつようが ある。
+Welcome to Lazor Ball!
+レイザーボールへ ようこそ!
+Score Board
+スコアボード
+No answer from the server. Try again in a moment.
+サーバーから へんじが ない。 すこし してから もう いちど。
+Lazor Ball - {1}<<n>>No scores yet this month. Be the first!
+レイザーボール - {1}<<n>>こんげつは まだ スコアが ない。 いちばんのりを めざそう!
+Lazor Ball - {1}
+レイザーボール - {1}
+At the end of the month, 1st place gets {1} Server Tokens, 2nd gets {2} and 3rd gets {3}!
+つきの おわりに 1いは {1}トークン 2いは {2} 3いは {3}もらえる!
+This round of Lazor Ball started more than 5 minutes ago. Wait for the next one!
+この ラウンドは 5ふん いじょう まえに はじまった。 つぎを まってね!
+You've already played this round. Wait for it to end!
+この ラウンドは もう あそんだ。 おわるまで まってね!
+A round just ended. Try again in a moment!
+ラウンドが おわった ところ。 すこし してから もう いちど!
+Lazor Ball isn't open right now.
+レイザーボールは いまは やってない。
 You're in! Space throws a ball. Three hits and you're out!
 さんかした! スペースで ボールを なげる。 3かい あたったら アウト!
 Lazor Ball is over!
 レイザーボール おわり!
 Your score: {1} points.
 あなたの とくてん: {1}てん
-Lazor Ball starts in {1}
-レイザーボール あと{1}
-Lazor Ball {1} NPCs: {2}
-レイザーボール {1} NPC:{2}
+Lazor Ball NPCs: {1}
+レイザーボールの NPC: {1}
 Lazor Ball is over
 レイザーボール おわり
 Lazor Ball
@@ -6682,6 +7186,36 @@ Quick {1}s
 はやなげ {1}びょう
 Watching
 けんがく
+-{1} Stardust
+-{1} ほしのすな
+Sparkle Trail
+キラキラの あしあと
+TCG Holo Upgrade
+TCG ホロ アップグレード
+Night Spawn
+よるの しゅつげん
+What do you want to use the Stardust for?
+ほしのすなを なにに つかう?
+The Stardust only shimmers under the night sky... Try again after dark.
+ほしのすなが かがやくのは よぞらの したでだけ... くらく なってから もう いちど。
+Use how many? ({1} min each)
+いくつ つかう? (1こ {1}ふん)
+Your Pokémon is sparkling! The trail lasts {1} minutes.
+ポケモンが キラキラ してる! あしあとは {1}ふん つづく。
+You don't have any cards that can be made holo.
+ホロに できる カードを もっていない。
+{1} ({2} holo) x{3}
+{1} ({2}ホロ) x{3}
+Sprinkle Stardust on which card?
+どの カードに ほしのすなを ふりかける?
+The Stardust sparkled... but {1} stayed {2} holo.
+ほしのすなは きらめいた... でも {1}は {2}ホロの まま だった。
+✨ {1} became a {2} holo!
+★ {1}は {2}ホロに なった!
+You tossed the Stardust into the night sky...\<<1>>
+ほしのすなを よぞらに なげた...\<<1>>
+A shooting star fell nearby!
+ちかくに ながれぼしが おちた!
 Loading Pokémon Pinball...
 ポケモン ピンボールを よみこみ ちゅう…
 Quit Pokémon Pinball?
@@ -6694,14 +7228,28 @@ Pinball View
 ピンボール がめん
 Scroll
 スクロール
-Split
-2がめん
 How Pokémon Pinball shows the Red and Blue Fields: one table that scrolls with the ball, or two screens.
 ポケモンピンボールの レッドと ブルーの だいを ボールと いっしょに うごく 1まいか 2がめんで みせる。
 Pokémon Pinball R&S
 ポケモンピンボール ルビー&サファイア
 Play Pokémon Pinball: Ruby & Sapphire. Left / Right arrows: flippers. Hold Back 2 s to quit.
 ポケモンピンボール ルビー&サファイアを あそぶ。ひだり / みぎ: フリッパー。 もどるを 2びょう おして やめる。
+Pokémon Stadium
+ポケモンスタジアム
+Pokémon Stadium couldn't be started ({1}).
+ポケモンスタジアムを はじめられなかった ({1})。
+Pokémon Stadium isn't installed. Put the Stadium-mod folder next to the game's folder.
+ポケモンスタジアムが インストール されていない。 Stadium-mod フォルダを ゲームの フォルダの となりに おいてね。
+None of your Pokémon can go to Pokémon Stadium. Only the original 151 can make the trip, so it'll be Rental Pokémon this time.
+てもちの ポケモンは だれも ポケモンスタジアムへ いけない。 いけるのは さいしょの 151ひき だけ なので こんかいは レンタルポケモン だ。
+There's no Game Boy cartridge for the Transfer Pak, so your Pokémon will stay here. It'll be Rental Pokémon this time.
+トランスファーパックに ゲームボーイの カセットが ないので ポケモンは ここに のこる。 こんかいは レンタルポケモン だ。
+{1} of your Pokémon can't make the trip. Only the original 151, in their usual forms, can go to Pokémon Stadium.
+てもちの {1}ひきは たびに でられない。 ポケモンスタジアムへ いけるのは ふつうの すがたの さいしょの 151ひき だけ。
+{1} came back from Pokémon Stadium and was sent to Box "{2}"!
+{1}は ポケモンスタジアムから もどって ボックス "{2}"へ おくられた!
+{1} came back from Pokémon Stadium!
+{1}は ポケモンスタジアムから もどってきた!
 Decision...
 けってい…
 The duel was a draw!
@@ -8318,8 +8866,6 @@ STUN
 マヒ
 A shiny {1}!
 いろちがいの {1}だ!
-{1} fainted!
-{1}は たおれた!
 PSN
 どく
 X Attack! Towers hit harder.
@@ -8406,6 +8952,22 @@ Pokémon Tower Defense
 ポケモン タワーディフェンス
 Play the Tower Defense minigame.
 タワーディフェンス ミニゲームで あそぶ。
+HALLOWEEN
+ハロウィン
+Halloween {1}
+ハロウィン{1}
+THANKSGIVING
+サンクスギビング
+Thanksgiving {1}
+かんしゃさい{1}
+EASTER
+イースター
+Easter {1}
+イースター{1}
+CHRISTMAS
+クリスマス
+Christmas {1}
+クリスマス{1}
 Good battle!
 いい バトル だった!
 Pokémon Pinball - Red Field
@@ -8436,14 +8998,6 @@ Lake of Rage Fishing Contest
 いかりのみずうみ つりたいかい
 lazor
 lazor
-Halloween {1}
-ハロウィン{1}
-Thanksgiving {1}
-かんしゃさい{1}
-Easter {1}
-イースター{1}
-Christmas {1}
-クリスマス{1}
 Red & Blue
 あかと あお
 Green & Purple
@@ -8550,8 +9104,6 @@ The deck must include 55 to 65 cards.
 デッキは 55まいから 65まい。
 You must include a Basic Pokémon in the deck.
 デッキには たねポケモンを いれなければ ならない。
-Card
-カード
 Card Album
 カードアルバム
 Modify deck

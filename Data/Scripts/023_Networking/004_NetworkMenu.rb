@@ -2,7 +2,7 @@
 # SERVER entry in the pause menu.
 #
 # - Not connected: auto-login using $player.name, then show the submenu.
-# - Connected: show [Trade / Battle / Cancel] submenu directly.
+# - Connected: show [Trade / Battle / Triad / Team Up / Chat / Cancel] directly.
 #===============================================================================
 
 MenuHandlers.add(:pause_menu, :server, {
@@ -24,7 +24,7 @@ MenuHandlers.add(:pause_menu, :server, {
 
     cmd = pbMessage(
       _INTL("What would you like to do?"),
-      [_INTL("Trade"), _INTL("Battle"), _INTL("Triad"), _INTL("Chat"), _INTL("Cancel")], 5
+      [_INTL("Trade"), _INTL("Battle"), _INTL("Triad"), _INTL("Team Up"), _INTL("Chat"), _INTL("Cancel")], 6
     )
 
     if cmd == 0
@@ -49,6 +49,12 @@ MenuHandlers.add(:pause_menu, :server, {
       menu.pbEndScene
       next true
     elsif cmd == 3
+      # Team Up (034_NetworkTeam.rb): lead or help a team of two
+      menu.pbHideMenu
+      NetworkTeam.menu
+      menu.pbEndScene
+      next true
+    elsif cmd == 4
       # Kill any existing EojChat Edge window, then open fresh.
       # This fixes zombie SSE connections where the window looks open but chat is dead.
       begin

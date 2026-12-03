@@ -282,6 +282,28 @@ A Meloetta soaked in blood. Its song wounds everything that hears it. Only somet
 ちに まみれた メロエッタ。 その うたは きいた ものを すべて きずつける。 じぶんと おなじ すがたの ものだけが きずつけられる。
 A Deoxys soaked in blood. It tears doors from their frames and circles anyone who stands still too long. Only a blow meant to end a fight in one hit can wound it.
 ちに まみれた デオキシス。 とびらを こわし ながく うごかない ものの まわりを まわる。 いちげきで たたかいを おわらせる わざ だけが きずつけられる。
+A Cresselia soaked in blood. It hunts one trainer at a time and throws Poke Balls at them. Those it catches are carried off to another dimension. Only a Blood Ball can stop it.
+ちに そまった クレセリア。 ひとりずつ トレーナーを ねらい モンスターボールを なげつける。 つかまった ものは べつの じげんへ つれさられる。 とめられるのは ブラッドボールだけ。
+A Suicune stained with blood that haunts the deepest caves. It vanishes the instant it senses anyone near, and its body shrugs off every blow, unless it's been stopped in its tracks.
+ちに よごれた スイクン。 もっとも ふかい どうくつに すむ。 ひとの けはいを かんじた しゅんかんに きえ うごきを とめられない かぎり どんな こうげきも うけつけない。
+A Lugia drenched in blood that rose from the deep after a shadow was sealed away. It hunts anyone who wanders into its cave. Nothing a trainer does can wound it; only Blood Suicune can.
+ちに そまった ルギア。 ある かげが ふういん された あと ふかい そこから あらわれた。 どうくつに はいった ものを おそう。 トレーナーには きずつけられず ちのスイクン だけが きずつけられる。
+A Darkrai soaked in blood. Wherever it lingers the light drains away, and it haunts one trainer at a time from the edge of sight until the dark is complete. Then it strikes.
+ちに そまった ダークライ。 とどまる ところの ひかりを うばい しかいの はしから ひとりの トレーナーに つきまとう。 やみが かんぜんに なった とき おそいかかる。
+A Rotom whose plasma ran red. It crawled out of a jackpot machine as the coins fell. Only a jolt of lightning can hurt it.
+プラズマが あかく そまった ロトム。 コインが あふれる なか ジャックポットの マシンから はいでてきた。 きずつけられるのは かみなりの いちげきだけ。
+A Ho-Oh whose rainbow burned to red. It circles the sky only while the shadowed Lugia flies, and is gone the moment the shadow falls. Only darkness can smother it.
+にじが もえて あかく なった ホウオウ。 かげの ルギアが とぶ あいだだけ そらを まい かげが おちると きえる。 その ほのおを けせるのは やみだけ。
+A Groudon whose magma ran red. The ground splits wherever it walks and the sea dries to dust. Only the sea itself can wound it.
+マグマが あかく そまった グラードン。 あるく たびに だいちが さけ うみは ひあがって ちりに なる。 きずつけられるのは うみ だけ。
+A Kyogre stained by a sea of blood. Wherever it swims the land drowns beneath red water. Only the land itself can wound it.
+ちの うみに そまった カイオーガ。 およいだ ところの りくは あかい みずの そこに しずむ。 きずつけられるのは だいち だけ。
+A Rayquaza driven mad by the war of land and sea. It tears every blood-soaked thing from the sky and sleeps only when none are left. Only Blood Deoxys can wound it.
+だいちと うみの いくさで くるった レックウザ。 ちに そまった ものを すべて そらから ひきずりおろし なにも のこらなく なって はじめて ねむる。 きずつけられるのは ちのデオキシスだけ。
+A Jirachi that woke to a red sky on a Sunday. It plays among the clouds and means no harm, but every move it makes costs it a little of itself. Whoever holds it is granted three wishes.
+にちようびに あかい そらの したで めざめた ジラーチ。 くもの あいだで あそび わるぎは ないが わざを つかう たびに じぶんを けずる。 てにした ものの ねがいを みっつ かなえる。
+The black sheep of the Eon family, said to be Latios and Latias's long-lost brother. It only shows itself when the world is crawling with blood, and it will not stand for Rayquaza.
+ラティオスと ラティアスの ゆくえしれずの きょうだい と いわれる むれの はみだしもの。 せかいが ちに あふれた ときだけ すがたを みせ レックウザを ゆるさない。
 The form Venusaur takes in another dimension. The flower on its back has grown into a jungle that drinks the light. It steps back, then lunges.
 べつの じげんで フシギバナが なった すがた。 せなかの はなは ひかりを のむ ジャングルに なった。 いっぽ さがってから とびかかる。
 The form Charizard takes in another dimension. Its flames burn as black as charcoal. Once it lines up with its prey, it charges straight through.

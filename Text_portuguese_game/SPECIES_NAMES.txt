@@ -282,6 +282,28 @@ Blood Meloetta
 Meloetta Sangrento
 Blood Deoxys
 Deoxys Sangrento
+Blood Cresselia
+Cresselia Sangrento
+Blood Suicune
+Suicune Sangrento
+Blood Lugia
+Lugia Sangrento
+Blood Darkrai
+Darkrai Sangrento
+Blood Rotom
+Rotom Sangrento
+Blood Ho-Oh
+Ho-Oh Sangrento
+Blood Groudon
+Groudon Sangrento
+Blood Kyogre
+Kyogre Sangrento
+Blood Rayquaza
+Rayquaza Sangrento
+Blood Jirachi
+Jirachi Sangrento
+Blacktose
+Blacktose
 Sapusaur
 Sapusaur
 Charcolt

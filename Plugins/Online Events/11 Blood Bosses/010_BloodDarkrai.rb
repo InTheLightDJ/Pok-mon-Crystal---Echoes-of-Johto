@@ -212,6 +212,19 @@ module BloodDarkrai
 
     def flash!; @flash_on = true; end
 
+    # his darkness is on me (any of it) but he isn't on this map: Flash chases it away
+    def flash_clears?
+      return false unless $game_map && online? && visible_to_me? && level > 0.001
+      !(@state && @state[:map_id] == $game_map.map_id)
+    end
+
+    def clear_with_flash!
+      @gloom = nil
+      @flash_on = false
+      @overlay&.update(0, false)
+      NetworkClient.send_msg({ action: "blood_darkrai_flash", map_id: $game_map.map_id })
+    end
+
     def update_darkness
       lv = visible_to_me? && online? ? level : 0.0
       if lv <= 0.001
@@ -460,6 +473,20 @@ class Battle::Move::LowerTargetAccuracy1
   end
 end
 
+# Dream Eater is Psychic and he's Dark (immune), so on him, asleep, it lands
+# as a normal hit instead of "It doesn't affect..." (the weakness hit then
+# takes its tenth of his HP as usual). Awake it still fails ("wasn't affected").
+class Battle::Move::HealUserByHalfOfDamageDoneIfTargetAsleep
+  def pbCalcTypeMod(moveType, user, target)
+    ret = super
+    if @battle.is_a?(Battle::BloodDarkraiEncounter) && @battle.boss_battler?(target) &&
+       target.asleep? && Effectiveness.ineffective?(ret)
+      ret = Effectiveness::NORMAL_EFFECTIVE_MULTIPLIER
+    end
+    ret
+  end
+end
+
 #===============================================================================
 # While he's carrying you, you don't walk or talk to anything
 #===============================================================================
@@ -486,6 +513,10 @@ _blood_darkrai_can_flash = HiddenMoveHandlers::CanUseMove[:FLASH]
 _blood_darkrai_use_flash = HiddenMoveHandlers::UseMove[:FLASH]
 
 HiddenMoveHandlers::CanUseMove.add(:FLASH, proc { |move, pkmn, showmsg|
+  # away from him: Flash chases his darkness off for good
+  if BloodDarkrai.flash_clears?
+    next pbCheckHiddenMoveBadge(Settings::BADGE_FOR_FLASH, showmsg)
+  end
   if BloodDarkrai.dark_here?
     next false if !pbCheckHiddenMoveBadge(Settings::BADGE_FOR_FLASH, showmsg)
     if BloodDarkrai.flash_here?
@@ -498,6 +529,14 @@ HiddenMoveHandlers::CanUseMove.add(:FLASH, proc { |move, pkmn, showmsg|
 })
 
 HiddenMoveHandlers::UseMove.add(:FLASH, proc { |move, pokemon|
+  if BloodDarkrai.flash_clears?
+    if !pbHiddenMoveAnimation(pokemon)
+      pbMessage(_INTL("{1} used {2}!", pokemon.name, GameData::Move.get(move).name))
+    end
+    BloodDarkrai.clear_with_flash!
+    pbMessage(_INTL("The light chased {1}'s darkness away!", BloodDarkrai.name))
+    next true
+  end
   if BloodDarkrai.dark_here?
     next false if BloodDarkrai.flash_here?
     if !pbHiddenMoveAnimation(pokemon)

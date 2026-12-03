@@ -82,7 +82,7 @@ Pokemon = TURTWIG,19
 Pokemon = CHIMCHAR,19
 #-------------------------------
 [MYSTICALMAN,Eusine]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = DROWZEE,19
 #-------------------------------
 [SWIMMER_F,Ariel]
@@ -142,97 +142,97 @@ Pokemon = DRAGONITE,55
     Item = SITRUSBERRY
 #-------------------------------
 [RIVAL1,?????,1]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = CYNDAQUIL,5
 #-------------------------------
 [RIVAL1,?????,2]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = TOTODILE,5
 #-------------------------------
 [RIVAL1,?????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = CHIKORITA,5
 #-------------------------------
 [YOUNGSTER,RALPH]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = RATTATA,4
 #-------------------------------
 [YOUNGSTER,BEN]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = PIDGEY,2
 Pokemon = RATTATA,4
 #-------------------------------
 [LASS,Kim]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = PIDGEY,3
 Pokemon = JIGGLYPUFF,5
 #-------------------------------
 [BUGCATCHER,Don]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = CATERPIE,3
 Pokemon = WEEDLE,3
 #-------------------------------
 [BUGCATCHER,Wade]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = CATERPIE,2
 Pokemon = CATERPIE,3
 Pokemon = CATERPIE,3
 Pokemon = WEEDLE,4
 #-------------------------------
 [BIRDKEEPER,ABE]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = SPEAROW,9
 #-------------------------------
 [BIRDKEEPER,Rod]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = PIDGEY,7
 Pokemon = PIDGEY,7
 #-------------------------------
 [LEADER_Falkner,Falkner,1]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = SPEAROW,13
 Pokemon = PIDGEOTTO,15
 #-------------------------------
 [LEADER_Falkner,Falkner,2]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = DODUO,17
 Pokemon = PIDGEOTTO,20
 #-------------------------------
 [LEADER_Falkner,Falkner,3]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = HOOTHOOT,22
 Pokemon = FEAROW,24
 Pokemon = MURKROW,25
 #-------------------------------
 [LEADER_Falkner,Falkner,4]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = NOCTOWL,27
 Pokemon = FARFETCHD,29
 Pokemon = DODRIO,30
 #-------------------------------
 [LEADER_Falkner,Falkner,5]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = SCYTHER,30
 Pokemon = FEAROW,31
 Pokemon = MURKROW,31
 Pokemon = PIDGEOT,32
 #-------------------------------
 [LEADER_Falkner,Falkner,6]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = NOCTOWL,33
 Pokemon = DODRIO,33
 Pokemon = FARFETCHD,34
 Pokemon = SKARMORY,35
 #-------------------------------
 [LEADER_Falkner,Falkner,7]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = SCYTHER,36
 Pokemon = PIDGEOT,38
 Pokemon = SKARMORY,39
 Pokemon = XATU,40
 #-------------------------------
 [LEADER_Falkner,Falkner,8]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = DODRIO,42
 Pokemon = MURKROW,43
 Pokemon = NOCTOWL,43
@@ -240,7 +240,7 @@ Pokemon = SKARMORY,44
 Pokemon = PIDGEOT,45
 #-------------------------------
 [LEADER_Falkner,Falkner,9]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = FEAROW,46
 Pokemon = XATU,47
 Pokemon = SCYTHER,48
@@ -248,7 +248,7 @@ Pokemon = SKARMORY,49
 Pokemon = PIDGEOT,50
 #-------------------------------
 [LEADER_Falkner,Falkner,10]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = NOCTOWL,50
 Pokemon = DODRIO,52
 Pokemon = SCYTHER,53
@@ -256,7 +256,7 @@ Pokemon = SKARMORY,54
 Pokemon = PIDGEOT,55
 #-------------------------------
 [LEADER_Falkner,Falkner,11]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = XATU,55
 Pokemon = MURKROW,56
 Pokemon = FEAROW,57
@@ -265,7 +265,7 @@ Pokemon = SKARMORY,59
 Pokemon = PIDGEOT,60
 #-------------------------------
 [LEADER_Falkner,Falkner,12]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = DODRIO,60
 Pokemon = NOCTOWL,61
 Pokemon = SCYTHER,62
@@ -274,7 +274,7 @@ Pokemon = XATU,64
 Pokemon = PIDGEOT,65
 #-------------------------------
 [LEADER_Falkner,Falkner,13]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = MURKROW,65
 Pokemon = FEAROW,66
 Pokemon = SKARMORY,67
@@ -283,7 +283,7 @@ Pokemon = PIDGEOT,69
 Pokemon = XATU,70
 #-------------------------------
 [LEADER_Falkner,Falkner,14]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = NOCTOWL,67
 Pokemon = SCYTHER,68
 Pokemon = SKARMORY,69
@@ -292,7 +292,7 @@ Pokemon = PIDGEOT,71
 Pokemon = XATU,72
 #-------------------------------
 [LEADER_Falkner,Falkner,15]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = NOCTOWL,70
 Pokemon = SCYTHER,71
 Pokemon = SKARMORY,72
@@ -301,155 +301,155 @@ Pokemon = XATU,74
 Pokemon = HOOH,75
 #-------------------------------
 [SAGE,Nico]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = BELLSPROUT,3
 Pokemon = BELLSPROUT,3
 Pokemon = BELLSPROUT,3
 #-------------------------------
 [SAGE,Edmond]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = BELLSPROUT,3
 Pokemon = BELLSPROUT,3
 Pokemon = BELLSPROUT,3
 #-------------------------------
 [SAGE,Chow]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = BELLSPROUT,3
 Pokemon = BELLSPROUT,3
 Pokemon = BELLSPROUT,3
 #-------------------------------
 [SAGE,Jin]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = BELLSPROUT,6
 #-------------------------------
 [SAGE,Neal]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = BELLSPROUT,6
 #-------------------------------
 [SAGE,Troy]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = BELLSPROUT,7
 Pokemon = HOOTHOOT,8
 #-------------------------------
 [SAGE,Li]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = BELLSPROUT,7
 Pokemon = BELLSPROUT,7
 Pokemon = HOOTHOOT,10
 #-------------------------------
 [YOUNGSTER,Albert]
-LoseText = ...
+LoseText = Top percentage... of losers. Ugh.
 Pokemon = RATTATA,6
 Pokemon = ZUBAT,8
 #-------------------------------
 [PICNICKER,Liz]
-LoseText = ...
+LoseText = My sandwich is ruined AND I lost!
 Pokemon = NIDORANfE,9
 #-------------------------------
 [CAMPER,Roland]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = NIDORANmA,9
 #-------------------------------
 [FISHERMAN,Henry]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = POLIWAG,8
 Pokemon = POLIWAG,8
 #-------------------------------
 [FISHERMAN,Justin]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = MAGIKARP,5
 Pokemon = MAGIKARP,5
 Pokemon = MAGIKARP,10
 Pokemon = MAGIKARP,5
 #-------------------------------
 [FISHERMAN,Ralph]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = GOLDEEN,10
 #-------------------------------
 [YOUNGSTER,Gordon]
-LoseText = ...
+LoseText = Top percentage... of losers. Ugh.
 Pokemon = WOOPER,10
 #-------------------------------
 [BIRDKEEPER,Peter]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = PIDGEY,6
 Pokemon = PIDGEY,6
 Pokemon = SPEAROW,8
 #-------------------------------
 [HIKER,Daniel]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = ONIX,11
 #-------------------------------
 [HIKER,Russell]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = GEODUDE,4
 Pokemon = GEODUDE,6
 Pokemon = GEODUDE,8
 #-------------------------------
 [FIREBREATHER,Russell]
-LoseText = ...
+LoseText = Fizzled out...
 Pokemon = KOFFING,6
 Pokemon = KOFFING,6
 #-------------------------------
 [POKEMANIAC,Larry]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = SLOWPOKE,10
 #-------------------------------
 [FIREBREATHER,Ray]
-LoseText = ...
+LoseText = Fizzled out...
 Pokemon = VULPIX,9
 #-------------------------------
 [HIKER,Anthony]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = GEODUDE,11
 Pokemon = MACHOP,11
 #-------------------------------
 [RIVAL1,?????,4]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = GASTLY,12
 Pokemon = ZUBAT,14
 Pokemon = QUILAVA,16
 #-------------------------------
 [RIVAL1,?????,5]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = GASTLY,12
 Pokemon = ZUBAT,14
 Pokemon = CROCONAW,16
 #-------------------------------
 [RIVAL1,?????,6]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = GASTLY,12
 Pokemon = ZUBAT,14
 Pokemon = BAYLEEF,16
 #-------------------------------
 [TWINS,May AND Amy]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = LEDYBA,10
 Pokemon = SPINARAK,10
 #-------------------------------
 [BUGCATCHER,Al]
-LoseText = ...
+LoseText = My bugs got squashed...
 Pokemon = CATERPIE,12
 Pokemon = WEEDLE,12
 #-------------------------------
 [BUGCATCHER,Benny]
-LoseText = ...
+LoseText = My bugs got squashed...
 Pokemon = WEEDLE,7
 Pokemon = KAKUNA,9
 Pokemon = BEEDRILL,12
 #-------------------------------
 [BUGCATCHER,Josh]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = PARAS,13
 #-------------------------------
 [LEADER_Bugsy,Bugsy]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = CATERPIE,9
 Pokemon = WEEDLE,9
 Pokemon = PARAS,10
 #-------------------------------
 [LEADER_Bugsy,Bugsy,1]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = SPINARAK,12
     Moves = POISONSTING,STRINGSHOT,ABSORB,BUGBITE
 Pokemon = YANMA,12
@@ -457,46 +457,46 @@ Pokemon = YANMA,12
 Pokemon = SCYTHER,15
 #-------------------------------
 [LEADER_Bugsy,Bugsy,2]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = BEEDRILL,17
 Pokemon = BUTTERFREE,17
 Pokemon = SCYTHER,20
 #-------------------------------
 [LEADER_Bugsy,Bugsy,3]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = VENONAT,21
 Pokemon = ARIADOS,22
 Pokemon = SCYTHER,25
 #-------------------------------
 [LEADER_Bugsy,Bugsy,4]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = LEDIAN,26
 Pokemon = PINSIR,27
 Pokemon = VENOMOTH,30
 #-------------------------------
 [LEADER_Bugsy,Bugsy,5]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = BUTTERFREE,30
 Pokemon = FORRETRESS,31
 Pokemon = HERACROSS,32
 Pokemon = SCYTHER,32
 #-------------------------------
 [LEADER_Bugsy,Bugsy,6]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = VENOMOTH,33
 Pokemon = PINSIR,34
 Pokemon = HERACROSS,34
 Pokemon = SCIZOR,35
 #-------------------------------
 [LEADER_Bugsy,Bugsy,7]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = ARIADOS,36
 Pokemon = FORRETRESS,37
 Pokemon = VENOMOTH,38
 Pokemon = HERACROSS,40
 #-------------------------------
 [LEADER_Bugsy,Bugsy,8]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = PINSIR,41
 Pokemon = LEDIAN,42
 Pokemon = SCIZOR,43
@@ -504,7 +504,7 @@ Pokemon = HERACROSS,44
 Pokemon = VENOMOTH,45
 #-------------------------------
 [LEADER_Bugsy,Bugsy,9]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = ARIADOS,46
 Pokemon = VENOMOTH,47
 Pokemon = HERACROSS,48
@@ -512,7 +512,7 @@ Pokemon = SCIZOR,49
 Pokemon = FORRETRESS,50
 #-------------------------------
 [LEADER_Bugsy,Bugsy,10]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = LEDIAN,51
 Pokemon = PINSIR,52
 Pokemon = HERACROSS,53
@@ -520,7 +520,7 @@ Pokemon = FORRETRESS,54
 Pokemon = SCIZOR,55
 #-------------------------------
 [LEADER_Bugsy,Bugsy,11]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = ARIADOS,56
 Pokemon = BUTTERFREE,57
 Pokemon = FORRETRESS,58
@@ -528,7 +528,7 @@ Pokemon = HERACROSS,59
 Pokemon = SCIZOR,60
 #-------------------------------
 [LEADER_Bugsy,Bugsy,12]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = LEDIAN,61
 Pokemon = ARIADOS,62
 Pokemon = VENOMOTH,63
@@ -537,7 +537,7 @@ Pokemon = SCIZOR,65
 Pokemon = HERACROSS,65
 #-------------------------------
 [LEADER_Bugsy,Bugsy,13]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = BUTTERFREE,66
 Pokemon = HERACROSS,67
 Pokemon = PINSIR,68
@@ -546,7 +546,7 @@ Pokemon = VENOMOTH,70
 Pokemon = SCIZOR,70
 #-------------------------------
 [LEADER_Bugsy,Bugsy,14]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ARIADOS,70
 Pokemon = PINSIR,71
 Pokemon = VENOMOTH,72
@@ -555,7 +555,7 @@ Pokemon = HERACROSS,74
 Pokemon = SCIZOR,74
 #-------------------------------
 [LEADER_Bugsy,Bugsy,15]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = ARIADOS,72
 Pokemon = VENOMOTH,73
 Pokemon = PINSIR,74
@@ -564,23 +564,23 @@ Pokemon = SCIZOR,75
 Pokemon = CELEBI,75
 #-------------------------------
 [ROCKETGRUNT_M,One]
-LoseText = ...
+LoseText = This never happened, got it?
 Pokemon = RATTATA,9
 Pokemon = RATTATA,9
 #-------------------------------
 [ROCKETGRUNT_F,Two]
-LoseText = ...
+LoseText = Team Rocket will be back! ...probably.
 Pokemon = ZUBAT,9
 Pokemon = EKANS,11
 #-------------------------------
 [ROCKETGRUNT_M,Three]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = RATTATA,7
 Pokemon = ZUBAT,9
 Pokemon = ZUBAT,9
 #-------------------------------
 [ROCKETGRUNT_M,Four]
-LoseText = ...
+LoseText = Forgive me, boss!
 Pokemon = KOFFING,14
 #-------------------------------
 [INTHELIGHT,Light]
@@ -607,127 +607,127 @@ Pokemon = METAGROSS,70
     Shiny = true
 #-------------------------------
 [YOUNGSTER,Samuel]
-LoseText = ...
+LoseText = Top percentage... of losers. Ugh.
 Pokemon = RATTATA,7
 Pokemon = SANDSHREW,10
 Pokemon = SPEAROW,8
 Pokemon = SPEAROW,8
 #-------------------------------
 [POKEFAN_M,Brandon]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = SNUBBULL,13
 #-------------------------------
 [PICNICKER,Gina]
-LoseText = ...
+LoseText = My sandwich is ruined AND I lost!
 Pokemon = HOPPIP,9
 Pokemon = HOPPIP,9
 Pokemon = BULBASAUR,12
 #-------------------------------
 [OFFICER,Keith]
-LoseText = ...
+LoseText = You're free to go.
 Pokemon = GROWLITHE,17
 #-------------------------------
 [CAMPER,Todd]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = MANKEY,10
 Pokemon = DIGLETT,12
 #-------------------------------
 [DETECTIVE_F,Kelly]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = CLEFAIRY,6
 Pokemon = VULPIX,6
 #-------------------------------
 [YOUNGSTER,Ian]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = PSYDUCK,14
 #-------------------------------
 [COOLTRAINER_F,Irene]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = GOLDEEN,22
 Pokemon = SEAKING,24
 #-------------------------------
 [COOLTRAINER_F,Kate]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = SHELLDER,26
 Pokemon = CLOYSTER,28
 #-------------------------------
 [COOLTRAINER_F,Jenn]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = STARYU,24
 Pokemon = STARMIE,26
 #-------------------------------
 [BEAUTY,Victoria]
-LoseText = ...
+LoseText = Ugh, my hair!
 Pokemon = SENTRET,9
 Pokemon = SENTRET,13
 Pokemon = SENTRET,17
 #-------------------------------
 [BEAUTY,Samantha]
-LoseText = ...
+LoseText = Ugh, my hair!
 Pokemon = MEOWTH,16
 Pokemon = MEOWTH,16
 #-------------------------------
 [LASS,Carrie]
-LoseText = ...
+LoseText = Hmph. You're kinda good.
 Pokemon = SNUBBULL,18
 #-------------------------------
 [LASS,Bridget]
-LoseText = ...
+LoseText = Hmph. You're kinda good.
 Pokemon = JIGGLYPUFF,15
 Pokemon = JIGGLYPUFF,15
 Pokemon = JIGGLYPUFF,15
 #-------------------------------
 [LEADER_Whitney,Whitney]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = IGGLYBUFF,10
 Pokemon = SNUBBULL,12
 #-------------------------------
 [LEADER_Whitney,Whitney,1]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = SNUBBULL,14
 Pokemon = CLEFAIRY,15
 Pokemon = MILTANK,16
 #-------------------------------
 [LEADER_Whitney,Whitney,2]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = CLEFAIRY,18
 Pokemon = MILTANK,20
 #-------------------------------
 [LEADER_Whitney,Whitney,3]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = DELCATTY,21
 Pokemon = MILTANK,22
 Pokemon = GIRAFARIG,25
 #-------------------------------
 [LEADER_Whitney,Whitney,4]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = LICKITUNG,26
 Pokemon = WIGGLYTUFF,27
 Pokemon = MILTANK,30
 #-------------------------------
 [LEADER_Whitney,Whitney,5]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = TOGETIC,30
 Pokemon = MILTANK,31
 Pokemon = DUNSPARCE,32
 Pokemon = GIRAFARIG,32
 #-------------------------------
 [LEADER_Whitney,Whitney,6]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = STANTLER,33
 Pokemon = WIGGLYTUFF,34
 Pokemon = MILTANK,34
 Pokemon = LICKITUNG,35
 #-------------------------------
 [LEADER_Whitney,Whitney,7]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = GRANBULL,36
 Pokemon = DUNSPARCE,37
 Pokemon = TOGETIC,38
 Pokemon = MILTANK,40
 #-------------------------------
 [LEADER_Whitney,Whitney,8]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = STANTLER,41
 Pokemon = WIGGLYTUFF,42
 Pokemon = LICKITUNG,43
@@ -735,7 +735,7 @@ Pokemon = MILTANK,44
 Pokemon = GIRAFARIG,45
 #-------------------------------
 [LEADER_Whitney,Whitney,9]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = DUNSPARCE,46
 Pokemon = WIGGLYTUFF,47
 Pokemon = TOGETIC,48
@@ -743,7 +743,7 @@ Pokemon = MILTANK,49
 Pokemon = GRANBULL,50
 #-------------------------------
 [LEADER_Whitney,Whitney,10]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = STANTLER,51
 Pokemon = LICKITUNG,52
 Pokemon = WIGGLYTUFF,53
@@ -751,7 +751,7 @@ Pokemon = MILTANK,54
 Pokemon = GIRAFARIG,55
 #-------------------------------
 [LEADER_Whitney,Whitney,11]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = CLEFABLE,56
 Pokemon = TOGETIC,57
 Pokemon = LICKITUNG,58
@@ -759,7 +759,7 @@ Pokemon = MILTANK,59
 Pokemon = GRANBULL,60
 #-------------------------------
 [LEADER_Whitney,Whitney,12]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = DUNSPARCE,61
 Pokemon = GIRAFARIG,62
 Pokemon = MILTANK,63
@@ -768,7 +768,7 @@ Pokemon = CLEFABLE,65
 Pokemon = WIGGLYTUFF,65
 #-------------------------------
 [LEADER_Whitney,Whitney,13]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = TOGETIC,66
 Pokemon = MILTANK,67
 Pokemon = LICKITUNG,68
@@ -777,7 +777,7 @@ Pokemon = GRANBULL,70
 Pokemon = CLEFABLE,70
 #-------------------------------
 [LEADER_Whitney,Whitney,14]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = GIRAFARIG,70
 Pokemon = DUNSPARCE,71
 Pokemon = MILTANK,72
@@ -786,7 +786,7 @@ Pokemon = WIGGLYTUFF,74
 Pokemon = STANTLER,74
 #-------------------------------
 [LEADER_Whitney,Whitney,15]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = LICKILICKY,72
 Pokemon = GIRAFARIG,73
 Pokemon = GRANBULL,74
@@ -795,72 +795,72 @@ Pokemon = MEW,75
 Pokemon = BLISSEY,75
 #-------------------------------
 [PICNICKER,Kim]
-LoseText = ...
+LoseText = My sandwich is ruined AND I lost!
 Pokemon = VULPIX,15
 #-------------------------------
 [CAMPER,Elliot]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = SANDSHREW,13
 Pokemon = MARILL,15
 #-------------------------------
 [PICNICKER,Brooke]
-LoseText = ...
+LoseText = My sandwich is ruined AND I lost!
 Pokemon = PIKACHU,16
 #-------------------------------
 [CAMPER,Ivan]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = DIGLETT,10
 Pokemon = ZUBAT,10
 Pokemon = DIGLETT,14
 #-------------------------------
 [JUGGLER,Irwin]
-LoseText = ...
+LoseText = I dropped everything...
 Pokemon = VOLTORB,3
 Pokemon = VOLTORB,6
 Pokemon = VOLTORB,10
 Pokemon = VOLTORB,14
 #-------------------------------
 [FIREBREATHER,Wait]
-LoseText = ...
+LoseText = Fizzled out...
 Pokemon = MAGMAR,11
 Pokemon = MAGMAR,13
 #-------------------------------
 [BIRDKEEPER,Bryan]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = PIDGEY,12
 Pokemon = PIDGEOTTO,14
 #-------------------------------
 [BUGCATCHER,Arnie]
-LoseText = ...
+LoseText = My bugs got squashed...
 Pokemon = VENONAT,15
 #-------------------------------
 [OFFICER,Dirk]
-LoseText = ...
+LoseText = You're free to go.
 Pokemon = GROWLITHE,14
 Pokemon = GROWLITHE,14
 #-------------------------------
 [POKEFAN_F,Beverly]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = SNUBBULL,14
     Item = ORANBERRY
 #-------------------------------
 [POKEFAN_M,William]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = RAICHU,14
     Item = ORANBERRY
 #-------------------------------
 [LASS,Krise]
-LoseText = ...
+LoseText = Hmph. You're kinda good.
 Pokemon = ODDISH,12
 Pokemon = CUBONE,15
 #-------------------------------
 [SCHOOLBOY,Jack]
-LoseText = ...
+LoseText = I'm gonna fail this test...
 Pokemon = ODDISH,12
 Pokemon = VOLTORB,15
 #-------------------------------
 [PSYCHIC,Mark]
-LoseText = ...
+LoseText = I didn't foresee THAT.
 Pokemon = ABRA,13
     Moves = CONFUSION
 Pokemon = ABRA,13
@@ -868,88 +868,88 @@ Pokemon = ABRA,13
 Pokemon = KADABRA,15
 #-------------------------------
 [SCHOOLBOY,Alan]
-LoseText = ...
+LoseText = I'm gonna fail this test...
 Pokemon = TANGELA,16
 #-------------------------------
 [TWINS,Ann & Anne]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = CLEFAIRY,16
 Pokemon = JIGGLYPUFF,16
 #-------------------------------
 [PSYCHIC,Greg]
-LoseText = ...
+LoseText = I didn't foresee THAT.
 Pokemon = DROWZEE,17
 #-------------------------------
 [SAGE,Ping]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = GASTLY,16
 Pokemon = GASTLY,16
 Pokemon = GASTLY,16
 Pokemon = GASTLY,16
 #-------------------------------
 [MEDIUM,Grace]
-LoseText = ...
+LoseText = The spirits are laughing at me...
 Pokemon = HAUNTER,20
 Pokemon = HAUNTER,20
 #-------------------------------
 [MEDIUM,Martha]
-LoseText = ...
+LoseText = The spirits are laughing at me...
 Pokemon = GASTLY,18
 Pokemon = HAUNTER,20
 Pokemon = GASTLY,20
 #-------------------------------
 [SAGE,Jeffrey]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = HAUNTER,22
 #-------------------------------
 [LEADER_Morty,Morty]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = GASTLY,7
 Pokemon = GASTLY,8
 Pokemon = HAUNTER,10
 #-------------------------------
 [LEADER_Morty,Morty,1]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = GASTLY,10
 Pokemon = HAUNTER,12
 Pokemon = MURKROW,12
 #-------------------------------
 [LEADER_Morty,Morty,2]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = HAUNTER,20
 Pokemon = MISDREAVUS,21
 Pokemon = GENGAR,23
 #-------------------------------
 [LEADER_Morty,Morty,3]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = GASTLY,21
 Pokemon = HAUNTER,21
 Pokemon = GENGAR,23
 Pokemon = HAUNTER,25
 #-------------------------------
 [LEADER_Morty,Morty,4]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = HAUNTER,26
 Pokemon = GENGAR,28
 Pokemon = MISDREAVUS,27
 Pokemon = MURKROW,26
 #-------------------------------
 [LEADER_Morty,Morty,5]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = GENGAR,30
 Pokemon = MISDREAVUS,30
 Pokemon = ARIADOS,29
 Pokemon = HAUNTER,28
 #-------------------------------
 [LEADER_Morty,Morty,6]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = GENGAR,32
 Pokemon = MISDREAVUS,31
 Pokemon = VENOMOTH,31
 Pokemon = MURKROW,32
 #-------------------------------
 [LEADER_Morty,Morty,7]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = GENGAR,36
 Pokemon = MISDREAVUS,35
 Pokemon = VENOMOTH,34
@@ -957,7 +957,7 @@ Pokemon = MURKROW,35
 Pokemon = HAUNTER,34
 #-------------------------------
 [LEADER_Morty,Morty,8]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = GENGAR,40
 Pokemon = MISDREAVUS,38
 Pokemon = VENOMOTH,37
@@ -965,7 +965,7 @@ Pokemon = MURKROW,39
 Pokemon = ARIADOS,37
 #-------------------------------
 [LEADER_Morty,Morty,9]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = GENGAR,45
 Pokemon = MISDREAVUS,44
 Pokemon = VENOMOTH,43
@@ -973,7 +973,7 @@ Pokemon = MURKROW,43
 Pokemon = ARIADOS,42
 #-------------------------------
 [LEADER_Morty,Morty,10]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = GENGAR,50
 Pokemon = MISMAGIUS,48
 Pokemon = VENOMOTH,47
@@ -981,7 +981,7 @@ Pokemon = MURKROW,48
 Pokemon = ARIADOS,47
 #-------------------------------
 [LEADER_Morty,Morty,11]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = GENGAR,55
 Pokemon = MISMAGIUS,54
 Pokemon = VENOMOTH,53
@@ -989,7 +989,7 @@ Pokemon = MURKROW,53
 Pokemon = MISDREAVUS,52
 #-------------------------------
 [LEADER_Morty,Morty,12]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = GENGAR,60
 Pokemon = MISMAGIUS,59
 Pokemon = VENOMOTH,58
@@ -997,7 +997,7 @@ Pokemon = HONCHKROW,59
 Pokemon = MISDREAVUS,58
 #-------------------------------
 [LEADER_Morty,Morty,13]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = GENGAR,65
 Pokemon = MISMAGIUS,64
 Pokemon = HONCHKROW,63
@@ -1005,7 +1005,7 @@ Pokemon = VENOMOTH,63
 Pokemon = DUSCLOPS,62
 #-------------------------------
 [LEADER_Morty,Morty,14]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = GENGAR,70
 Pokemon = MISMAGIUS,68
 Pokemon = HONCHKROW,68
@@ -1013,7 +1013,7 @@ Pokemon = VENOMOTH,67
 Pokemon = MUK,67
 #-------------------------------
 [LEADER_Morty,Morty,15]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = GENGAR,75
 Pokemon = MISMAGIUS,74
 Pokemon = HONCHKROW,73
@@ -1022,110 +1022,110 @@ Pokemon = MUK,72
 Pokemon = SUICUNE,75
 #-------------------------------
 [KIMONOGIRL,Naoko]
-LoseText = ...
+LoseText = What a beautiful battle.
 Pokemon = FLAREON,17
 #-------------------------------
 [KIMONOGIRL,Sayo]
-LoseText = ...
+LoseText = What a beautiful battle.
 Pokemon = ESPEON,17
 #-------------------------------
 [KIMONOGIRL,Zuki]
-LoseText = ...
+LoseText = What a beautiful battle.
 Pokemon = UMBREON,17
 #-------------------------------
 [KIMONOGIRL,Kuni]
-LoseText = ...
+LoseText = What a beautiful battle.
 Pokemon = VAPOREON,17
 #-------------------------------
 [KIMONOGIRL,Miki]
-LoseText = ...
+LoseText = What a beautiful battle.
 Pokemon = JOLTEON,17
 #-------------------------------
 [RIVAL1,?????,8]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = HAUNTER,20
 Pokemon = ZUBAT,20
 Pokemon = MAGNEMITE,18
 Pokemon = CROCONAW,22
 #-------------------------------
 [RIVAL1,?????,7]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = HAUNTER,20
 Pokemon = ZUBAT,20
 Pokemon = MAGNEMITE,18
 Pokemon = QUILAVA,22
 #-------------------------------
 [RIVAL1,?????,9]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = HAUNTER,18
 Pokemon = ZUBAT,20
 Pokemon = MAGNEMITE,20
 Pokemon = BAYLEEF,22
 #-------------------------------
 [SAILOR,Harry]
-LoseText = ...
+LoseText = Sunk!
 Pokemon = WOOPER,19
 #-------------------------------
 [LASS,Dana]
-LoseText = ...
+LoseText = Hmph. You're kinda good.
 Pokemon = FLAAFFY,18
 Pokemon = PSYDUCK,18
 #-------------------------------
 [BEAUTY,Valerie]
-LoseText = ...
+LoseText = Ugh, my hair!
 Pokemon = HOPPIP,17
 Pokemon = SKIPLOOM,17
 #-------------------------------
 [BIRDKEEPER,Toby]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = DODUO,15
 Pokemon = DODUO,16
 Pokemon = DODUO,17
 #-------------------------------
 [SCHOOLBOY,Chad]
-LoseText = ...
+LoseText = I'm gonna fail this test...
 Pokemon = MRMIME,19
 #-------------------------------
 [BEAUTY,Olivia]
-LoseText = ...
+LoseText = Ugh, my hair!
 Pokemon = CORSOLA,19
 #-------------------------------
 [PSYCHIC,Norman]
-LoseText = ...
+LoseText = I didn't foresee THAT.
 Pokemon = SLOWPOKE,17
 Pokemon = SLOWPOKE,20
 #-------------------------------
 [POKEFAN_M,Derek]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = PIKACHU,17
     Item = ORANBERRY
 #-------------------------------
 [POKEFAN_F,Ruth]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = PIKACHU,17
     Item = ORANBERRY
 #-------------------------------
 [POKEFAN_F,Jaime]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = MEOWTH,16
 #-------------------------------
 [SAILOR,Eugene]
-LoseText = ...
+LoseText = Sunk!
 Pokemon = POLIWHIRL,17
 Pokemon = KRABBY,19
 Pokemon = RATICATE,17
 #-------------------------------
 [GENTLEMAN,Alfred]
-LoseText = ...
+LoseText = Splendid! A fine victory.
 Pokemon = NOCTOWL,20
 #-------------------------------
 [SAILOR,Huey]
-LoseText = ...
+LoseText = Sunk!
 Pokemon = POLIWAG,18
 Pokemon = POLIWHIRL,18
 #-------------------------------
 [BIRDKEEPER,Theo]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = PIDGEY,17
 Pokemon = PIDGEY,19
 Pokemon = PIDGEY,15
@@ -1133,86 +1133,86 @@ Pokemon = PIDGEY,15
 Pokemon = PIDGEY,15
 #-------------------------------
 [GENTLEMAN,Preston]
-LoseText = ...
+LoseText = Splendid! A fine victory.
 Pokemon = GROWLITHE,18
 Pokemon = GROWLITHE,18
 #-------------------------------
 [SAILOR,Terrell]
-LoseText = ...
+LoseText = Sunk!
 Pokemon = POLIWHIRL,20
 #-------------------------------
 [SAILOR,Kent]
-LoseText = ...
+LoseText = Sunk!
 Pokemon = KRABBY,18
 Pokemon = KRABBY,20
 #-------------------------------
 [LASS,Connie]
-LoseText = ...
+LoseText = Hmph. You're kinda good.
 Pokemon = MARILL,21
 #-------------------------------
 [BIRDKEEPER,Denis]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = SPEAROW,18
 Pokemon = SPEAROW,18
 Pokemon = FEAROW,20
 #-------------------------------
 [SAILOR,Ernest]
-LoseText = ...
+LoseText = Sunk!
 Pokemon = MACHOP,18
 Pokemon = MACHOP,18
 Pokemon = POLIWHIRL,18
 #-------------------------------
 [SWIMMER_F,Elaine]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = STARYU,21
 #-------------------------------
 [SWIMMER_F,Paula]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = STARYU,19
 Pokemon = SHELLDER,19
 #-------------------------------
 [SWIMMER_M,Randall]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = SHELLDER,18
 Pokemon = SHELLDER,18
 Pokemon = WARTORTLE,20
 #-------------------------------
 [SWIMMER_M,Simon]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = TENTACOOL,20
 Pokemon = TENTACOOL,20
 #-------------------------------
 [SWIMMER_M,Mathew]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = KRABBY,23
 #-------------------------------
 [SWIMMER_F,Denise]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = SEEL,22
 #-------------------------------
 [SWIMMER_F,Susie]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = PSYDUCK,20
 Pokemon = GOLDEEN,22
 #-------------------------------
 [SWIMMER_F,Kaylee]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = GOLDEEN,18
 Pokemon = GOLDEEN,20
 Pokemon = SEAKING,20
 #-------------------------------
 [SWIMMER_F,Wendy]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = HORSEA,21
 Pokemon = HORSEA,21
 #-------------------------------
 [SWIMMER_F,Kara]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = STARYU,20
 Pokemon = STARMIE,20
 #-------------------------------
 [SWIMMER_M,George]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = TENTACOOL,16
 Pokemon = TENTACOOL,16
 Pokemon = TENTACOOL,17
@@ -1221,85 +1221,85 @@ Pokemon = REMORAID,19
 Pokemon = STARYU,19
 #-------------------------------
 [SWIMMER_M,Kirk]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = GYARADOS,20
 Pokemon = GYARADOS,20
 #-------------------------------
 [SWIMMER_M,Berke]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = QWILFISH,23
 #-------------------------------
 [SWIMMER_M,Charlie]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = TENTACOOL,19
 Pokemon = SHELLDER,21
 Pokemon = TENTACRUEL,19
 #-------------------------------
 [BLACKBELT,Yoshi]
-LoseText = ...
+LoseText = My training... was not enough! OSU!
 Pokemon = HITMONLEE,27
 #-------------------------------
 [BLACKBELT,Lao]
-LoseText = ...
+LoseText = My training... was not enough! OSU!
 Pokemon = HITMONCHAN,27
 #-------------------------------
 [BLACKBELT,Nob]
-LoseText = ...
+LoseText = My training... was not enough! OSU!
 Pokemon = MACHOP,25
 Pokemon = MACHOKE,25
 #-------------------------------
 [BLACKBELT,Lung]
-LoseText = ...
+LoseText = My training... was not enough! OSU!
 Pokemon = MANKEY,23
 Pokemon = MANKEY,23
 Pokemon = PRIMEAPE,25
 #-------------------------------
 [LEADER_Chuck,Chuck]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = MACHOP,10
 Pokemon = POLIWAG,12
 #-------------------------------
 [LEADER_Chuck,Chuck,1]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = MACHOP,15
 Pokemon = POLIWAG,17
 Pokemon = MANKEY,18
 #-------------------------------
 [LEADER_Chuck,Chuck,2]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = MACHOKE,20
 Pokemon = POLIWAG,21
 Pokemon = MANKEY,22
 #-------------------------------
 [LEADER_Chuck,Chuck,3]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = MACHOKE,25
 Pokemon = POLIWHIRL,26
 Pokemon = HITMONLEE,27
 #-------------------------------
 [LEADER_Chuck,Chuck,4]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = MACHOKE,30
 Pokemon = POLIWHIRL,31
 Pokemon = HITMONCHAN,32
 Pokemon = HITMONLEE,32
 #-------------------------------
 [LEADER_Chuck,Chuck,5]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = MACHOKE,35
 Pokemon = POLIWHIRL,36
 Pokemon = HITMONTOP,36
 Pokemon = HERACROSS,37
 #-------------------------------
 [LEADER_Chuck,Chuck,6]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = MACHAMP,40
 Pokemon = POLIWRATH,40
 Pokemon = HITMONCHAN,41
 Pokemon = HITMONLEE,41
 #-------------------------------
 [LEADER_Chuck,Chuck,7]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = MACHAMP,45
 Pokemon = POLIWRATH,45
 Pokemon = HITMONLEE,46
@@ -1307,7 +1307,7 @@ Pokemon = HITMONCHAN,46
 Pokemon = PRIMEAPE,46
 #-------------------------------
 [LEADER_Chuck,Chuck,8]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = MACHAMP,50
 Pokemon = POLIWRATH,50
 Pokemon = HERACROSS,51
@@ -1315,7 +1315,7 @@ Pokemon = HITMONTOP,51
 Pokemon = PRIMEAPE,51
 #-------------------------------
 [LEADER_Chuck,Chuck,9]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = MACHAMP,55
 Pokemon = POLIWRATH,55
 Pokemon = HERACROSS,56
@@ -1324,7 +1324,7 @@ Pokemon = HITMONCHAN,56
 Pokemon = HITMONTOP,56
 #-------------------------------
 [LEADER_Chuck,Chuck,10]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = MACHAMP,60
 Pokemon = POLIWRATH,60
 Pokemon = HITMONCHAN,61
@@ -1333,7 +1333,7 @@ Pokemon = PRIMEAPE,61
 Pokemon = HITMONLEE,61
 #-------------------------------
 [LEADER_Chuck,Chuck,11]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = MACHAMP,63
 Pokemon = POLIWRATH,63
 Pokemon = HERACROSS,64
@@ -1342,7 +1342,7 @@ Pokemon = HITMONCHAN,64
 Pokemon = HITMONTOP,64
 #-------------------------------
 [LEADER_Chuck,Chuck,12]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = MACHAMP,66
 Pokemon = POLIWRATH,66
 Pokemon = HITMONLEE,67
@@ -1351,7 +1351,7 @@ Pokemon = PRIMEAPE,67
 Pokemon = HITMONCHAN,67
 #-------------------------------
 [LEADER_Chuck,Chuck,13]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = MACHAMP,69
 Pokemon = POLIWRATH,69
 Pokemon = HERACROSS,70
@@ -1360,7 +1360,7 @@ Pokemon = HITMONCHAN,70
 Pokemon = HITMONTOP,70
 #-------------------------------
 [LEADER_Chuck,Chuck,14]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = MACHAMP,72
 Pokemon = POLIWRATH,72
 Pokemon = HITMONLEE,73
@@ -1369,7 +1369,7 @@ Pokemon = PRIMEAPE,73
 Pokemon = HITMONCHAN,73
 #-------------------------------
 [LEADER_Chuck,Chuck,15]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = MACHAMP,75
 Pokemon = HITMONTOP,74
 Pokemon = HITMONLEE,74
@@ -1378,75 +1378,75 @@ Pokemon = POLIWRATH,73
 Pokemon = ZAPDOS,75
 #-------------------------------
 [DETECTIVE_F,Kelly,1]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = NIDORANfE,10
 Pokemon = CLEFAIRY,9
 Pokemon = PIKACHU,12
 Pokemon = CLEFAIRY,10
 #-------------------------------
 [SKIER,Roxanne]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = JYNX,28
 #-------------------------------
 [SKIER,Clarissa]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = DEWGONG,28
 #-------------------------------
 [BOARDER,Brad]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = SWINUB,26
 Pokemon = SWINUB,26
 #-------------------------------
 [BOARDER,Douglas]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = SHELLDER,24
 Pokemon = SHELLDER,24
 Pokemon = CLOYSTER,25
 #-------------------------------
 [BOARDER,Ronald]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = SEEL,24
 Pokemon = SEEL,24
 Pokemon = DEWGONG,25
 #-------------------------------
 [LEADER_Pryce,Pryce]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = SEEL,10
 Pokemon = SWINUB,10
 #-------------------------------
 [LEADER_Pryce,Pryce,1]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = SEEL,12
 Pokemon = SWINUB,12
 #-------------------------------
 [LEADER_Pryce,Pryce,2]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = DEWGONG,15
 Pokemon = SWINUB,14
 Pokemon = SHELLDER,15
 #-------------------------------
 [LEADER_Pryce,Pryce,3]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = DEWGONG,20
 Pokemon = SHELLDER,19
 Pokemon = CLOYSTER,20
 #-------------------------------
 [LEADER_Pryce,Pryce,4]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = DEWGONG,25
 Pokemon = CLOYSTER,24
 Pokemon = SNEASEL,25
 Pokemon = PILOSWINE,25
 #-------------------------------
 [LEADER_Pryce,Pryce,5]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = DEWGONG,30
 Pokemon = CLOYSTER,29
 Pokemon = SNEASEL,30
 Pokemon = JYNX,30
 #-------------------------------
 [LEADER_Pryce,Pryce,6]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = DEWGONG,32
 Pokemon = CLOYSTER,32
 Pokemon = SNEASEL,32
@@ -1454,7 +1454,7 @@ Pokemon = JYNX,32
 Pokemon = PILOSWINE,32
 #-------------------------------
 [LEADER_Pryce,Pryce,7]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = DEWGONG,35
 Pokemon = CLOYSTER,35
 Pokemon = SNEASEL,35
@@ -1462,7 +1462,7 @@ Pokemon = JYNX,35
 Pokemon = PILOSWINE,35
 #-------------------------------
 [LEADER_Pryce,Pryce,8]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = DEWGONG,40
 Pokemon = CLOYSTER,39
 Pokemon = SNEASEL,39
@@ -1470,7 +1470,7 @@ Pokemon = JYNX,39
 Pokemon = PILOSWINE,40
 #-------------------------------
 [LEADER_Pryce,Pryce,9]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = DEWGONG,45
 Pokemon = CLOYSTER,44
 Pokemon = SNEASEL,44
@@ -1478,7 +1478,7 @@ Pokemon = JYNX,44
 Pokemon = PILOSWINE,45
 #-------------------------------
 [LEADER_Pryce,Pryce,10]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = DEWGONG,50
 Pokemon = CLOYSTER,49
 Pokemon = SNEASEL,49
@@ -1486,7 +1486,7 @@ Pokemon = JYNX,49
 Pokemon = PILOSWINE,50
 #-------------------------------
 [LEADER_Pryce,Pryce,11]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = DEWGONG,55
 Pokemon = CLOYSTER,54
 Pokemon = SNEASEL,54
@@ -1494,7 +1494,7 @@ Pokemon = JYNX,54
 Pokemon = PILOSWINE,55
 #-------------------------------
 [LEADER_Pryce,Pryce,12]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = DEWGONG,60
 Pokemon = CLOYSTER,59
 Pokemon = SNEASEL,59
@@ -1502,7 +1502,7 @@ Pokemon = JYNX,59
 Pokemon = PILOSWINE,60
 #-------------------------------
 [LEADER_Pryce,Pryce,13]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = DEWGONG,65
 Pokemon = CLOYSTER,64
 Pokemon = SNEASEL,64
@@ -1510,7 +1510,7 @@ Pokemon = JYNX,64
 Pokemon = PILOSWINE,65
 #-------------------------------
 [LEADER_Pryce,Pryce,14]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = DEWGONG,70
 Pokemon = CLOYSTER,69
 Pokemon = SNEASEL,69
@@ -1518,7 +1518,7 @@ Pokemon = JYNX,69
 Pokemon = PILOSWINE,70
 #-------------------------------
 [LEADER_Pryce,Pryce,15]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = DEWGONG,75
 Pokemon = CLOYSTER,74
 Pokemon = SNEASEL,74
@@ -1527,55 +1527,55 @@ Pokemon = PILOSWINE,75
 Pokemon = ARTICUNO,75
 #-------------------------------
 [LEADER_Jasmine,Jasmine]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = MAGNEMITE,10
 Pokemon = MAGNEMITE,10
 #-------------------------------
 [LEADER_Jasmine,Jasmine,1]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = MAGNEMITE,12
 Pokemon = MAGNEMITE,12
 #-------------------------------
 [LEADER_Jasmine,Jasmine,2]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = MAGNEMITE,15
 Pokemon = MAGNEMITE,15
 Pokemon = ONIX,15
 #-------------------------------
 [LEADER_Jasmine,Jasmine,3]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = MAGNEMITE,20
 Pokemon = MAGNETON,20
 Pokemon = ONIX,20
 #-------------------------------
 [LEADER_Jasmine,Jasmine,4]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = MAGNEMITE,25
 Pokemon = MAGNETON,25
 Pokemon = STEELIX,25
 #-------------------------------
 [LEADER_Jasmine,Jasmine,5]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = MAGNETON,30
 Pokemon = FORRETRESS,30
 Pokemon = STEELIX,30
 #-------------------------------
 [LEADER_Jasmine,Jasmine,6]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = MAGNETON,32
 Pokemon = FORRETRESS,32
 Pokemon = SKARMORY,32
 Pokemon = STEELIX,32
 #-------------------------------
 [LEADER_Jasmine,Jasmine,7]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = MAGNETON,35
 Pokemon = FORRETRESS,35
 Pokemon = SKARMORY,35
 Pokemon = STEELIX,35
 #-------------------------------
 [LEADER_Jasmine,Jasmine,8]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = MAGNETON,40
 Pokemon = FORRETRESS,40
 Pokemon = SKARMORY,40
@@ -1583,7 +1583,7 @@ Pokemon = SCIZOR,40
 Pokemon = STEELIX,40
 #-------------------------------
 [LEADER_Jasmine,Jasmine,9]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = MAGNETON,45
 Pokemon = FORRETRESS,45
 Pokemon = SKARMORY,45
@@ -1591,7 +1591,7 @@ Pokemon = SCIZOR,45
 Pokemon = STEELIX,45
 #-------------------------------
 [LEADER_Jasmine,Jasmine,10]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = MAGNETON,50
 Pokemon = FORRETRESS,50
 Pokemon = SKARMORY,50
@@ -1599,7 +1599,7 @@ Pokemon = SCIZOR,50
 Pokemon = STEELIX,50
 #-------------------------------
 [LEADER_Jasmine,Jasmine,11]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = MAGNETON,55
 Pokemon = FORRETRESS,55
 Pokemon = SKARMORY,55
@@ -1607,7 +1607,7 @@ Pokemon = SCIZOR,55
 Pokemon = STEELIX,55
 #-------------------------------
 [LEADER_Jasmine,Jasmine,12]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = MAGNETON,60
 Pokemon = FORRETRESS,60
 Pokemon = SKARMORY,60
@@ -1615,7 +1615,7 @@ Pokemon = SCIZOR,60
 Pokemon = STEELIX,60
 #-------------------------------
 [LEADER_Jasmine,Jasmine,13]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = MAGNETON,65
 Pokemon = FORRETRESS,65
 Pokemon = SKARMORY,65
@@ -1623,7 +1623,7 @@ Pokemon = SCIZOR,65
 Pokemon = STEELIX,65
 #-------------------------------
 [LEADER_Jasmine,Jasmine,14]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = MAGNETON,70
 Pokemon = FORRETRESS,70
 Pokemon = SKARMORY,70
@@ -1631,7 +1631,7 @@ Pokemon = SCIZOR,70
 Pokemon = STEELIX,70
 #-------------------------------
 [LEADER_Jasmine,Jasmine,15]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = MAGNETON,75
 Pokemon = FORRETRESS,75
 Pokemon = SKARMORY,75
@@ -1640,57 +1640,57 @@ Pokemon = STEELIX,75
 Pokemon = ENTEI,75
 #-------------------------------
 [LEADER_Clair,Clair]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = HORSEA,10
 Pokemon = HORSEA,10
 Pokemon = SEADRA,12
 #-------------------------------
 [LEADER_Clair,Clair,1]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = HORSEA,12
 Pokemon = SEADRA,14
 Pokemon = DRATINI,14
 #-------------------------------
 [LEADER_Clair,Clair,2]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = HORSEA,15
 Pokemon = SEADRA,17
 Pokemon = DRAGONAIR,17
 #-------------------------------
 [LEADER_Clair,Clair,3]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = SEADRA,20
 Pokemon = DRAGONAIR,20
 Pokemon = GYARADOS,22
 #-------------------------------
 [LEADER_Clair,Clair,4]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = SEADRA,25
 Pokemon = DRAGONAIR,25
 Pokemon = KINGDRA,27
 #-------------------------------
 [LEADER_Clair,Clair,5]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = DRAGONAIR,28
 Pokemon = KINGDRA,30
 Pokemon = GYARADOS,30
 #-------------------------------
 [LEADER_Clair,Clair,6]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = DRAGONAIR,32
 Pokemon = KINGDRA,32
 Pokemon = CHARIZARD,33
 Pokemon = GYARADOS,33
 #-------------------------------
 [LEADER_Clair,Clair,7]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = DRAGONAIR,40
 Pokemon = KINGDRA,42
 Pokemon = GYARADOS,42
 Pokemon = AERODACTYL,44
 #-------------------------------
 [LEADER_Clair,Clair,8]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = DRAGONAIR,45
 Pokemon = KINGDRA,45
 Pokemon = GYARADOS,47
@@ -1698,7 +1698,7 @@ Pokemon = AERODACTYL,46
 Pokemon = CHARIZARD,48
 #-------------------------------
 [LEADER_Clair,Clair,9]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = DRAGONAIR,49
 Pokemon = KINGDRA,50
 Pokemon = GYARADOS,50
@@ -1706,7 +1706,7 @@ Pokemon = AERODACTYL,52
 Pokemon = CHARIZARD,52
 #-------------------------------
 [LEADER_Clair,Clair,10]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = DRAGONAIR,50
 Pokemon = KINGDRA,52
 Pokemon = GYARADOS,52
@@ -1714,7 +1714,7 @@ Pokemon = AERODACTYL,54
 Pokemon = CHARIZARD,54
 #-------------------------------
 [LEADER_Clair,Clair,11]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = DRAGONITE,55
 Pokemon = KINGDRA,55
 Pokemon = GYARADOS,57
@@ -1722,7 +1722,7 @@ Pokemon = AERODACTYL,59
 Pokemon = CHARIZARD,59
 #-------------------------------
 [LEADER_Clair,Clair,12]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = DRAGONITE,60
 Pokemon = KINGDRA,60
 Pokemon = GYARADOS,62
@@ -1730,7 +1730,7 @@ Pokemon = AERODACTYL,63
 Pokemon = CHARIZARD,64
 #-------------------------------
 [LEADER_Clair,Clair,13]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = DRAGONITE,68
 Pokemon = KINGDRA,65
 Pokemon = GYARADOS,65
@@ -1738,7 +1738,7 @@ Pokemon = AERODACTYL,66
 Pokemon = CHARIZARD,66
 #-------------------------------
 [LEADER_Clair,Clair,14]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = DRAGONITE,68
 Pokemon = KINGDRA,70
 Pokemon = GYARADOS,70
@@ -1746,7 +1746,7 @@ Pokemon = AERODACTYL,71
 Pokemon = CHARIZARD,71
 #-------------------------------
 [LEADER_Clair,Clair,15]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = KINGDRA,75
 Pokemon = DRAGONITE,75
 Pokemon = GYARADOS,74
@@ -1755,195 +1755,195 @@ Pokemon = AERODACTYL,74
 Pokemon = RAYQUAZA,75
 #-------------------------------
 [POKEMANIAC,Miller]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = NIDOKING,17
 Pokemon = NIDOQUEEN,17
 #-------------------------------
 [SUPERNERD,Markus]
-LoseText = ...
+LoseText = My calculations were wrong?!
 Pokemon = SLOWPOKE,19
 #-------------------------------
 [SUPERNERD,Hugh]
-LoseText = ...
+LoseText = My calculations were wrong?!
 Pokemon = SEADRA,39
 #-------------------------------
 [BLACKBELT,Kiyo]
-LoseText = ...
+LoseText = My training... was not enough! OSU!
 Pokemon = HITMONCHAN,38
 Pokemon = HITMONLEE,38
 #-------------------------------
 [CAMPER,Spencer]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = SANDSHREW,17
 Pokemon = SANDSLASH,17
 Pokemon = ZUBAT,19
 #-------------------------------
 [POKEMANIAC,Ben]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = SLOWBRO,19
 #-------------------------------
 [POKEMANIAC,Brent]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = LICKITUNG,19
 #-------------------------------
 [POKEMANIAC,Ron]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = NIDOKING,19
 #-------------------------------
 [FISHERMAN,Marvin]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = MAGIKARP,10
 Pokemon = GYARADOS,15
 Pokemon = MAGIKARP,15
 Pokemon = GYARADOS,15
 #-------------------------------
 [PICNICKER,Tiffany]
-LoseText = ...
+LoseText = My sandwich is ruined AND I lost!
 Pokemon = CLEFAIRY,20
 #-------------------------------
 [COOLTRAINER_F,Lois]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = SKIPLOOM,25
 Pokemon = NINETALES,25
 #-------------------------------
 [FISHERMAN,Raymond]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = MAGIKARP,22
 Pokemon = MAGIKARP,22
 Pokemon = MAGIKARP,22
 Pokemon = MAGIKARP,22
 #-------------------------------
 [FISHERMAN,Andre]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = GYARADOS,27
 #-------------------------------
 [COOLTRAINER_M,Aaron]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = IVYSAUR,24
 Pokemon = CHARMELEON,24
 Pokemon = WARTORTLE,24
 #-------------------------------
 [ROCKETGRUNT_M,Five]
-LoseText = ...
+LoseText = Ugh. Back to guard duty.
 Pokemon = RATTATA,26
 Pokemon = RATTATA,26
 Pokemon = RATTATA,26
 Pokemon = RATICATE,26
 #-------------------------------
 [SCIENTIST,Jed]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = MAGNEMITE,30
 Pokemon = MAGNEMITE,30
 Pokemon = MAGNETON,30
 #-------------------------------
 [ROCKETGRUNT_M,Gaurd 1]
-LoseText = ...
+LoseText = The boss is gonna kill me...
 Pokemon = DROWZEE,21
 Pokemon = ZUBAT,21
 #-------------------------------
 [ROCKETGRUNT_M,Gaurd 2]
-LoseText = ...
+LoseText = Ugh. Back to guard duty.
 Pokemon = ZUBAT,21
 Pokemon = GRIMER,22
 Pokemon = RATTATA,22
 #-------------------------------
 [ROCKETGRUNT_M,Seven]
-LoseText = ...
+LoseText = The boss is gonna kill me...
 Pokemon = VENONAT,22
 Pokemon = VENOMOTH,26
 #-------------------------------
 [ROCKETGRUNT_M,Eight]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = GOLBAT,26
 #-------------------------------
 [ROCKETGRUNT_M,Six]
-LoseText = ...
+LoseText = Team Rocket will be back! ...probably.
 Pokemon = RATTATA,24
 Pokemon = ZUBAT,24
 Pokemon = BEEDRILL,28
 #-------------------------------
 [ROCKETGRUNT_F,Nine]
-LoseText = ...
+LoseText = This never happened, got it?
 Pokemon = EKANS,26
 Pokemon = GLOOM,28
 #-------------------------------
 [ROCKETGRUNT_M,Ten]
-LoseText = ...
+LoseText = Forgive me, boss!
 Pokemon = RATICATE,28
 #-------------------------------
 [SCIENTIST,Mitch]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = DITTO,30
 #-------------------------------
 [SCIENTIST,Ross]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = KOFFING,24
 Pokemon = WEEZING,28
 #-------------------------------
 [ROCKETEXEC_M,Petrel]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = ZUBAT,28
 Pokemon = WEEZING,28
 Pokemon = RATICATE,30
 #-------------------------------
 [ROCKETEXEC_F,Ariana]
-LoseText = ...
+LoseText = This never happened, got it?
 Pokemon = ARBOK,30
 Pokemon = GLOOM,32
 Pokemon = MURKROW,35
 #-------------------------------
 [PSYCHIC,Phil]
-LoseText = ...
+LoseText = I didn't foresee THAT.
 Pokemon = NATU,25
 Pokemon = KADABRA,26
 #-------------------------------
 [FISHERMAN,Edgar]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = REMORAID,25
 Pokemon = REMORAID,26
 #-------------------------------
 [COOLTRAINER_F,Cybil]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = BUTTERFREE,28
 Pokemon = BELLOSSOM,28
 #-------------------------------
 [COOLTRAINER_M,Allen]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = CHARMELEON,30
 #-------------------------------
 [FISHERMAN,Wilton]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = GOLDEEN,27
 Pokemon = GOLDEEN,27
 Pokemon = SEAKING,30
 #-------------------------------
 [POKEMANIAC,Zach]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = RHYHORN,28
 #-------------------------------
 [BIRDKEEPER,Vance]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = PIDGEOTTO,27
 Pokemon = PIDGEOT,32
 #-------------------------------
 [DETECTIVE_F,Kelly,2]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = NIDOQUEEN,26
 Pokemon = CLEFABLE,26
 Pokemon = RAICHU,28
 Pokemon = WIGGLYTUFF,30
 #-------------------------------
 [ROCKETGRUNT_M,Eleven]
-LoseText = ...
+LoseText = The boss is gonna kill me...
 Pokemon = RATICATE,34
 Pokemon = RATICATE,34
 #-------------------------------
 [ROCKETGRUNT_F,Twelve]
-LoseText = ...
+LoseText = Team Rocket will be back! ...probably.
 Pokemon = ARBOK,36
 #-------------------------------
 [ROCKETGRUNT_M,Thirteen]
-LoseText = ...
+LoseText = Ugh. Back to guard duty.
 Pokemon = RATTATA,29
 Pokemon = RATTATA,29
 Pokemon = RATTATA,31
@@ -1951,57 +1951,57 @@ Pokemon = RATTATA,33
 Pokemon = RATICATE,33
 #-------------------------------
 [ROCKETGRUNT_M,Fourteen]
-LoseText = ...
+LoseText = Forgive me, boss!
 Pokemon = ZUBAT,36
 Pokemon = ZUBAT,36
 #-------------------------------
 [ROCKETGRUNT_M,Fifteen]
-LoseText = ...
+LoseText = Forgive me, boss!
 Pokemon = GRIMER,32
 Pokemon = GRIMER,32
 Pokemon = MUK,35
 #-------------------------------
 [ROCKETGRUNT_M,Sixteen]
-LoseText = ...
+LoseText = Ugh. Back to guard duty.
 Pokemon = WEEZING,36
 #-------------------------------
 [ROCKETGRUNT_M,Seventeen]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = KOFFING,30
 Pokemon = ZUBAT,30
 Pokemon = RATTATA,33
 Pokemon = GRIMER,33
 #-------------------------------
 [ROCKETGRUNT_M,Eighteen]
-LoseText = ...
+LoseText = Team Rocket will be back! ...probably.
 Pokemon = RATICATE,34
 Pokemon = WEEZING,34
 #-------------------------------
 [ROCKETGRUNT_M,Nineteen]
-LoseText = ...
+LoseText = This never happened, got it?
 Pokemon = ZUBAT,30
 Pokemon = GOLBAT,34
 Pokemon = MUK,32
 #-------------------------------
 [ROCKETGRUNT_F,Twenty]
-LoseText = ...
+LoseText = The boss is gonna kill me...
 Pokemon = ARBOK,31
 Pokemon = GLOOM,33
 Pokemon = ARBOK,31
 Pokemon = VILEPLUME,34
 #-------------------------------
 [SCIENTIST,Marc]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = MAGNEMITE,27
 Pokemon = MAGNETON,30
 Pokemon = MAGNETON,32
 #-------------------------------
 [SCIENTIST,Rich]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = PORYGON,35
 #-------------------------------
 [ROCKETEXEC_F,Cassidy]
-LoseText = ...
+LoseText = Ugh. Back to guard duty.
 Pokemon = KOFFING,32
 Pokemon = KOFFING,32
 Pokemon = KOFFING,32
@@ -2010,24 +2010,24 @@ Pokemon = WEEZING,35
 Pokemon = WEEZING,36
 #-------------------------------
 [ROCKETEXEC_M,Butch]
-LoseText = ...
+LoseText = Forgive me, boss!
 Pokemon = GOLBAT,36
 Pokemon = RATICATE,36
 #-------------------------------
 [ROCKETEXEC_F,Ariana,2]
-LoseText = ...
+LoseText = This never happened, got it?
 Pokemon = ARBOK,36
 Pokemon = VILEPLUME,36
 Pokemon = MURKROW,40
 #-------------------------------
 [ROCKETEXEC_M,Petrel,2]
-LoseText = ...
+LoseText = Team Rocket will be back! ...probably.
 Pokemon = HOUNDOUR,40
 Pokemon = WEEZING,40
 Pokemon = HOUNDOOM,45
 #-------------------------------
 [RIVAL1,?????,10]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = GOLBAT,32
 Pokemon = MAGNETON,32
 Pokemon = HAUNTER,34
@@ -2035,7 +2035,7 @@ Pokemon = SNEASEL,35
 Pokemon = QUILAVA,35
 #-------------------------------
 [RIVAL1,?????,11]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = GOLBAT,32
 Pokemon = MAGNETON,32
 Pokemon = HAUNTER,34
@@ -2043,7 +2043,7 @@ Pokemon = SNEASEL,35
 Pokemon = FERALIGATR,35
 #-------------------------------
 [RIVAL1,?????,12]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = GOLBAT,32
 Pokemon = MAGNETON,32
 Pokemon = HAUNTER,34
@@ -2051,227 +2051,227 @@ Pokemon = SNEASEL,35
 Pokemon = MEGANIUM,35
 #-------------------------------
 [ROCKETGRUNT_M,Twenty]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = RATICATE,27
 #-------------------------------
 [ROCKETGRUNT_M,Twentyone]
-LoseText = ...
+LoseText = The boss is gonna kill me...
 Pokemon = MUK,30
 Pokemon = WEEZING,30
 Pokemon = RATICATE,32
 #-------------------------------
 [ROCKETGRUNT_M,Twentytwo]
-LoseText = ...
+LoseText = This never happened, got it?
 Pokemon = KOFFING,32
 Pokemon = MUK,32
 #-------------------------------
 [BURGLAR,Eddie]
-LoseText = ...
+LoseText = Fine, fine, keep your stuff.
 Pokemon = GROWLITHE,28
 Pokemon = KOFFING,26
 #-------------------------------
 [BURGLAR,Duncan]
-LoseText = ...
+LoseText = Fine, fine, keep your stuff.
 Pokemon = KOFFING,28
 Pokemon = MAGMAR,30
 Pokemon = WEEZING,32
 #-------------------------------
 [ROCKETGRUNT_F,Twentythree]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = VILEPLUME,35
 Pokemon = BELLOSSOM,35
 #-------------------------------
 [ROCKETGRUNT_M,Twentyfour]
-LoseText = ...
+LoseText = Team Rocket will be back! ...probably.
 Pokemon = RATICATE,30
 Pokemon = GOLBAT,30
 #-------------------------------
 [ROCKETGRUNT_M,Twentyfive]
-LoseText = ...
+LoseText = Forgive me, boss!
 Pokemon = GRIMER,30
 Pokemon = WEEZING,32
 #-------------------------------
 [ROCKETGRUNT_M,Twentyseven]
-LoseText = ...
+LoseText = The boss is gonna kill me...
 Pokemon = KOFFING,30
 Pokemon = WEEZING,34
 #-------------------------------
 [ROCKETGRUNT_F,Twentysix]
-LoseText = ...
+LoseText = Ugh. Back to guard duty.
 Pokemon = VENUSAUR,30
 Pokemon = CHARIZARD,30
 Pokemon = BLASTOISE,30
 #-------------------------------
 [COOLTRAINER_M,Paul]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = DRAGONAIR,34
 Pokemon = DRAGONAIR,34
 Pokemon = DRAGONAIR,34
 #-------------------------------
 [COOLTRAINER_M,Cody]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = SEADRA,36
 Pokemon = SEADRA,36
 #-------------------------------
 [COOLTRAINER_M,Mike]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = DRAGONAIR,36
 Pokemon = LAPRAS,38
 #-------------------------------
 [COOLTRAINER_F,Fran]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = SEADRA,37
 Pokemon = OMASTAR,36
 #-------------------------------
 [COOLTRAINER_M,Darin]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = DRAGONAIR,38
 #-------------------------------
 [COOLTRAINER_F,Cara]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = HORSEA,33
 Pokemon = SEADRA,35
 Pokemon = KINGDRA,38
 #-------------------------------
 [TWINS,Lea & Pia]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = DRAGONAIR,35
 Pokemon = LAPRAS,35
 #-------------------------------
 [HIKER,Erik]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = MACHOP,32
 Pokemon = GRAVELER,32
 Pokemon = MACHOKE,34
 #-------------------------------
 [COOLTRAINER_M,Ryan]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = PIDGEOT,35
 Pokemon = ELECTABUZZ,37
 #-------------------------------
 [COOLTRAINER_F,Kelly]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = AZUMARILL,35
 Pokemon = WARTORTLE,32
 Pokemon = BLASTOISE,38
 #-------------------------------
 [BLACKBELT,Kenji]
-LoseText = ...
+LoseText = My training... was not enough! OSU!
 Pokemon = STEELIX,39
 #-------------------------------
 [HIKER,Timothy]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = DUGTRIO,35
 Pokemon = DUGTRIO,38
 #-------------------------------
 [HIKER,Parry]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = MACHAMP,39
 #-------------------------------
 [HIKER,Michael]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = GEODUDE,30
 Pokemon = GRAVELER,35
 Pokemon = GOLEM,40
 #-------------------------------
 [CAMPER,Quentin]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = FEAROW,40
 Pokemon = PRIMEAPE,40
 Pokemon = TAUROS,40
 #-------------------------------
 [MYSTICALMAN,Eusine,1]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = HYPNO,26
 Pokemon = HAUNTER,25
 Pokemon = ELECTRODE,28
 #-------------------------------
 [SAGE,Gaku]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = NOCTOWL,35
 Pokemon = FLAREON,35
 #-------------------------------
 [SAGE,Masa]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = NOCTOWL,35
 Pokemon = JOLTEON,35
 #-------------------------------
 [SAGE,Koji]
-LoseText = ...
+LoseText = You walk the path well.
 Pokemon = NOCTOWL,35
 Pokemon = VAPOREON,35
 #-------------------------------
 [COOLTRAINER_F,Megan]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = BULBASAUR,35
 Pokemon = IVYSAUR,35
 Pokemon = VENUSAUR,35
 #-------------------------------
 [COOLTRAINER_M,Blake]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = MAGNETON,35
 Pokemon = QUAGSIRE,36
 Pokemon = EXEGGCUTE,36
 #-------------------------------
 [COOLTRAINER_F,Reena]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = STARMIE,38
 Pokemon = NIDOQUEEN,35
 Pokemon = STARMIE,38
 #-------------------------------
 [COOLTRAINER_M,Brian]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = SANDSLASH,40
 #-------------------------------
 [BIRDKEEPER,Jose]
-LoseText = ...
+LoseText = My birds got grounded...
 Pokemon = FARFETCHD,38
 #-------------------------------
 [PSYCHIC,Gilbert]
-LoseText = ...
+LoseText = I didn't foresee THAT.
 Pokemon = STARMIE,39
 Pokemon = EXEGGCUTE,40
 Pokemon = GIRAFARIG,38
 #-------------------------------
 [GIOVANNI,Giovanni]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = NIDOKING,45
 Pokemon = MISDREAVUS,47
 Pokemon = NIDOQUEEN,48
 Pokemon = RHYDON,50
 #-------------------------------
 [FISHERMAN,Scott]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = QWILFISH,35
 Pokemon = QWILFISH,35
 Pokemon = SEAKING,34
 #-------------------------------
 [PSYCHIC,Richard]
-LoseText = ...
+LoseText = I didn't foresee THAT.
 Pokemon = ESPEON,36
 #-------------------------------
 [COOLTRAINER_F,Joyce]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = BLASTOISE,32
 Pokemon = PIKACHU,36
 #-------------------------------
 [COOLTRAINER_M,Gaven]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = VICTREEBEL,32
 Pokemon = KINGLER,34
 Pokemon = FLAREON,36
 #-------------------------------
 [COOLTRAINER_M,Jake]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = PARASECT,38
 Pokemon = GOLDUCK,40
 #-------------------------------
 [COOLTRAINER_F,Beth]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = RAPIDASH,42
 #-------------------------------
 [RIVAL1,?????,14]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = SNEASEL,34
 Pokemon = GOLBAT,36
 Pokemon = MAGNETON,35
@@ -2280,7 +2280,7 @@ Pokemon = KADABRA,35
 Pokemon = FERALIGATR,40
 #-------------------------------
 [RIVAL1,?????,13]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = SNEASEL,34
 Pokemon = GOLBAT,36
 Pokemon = MAGNETON,35
@@ -2289,7 +2289,7 @@ Pokemon = KADABRA,35
 Pokemon = TYPHLOSION,40
 #-------------------------------
 [RIVAL1,?????,15]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = SNEASEL,34
 Pokemon = GOLBAT,36
 Pokemon = MAGNETON,35
@@ -2298,7 +2298,7 @@ Pokemon = KADABRA,35
 Pokemon = MEGANIUM,40
 #-------------------------------
 [ELITEFOUR_Will,Will]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = XATU,45
 Pokemon = EXEGGUTOR,46
 Pokemon = SLOWBRO,46
@@ -2306,7 +2306,7 @@ Pokemon = JYNX,46
 Pokemon = XATU,47
 #-------------------------------
 [ELITEFOUR_Koga,Koga]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = ARIADOS,45
 Pokemon = VENOMOTH,46
 Pokemon = FORRETRESS,48
@@ -2314,7 +2314,7 @@ Pokemon = MUK,47
 Pokemon = CROBAT,49
 #-------------------------------
 [ELITEFOUR_Bruno,Bruno]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = HITMONTOP,47
 Pokemon = HITMONLEE,47
 Pokemon = HITMONCHAN,47
@@ -2322,7 +2322,7 @@ Pokemon = ONIX,48
 Pokemon = MACHAMP,51
 #-------------------------------
 [ELITEFOUR_Karen,Karen]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = UMBREON,47
 Pokemon = VILEPLUME,47
 Pokemon = MURKROW,49
@@ -2330,7 +2330,7 @@ Pokemon = GENGAR,50
 Pokemon = HOUNDOOM,52
 #-------------------------------
 [CHAMPION_Lance,Lance,1]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = GYARADOS,49
 Pokemon = LAPRAS,52
 Pokemon = CHARIZARD,51
@@ -2339,45 +2339,45 @@ Pokemon = KINGDRA,52
 Pokemon = DRAGONITE,55
 #-------------------------------
 [LEADER_LtSurge,Surge]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = VOLTORB,8
 Pokemon = MAGNEMITE,10
 #-------------------------------
 [LEADER_LtSurge,Surge,1]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = VOLTORB,13
 Pokemon = MAGNEMITE,14
 Pokemon = PIKACHU,15
 #-------------------------------
 [LEADER_LtSurge,Surge,2]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = ELECTRODE,18
 Pokemon = MAGNETON,19
 Pokemon = RAICHU,20
 #-------------------------------
 [LEADER_LtSurge,Surge,3]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = ELECTRODE,21
 Pokemon = MAGNETON,22
 Pokemon = RAICHU,23
 Pokemon = JOLTEON,24
 #-------------------------------
 [LEADER_LtSurge,Surge,4]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = ELECTRODE,26
 Pokemon = MAGNETON,27
 Pokemon = RAICHU,28
 Pokemon = JOLTEON,29
 #-------------------------------
 [LEADER_LtSurge,Surge,5]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = ELECTRODE,30
 Pokemon = MAGNETON,31
 Pokemon = ELECTABUZZ,31
 Pokemon = RAICHU,32
 #-------------------------------
 [LEADER_LtSurge,Surge,6]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = ELECTRODE,33
 Pokemon = MAGNETON,34
 Pokemon = ELECTABUZZ,34
@@ -2385,7 +2385,7 @@ Pokemon = JOLTEON,35
 Pokemon = LANTURN,33
 #-------------------------------
 [LEADER_LtSurge,Surge,7]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = ELECTRODE,36
 Pokemon = MAGNETON,37
 Pokemon = ELECTABUZZ,38
@@ -2393,7 +2393,7 @@ Pokemon = JOLTEON,39
 Pokemon = LANTURN,37
 #-------------------------------
 [LEADER_LtSurge,Surge,8]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ELECTRODE,41
 Pokemon = MAGNETON,42
 Pokemon = ELECTABUZZ,42
@@ -2401,7 +2401,7 @@ Pokemon = RAICHU,43
 Pokemon = AMPHAROS,43
 #-------------------------------
 [LEADER_LtSurge,Surge,9]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = ELECTRODE,46
 Pokemon = MAGNETON,47
 Pokemon = ELECTABUZZ,47
@@ -2409,7 +2409,7 @@ Pokemon = JOLTEON,48
 Pokemon = AMPHAROS,48
 #-------------------------------
 [LEADER_LtSurge,Surge,10]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = ELECTRODE,51
 Pokemon = MAGNETON,52
 Pokemon = ELECTABUZZ,52
@@ -2417,7 +2417,7 @@ Pokemon = RAICHU,53
 Pokemon = AMPHAROS,53
 #-------------------------------
 [LEADER_LtSurge,Surge,11]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = ELECTRODE,56
 Pokemon = MAGNETON,57
 Pokemon = ELECTABUZZ,57
@@ -2426,7 +2426,7 @@ Pokemon = AMPHAROS,58
 Pokemon = LANTURN,56
 #-------------------------------
 [LEADER_LtSurge,Surge,12]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ELECTRODE,61
 Pokemon = MAGNETON,62
 Pokemon = ELECTABUZZ,62
@@ -2435,7 +2435,7 @@ Pokemon = AMPHAROS,63
 Pokemon = LANTURN,61
 #-------------------------------
 [LEADER_LtSurge,Surge,13]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = ELECTRODE,65
 Pokemon = MAGNETON,66
 Pokemon = ELECTABUZZ,66
@@ -2444,7 +2444,7 @@ Pokemon = AMPHAROS,67
 Pokemon = LANTURN,65
 #-------------------------------
 [LEADER_LtSurge,Surge,14]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = ELECTRODE,70
 Pokemon = MAGNETON,71
 Pokemon = ELECTABUZZ,71
@@ -2453,7 +2453,7 @@ Pokemon = AMPHAROS,72
 Pokemon = LANTURN,70
 #-------------------------------
 [LEADER_LtSurge,Surge,15]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = ELECTRODE,72
 Pokemon = MAGNETON,73
 Pokemon = ELECTABUZZ,73
@@ -2462,45 +2462,45 @@ Pokemon = AMPHAROS,74
 Pokemon = RAIKOU,75
 #-------------------------------
 [LEADER_Sabrina,Sabrina]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = ABRA,8
 Pokemon = DROWZEE,10
 #-------------------------------
 [LEADER_Sabrina,Sabrina,1]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = KADABRA,13
 Pokemon = DROWZEE,14
 Pokemon = ABRA,14
 #-------------------------------
 [LEADER_Sabrina,Sabrina,2]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = KADABRA,18
 Pokemon = HYPNO,19
 Pokemon = NATU,18
 #-------------------------------
 [LEADER_Sabrina,Sabrina,3]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = KADABRA,21
 Pokemon = HYPNO,22
 Pokemon = XATU,23
 Pokemon = JYNX,22
 #-------------------------------
 [LEADER_Sabrina,Sabrina,4]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = KADABRA,26
 Pokemon = HYPNO,27
 Pokemon = XATU,28
 Pokemon = MRMIME,27
 #-------------------------------
 [LEADER_Sabrina,Sabrina,5]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = ALAKAZAM,30
 Pokemon = HYPNO,30
 Pokemon = XATU,31
 Pokemon = MRMIME,31
 #-------------------------------
 [LEADER_Sabrina,Sabrina,6]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = ALAKAZAM,33
 Pokemon = HYPNO,34
 Pokemon = XATU,34
@@ -2508,7 +2508,7 @@ Pokemon = MRMIME,34
 Pokemon = JYNX,33
 #-------------------------------
 [LEADER_Sabrina,Sabrina,7]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ALAKAZAM,36
 Pokemon = HYPNO,37
 Pokemon = XATU,38
@@ -2516,7 +2516,7 @@ Pokemon = MRMIME,37
 Pokemon = JYNX,36
 #-------------------------------
 [LEADER_Sabrina,Sabrina,8]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ALAKAZAM,41
 Pokemon = HYPNO,42
 Pokemon = XATU,42
@@ -2524,7 +2524,7 @@ Pokemon = MRMIME,42
 Pokemon = ESPEON,41
 #-------------------------------
 [LEADER_Sabrina,Sabrina,9]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = ALAKAZAM,46
 Pokemon = HYPNO,47
 Pokemon = XATU,47
@@ -2532,7 +2532,7 @@ Pokemon = MRMIME,47
 Pokemon = ESPEON,46
 #-------------------------------
 [LEADER_Sabrina,Sabrina,10]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ALAKAZAM,51
 Pokemon = HYPNO,52
 Pokemon = XATU,52
@@ -2540,7 +2540,7 @@ Pokemon = MRMIME,52
 Pokemon = ESPEON,51
 #-------------------------------
 [LEADER_Sabrina,Sabrina,11]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = ALAKAZAM,56
 Pokemon = HYPNO,57
 Pokemon = XATU,57
@@ -2549,7 +2549,7 @@ Pokemon = ESPEON,56
 Pokemon = JYNX,55
 #-------------------------------
 [LEADER_Sabrina,Sabrina,12]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ALAKAZAM,61
 Pokemon = HYPNO,62
 Pokemon = XATU,62
@@ -2558,7 +2558,7 @@ Pokemon = ESPEON,61
 Pokemon = JYNX,60
 #-------------------------------
 [LEADER_Sabrina,Sabrina,13]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = ALAKAZAM,65
 Pokemon = HYPNO,66
 Pokemon = XATU,66
@@ -2567,7 +2567,7 @@ Pokemon = ESPEON,65
 Pokemon = JYNX,64
 #-------------------------------
 [LEADER_Sabrina,Sabrina,14]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ALAKAZAM,70
 Pokemon = HYPNO,71
 Pokemon = XATU,71
@@ -2576,7 +2576,7 @@ Pokemon = ESPEON,70
 Pokemon = JYNX,69
 #-------------------------------
 [LEADER_Sabrina,Sabrina,15]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = ALAKAZAM,73
 Pokemon = HYPNO,73
 Pokemon = XATU,74
@@ -2585,38 +2585,38 @@ Pokemon = ESPEON,73
 Pokemon = MEWTWO,75
 #-------------------------------
 [LEADER_Erika,Erika]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = ODDISH,9
 Pokemon = BELLSPROUT,10
 #-------------------------------
 [LEADER_Erika,Erika,1]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = GLOOM,13
 Pokemon = WEEPINBELL,14
 Pokemon = HOPPIP,14
 #-------------------------------
 [LEADER_Erika,Erika,2]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = GLOOM,17
 Pokemon = WEEPINBELL,18
 Pokemon = SKIPLOOM,18
 #-------------------------------
 [LEADER_Erika,Erika,3]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = GLOOM,21
 Pokemon = WEEPINBELL,22
 Pokemon = TANGELA,22
 Pokemon = PARASECT,23
 #-------------------------------
 [LEADER_Erika,Erika,4]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = VILEPLUME,26
 Pokemon = VICTREEBEL,27
 Pokemon = TANGELA,27
 Pokemon = JUMPLUFF,27
 #-------------------------------
 [LEADER_Erika,Erika,5]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = VILEPLUME,30
 Pokemon = VICTREEBEL,31
 Pokemon = TANGELA,31
@@ -2624,7 +2624,7 @@ Pokemon = JUMPLUFF,30
 Pokemon = BELLOSSOM,31
 #-------------------------------
 [LEADER_Erika,Erika,6]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = VILEPLUME,33
 Pokemon = VICTREEBEL,34
 Pokemon = TANGELA,34
@@ -2632,7 +2632,7 @@ Pokemon = JUMPLUFF,33
 Pokemon = BELLOSSOM,34
 #-------------------------------
 [LEADER_Erika,Erika,7]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = VILEPLUME,36
 Pokemon = VICTREEBEL,37
 Pokemon = TANGELA,37
@@ -2640,7 +2640,7 @@ Pokemon = JUMPLUFF,36
 Pokemon = BELLOSSOM,37
 #-------------------------------
 [LEADER_Erika,Erika,8]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = VILEPLUME,41
 Pokemon = VICTREEBEL,42
 Pokemon = MEGANIUM,41
@@ -2648,7 +2648,7 @@ Pokemon = JUMPLUFF,41
 Pokemon = BELLOSSOM,42
 #-------------------------------
 [LEADER_Erika,Erika,9]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = VILEPLUME,46
 Pokemon = VICTREEBEL,47
 Pokemon = MEGANIUM,46
@@ -2656,7 +2656,7 @@ Pokemon = JUMPLUFF,46
 Pokemon = BELLOSSOM,47
 #-------------------------------
 [LEADER_Erika,Erika,10]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = VILEPLUME,51
 Pokemon = VICTREEBEL,52
 Pokemon = MEGANIUM,51
@@ -2664,7 +2664,7 @@ Pokemon = JUMPLUFF,51
 Pokemon = BELLOSSOM,52
 #-------------------------------
 [LEADER_Erika,Erika,11]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = VILEPLUME,56
 Pokemon = VICTREEBEL,57
 Pokemon = MEGANIUM,56
@@ -2673,7 +2673,7 @@ Pokemon = BELLOSSOM,57
 Pokemon = EXEGGUTOR,55
 #-------------------------------
 [LEADER_Erika,Erika,12]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = VILEPLUME,61
 Pokemon = VICTREEBEL,62
 Pokemon = MEGANIUM,61
@@ -2682,7 +2682,7 @@ Pokemon = BELLOSSOM,62
 Pokemon = EXEGGUTOR,60
 #-------------------------------
 [LEADER_Erika,Erika,13]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = VILEPLUME,65
 Pokemon = VICTREEBEL,66
 Pokemon = MEGANIUM,65
@@ -2691,7 +2691,7 @@ Pokemon = BELLOSSOM,66
 Pokemon = EXEGGUTOR,64
 #-------------------------------
 [LEADER_Erika,Erika,14]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = VILEPLUME,70
 Pokemon = VICTREEBEL,71
 Pokemon = MEGANIUM,70
@@ -2700,7 +2700,7 @@ Pokemon = BELLOSSOM,71
 Pokemon = EXEGGUTOR,69
 #-------------------------------
 [LEADER_Erika,Erika,15]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = VILEPLUME,72
 Pokemon = VICTREEBEL,73
 Pokemon = MEGANIUM,72
@@ -2709,45 +2709,45 @@ Pokemon = EXEGGUTOR,72
 Pokemon = FLYGON,75
 #-------------------------------
 [LEADER_Janine,Janine]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = EKANS,9
 Pokemon = ZUBAT,10
 #-------------------------------
 [LEADER_Janine,Janine,1]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = EKANS,13
 Pokemon = ZUBAT,14
 Pokemon = KOFFING,14
 #-------------------------------
 [LEADER_Janine,Janine,2]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ARBOK,18
 Pokemon = GOLBAT,18
 Pokemon = KOFFING,19
 #-------------------------------
 [LEADER_Janine,Janine,3]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = ARBOK,21
 Pokemon = GOLBAT,22
 Pokemon = WEEZING,22
 Pokemon = GRIMER,22
 #-------------------------------
 [LEADER_Janine,Janine,4]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = ARBOK,26
 Pokemon = GOLBAT,27
 Pokemon = WEEZING,27
 Pokemon = MUK,27
 #-------------------------------
 [LEADER_Janine,Janine,5]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ARBOK,30
 Pokemon = WEEZING,31
 Pokemon = MUK,31
 Pokemon = TENTACRUEL,30
 #-------------------------------
 [LEADER_Janine,Janine,6]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = ARBOK,33
 Pokemon = WEEZING,34
 Pokemon = MUK,34
@@ -2755,7 +2755,7 @@ Pokemon = TENTACRUEL,33
 Pokemon = CROBAT,34
 #-------------------------------
 [LEADER_Janine,Janine,7]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ARBOK,36
 Pokemon = WEEZING,37
 Pokemon = MUK,37
@@ -2763,7 +2763,7 @@ Pokemon = TENTACRUEL,36
 Pokemon = CROBAT,37
 #-------------------------------
 [LEADER_Janine,Janine,8]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = ARBOK,41
 Pokemon = WEEZING,42
 Pokemon = MUK,42
@@ -2771,7 +2771,7 @@ Pokemon = TENTACRUEL,41
 Pokemon = CROBAT,42
 #-------------------------------
 [LEADER_Janine,Janine,9]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = ARBOK,46
 Pokemon = WEEZING,47
 Pokemon = MUK,47
@@ -2779,7 +2779,7 @@ Pokemon = TENTACRUEL,46
 Pokemon = CROBAT,47
 #-------------------------------
 [LEADER_Janine,Janine,10]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ARBOK,51
 Pokemon = WEEZING,52
 Pokemon = MUK,52
@@ -2787,7 +2787,7 @@ Pokemon = TENTACRUEL,51
 Pokemon = CROBAT,52
 #-------------------------------
 [LEADER_Janine,Janine,11]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = ARBOK,56
 Pokemon = WEEZING,57
 Pokemon = MUK,57
@@ -2796,7 +2796,7 @@ Pokemon = CROBAT,57
 Pokemon = VENOMOTH,55
 #-------------------------------
 [LEADER_Janine,Janine,12]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = ARBOK,61
 Pokemon = WEEZING,62
 Pokemon = MUK,62
@@ -2805,7 +2805,7 @@ Pokemon = CROBAT,62
 Pokemon = VENOMOTH,60
 #-------------------------------
 [LEADER_Janine,Janine,13]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = ARBOK,65
 Pokemon = WEEZING,66
 Pokemon = MUK,66
@@ -2814,7 +2814,7 @@ Pokemon = CROBAT,66
 Pokemon = VENOMOTH,64
 #-------------------------------
 [LEADER_Janine,Janine,14]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = ARBOK,70
 Pokemon = WEEZING,71
 Pokemon = MUK,71
@@ -2823,7 +2823,7 @@ Pokemon = CROBAT,71
 Pokemon = VENOMOTH,69
 #-------------------------------
 [LEADER_Janine,Janine,15]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = ARBOK,72
 Pokemon = WEEZING,73
 Pokemon = MUK,73
@@ -2832,38 +2832,38 @@ Pokemon = CROBAT,73
 Pokemon = LATIOS,75
 #-------------------------------
 [LEADER_Misty,Misty]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = STARYU,9
 Pokemon = PSYDUCK,10
 #-------------------------------
 [LEADER_Misty,Misty,1]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = STARYU,13
 Pokemon = GOLDUCK,14
 Pokemon = POLIWAG,14
 #-------------------------------
 [LEADER_Misty,Misty,2]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = STARMIE,18
 Pokemon = GOLDUCK,18
 Pokemon = POLIWHIRL,19
 #-------------------------------
 [LEADER_Misty,Misty,3]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = STARMIE,21
 Pokemon = GOLDUCK,22
 Pokemon = POLIWRATH,23
 Pokemon = MARILL,22
 #-------------------------------
 [LEADER_Misty,Misty,4]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = STARMIE,26
 Pokemon = GOLDUCK,27
 Pokemon = SLOWBRO,27
 Pokemon = AZUMARILL,27
 #-------------------------------
 [LEADER_Misty,Misty,5]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = STARMIE,30
 Pokemon = GOLDUCK,31
 Pokemon = SLOWBRO,31
@@ -2871,7 +2871,7 @@ Pokemon = AZUMARILL,30
 Pokemon = LAPRAS,31
 #-------------------------------
 [LEADER_Misty,Misty,6]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = STARMIE,33
 Pokemon = GOLDUCK,34
 Pokemon = VAPOREON,33
@@ -2879,7 +2879,7 @@ Pokemon = AZUMARILL,33
 Pokemon = LAPRAS,34
 #-------------------------------
 [LEADER_Misty,Misty,7]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = STARMIE,36
 Pokemon = GOLDUCK,37
 Pokemon = VAPOREON,36
@@ -2887,7 +2887,7 @@ Pokemon = AZUMARILL,36
 Pokemon = POLITOED,37
 #-------------------------------
 [LEADER_Misty,Misty,8]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = STARMIE,41
 Pokemon = GOLDUCK,42
 Pokemon = VAPOREON,41
@@ -2895,7 +2895,7 @@ Pokemon = LAPRAS,41
 Pokemon = POLITOED,42
 #-------------------------------
 [LEADER_Misty,Misty,9]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = STARMIE,46
 Pokemon = GOLDUCK,47
 Pokemon = VAPOREON,46
@@ -2903,7 +2903,7 @@ Pokemon = LAPRAS,46
 Pokemon = POLITOED,47
 #-------------------------------
 [LEADER_Misty,Misty,10]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = STARMIE,51
 Pokemon = GOLDUCK,52
 Pokemon = VAPOREON,51
@@ -2911,7 +2911,7 @@ Pokemon = LAPRAS,51
 Pokemon = POLITOED,52
 #-------------------------------
 [LEADER_Misty,Misty,11]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = STARMIE,56
 Pokemon = GOLDUCK,57
 Pokemon = VAPOREON,56
@@ -2920,7 +2920,7 @@ Pokemon = POLITOED,57
 Pokemon = TENTACRUEL,55
 #-------------------------------
 [LEADER_Misty,Misty,12]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = STARMIE,61
 Pokemon = GOLDUCK,62
 Pokemon = VAPOREON,61
@@ -2929,7 +2929,7 @@ Pokemon = POLITOED,62
 Pokemon = TENTACRUEL,60
 #-------------------------------
 [LEADER_Misty,Misty,13]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = STARMIE,65
 Pokemon = GOLDUCK,66
 Pokemon = VAPOREON,65
@@ -2938,7 +2938,7 @@ Pokemon = POLITOED,66
 Pokemon = TENTACRUEL,64
 #-------------------------------
 [LEADER_Misty,Misty,14]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = STARMIE,70
 Pokemon = GOLDUCK,71
 Pokemon = VAPOREON,70
@@ -2947,7 +2947,7 @@ Pokemon = POLITOED,71
 Pokemon = TENTACRUEL,69
 #-------------------------------
 [LEADER_Misty,Misty,15]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = STARMIE,72
 Pokemon = GOLDUCK,73
 Pokemon = VAPOREON,72
@@ -2956,38 +2956,38 @@ Pokemon = POLITOED,73
 Pokemon = KYOGRE,75
 #-------------------------------
 [LEADER_Brock,Brock]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = GEODUDE,9
 Pokemon = ONIX,10
 #-------------------------------
 [LEADER_Brock,Brock,1]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = GEODUDE,13
 Pokemon = GRAVELER,14
 Pokemon = SANDSHREW,14
 #-------------------------------
 [LEADER_Brock,Brock,2]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = GRAVELER,17
 Pokemon = ONIX,18
 Pokemon = RHYHORN,18
 #-------------------------------
 [LEADER_Brock,Brock,3]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = GRAVELER,21
 Pokemon = ONIX,22
 Pokemon = RHYHORN,23
 Pokemon = SANDSLASH,22
 #-------------------------------
 [LEADER_Brock,Brock,4]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = GOLEM,26
 Pokemon = RHYDON,27
 Pokemon = SANDSLASH,27
 Pokemon = MAROWAK,27
 #-------------------------------
 [LEADER_Brock,Brock,5]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = GOLEM,30
 Pokemon = RHYDON,31
 Pokemon = SANDSLASH,31
@@ -2995,7 +2995,7 @@ Pokemon = MAROWAK,30
 Pokemon = SUDOWOODO,31
 #-------------------------------
 [LEADER_Brock,Brock,6]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = GOLEM,33
 Pokemon = RHYDON,34
 Pokemon = SANDSLASH,34
@@ -3003,7 +3003,7 @@ Pokemon = MAROWAK,33
 Pokemon = SUDOWOODO,34
 #-------------------------------
 [LEADER_Brock,Brock,7]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = GOLEM,36
 Pokemon = RHYDON,37
 Pokemon = SANDSLASH,37
@@ -3011,7 +3011,7 @@ Pokemon = MAROWAK,36
 Pokemon = SUDOWOODO,37
 #-------------------------------
 [LEADER_Brock,Brock,8]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = GOLEM,41
 Pokemon = RHYDON,42
 Pokemon = SANDSLASH,42
@@ -3019,7 +3019,7 @@ Pokemon = MAROWAK,41
 Pokemon = DONPHAN,41
 #-------------------------------
 [LEADER_Brock,Brock,9]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = GOLEM,46
 Pokemon = RHYDON,47
 Pokemon = SANDSLASH,47
@@ -3027,7 +3027,7 @@ Pokemon = MAROWAK,46
 Pokemon = DONPHAN,46
 #-------------------------------
 [LEADER_Brock,Brock,10]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = GOLEM,51
 Pokemon = RHYDON,52
 Pokemon = SANDSLASH,52
@@ -3035,7 +3035,7 @@ Pokemon = MAROWAK,51
 Pokemon = DONPHAN,51
 #-------------------------------
 [LEADER_Brock,Brock,11]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = GOLEM,56
 Pokemon = RHYDON,57
 Pokemon = SANDSLASH,57
@@ -3044,7 +3044,7 @@ Pokemon = DONPHAN,56
 Pokemon = DUGTRIO,55
 #-------------------------------
 [LEADER_Brock,Brock,12]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = GOLEM,61
 Pokemon = RHYDON,62
 Pokemon = SANDSLASH,62
@@ -3053,7 +3053,7 @@ Pokemon = DONPHAN,61
 Pokemon = DUGTRIO,60
 #-------------------------------
 [LEADER_Brock,Brock,13]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = GOLEM,65
 Pokemon = RHYDON,66
 Pokemon = SANDSLASH,66
@@ -3062,7 +3062,7 @@ Pokemon = DONPHAN,65
 Pokemon = DUGTRIO,64
 #-------------------------------
 [LEADER_Brock,Brock,14]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = GOLEM,70
 Pokemon = RHYDON,71
 Pokemon = SANDSLASH,71
@@ -3071,7 +3071,7 @@ Pokemon = DONPHAN,70
 Pokemon = DUGTRIO,69
 #-------------------------------
 [LEADER_Brock,Brock,15]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = GOLEM,72
 Pokemon = RHYDON,73
 Pokemon = SANDSLASH,73
@@ -3080,38 +3080,38 @@ Pokemon = DONPHAN,72
 Pokemon = GROUDON,75
 #-------------------------------
 [LEADER_Blaine,Blaine]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = GROWLITHE,9
 Pokemon = PONYTA,10
 #-------------------------------
 [LEADER_Blaine,Blaine,1]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = GROWLITHE,13
 Pokemon = PONYTA,14
 Pokemon = VULPIX,14
 #-------------------------------
 [LEADER_Blaine,Blaine,2]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = ARCANINE,18
 Pokemon = RAPIDASH,18
 Pokemon = VULPIX,19
 #-------------------------------
 [LEADER_Blaine,Blaine,3]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = ARCANINE,21
 Pokemon = RAPIDASH,22
 Pokemon = NINETALES,22
 Pokemon = MAGMAR,22
 #-------------------------------
 [LEADER_Blaine,Blaine,4]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = ARCANINE,26
 Pokemon = RAPIDASH,27
 Pokemon = NINETALES,27
 Pokemon = MAGMAR,27
 #-------------------------------
 [LEADER_Blaine,Blaine,5]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = ARCANINE,30
 Pokemon = RAPIDASH,31
 Pokemon = NINETALES,31
@@ -3119,7 +3119,7 @@ Pokemon = MAGMAR,30
 Pokemon = FLAREON,31
 #-------------------------------
 [LEADER_Blaine,Blaine,6]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ARCANINE,33
 Pokemon = RAPIDASH,34
 Pokemon = NINETALES,34
@@ -3127,7 +3127,7 @@ Pokemon = MAGMAR,33
 Pokemon = FLAREON,34
 #-------------------------------
 [LEADER_Blaine,Blaine,7]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = ARCANINE,36
 Pokemon = RAPIDASH,37
 Pokemon = NINETALES,37
@@ -3135,7 +3135,7 @@ Pokemon = MAGMAR,36
 Pokemon = FLAREON,37
 #-------------------------------
 [LEADER_Blaine,Blaine,8]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ARCANINE,41
 Pokemon = RAPIDASH,42
 Pokemon = NINETALES,42
@@ -3143,7 +3143,7 @@ Pokemon = MAGMAR,41
 Pokemon = HOUNDOOM,41
 #-------------------------------
 [LEADER_Blaine,Blaine,9]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = ARCANINE,46
 Pokemon = RAPIDASH,47
 Pokemon = NINETALES,47
@@ -3151,7 +3151,7 @@ Pokemon = MAGMAR,46
 Pokemon = HOUNDOOM,46
 #-------------------------------
 [LEADER_Blaine,Blaine,10]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = ARCANINE,51
 Pokemon = RAPIDASH,52
 Pokemon = NINETALES,52
@@ -3159,7 +3159,7 @@ Pokemon = MAGMAR,51
 Pokemon = HOUNDOOM,51
 #-------------------------------
 [LEADER_Blaine,Blaine,11]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = ARCANINE,56
 Pokemon = RAPIDASH,57
 Pokemon = NINETALES,57
@@ -3168,7 +3168,7 @@ Pokemon = HOUNDOOM,56
 Pokemon = TYPHLOSION,55
 #-------------------------------
 [LEADER_Blaine,Blaine,12]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = ARCANINE,61
 Pokemon = RAPIDASH,62
 Pokemon = NINETALES,62
@@ -3177,7 +3177,7 @@ Pokemon = HOUNDOOM,61
 Pokemon = TYPHLOSION,60
 #-------------------------------
 [LEADER_Blaine,Blaine,13]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = ARCANINE,65
 Pokemon = RAPIDASH,66
 Pokemon = NINETALES,66
@@ -3186,7 +3186,7 @@ Pokemon = HOUNDOOM,65
 Pokemon = TYPHLOSION,64
 #-------------------------------
 [LEADER_Blaine,Blaine,14]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ARCANINE,70
 Pokemon = RAPIDASH,71
 Pokemon = NINETALES,71
@@ -3195,7 +3195,7 @@ Pokemon = HOUNDOOM,70
 Pokemon = TYPHLOSION,69
 #-------------------------------
 [LEADER_Blaine,Blaine,15]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ARCANINE,72
 Pokemon = RAPIDASH,73
 Pokemon = NINETALES,73
@@ -3204,39 +3204,39 @@ Pokemon = HOUNDOOM,72
 Pokemon = MOLTRES,75
 #-------------------------------
 [LEADER_Blue,Blue]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = PIDGEY,9
 Pokemon = SQUIRTLE,10
 #-------------------------------
 [LEADER_Blue,Blue,1]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = PIDGEOTTO,13
 Pokemon = WARTORTLE,14
 Pokemon = GROWLITHE,14
 #-------------------------------
 [LEADER_Blue,Blue,2]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = PIDGEOTTO,17
 Pokemon = WARTORTLE,18
 Pokemon = ARCANINE,18
 Pokemon = GRAVELER,18
 #-------------------------------
 [LEADER_Blue,Blue,3]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = PIDGEOT,21
 Pokemon = ARCANINE,22
 Pokemon = POLIWRATH,22
 Pokemon = GOLEM,23
 #-------------------------------
 [LEADER_Blue,Blue,4]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = PIDGEOT,26
 Pokemon = ARCANINE,27
 Pokemon = GYARADOS,27
 Pokemon = ALAKAZAM,27
 #-------------------------------
 [LEADER_Blue,Blue,5]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = PIDGEOT,30
 Pokemon = ARCANINE,31
 Pokemon = GYARADOS,31
@@ -3244,7 +3244,7 @@ Pokemon = ALAKAZAM,30
 Pokemon = RHYDON,31
 #-------------------------------
 [LEADER_Blue,Blue,6]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = PIDGEOT,33
 Pokemon = ARCANINE,34
 Pokemon = GYARADOS,34
@@ -3252,7 +3252,7 @@ Pokemon = ALAKAZAM,33
 Pokemon = RHYDON,34
 #-------------------------------
 [LEADER_Blue,Blue,7]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = PIDGEOT,36
 Pokemon = ARCANINE,37
 Pokemon = GYARADOS,37
@@ -3260,7 +3260,7 @@ Pokemon = ALAKAZAM,36
 Pokemon = RHYDON,37
 #-------------------------------
 [LEADER_Blue,Blue,8]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = PIDGEOT,41
 Pokemon = ARCANINE,42
 Pokemon = GYARADOS,42
@@ -3269,7 +3269,7 @@ Pokemon = RHYDON,41
 Pokemon = MACHAMP,41
 #-------------------------------
 [LEADER_Blue,Blue,9]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = PIDGEOT,46
 Pokemon = ARCANINE,47
 Pokemon = GYARADOS,47
@@ -3278,7 +3278,7 @@ Pokemon = RHYDON,46
 Pokemon = MACHAMP,46
 #-------------------------------
 [LEADER_Blue,Blue,10]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = PIDGEOT,51
 Pokemon = ARCANINE,52
 Pokemon = GYARADOS,52
@@ -3287,7 +3287,7 @@ Pokemon = RHYDON,51
 Pokemon = MACHAMP,51
 #-------------------------------
 [LEADER_Blue,Blue,11]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = PIDGEOT,56
 Pokemon = ARCANINE,57
 Pokemon = GYARADOS,57
@@ -3296,7 +3296,7 @@ Pokemon = RHYDON,56
 Pokemon = MACHAMP,56
 #-------------------------------
 [LEADER_Blue,Blue,12]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = PIDGEOT,61
 Pokemon = ARCANINE,62
 Pokemon = GYARADOS,62
@@ -3305,7 +3305,7 @@ Pokemon = RHYDON,61
 Pokemon = MACHAMP,61
 #-------------------------------
 [LEADER_Blue,Blue,13]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = PIDGEOT,65
 Pokemon = ARCANINE,66
 Pokemon = GYARADOS,66
@@ -3314,7 +3314,7 @@ Pokemon = RHYDON,65
 Pokemon = MACHAMP,65
 #-------------------------------
 [LEADER_Blue,Blue,14]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = PIDGEOT,70
 Pokemon = ARCANINE,71
 Pokemon = GYARADOS,71
@@ -3323,7 +3323,7 @@ Pokemon = RHYDON,70
 Pokemon = MACHAMP,70
 #-------------------------------
 [LEADER_Blue,Blue,15]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = PIDGEOT,72
 Pokemon = ARCANINE,73
 Pokemon = GYARADOS,73
@@ -3332,78 +3332,78 @@ Pokemon = RHYDON,72
 Pokemon = LATIAS,75
 #-------------------------------
 [POKEMONTRAINER_1,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = CHARIZARD,40
 Pokemon = BUTTERFREE,42
 #-------------------------------
 [POKEMONTRAINER_2,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = VENUSAUR,40
 Pokemon = RATICATE,41
 #-------------------------------
 [POKEMONTRAINER_3,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = BLASTOISE,40
 Pokemon = ARBOK,44
 #-------------------------------
 [POKEMONTRAINER_4,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = RAICHU,40
 Pokemon = NIDOKING,43
 #-------------------------------
 [POKEMONTRAINER_5,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = NINETALES,45
 Pokemon = BEEDRILL,46
 Pokemon = FEAROW,44
 #-------------------------------
 [POKEMONTRAINER_6,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = CLEFABLE,45
 Pokemon = POLIWRATH,45
 Pokemon = RAPIDASH,45
 #-------------------------------
 [POKEMONTRAINER_7,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = HITMONLEE,45
 Pokemon = HITMONCHAN,46
 Pokemon = MACHAMP,48
 #-------------------------------
 [POKEMONTRAINER_8,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = CLOYSTER,50
 Pokemon = GENGAR,50
 Pokemon = KABUTOPS,50
 #-------------------------------
 [POKEMONTRAINER_9,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = LANTURN,50
 Pokemon = GIRAFARIG,50
 Pokemon = SEAKING,50
 #-------------------------------
 [POKEMONTRAINER_10,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = BEEDRILL,55
 Pokemon = SNEASEL,55
 Pokemon = FORRETRESS,55
 Pokemon = HERACROSS,60
 #-------------------------------
 [POKEMONTRAINER_11,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = VAPOREON,50
 Pokemon = GOLDUCK,50
 Pokemon = MANTINE,50
 Pokemon = AZUMARILL,50
 #-------------------------------
 [POKEMONTRAINER_12,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = PSYDUCK,50
 Pokemon = GOLDUCK,50
 Pokemon = DODRIO,50
 Pokemon = NOCTOWL,50
 #-------------------------------
 [POKEMONTRAINER_13,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = NIDORANfE,50
 Pokemon = KRABBY,50
 Pokemon = SENTRET,50
@@ -3412,14 +3412,14 @@ Pokemon = NATU,50
 Pokemon = RHYDON,50
 #-------------------------------
 [POKEMONTRAINER_15,????]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = CHATOT,60
 Pokemon = SPIRITOMB,60
 Pokemon = SABLEYE,62
 Pokemon = DUSKNOIR,65
 #-------------------------------
 [POKEMONTRAINER_16,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = ELECTRODE,60
 Pokemon = GYARADOS,60
 Pokemon = DONPHAN,60
@@ -3427,28 +3427,28 @@ Pokemon = SKARMORY,60
 Pokemon = RHYDON,60
 #-------------------------------
 [POKEMONTRAINER_17,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = RAICHU,60
 Pokemon = VICTREEBEL,60
 Pokemon = HOUNDOOM,60
 Pokemon = UMBREON,60
 #-------------------------------
 [POKEMONTRAINER_18,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = SUNFLORA,60
 Pokemon = YANMA,60
 Pokemon = MILTANK,60
 Pokemon = SHUCKLE,60
 #-------------------------------
 [POKEMONTRAINER_19,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = CELEBI,60
     Ability = STURDY
     Item = LEFTOVERS
     Shiny = true
 #-------------------------------
 [POKEMONTRAINER_20,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = GOLEM,60
 Pokemon = SUDOWOODO,60
 Pokemon = GRANBULL,60
@@ -3456,28 +3456,28 @@ Pokemon = AIPOM,60
 Pokemon = PRIMEAPE,60
 #-------------------------------
 [POKEMONTRAINER_21,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = CLEFABLE,60
 Pokemon = TOGETIC,60
 Pokemon = PORYGON2,60
 Pokemon = ALAKAZAM,60
 #-------------------------------
 [POKEMONTRAINER_22,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = LEDIAN,62
 Pokemon = EXEGGUTOR,61
 Pokemon = QUAGSIRE,65
 Pokemon = TYRANITAR,63
 #-------------------------------
 [POKEMONTRAINER_24,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = VENOMOTH,62
 Pokemon = KANGASKHAN,64
 Pokemon = HYPNO,61
 Pokemon = OCTILLERY,63
 #-------------------------------
 [POKEMONTRAINER_25,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = BULBASAUR,60
 Pokemon = CHARMANDER,60
 Pokemon = SQUIRTLE,60
@@ -3486,25 +3486,25 @@ Pokemon = CYNDAQUIL,60
 Pokemon = TOTODILE,60
 #-------------------------------
 [POKEMONTRAINER_26,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = NIDOQUEEN,65
 Pokemon = NIDOKING,65
 #-------------------------------
 [POKEMONTRAINER_27,????]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = MUK,62
 Pokemon = GENGAR,62
 Pokemon = AMPHAROS,65
 #-------------------------------
 [POKEMONTRAINER_28,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = BLASTOISE,65
 Pokemon = FERALIGATR,65
 Pokemon = TANGELA,68
 Pokemon = POLITOED,66
 #-------------------------------
 [POKEMONTRAINER_29,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = DRATINI,65
 Pokemon = DRAGONAIR,68
 Pokemon = GYARADOS,69
@@ -3512,13 +3512,13 @@ Pokemon = DRAGONITE,70
 Pokemon = LAPRAS,66
 #-------------------------------
 [POKEMONTRAINER_30,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = GIRAFARIG,70
 Pokemon = STANTLER,70
 Pokemon = SMEARGLE,70
 #-------------------------------
 [POKEMONTRAINER_31,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = METAPOD,70
 Pokemon = WEEPINBELL,70
 Pokemon = SCYTHER,70
@@ -3527,7 +3527,7 @@ Pokemon = POLITOED,70
 Pokemon = SKIPLOOM,70
 #-------------------------------
 [POKEMONTRAINER_32,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = WIGGLYTUFF,70
 Pokemon = SUNFLORA,65
 Pokemon = LOUDRED,62
@@ -3536,20 +3536,20 @@ Pokemon = BIDOOF,69
 Pokemon = CHATOT,60
 #-------------------------------
 [POKEMONTRAINER_33,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = STEELIX,70
 Pokemon = POLITOED,70
 Pokemon = YANMA,70
 #-------------------------------
 [POKEMONTRAINER_34,????]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = HOUNDOOM,75
 Pokemon = GRANBULL,75
 Pokemon = JOLTEON,75
 Pokemon = ARCANINE,75
 #-------------------------------
 [POKEMONTRAINER_35,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = PARASECT,75
 Pokemon = GENGAR,76
 Pokemon = MAGNETON,77
@@ -3558,7 +3558,7 @@ Pokemon = NOCTOWL,79
 Pokemon = QWILFISH,80
 #-------------------------------
 [POKEMONTRAINER_36,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = NOCTOWL,80
 Pokemon = XATU,80
 Pokemon = SKARMORY,80
@@ -3566,71 +3566,71 @@ Pokemon = MURKROW,80
 Pokemon = UNOWN,99
 #-------------------------------
 [POKEMONTRAINER_37,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = BUTTERFREE,90
 Pokemon = BEEDRILL,90
 Pokemon = SNEASEL,90
 Pokemon = YANMA,90
 #-------------------------------
 [POKEMONTRAINER_38,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ARBOK,80
 Pokemon = WEEZING,80
 #-------------------------------
 [POKEMONTRAINER_41,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = MARILL,80
 Pokemon = RATICATE,80
 Pokemon = RAICHU,80
 #-------------------------------
 [POKEMONTRAINER_42,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = VENUSAUR,80
 Pokemon = CHARIZARD,80
 Pokemon = BLASTOISE,80
 #-------------------------------
 [POKEMONTRAINER_43,????]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = EEVEE,80
 Pokemon = VAPOREON,80
 Pokemon = JOLTEON,80
 Pokemon = FLAREON,80
 #-------------------------------
 [POKEMONTRAINER_44,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = AMPHAROS,80
 Pokemon = RAICHU,80
 Pokemon = ELECTRODE,80
 #-------------------------------
 [POKEMONTRAINER_45,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = CHARIZARD,80
 Pokemon = ARCANINE,80
 Pokemon = MAGMAR,80
 Pokemon = TYPHLOSION,80
 #-------------------------------
 [POKEMONTRAINER_46,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = RATTATA,80
 Pokemon = KADABRA,80
 Pokemon = MACHOKE,80
 Pokemon = HAUNTER,80
 #-------------------------------
 [POKEMONTRAINER_47,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = DUGTRIO,80
 Pokemon = HYPNO,80
 Pokemon = MISDREAVUS,80
 #-------------------------------
 [POKEMONTRAINER_48,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = PORYGON2,80
 Pokemon = SKARMORY,80
 Pokemon = STEELIX,80
 Pokemon = SCIZOR,80
 #-------------------------------
 [POKEMONTRAINER_49,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ZUBAT,90
 Pokemon = ZUBAT,90
 Pokemon = ZUBAT,90
@@ -3639,55 +3639,55 @@ Pokemon = ZUBAT,90
 Pokemon = CROBAT,90
 #-------------------------------
 [POKEMONTRAINER_50,????]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = SANDSLASH,90
 Pokemon = PRIMEAPE,90
 Pokemon = MRMIME,90
 Pokemon = BLASTOISE,90
 #-------------------------------
 [POKEMONTRAINER_51,????]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = VILEPLUME,90
 Pokemon = PARASECT,90
 Pokemon = MEGANIUM,90
 Pokemon = BELLOSSOM,90
 #-------------------------------
 [POKEMONTRAINER_52,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = MAGNETON,90
 Pokemon = STARMIE,90
 Pokemon = SABLEYE,90
 Pokemon = SPOINK,90
 #-------------------------------
 [POKEMONTRAINER_53,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = TYRANITAR,90
 Pokemon = CHARIZARD,90
 Pokemon = RHYDON,90
 #-------------------------------
 [POKEMONTRAINER_54,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = KABUTOPS,90
 Pokemon = OMASTAR,90
 Pokemon = AERODACTYL,90
 Pokemon = SNORLAX,90
 #-------------------------------
 [POKEMONTRAINER_55,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = PERSIAN,90
 Pokemon = FURRET,90
 Pokemon = GIRAFARIG,90
 Pokemon = DEWGONG,90
 #-------------------------------
 [POKEMONTRAINER_56,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = FERALIGATR,80
 Pokemon = TANGELA,80
 Pokemon = JUMPLUFF,80
 Pokemon = CORSOLA,80
 #-------------------------------
 [POKEMONTRAINER_57,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = FEAROW,90
 Pokemon = PIDGEOT,90
 Pokemon = FARFETCHD,90
@@ -3695,7 +3695,7 @@ Pokemon = DODRIO,90
 Pokemon = AERODACTYL,90
 #-------------------------------
 [POKEMONTRAINER_58,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = SNEASEL,100
 Pokemon = SNEASEL,100
 Pokemon = SNEASEL,100
@@ -3704,7 +3704,7 @@ Pokemon = SNEASEL,100
 Pokemon = SNEASEL,100
 #-------------------------------
 [POKEMONTRAINER_60,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = NINETALES,85
 Pokemon = PERSIAN,85
 Pokemon = TAUROS,85
@@ -3713,264 +3713,264 @@ Pokemon = VAPOREON,85
 Pokemon = JOLTEON,85
 #-------------------------------
 [POKEMONTRAINER_61,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = POLIWRATH,90
 Pokemon = JYNX,90
 Pokemon = NINETALES,90
 #-------------------------------
 [POKEMONTRAINER_62,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = SALAMENCE,90
 Pokemon = METAGROSS,90
 Pokemon = MILOTIC,90
 Pokemon = ABSOL,90
 #-------------------------------
 [POKEMONTRAINER_63,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = CHARIZARD,90
 Pokemon = ARCANINE,90
 Pokemon = BULBASAUR,10
 Pokemon = NINETALES,90
 #-------------------------------
 [POKEMONTRAINER_59,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = MRMIME,100
 Pokemon = JYNX,100
 #-------------------------------
 [POKEMONTRAINER_65,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = MAGCARGO,90
 Pokemon = MURKROW,90
 Pokemon = UNOWN,90
 #-------------------------------
 [POKEMONTRAINER_64,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = ARCANINE,90
 Pokemon = DONPHAN,90
 #-------------------------------
 [POKEMONTRAINER_66,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = RAPIDASH,90
 #-------------------------------
 [POKEMONTRAINER_67,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = ALAKAZAM,90
 Pokemon = QUAGSIRE,90
 Pokemon = GLIGAR,90
 #-------------------------------
 [POKEMONTRAINER_68,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = BEAUTIFLY,90
 Pokemon = DUSTOX,90
 Pokemon = BUTTERFREE,90
 Pokemon = VENOMOTH,90
 #-------------------------------
 [CAMPER,Jerry]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = SANDSLASH,37
 #-------------------------------
 [SWIMMER_F,Briana]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = SEAKING,35
 Pokemon = SEAKING,35
 #-------------------------------
 [SWIMMER_M,Parker]
-LoseText = ...
+LoseText = Glub glub...
 Pokemon = HORSEA,32
 Pokemon = HORSEA,32
 Pokemon = SEADRA,35
 #-------------------------------
 [SWIMMER_F,Diana]
-LoseText = ...
+LoseText = I'm all washed up!
 Pokemon = GOLDUCK,37
 #-------------------------------
 [MEDIUM,Rebecca]
-LoseText = ...
+LoseText = The spirits are laughing at me...
 Pokemon = DROWZEE,35
 Pokemon = HYPNO,35
 #-------------------------------
 [MEDIUM,Diana]
-LoseText = ...
+LoseText = The spirits are laughing at me...
 Pokemon = MRMIME,32
 Pokemon = EXEGGCUTE,32
 Pokemon = EXEGGCUTE,35
 #-------------------------------
 [MEDIUM,Doris]
-LoseText = ...
+LoseText = The spirits are laughing at me...
 Pokemon = SLOWPOKE,34
 Pokemon = SLOWBRO,36
 #-------------------------------
 [MEDIUM,Dolly]
-LoseText = ...
+LoseText = The spirits are laughing at me...
 Pokemon = KADABRA,37
 #-------------------------------
 [JUGGLER,Gregory]
-LoseText = ...
+LoseText = I dropped everything...
 Pokemon = PIKACHU,37
 Pokemon = FLAAFFY,33
 #-------------------------------
 [JUGGLER,Horton]
-LoseText = ...
+LoseText = I dropped everything...
 Pokemon = ELECTRODE,33
 Pokemon = ELECTRODE,33
 Pokemon = ELECTRODE,33
 Pokemon = ELECTRODE,33
 #-------------------------------
 [JUGGLER,Vincent]
-LoseText = ...
+LoseText = I dropped everything...
 Pokemon = MAGNEMITE,27
 Pokemon = VOLTORB,33
 Pokemon = MAGNEMITE,32
 #-------------------------------
 [TWINS,Jo AND Zoe]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = VILEPLUME,35
 Pokemon = VICTREEBEL,35
 #-------------------------------
 [BEAUTY,Julia]
-LoseText = ...
+LoseText = Ugh, my hair!
 Pokemon = EXEGGCUTE,32
 Pokemon = PARASECT,35
 #-------------------------------
 [LASS,Michelle]
-LoseText = ...
+LoseText = Hmph. You're kinda good.
 Pokemon = SKIPLOOM,32
 Pokemon = HOPPIP,33
 Pokemon = JUMPLUFF,34
 #-------------------------------
 [PICKNICKER,Tanya]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = EXEGGUTOR,37
 #-------------------------------
 [PICNICKER,Tanya]
-LoseText = ...
+LoseText = My sandwich is ruined AND I lost!
 Pokemon = EXEGGUTOR,37
 #-------------------------------
 [COOLTRAINER_F,Nalla]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = DROWZEE,34
 Pokemon = KADABRA,34
 #-------------------------------
 [COOLTRAINER_F,Kay]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = HYPNO,38
 #-------------------------------
 [COOLTRAINER_F,Kella]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = DROWZEE,31
 Pokemon = DROWZEE,31
 Pokemon = DROWZEE,31
 Pokemon = DROWZEE,31
 #-------------------------------
 [COOLTRAINER_F,Kayger]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = ARBOK,33
 Pokemon = ARBOK,33
 Pokemon = SANDSLASH,33
 #-------------------------------
 [COOLTRAINER_F,Shell]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = SANDSLASH,34
 Pokemon = ARBOK,34
 Pokemon = DROWZEE,34
 Pokemon = HYPNO,34
 #-------------------------------
 [SCIENTIST,Knows]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = NINETALES,38
 Pokemon = ARCANINE,38
 #-------------------------------
 [SCIENTIST,Tut]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = CHARMELEON,34
 Pokemon = GROWLITHE,34
 #-------------------------------
 [SCIENTIST,Roy]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = KOFFING,34
 Pokemon = ELECTRODE,34
 #-------------------------------
 [SCIENTIST,Kenneth]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = KOFFING,34
 Pokemon = KOFFING,35
 Pokemon = WEEZING,38
 #-------------------------------
 [SCIENTIST,Josh]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = QUILAVA,38
 #-------------------------------
 [SCIENTIST,Patrick]
-LoseText = ...
+LoseText = Fascinating. Infuriating, but fascinating.
 Pokemon = MAGCARGO,36
 Pokemon = HOUNDOOM,36
 #-------------------------------
 [POKEMONTRAINER_69,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = ARBOK,85
 Pokemon = NIDOKING,85
 Pokemon = GENGAR,85
 #-------------------------------
 [POKEMONTRAINER_70,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = NIDORANfE,100
 Pokemon = NIDORANmA,100
 Pokemon = NIDORINO,90
 Pokemon = NIDORINA,90
 #-------------------------------
 [POKEMONTRAINER_71,????]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = CHARIZARD,100
 #-------------------------------
 [POKEMONTRAINER_72,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = GOLDUCK,90
 Pokemon = ALAKAZAM,90
 #-------------------------------
 [POKEMONTRAINER_73,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = CHARMELEON,90
 Pokemon = CHARMELEON,90
 Pokemon = CHARMELEON,90
 #-------------------------------
 [POKEMONTRAINER_74,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = NIDORANfE,85
 Pokemon = NIDORINO,86
 Pokemon = NIDOQUEEN,88
 #-------------------------------
 [POKEMONTRAINER_75,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = BUTTERFREE,100
 Pokemon = BEEDRILL,100
 Pokemon = SCYTHER,100
 #-------------------------------
 [POKEMONTRAINER_78,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = GLIGAR,90
 #-------------------------------
 [POKEMONTRAINER_79,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = BLASTOISE,100
 #-------------------------------
 [POKEMONTRAINER_80,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = SNEASEL,90
 Pokemon = FARFETCHD,90
 Pokemon = MAROWAK,90
 #-------------------------------
 [POKEMONTRAINER_81,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = HOUNDOOM,85
 Pokemon = MAGCARGO,85
 Pokemon = TYPHLOSION,85
 #-------------------------------
 [POKEMONTRAINER_82,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = SANDSLASH,90
 #-------------------------------
 [POKEMONTRAINER_83,????]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = MACHAMP,85
 Pokemon = GOLEM,85
 Pokemon = RHYDON,85
@@ -3978,30 +3978,30 @@ Pokemon = DONPHAN,85
 Pokemon = HITMONTOP,85
 #-------------------------------
 [POKEMONTRAINER_84,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = HITMONCHAN,90
 Pokemon = HITMONLEE,90
 Pokemon = MAROWAK,90
 Pokemon = STEELIX,90
 #-------------------------------
 [POKEMONTRAINER_85,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = POLITOED,90
 Pokemon = AZUMARILL,90
 #-------------------------------
 [POKEMONTRAINER_86,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = CHARMELEON,85
 Pokemon = CHARIZARD,90
 #-------------------------------
 [POKEMONTRAINER_87,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = GENGAR,85
 Pokemon = UNOWN,85
 Pokemon = MISDREAVUS,85
 #-------------------------------
 [POKEMONTRAINER_88,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = VENUSAUR,85
 Pokemon = CHARIZARD,85
 Pokemon = BLASTOISE,85
@@ -4010,158 +4010,158 @@ Pokemon = TYPHLOSION,85
 Pokemon = FERALIGATR,85
 #-------------------------------
 [POKEMONTRAINER_89,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = KABUTOPS,85
 Pokemon = OMASTAR,85
 Pokemon = AERODACTYL,85
 #-------------------------------
 [POKEMONTRAINER_91,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = SLOWKING,100
 #-------------------------------
 [POKEMONTRAINER_92,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = FEAROW,85
 Pokemon = PIDGEOT,85
 Pokemon = XATU,85
 #-------------------------------
 [POKEMONTRAINER_93,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = WIGGLYTUFF,100
 #-------------------------------
 [POKEMONTRAINER_94,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = VENUSAUR,100
 #-------------------------------
 [POKEMONTRAINER_95,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = ELECTRODE,90
 Pokemon = ELECTRODE,90
 Pokemon = ELECTRODE,90
 Pokemon = ELECTRODE,90
 #-------------------------------
 [POKEMONTRAINER_96,????]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = VENOMOTH,100
 Pokemon = BUTTERFREE,100
 #-------------------------------
 [POKEMONTRAINER_97,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = FARFETCHD,100
 Pokemon = LOPUNNY,100
 #-------------------------------
 [POKEMONTRAINER_98,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = LUDICOLO,100
 Pokemon = LOUDRED,100
 #-------------------------------
 [POKEMONTRAINER_99,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = VICTREEBEL,100
 #-------------------------------
 [POKEMONTRAINER_100,????]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = SQUIRTLE,100
 Pokemon = SQUIRTLE,100
 Pokemon = BLASTOISE,100
 #-------------------------------
 [POKEMONTRAINER_101,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = TENTACRUEL,100
 #-------------------------------
 [POKEMONTRAINER_102,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = GLOOM,90
 Pokemon = GOLEM,90
 Pokemon = AIPOM,90
 #-------------------------------
 [POKEMONTRAINER_103,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = OMASTAR,90
 Pokemon = STARYU,90
 Pokemon = STARMIE,90
 #-------------------------------
 [POKEMONTRAINER_104,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = PORYGON2,100
 #-------------------------------
 [POKEMONTRAINER_106,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = LUNATONE,90
 Pokemon = SOLROCK,90
 #-------------------------------
 [POKEMONTRAINER_108,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = CHARMELEON,75
 Pokemon = SANDSLASH,75
 Pokemon = GOLDUCK,75
 #-------------------------------
 [POKEMONTRAINER_109,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = PINSIR,80
 Pokemon = HERACROSS,80
 Pokemon = SNEASEL,80
 #-------------------------------
 [POKEMONTRAINER_110,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = GOLDUCK,100
 #-------------------------------
 [POKEMONTRAINER_111,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = DUGTRIO,80
 Pokemon = MAGNETON,80
 Pokemon = DODRIO,80
 #-------------------------------
 [POKEMONTRAINER_112,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = PELIPPER,100
 #-------------------------------
 [POKEMONTRAINER_113,????]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = CHARIZARD,90
 Pokemon = GYARADOS,90
 Pokemon = ALAKAZAM,90
 Pokemon = DONPHAN,90
 #-------------------------------
 [POKEMONTRAINER_114,????]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = NIDOQUEEN,90
 Pokemon = RAPIDASH,90
 Pokemon = SNEASEL,90
 Pokemon = TYRANITAR,90
 #-------------------------------
 [POKEMONTRAINER_115,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = FARFETCHD,85
 Pokemon = SCYTHER,85
 Pokemon = BAYLEEF,85
 Pokemon = POLITOED,85
 #-------------------------------
 [POKEMONTRAINER_116,????]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = MAGMORTAR,100
 #-------------------------------
 [POKEMONTRAINER_117,????]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = FEAROW,100
 #-------------------------------
 [POKEMONTRAINER_118,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = PERSIAN,90
 Pokemon = HOUNDOOM,90
 #-------------------------------
 [POKEMONTRAINER_119,????]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = HAUNTER,100
 Pokemon = MAROWAK,100
 #-------------------------------
 [POKEMONTRAINER_120,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = NIDOQUEEN,100
 Pokemon = TANGELA,100
 #-------------------------------
 [POKEMONTRAINER_121,????]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = ALAKAZAM,100
 Pokemon = POLIWRATH,100
 Pokemon = GENGAR,100
@@ -4169,37 +4169,37 @@ Pokemon = SNORLAX,100
 Pokemon = PORYGON2,100
 #-------------------------------
 [POKEMONTRAINER_122,????]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = IVYSAUR,90
 Pokemon = CHARIZARD,90
 Pokemon = SQUIRTLE,90
 #-------------------------------
 [POKEMONTRAINER_123,????]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = WIGGLYTUFF,100
 Pokemon = LAPRAS,100
 Pokemon = CLEFABLE,90
 #-------------------------------
 [POKEMONTRAINER_126,????]
-LoseText = ...
+LoseText = That was over fast. Too fast.
 Pokemon = SCYTHER,100
 Pokemon = MEGANIUM,100
 Pokemon = SUDOWOODO,100
 #-------------------------------
 [POKEMONTRAINER_127,????]
-LoseText = ...
+LoseText = My team gave it everything. So did yours.
 Pokemon = VICTREEBEL,100
 Pokemon = MAGNETON,100
 Pokemon = ALAKAZAM,100
 #-------------------------------
 [POKEMONTRAINER_128,????]
-LoseText = ...
+LoseText = You're the real deal.
 Pokemon = ELECTRODE,100
 Pokemon = GIRAFARIG,100
 Pokemon = ARCEUS,100
 #-------------------------------
 [POKEMONTRAINER_129,????]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = UNOWN,100
 Pokemon = UNOWN,100
 Pokemon = UNOWN,100
@@ -4208,122 +4208,122 @@ Pokemon = UNOWN,100
 Pokemon = UNOWN,100
 #-------------------------------
 [POKEMONTRAINER_130,????]
-LoseText = ...
+LoseText = I'll get you next time!
 Pokemon = ARCANINE,100
 #-------------------------------
 [POKEMONTRAINER_131,????]
-LoseText = ...
+LoseText = I need to rethink my whole team.
 Pokemon = GRANBULL,100
 Pokemon = HOUNDOOM,100
 Pokemon = TYRANITAR,100
 #-------------------------------
 [POKEMONTRAINER_133,????]
-LoseText = ...
+LoseText = I need to train more...
 Pokemon = RAICHU,100
 Pokemon = LANTURN,100
 #-------------------------------
 [POKEFAN_M,Rex]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = PHANPY,35
 #-------------------------------
 [POKEFAN_M,Allen]
-LoseText = ...
+LoseText = Wow. Okay. Wow.
 Pokemon = TEDDIURSA,35
 #-------------------------------
 [SUPERNERD,Tom]
-LoseText = ...
+LoseText = My calculations were wrong?!
 Pokemon = MAGNEMITE,32
 Pokemon = MAGNEMITE,32
 Pokemon = MAGNEMITE,32
 #-------------------------------
 [BIKER,Sam]
-LoseText = ...
+LoseText = Flat tire. Again.
 Pokemon = GRIMER,34
 Pokemon = MUK,34
 #-------------------------------
 [BIKER,Harris]
-LoseText = ...
+LoseText = Flat tire. Again.
 Pokemon = KOFFING,34
 Pokemon = KOFFING,34
 #-------------------------------
 [BIKER,Zeke]
-LoseText = ...
+LoseText = Flat tire. Again.
 Pokemon = FLAREON,34
 #-------------------------------
 [BIKER,Dwayne]
-LoseText = ...
+LoseText = Flat tire. Again.
 Pokemon = KOFFING,27
 Pokemon = KOFFING,28
 Pokemon = KOFFING,29
 Pokemon = KOFFING,30
 #-------------------------------
 [YOUNGSTER,Danny]
-LoseText = ...
+LoseText = Top percentage... of losers. Ugh.
 Pokemon = JYNX,31
 Pokemon = ELECTABUZZ,31
 Pokemon = MAGMAR,31
 #-------------------------------
 [COOLTRAINER_F,Quinn]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = IVYSAUR,38
 Pokemon = STARMIE,38
 #-------------------------------
 [BUGCATCHER,Rob]
-LoseText = ...
+LoseText = My bugs got squashed...
 Pokemon = BEEDRILL,32
 Pokemon = BUTTERFREE,32
 #-------------------------------
 [BUGCATCHER,Doug]
-LoseText = ...
+LoseText = My bugs got squashed...
 Pokemon = ARIADOS,34
 #-------------------------------
 [BUGCATCHER,Ed]
-LoseText = ...
+LoseText = My bugs got squashed...
 Pokemon = BEEDRILL,30
 Pokemon = BEEDRILL,30
 Pokemon = BEEDRILL,30
 #-------------------------------
 [FIREBREATHER,Otis]
-LoseText = ...
+LoseText = Fizzled out...
 Pokemon = MAGMAR,29
 Pokemon = WEEZING,32
 Pokemon = MAGMAR,29
 #-------------------------------
 [FIREBREATHER,Burt]
-LoseText = ...
+LoseText = Fizzled out...
 Pokemon = KOFFING,32
 Pokemon = SLUGMA,32
 #-------------------------------
 [YOUNGSTER,Warren]
-LoseText = ...
+LoseText = Top percentage... of losers. Ugh.
 Pokemon = FEAROW,35
 #-------------------------------
 [YOUNGSTER,Jimmy]
-LoseText = ...
+LoseText = Top percentage... of losers. Ugh.
 Pokemon = RATICATE,33
 Pokemon = ARBOK,33
 #-------------------------------
 [HIKER,Benjamin]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = DIGLETT,22
 Pokemon = GEODUDE,22
 Pokemon = DUGTRIO,25
 #-------------------------------
 [POKEMANIAC,Shane]
-LoseText = ...
+LoseText = My precious collection!
 Pokemon = NIDORINA,22
 Pokemon = NIDORINO,22
 #-------------------------------
 [FISHERMAN,Tully]
-LoseText = ...
+LoseText = The one that got away... again.
 Pokemon = QWILFISH,25
 #-------------------------------
 [POKEMONTRAINER_23,????]
-LoseText = ...
+LoseText = Wow. Nice battle!
 Pokemon = ARCANINE,100
 #-------------------------------
 [POKEMONTRAINER_71,Mama Red]
-LoseText = ...
+LoseText = Okay, you got me.
 Pokemon = MRMIME,78
 Pokemon = KANGASKHAN,76
 Pokemon = BLISSEY,75
@@ -4332,7 +4332,7 @@ Pokemon = TOGEKISS,74
 Pokemon = GARDEVOIR,75
 #-------------------------------
 [POKEMONTRAINER_77,Red]
-LoseText = ...
+LoseText = You're stronger than you look!
 Pokemon = PIKACHU,88
 Pokemon = SNORLAX,84
 Pokemon = LAPRAS,85
@@ -4341,7 +4341,7 @@ Pokemon = PIDGEOT,87
 Pokemon = KINGLER,90
 #-------------------------------
 [ELITEFOUR_Will,Will,1]
-LoseText = ...
+LoseText = Well... that went badly.
 Pokemon = XATU,80
 Pokemon = EXEGGUTOR,82
 Pokemon = SLOWBRO,81
@@ -4350,7 +4350,7 @@ Pokemon = DEWGONG,84
 Pokemon = BLASTOISE,85
 #-------------------------------
 [ELITEFOUR_Koga,Koga,1]
-LoseText = ...
+LoseText = Hmph. Next time!
 Pokemon = ARIADOS,80
 Pokemon = VENOMOTH,82
 Pokemon = WEEZING,82
@@ -4359,7 +4359,7 @@ Pokemon = QWILFISH,84
 Pokemon = CROBAT,85
 #-------------------------------
 [ELITEFOUR_Bruno,Bruno,1]
-LoseText = ...
+LoseText = Okay, okay, you win!
 Pokemon = HITMONCHAN,83
 Pokemon = HITMONLEE,83
 Pokemon = HITMONTOP,83
@@ -4368,7 +4368,7 @@ Pokemon = DONPHAN,85
 Pokemon = PRIMEAPE,85
 #-------------------------------
 [ELITEFOUR_Karen,Karen,1]
-LoseText = ...
+LoseText = That was a good battle!
 Pokemon = ESPEON,85
 Pokemon = UMBREON,85
 Pokemon = FURRET,85
@@ -4377,7 +4377,7 @@ Pokemon = GENGAR,85
 Pokemon = ALAKAZAM,85
 #-------------------------------
 [CHAMPION_Lance,Lance,2]
-LoseText = ...
+LoseText = You battle like a pro.
 Pokemon = GYARADOS,85
 Pokemon = LAPRAS,85
 Pokemon = CHARIZARD,86
@@ -4386,7 +4386,7 @@ Pokemon = DRAGONITE,87
 Pokemon = TYRANITAR,88
 #-------------------------------
 [POKEMONTRAINER_132,Light]
-LoseText = ...
+LoseText = Not my day. Not my week, either.
 Pokemon = POLIWRATH,85
 Pokemon = RAPIDASH,86
 Pokemon = RAICHU,87
@@ -4395,7 +4395,7 @@ Pokemon = METAGROSS,88
 Pokemon = SUICUNE,89
 #-------------------------------
 [HIKER,Speedy]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = GOLBAT,22
 Pokemon = GOLBAT,22
 Pokemon = GOLBAT,22
@@ -4404,7 +4404,7 @@ Pokemon = GOLBAT,22
 Pokemon = GOLBAT,22
 #-------------------------------
 [HIKER,Spade]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = POLIWHIRL,22
 Pokemon = POLIWHIRL,22
 Pokemon = POLIWHIRL,22
@@ -4413,7 +4413,7 @@ Pokemon = POLIWHIRL,22
 Pokemon = POLIWHIRL,22
 #-------------------------------
 [HIKER,Dukey]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = GRAVELER,22
 Pokemon = GRAVELER,22
 Pokemon = GRAVELER,22
@@ -4422,7 +4422,7 @@ Pokemon = GRAVELER,22
 Pokemon = GRAVELER,22
 #-------------------------------
 [HIKER,Anton]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = MACHOKE,22
 Pokemon = MACHOKE,22
 Pokemon = MACHOKE,22
@@ -4431,7 +4431,7 @@ Pokemon = MACHOKE,22
 Pokemon = MACHOKE,22
 #-------------------------------
 [HIKER,Hektor]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = CHANSEY,22
 Pokemon = CHANSEY,22
 Pokemon = CHANSEY,22
@@ -4440,7 +4440,7 @@ Pokemon = CHANSEY,22
 Pokemon = CHANSEY,22
 #-------------------------------
 [HIKER,Span]
-LoseText = ...
+LoseText = I got rolled!
 Pokemon = HAUNTER,22
 Pokemon = HAUNTER,22
 Pokemon = HAUNTER,22
@@ -4449,9 +4449,685 @@ Pokemon = HAUNTER,22
 Pokemon = HAUNTER,22
 #-------------------------------
 [TEAMROCKETJJ,Jessie&James]
-LoseText = ...
+LoseText = I'm getting demoted for this.
 Pokemon = ARBOK,50
 Pokemon = VICTREEBEL,50
 Pokemon = WEEZING,50
 Pokemon = WOBBUFFET,50
 Pokemon = MEOWTH,50
+#-------------------------------
+[CAMPER,Wes]
+LoseText = I need to train more...
+Pokemon = ARCANINE,44
+Pokemon = URSARING,46
+Pokemon = GOLEM,44
+Pokemon = DONPHAN,46
+Pokemon = NIDOKING,46
+#-------------------------------
+[POKEFAN_F,Lacey]
+LoseText = That was over fast. Too fast.
+Pokemon = BLISSEY,44
+Pokemon = AZUMARILL,48
+Pokemon = WIGGLYTUFF,42
+#-------------------------------
+[BLACKBELT,Hector]
+LoseText = My training... was not enough! OSU!
+Pokemon = HITMONCHAN,44
+Pokemon = HITMONTOP,47
+Pokemon = PRIMEAPE,44
+#-------------------------------
+[FISHERMAN,Yuri]
+LoseText = The one that got away... again.
+Pokemon = POLIWRATH,40
+Pokemon = SEAKING,40
+Pokemon = LANTURN,40
+Pokemon = POLIWRATH,43
+#-------------------------------
+[SUPERNERD,Boone]
+LoseText = My calculations were wrong?!
+Pokemon = ELECTRODE,41
+Pokemon = MAGNETON,44
+Pokemon = PORYGON2,40
+Pokemon = NIDOKING,40
+#-------------------------------
+[PICNICKER,Iris]
+LoseText = My sandwich is ruined AND I lost!
+Pokemon = WIGGLYTUFF,40
+Pokemon = AZUMARILL,40
+Pokemon = GYARADOS,40
+#-------------------------------
+[BIRDKEEPER,Yuri]
+LoseText = My birds got grounded...
+Pokemon = FARFETCHD,44
+Pokemon = NOCTOWL,48
+Pokemon = POLIWRATH,42
+#-------------------------------
+[GENTLEMAN,Nash]
+LoseText = Splendid! A fine victory.
+Pokemon = KANGASKHAN,43
+Pokemon = NIDOKING,43
+#-------------------------------
+[POKEFAN_M,Gavin]
+LoseText = Wow. Nice battle!
+Pokemon = DELIBIRD,43
+Pokemon = FURRET,46
+#-------------------------------
+[BEAUTY,Esme]
+LoseText = Ugh, my hair!
+Pokemon = CLEFABLE,44
+Pokemon = NINETALES,43
+Pokemon = RAPIDASH,43
+#-------------------------------
+[SAILOR,Dale]
+LoseText = Sunk!
+Pokemon = TENTACRUEL,43
+Pokemon = KINGLER,43
+Pokemon = GYARADOS,44
+Pokemon = BUTTERFREE,43
+#-------------------------------
+[TEACHER,Piper]
+LoseText = You get an A+!
+Pokemon = NOCTOWL,42
+Pokemon = BLISSEY,46
+Pokemon = XATU,40
+#-------------------------------
+[BUGCATCHER,Vince]
+LoseText = My bugs got squashed...
+Pokemon = VENOMOTH,43
+Pokemon = LEDIAN,42
+Pokemon = PINSIR,46
+#-------------------------------
+[OFFICER,Tobias]
+LoseText = You're free to go.
+Pokemon = GRANBULL,42
+Pokemon = GROWLITHE,40
+Pokemon = ARCANINE,46
+Pokemon = PRIMEAPE,40
+#-------------------------------
+[BUGCATCHER,Cyrus]
+LoseText = You're the real deal.
+Pokemon = SCYTHER,43
+Pokemon = PINSIR,47
+Pokemon = PRIMEAPE,43
+#-------------------------------
+[SAILOR,Dorian]
+LoseText = Okay, okay, you win!
+Pokemon = GYARADOS,47
+Pokemon = CORSOLA,51
+#-------------------------------
+[POKEMANIAC,Flint]
+LoseText = My precious collection!
+Pokemon = DUNSPARCE,47
+Pokemon = KANGASKHAN,44
+Pokemon = LICKITUNG,50
+#-------------------------------
+[FIREBREATHER,Bram]
+LoseText = Fizzled out...
+Pokemon = ARCANINE,45
+Pokemon = MAGMAR,44
+Pokemon = PRIMEAPE,47
+#-------------------------------
+[POKEFAN_F,Clara]
+LoseText = Not my day. Not my week, either.
+Pokemon = AZUMARILL,46
+Pokemon = FEAROW,45
+#-------------------------------
+[BURGLAR,Wade]
+LoseText = Fine, fine, keep your stuff.
+Pokemon = MAGMAR,44
+Pokemon = NINETALES,48
+Pokemon = WEEZING,43
+#-------------------------------
+[COOLTRAINER_F,Lacey]
+LoseText = Not my day. Not my week, either.
+Pokemon = LAPRAS,45
+Pokemon = ESPEON,41
+Pokemon = NINETALES,42
+Pokemon = GOLDUCK,47
+#-------------------------------
+[PSYCHIC,Vince]
+LoseText = I didn't foresee THAT.
+Pokemon = STARMIE,46
+Pokemon = SLOWBRO,50
+Pokemon = XATU,50
+Pokemon = BEEDRILL,44
+#-------------------------------
+[SWIMMER_F,Dahlia]
+LoseText = I'm all washed up!
+Pokemon = LAPRAS,47
+Pokemon = SEADRA,47
+Pokemon = GYARADOS,50
+#-------------------------------
+[OFFICER,Wade]
+LoseText = That was over fast. Too fast.
+Pokemon = HOUNDOOM,44
+Pokemon = GRANBULL,47
+Pokemon = ARCANINE,44
+#-------------------------------
+[SAILOR,Hugo]
+LoseText = Wow. Nice battle!
+Pokemon = POLIWRATH,46
+Pokemon = KINGLER,50
+Pokemon = BELLOSSOM,51
+#-------------------------------
+[BLACKBELT,Silas]
+LoseText = I need to train more...
+Pokemon = MACHAMP,47
+Pokemon = HITMONTOP,44
+Pokemon = POLIWRATH,44
+Pokemon = HERACROSS,44
+Pokemon = PRIMEAPE,45
+#-------------------------------
+[TEACHER,Amber]
+LoseText = Okay, okay, you win!
+Pokemon = XATU,44
+Pokemon = NOCTOWL,48
+Pokemon = ALAKAZAM,47
+#-------------------------------
+[SUPERNERD,Lars]
+LoseText = You're the real deal.
+Pokemon = MUK,49
+Pokemon = AMPHAROS,47
+#-------------------------------
+[GUITARIST,Xavier]
+LoseText = My strings snapped!
+Pokemon = RAICHU,50
+Pokemon = AMPHAROS,47
+Pokemon = ELECTRODE,55
+Pokemon = MAGNETON,53
+Pokemon = ELECTABUZZ,51
+#-------------------------------
+[BURGLAR,Cliff]
+LoseText = Fine, fine, keep your stuff.
+Pokemon = RAPIDASH,47
+Pokemon = ARCANINE,49
+Pokemon = MAGNETON,44
+#-------------------------------
+[LASS,Juno]
+LoseText = Hmph. You're kinda good.
+Pokemon = GRANBULL,49
+Pokemon = AZUMARILL,52
+Pokemon = KINGLER,53
+#-------------------------------
+[SAGE,Dax]
+LoseText = You walk the path well.
+Pokemon = NOCTOWL,50
+Pokemon = GENGAR,47
+Pokemon = BELLOSSOM,51
+#-------------------------------
+[POKEFAN_F,Vera]
+LoseText = That was over fast. Too fast.
+Pokemon = PERSIAN,49
+Pokemon = RAICHU,51
+Pokemon = GOLDUCK,45
+#-------------------------------
+[SCIENTIST,Victor]
+LoseText = Fascinating. Infuriating, but fascinating.
+Pokemon = PORYGON2,51
+Pokemon = WEEZING,56
+Pokemon = MUK,54
+#-------------------------------
+[GUITARIST,Bram]
+LoseText = My strings snapped!
+Pokemon = JOLTEON,47
+Pokemon = TENTACRUEL,45
+#-------------------------------
+[SUPERNERD,Cody]
+LoseText = My calculations were wrong?!
+Pokemon = MAGNETON,47
+Pokemon = AMPHAROS,47
+Pokemon = WEEZING,50
+Pokemon = FEAROW,51
+#-------------------------------
+[POKEFAN_M,Kip]
+LoseText = Not my day. Not my week, either.
+Pokemon = CLEFABLE,50
+Pokemon = GRANBULL,55
+Pokemon = AZUMARILL,52
+#-------------------------------
+[CAMPER,Thane]
+LoseText = You're the real deal.
+Pokemon = ARCANINE,50
+Pokemon = URSARING,46
+#-------------------------------
+[PSYCHIC,Quinn]
+LoseText = I didn't foresee THAT.
+Pokemon = SLOWBRO,48
+Pokemon = ALAKAZAM,49
+#-------------------------------
+[SAILOR,Cody]
+LoseText = Sunk!
+Pokemon = KINGLER,46
+Pokemon = MACHOKE,47
+Pokemon = MANTINE,49
+#-------------------------------
+[OFFICER,Vince]
+LoseText = You're free to go.
+Pokemon = HOUNDOOM,49
+Pokemon = GROWLITHE,48
+Pokemon = GRANBULL,51
+#-------------------------------
+[KIMONOGIRL,Holly]
+LoseText = What a beautiful battle.
+Pokemon = UMBREON,46
+Pokemon = ESPEON,50
+Pokemon = FLAREON,46
+Pokemon = VAPOREON,49
+#-------------------------------
+[BEAUTY,Luna]
+LoseText = Ugh, my hair!
+Pokemon = BELLOSSOM,48
+Pokemon = CLEFABLE,50
+Pokemon = RAPIDASH,50
+Pokemon = STARMIE,50
+Pokemon = NINETALES,46
+#-------------------------------
+[SAILOR,Owen]
+LoseText = Okay, okay, you win!
+Pokemon = KINGLER,49
+Pokemon = MACHOKE,46
+#-------------------------------
+[TEACHER,Sable]
+LoseText = You get an A+!
+Pokemon = SLOWKING,48
+Pokemon = BLISSEY,46
+Pokemon = NOCTOWL,51
+#-------------------------------
+[BIKER,Silas]
+LoseText = Flat tire. Again.
+Pokemon = ARBOK,52
+Pokemon = GOLBAT,54
+Pokemon = MAGMAR,54
+Pokemon = TAUROS,52
+#-------------------------------
+[BIKER,Emmett]
+LoseText = Flat tire. Again.
+Pokemon = ARBOK,54
+Pokemon = MUK,52
+Pokemon = RATICATE,57
+#-------------------------------
+[COOLTRAINER_M,Kip]
+LoseText = I need to train more...
+Pokemon = SCIZOR,51
+Pokemon = NIDOKING,54
+Pokemon = DODRIO,53
+#-------------------------------
+[SWIMMER_F,Lena]
+LoseText = I'm all washed up!
+Pokemon = GOLDUCK,48
+Pokemon = CLOYSTER,49
+Pokemon = LAPRAS,51
+Pokemon = GENGAR,49
+#-------------------------------
+[FISHERMAN,Silas]
+LoseText = The one that got away... again.
+Pokemon = KINGLER,51
+Pokemon = OCTILLERY,50
+Pokemon = QWILFISH,55
+Pokemon = GYARADOS,49
+#-------------------------------
+[FISHERMAN,Milo]
+LoseText = Wow. Nice battle!
+Pokemon = SEAKING,48
+Pokemon = GYARADOS,52
+Pokemon = GYARADOS,45
+#-------------------------------
+[POKEMANIAC,Dax]
+LoseText = My precious collection!
+Pokemon = LICKITUNG,51
+Pokemon = NIDOKING,52
+Pokemon = TENTACRUEL,47
+#-------------------------------
+[SWIMMER_F,Odette]
+LoseText = I'm all washed up!
+Pokemon = AZUMARILL,51
+Pokemon = SEADRA,49
+Pokemon = STARMIE,51
+#-------------------------------
+[FISHERMAN,Wade]
+LoseText = The one that got away... again.
+Pokemon = LANTURN,53
+Pokemon = SEAKING,56
+Pokemon = QWILFISH,56
+#-------------------------------
+[BLACKBELT,Zane]
+LoseText = My training... was not enough! OSU!
+Pokemon = MACHAMP,50
+Pokemon = HITMONLEE,52
+Pokemon = HITMONTOP,47
+Pokemon = HERACROSS,51
+#-------------------------------
+[MEDIUM,Mila]
+LoseText = The spirits are laughing at me...
+Pokemon = GENGAR,53
+Pokemon = GYARADOS,56
+#-------------------------------
+[JUGGLER,Isaac]
+LoseText = I dropped everything...
+Pokemon = MRMIME,47
+Pokemon = JYNX,42
+Pokemon = PERSIAN,45
+#-------------------------------
+[TEACHER,Mila]
+LoseText = You get an A+!
+Pokemon = XATU,45
+Pokemon = ALAKAZAM,50
+Pokemon = PIDGEOT,44
+#-------------------------------
+[MEDIUM,Gemma]
+LoseText = The spirits are laughing at me...
+Pokemon = HYPNO,49
+Pokemon = SLOWKING,49
+Pokemon = GENGAR,49
+Pokemon = NOCTOWL,46
+Pokemon = MISDREAVUS,51
+#-------------------------------
+[BIRDKEEPER,Cyrus]
+LoseText = My birds got grounded...
+Pokemon = FEAROW,48
+Pokemon = PIDGEOT,43
+Pokemon = FARFETCHD,43
+Pokemon = FEAROW,47
+#-------------------------------
+[SUPERNERD,Gavin]
+LoseText = My calculations were wrong?!
+Pokemon = MAGNETON,50
+Pokemon = AMPHAROS,50
+Pokemon = MUK,49
+#-------------------------------
+[BLACKBELT,Hank]
+LoseText = My training... was not enough! OSU!
+Pokemon = POLIWRATH,47
+Pokemon = HITMONTOP,49
+Pokemon = PRIMEAPE,48
+Pokemon = HITMONLEE,50
+#-------------------------------
+[MEDIUM,Sable]
+LoseText = The spirits are laughing at me...
+Pokemon = MISDREAVUS,51
+Pokemon = HYPNO,47
+Pokemon = SLOWKING,51
+Pokemon = HAUNTER,53
+Pokemon = GENGAR,53
+#-------------------------------
+[POKEFAN_F,Kelsey]
+LoseText = Not my day. Not my week, either.
+Pokemon = BLISSEY,51
+Pokemon = RAICHU,54
+Pokemon = PERSIAN,47
+#-------------------------------
+[YOUNGSTER,Nash]
+LoseText = Top percentage... of losers. Ugh.
+Pokemon = ARBOK,50
+Pokemon = NIDOKING,45
+Pokemon = PRIMEAPE,46
+Pokemon = URSARING,53
+Pokemon = RATICATE,50
+#-------------------------------
+[POKEFAN_F,Esme]
+LoseText = Okay, okay, you win!
+Pokemon = BLISSEY,53
+Pokemon = WIGGLYTUFF,52
+Pokemon = CLEFABLE,53
+#-------------------------------
+[LASS,Violet]
+LoseText = Hmph. You're kinda good.
+Pokemon = PERSIAN,52
+Pokemon = WIGGLYTUFF,53
+Pokemon = BELLOSSOM,50
+Pokemon = ARBOK,55
+#-------------------------------
+[CAMPER,Nash]
+LoseText = You're the real deal.
+Pokemon = PRIMEAPE,53
+Pokemon = NIDOKING,53
+Pokemon = GOLEM,55
+#-------------------------------
+[FIREBREATHER,Isaac]
+LoseText = Fizzled out...
+Pokemon = HOUNDOOM,55
+Pokemon = RAPIDASH,52
+Pokemon = WEEZING,58
+#-------------------------------
+[POKEMANIAC,Hector]
+LoseText = My precious collection!
+Pokemon = SLOWKING,52
+Pokemon = KANGASKHAN,49
+Pokemon = RHYDON,53
+Pokemon = TYRANITAR,55
+#-------------------------------
+[JUGGLER,Basil]
+LoseText = I dropped everything...
+Pokemon = ELECTRODE,51
+Pokemon = MRMIME,48
+Pokemon = MAGNETON,53
+Pokemon = GENGAR,53
+Pokemon = ARBOK,50
+#-------------------------------
+[BIKER,Luca]
+LoseText = Flat tire. Again.
+Pokemon = GOLBAT,54
+Pokemon = HOUNDOOM,50
+Pokemon = TAUROS,54
+Pokemon = DITTO,58
+#-------------------------------
+[COOLTRAINER_M,Felix]
+LoseText = I need to train more...
+Pokemon = KANGASKHAN,51
+Pokemon = SCIZOR,54
+Pokemon = GYARADOS,52
+Pokemon = JOLTEON,46
+Pokemon = RATICATE,56
+#-------------------------------
+[CAMPER,Bram]
+LoseText = Wow. Nice battle!
+Pokemon = GOLEM,53
+Pokemon = SANDSLASH,51
+Pokemon = DODRIO,52
+#-------------------------------
+[SWIMMER_F,Sienna]
+LoseText = I'm all washed up!
+Pokemon = GOLDUCK,56
+Pokemon = LAPRAS,55
+#-------------------------------
+[BIKER,Nash]
+LoseText = Flat tire. Again.
+Pokemon = HOUNDOOM,54
+Pokemon = MAGMAR,53
+Pokemon = WEEZING,55
+#-------------------------------
+[BIKER,Kip]
+LoseText = That was over fast. Too fast.
+Pokemon = ARBOK,56
+Pokemon = MUK,58
+Pokemon = WEEZING,59
+#-------------------------------
+[COOLTRAINER_M,Kurt]
+LoseText = You're the real deal.
+Pokemon = TYRANITAR,55
+Pokemon = STEELIX,55
+Pokemon = KANGASKHAN,57
+Pokemon = FEAROW,53
+#-------------------------------
+[BIRDKEEPER,Kurt]
+LoseText = My birds got grounded...
+Pokemon = FEAROW,56
+Pokemon = MURKROW,56
+Pokemon = DITTO,53
+#-------------------------------
+[SWIMMER_M,Milo]
+LoseText = Glub glub...
+Pokemon = CLOYSTER,56
+Pokemon = GOLDUCK,60
+Pokemon = STARMIE,56
+Pokemon = MANTINE,56
+#-------------------------------
+[SWIMMER_M,Lars]
+LoseText = Glub glub...
+Pokemon = GOLDUCK,55
+Pokemon = MANTINE,53
+Pokemon = KINGDRA,52
+Pokemon = SEADRA,54
+#-------------------------------
+[SWIMMER_F,Kate]
+LoseText = That was over fast. Too fast.
+Pokemon = SEAKING,56
+Pokemon = GOLDUCK,53
+Pokemon = DEWGONG,54
+#-------------------------------
+[SWIMMER_M,Owen]
+LoseText = Glub glub...
+Pokemon = SEADRA,55
+Pokemon = QUAGSIRE,53
+Pokemon = STARMIE,57
+#-------------------------------
+[SWIMMER_M,Kurt]
+LoseText = Glub glub...
+Pokemon = CLOYSTER,55
+Pokemon = GOLDUCK,53
+Pokemon = TENTACRUEL,56
+#-------------------------------
+[SWIMMER_F,Mabel]
+LoseText = Wow. Nice battle!
+Pokemon = STARMIE,56
+Pokemon = DEWGONG,55
+#-------------------------------
+[SWIMMER_M,Isaac]
+LoseText = Not my day. Not my week, either.
+Pokemon = SEADRA,56
+Pokemon = TENTACRUEL,55
+#-------------------------------
+[SWIMMER_M,Percy]
+LoseText = Glub glub...
+Pokemon = MANTINE,56
+Pokemon = GOLDUCK,53
+Pokemon = CLOYSTER,57
+Pokemon = SEADRA,59
+#-------------------------------
+[SWIMMER_F,Amber]
+LoseText = I'm all washed up!
+Pokemon = LAPRAS,56
+Pokemon = AZUMARILL,54
+Pokemon = STARMIE,58
+Pokemon = GYARADOS,52
+#-------------------------------
+[SCIENTIST,Lars]
+LoseText = Fascinating. Infuriating, but fascinating.
+Pokemon = MAGNETON,47
+Pokemon = PORYGON2,48
+Pokemon = CLEFABLE,45
+#-------------------------------
+[POKEMANIAC,Dale]
+LoseText = My precious collection!
+Pokemon = DUNSPARCE,47
+Pokemon = LICKITUNG,50
+Pokemon = CLEFABLE,47
+#-------------------------------
+[HIKER,Knox]
+LoseText = I got rolled!
+Pokemon = MACHOKE,46
+Pokemon = GRAVELER,42
+Pokemon = ONIX,45
+#-------------------------------
+[SUPERNERD,Owen]
+LoseText = My calculations were wrong?!
+Pokemon = AMPHAROS,46
+Pokemon = ELECTRODE,45
+#-------------------------------
+[PSYCHIC,Fritz]
+LoseText = I didn't foresee THAT.
+Pokemon = HYPNO,47
+Pokemon = SLOWKING,52
+Pokemon = STARMIE,49
+Pokemon = XATU,42
+#-------------------------------
+[SUPERNERD,Ezra]
+LoseText = Okay, okay, you win!
+Pokemon = MUK,48
+Pokemon = MAGNETON,46
+Pokemon = LANTURN,45
+Pokemon = AMPHAROS,48
+Pokemon = PORYGON2,50
+#-------------------------------
+[HIKER,Reid]
+LoseText = I got rolled!
+Pokemon = MACHOKE,51
+Pokemon = ONIX,50
+Pokemon = SANDSLASH,54
+#-------------------------------
+[POKEMANIAC,Luca]
+LoseText = My precious collection!
+Pokemon = SLOWKING,52
+Pokemon = DUNSPARCE,53
+Pokemon = NIDOKING,50
+Pokemon = MAROWAK,55
+#-------------------------------
+[SUPERNERD,Victor]
+LoseText = I need to train more...
+Pokemon = WEEZING,49
+Pokemon = PORYGON2,46
+#-------------------------------
+[HIKER,Thane]
+LoseText = I got rolled!
+Pokemon = GOLEM,51
+Pokemon = RHYDON,52
+Pokemon = ONIX,54
+#-------------------------------
+[BLACKBELT,Gavin]
+LoseText = My training... was not enough! OSU!
+Pokemon = PRIMEAPE,52
+Pokemon = HITMONCHAN,49
+Pokemon = HITMONLEE,50
+Pokemon = HERACROSS,53
+#-------------------------------
+[SUPERNERD,Gus]
+LoseText = My calculations were wrong?!
+Pokemon = PORYGON2,53
+Pokemon = MAGNETON,51
+Pokemon = AMPHAROS,52
+Pokemon = RHYDON,55
+#-------------------------------
+[BURGLAR,Mack]
+LoseText = Fine, fine, keep your stuff.
+Pokemon = RAPIDASH,55
+Pokemon = MAGMAR,53
+Pokemon = ONIX,57
+#-------------------------------
+[POKEMANIAC,Gavin]
+LoseText = Not my day. Not my week, either.
+Pokemon = MAROWAK,55
+Pokemon = DUNSPARCE,50
+Pokemon = KANGASKHAN,52
+Pokemon = GOLEM,50
+#-------------------------------
+[SUPERNERD,Grant]
+LoseText = Okay, okay, you win!
+Pokemon = AMPHAROS,56
+Pokemon = PORYGON2,53
+Pokemon = MUK,55
+Pokemon = ONIX,58
+#-------------------------------
+[SCIENTIST,Rowan]
+LoseText = Fascinating. Infuriating, but fascinating.
+Pokemon = PORYGON2,56
+Pokemon = ELECTRODE,56
+Pokemon = CROBAT,53
+#-------------------------------
+[SCIENTIST,Quinn]
+LoseText = Fascinating. Infuriating, but fascinating.
+Pokemon = ELECTRODE,56
+Pokemon = MAGNETON,55
+Pokemon = MUK,55
+Pokemon = WEEZING,58
+#-------------------------------
+[BLACKBELT,Yuri]
+LoseText = My training... was not enough! OSU!
+Pokemon = HERACROSS,56
+Pokemon = HITMONTOP,52
+Pokemon = SANDSLASH,57
+#-------------------------------
+[COOLTRAINER_F,Eve]
+LoseText = I need to train more...
+Pokemon = GIRAFARIG,55
+Pokemon = VAPOREON,60
+Pokemon = CLEFABLE,55

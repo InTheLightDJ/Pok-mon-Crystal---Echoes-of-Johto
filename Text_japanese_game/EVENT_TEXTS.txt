@@ -3446,40 +3446,40 @@ You Found the rockets potions!
 ロケットだんの キズぐすりを みつけた!
 #-------------------------------
 [Map103]
-What are these creatures?
-この いきものたちは なに?
-(he faded from this world passing through you as he did)
-(かれは きみを すりぬけて この せかいから きえていった)
 Rattata use Tackle!
 コラッタ たいあたり!
 Pidgy use growl!
 ポッポ なきごえ!
+What are these creatures?
+この いきものたちは なに?
+(he faded from this world passing through you as he did)
+(かれは きみを すりぬけて この せかいから きえていった)
 Rattata is focused on the fight!
 コラッタは たたかいに しゅうちゅう している!
-Gonna get another big win!
-また おおきな しょうりを いただくぜ!
 \PN this is horrible!
 \PN たいへんだ!
 Someone broke into my lab and took one of my prized pokemon!
 だれかが けんきゅうじょに しのびこんで だいじな ポケモンを ぬすんだんだ!
 Please hurry back here ASAP and keep an eye out for someone with red hair!
 いますぐ もどってきて! それと あかい かみの ひとに きを つけて!
+Gonna get another big win!
+また おおきな しょうりを いただくぜ!
 I wont lose twice!
 2どは まけないぞ!
 Hi! I like shorts! They're comfy and easy to wear!
 やあ! ぼく たんパンが すき! はきやすくて らくちん なんだ!
 Im on a real bad losing streak!
 ひどい れんぱい ちゅうだ!
+I love my Pokemon!
+ぼくの ポケモン だいすき!
+I caught jigglypuff north of route 29!
+29ばんどうろの きたで プリンを つかまえたよ!
 It's a fruit-bearing tree.
 みの なる きだ。
 Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
-I love my Pokemon!
-ぼくの ポケモン だいすき!
-I caught jigglypuff north of route 29!
-29ばんどうろの きたで プリンを つかまえたよ!
 I love this song, Whats it called?
 この きょく すき! なんて いう きょく?
 My buddies in a high stakes battle over there!
@@ -3796,26 +3796,30 @@ Careful this place has strong members!
 きを つけよ。 ここには つよい ものが おる!
 #-------------------------------
 [Map115]
-Ill duel you kid!
-デュエルしようぜ こぞう!
-I couldnt beat Falkner so I came out here to train!
-ハヤトに かてなかったから ここで しゅぎょう してるんだ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
-I bet theres a way to remove that tree over there!
-あそこの きを どかす ほうほうが きっと あるはず!
 Trainers must fight if their eyes lock!
 めと めが あったら トレーナーは たたかわなきゃ!
 Well if your up for a rematch then so am I!
 さいせんしたいなら おれも うけて たつぜ!
 Its a rule that trainers must fight!
 トレーナーは たたかうのが きまり!
+I couldnt beat Falkner so I came out here to train!
+ハヤトに かてなかったから ここで しゅぎょう してるんだ!
+You want a rematch? Ok lets go!
+さいせんか? よし やろう!
+I bet theres a way to remove that tree over there!
+あそこの きを どかす ほうほうが きっと あるはず!
+Ill duel you kid!
+デュエルしようぜ こぞう!
 Hey I came up here to get away from the battles for a bit!
 バトルから すこし はなれたくて ここに きたんだ!
 If you ever need a break and want to escape from a wild battle use this TM!
 やすみたくて やせいの バトルから にげたい ときは この わざマシンを つかって!
-This is my favorite club!
-ここは わたしの おきにいりの クラブ!
+I just stopped at the pokecenter so Im ready!
+ポケモンセンターに よったから じゅんびは ばっちり!
+Theres an old fisherman in the pokecenter!
+ポケモンセンターに つりの じいさんが いるよ!
+I dont even want to fight when a grove like this is playing!
+こんな ノリの きょくが ながれてたら たたかう きも おきないよ!
 Hey I notice your a trainer!
 おや きみは トレーナー だね!
 There is currently an issue in Azalea town so you should go fight falkner first!
@@ -3824,12 +3828,8 @@ Is that falkners badge?
 それは ハヤトの バッジ?
 Well you have earned my respect im sure you can handle yourselves now!
 きみは みとめるよ。 もう じぶんたちで だいじょうぶ だね!
-I just stopped at the pokecenter so Im ready!
-ポケモンセンターに よったから じゅんびは ばっちり!
-Theres an old fisherman in the pokecenter!
-ポケモンセンターに つりの じいさんが いるよ!
-I dont even want to fight when a grove like this is playing!
-こんな ノリの きょくが ながれてたら たたかう きも おきないよ!
+This is my favorite club!
+ここは わたしの おきにいりの クラブ!
 (It Speaks into your mind)
 (こころの なかに はなしかけてくる)
 *I Have been traveling the world collecting cards like you do pokemon*
@@ -3842,12 +3842,14 @@ Haha with this new card Im even stronger!
 はは この あたらしい カードで もっと つよく なったぞ!
 Then Stop Following Me!
 なら ついてくるな!
-Im the head of this club! Lets have a battle!
-わたしが この クラブの リーダー! バトルしよう!
 Wait you beat Falkner! I must test you!
 まって ハヤトに かったのか! ためさせて もらう!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
 Wow I cannot believe you beat Falkner!
 わあ ハヤトに かった なんて しんじられない!
+Im the head of this club! Lets have a battle!
+わたしが この クラブの リーダー! バトルしよう!
 Hey your a member of the club?
 おや きみも クラブの メンバー?
 Ok welcome to this place...
@@ -3856,18 +3858,22 @@ Your not a member so I cant let you up here!
 メンバーじゃ ないから ここには とおせないよ!
 No one catches fish as big as I do!
 わしほど おおきな さかなを つる ものは おらん!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
 Ok my fish was pretty small...
 まあ わしの さかなは けっこう ちいさかった…
 Ah so we have a younger member here! ok ill battle you!
 ほう わかい メンバーが おるな! よし あいてを しよう!
-When you get old like me you stop wanting to see pokemon battle all the time.
-わしみたいに としを とると いつも ポケモンバトルを みたいとは おもわなく なるんじゃ。
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 Oh? I'm on the phone... What a battle? Ok!
 あら? でんわ ちゅう… なに バトル? いいわよ!
 Oh? I'm on the phone... What a rematch? Ok!
 あら? でんわ ちゅう… なに さいせん? いいわよ!
 Let me finish my call now!
 でんわを おわらせて くれる?
+When you get old like me you stop wanting to see pokemon battle all the time.
+わしみたいに としを とると いつも ポケモンバトルを みたいとは おもわなく なるんじゃ。
 Hi im Frieda of friday!
 やあ わたしは きんようびの フリーダ!
 Please accept this gift!
@@ -4150,8 +4156,8 @@ Were on the look out for a criminal!
 はんにんを さがして いるんだ!
 Im on duty right now!
 いまは きんむ ちゅうだ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+Not my day. Not my week, either.
+きょうは ついてない。 こんしゅうも ずっと。
 I might need to take them back to the daycare!
 そだてやに つれて いかなきゃ かも!
 Oh man what a grove! Where is it comming from!
@@ -4160,10 +4166,14 @@ Oh man what a grove! Where is it comming from!
 (かのじょは きみを すりぬけて この せかいから きえていった)
 Get ready for a fight!
 たたかう じゅんびを しろ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Goldenrod is just ahead!
 この さきが コガネシティ!
 Did you come through Ilex forrest?
 ウバメのもりを とおってきたの?
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
 Maybe I should take my pokemon to the daycare!
 ポケモンを そだてやに つれて いこうかな!
 Hmm the other day I was out here and wow what do you know an egg!
@@ -4228,12 +4238,18 @@ A Loss is a Loss...
 まけは まけ…
 It was a good fight!
 いい たたかい だった!
+Rematch? You bet!
+さいせん? もちろん!
 Im more of a fan than a fighter.
 ぼくは たたかうより おうえん する ほう。
 Ok then Ill keep it!
 じゃあ ぼくが もらっておくよ!
 Well I thought we couldnt lose...
 まけるはず ないと おもったのに…
+Sandwiches later. Battle now!
+サンドイッチは あと! いまは しょうぶ!
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
 Im just here to enjoy the day!
 いちにちを たのしみに きただけ!
 Have you played the bug contest yet?
@@ -4242,6 +4258,8 @@ I hear theres a guy there that is cataloging all the bugs and will give a really
 むしを ぜんぶ きろく してる ひとが いて てつだうと いい どうぐを くれるんだって!
 I just got my pokemon back from the daycare!
 そだてやから ポケモンを ひきとった ところ!
+Let's run it back!
+もう いっかい やろう!
 YES
 はい
 NO
@@ -4394,8 +4412,8 @@ No
 \sign[ui_sign]みてい!
 Kekekekeke!
 ケケケケケ!
-(she faded from this world passing through you as she did)
-(かのじょは きみを すりぬけて この せかいから きえていった)
+(he faded from this world passing through you as he did)
+(かれは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
 [Map129]
 You wont beat this gym!
@@ -4404,6 +4422,10 @@ You wont win this twice!
 2どは かたせない!
 Good job watch out for our leaders miltank!
 よくやったね。 リーダーの ミルタンクに きを つけて!
+This gym's toughest trainer is me. Well, after the Leader.
+この ジムで いちばん てごわいのは わたし。 まあ リーダーの つぎだけど。
+I'll get you next time!
+つぎは かってやる!
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -4436,6 +4458,10 @@ Here, I suppose you get this TM too...
 はい この わざマシンも あげなあかんのやろ…
 That move is Rollout, its how I always win!
 その わざは ころがる。 うちは いつも これで かつねん!
+You want a badge? Earn it!
+バッジが ほしい? じぶんの ちからで てにいれな!
+You're stronger than you look!
+みかけより つよいね!
 Yes
 はい
 No
@@ -4554,10 +4580,10 @@ Your about to catch these hands!
 この こぶしを くらいな!
 Your on a roll.
 ちょうしが いいね。
-Get ready for a fight!
-たたかう じゅんびを しろ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+You interrupted my picnic! That means battle!
+ピクニックの じゃまを したな! つまり しょうぶ だ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Its a great day to be alive!
 いきてて よかった って おもえる ひ だ!
 Where did sonic go?
@@ -4580,6 +4606,8 @@ My girlfriend wanted to dance rather than question why music was playing!
 かのじょは なんで おんがくが ながれてるのか より おどりたかった みたい!
 Let our fight soar to new heights!
 わたしたちの たたかいを たかく まいあがらせよう!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
 Wow I cannot believe you beat Falkner!
 わあ ハヤトに かった なんて しんじられない!
 I cant rely on my boyfriend!
@@ -4600,10 +4628,14 @@ Were on the look out for a criminal!
 はんにんを さがして いるんだ!
 Im on duty right now!
 いまは きんむ ちゅうだ!
+That was over fast. Too fast.
+あっというまに おわった。 はやすぎる。
 I guess your not that suspicious.
 そんなに あやしく ないみたいね。
 I just caught a new pokemon!
 あたらしい ポケモンを つかまえた ところ!
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 Aw man your really good!
 うわ きみ ほんとに つよいね!
 #-------------------------------
@@ -4636,10 +4668,10 @@ If you go south you will end up in the mysterious ruins of Alph!
 みなみへ いくと ふしぎな アルフのいせきに でるよ!
 What a strange place!
 ふしぎな ところね!
-Get ready for a fight!
-たたかう じゅんびを しろ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+Battle me! It counts as homework!
+しょうぶして! しゅくだいの かわりに なるの!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 I cant believe I lost!
 まけた なんて しんじられない!
 I cant stop!!!
@@ -4650,6 +4682,10 @@ Spray the tree?
 きに みずを かける?
 I can already see the victor!
 しょうしゃは もう みえてるぜ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+I'm telling everyone I almost won.
+みんなに あと ちょっとで かてたって いっとこ。
 Wow what a song Is this how you win?
 わあ すごい きょく。 これが かつ ひけつ?
 Yes
@@ -4666,20 +4702,24 @@ Come find me on Sundays!
 にちようびに また あいに きてね!
 We will fight you!
 わたしたちが あいてよ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 I cant believe we lost!
 まけた なんて しんじられない!
 I can already see the victor!
 しょうしゃは もう みえてるぜ!
-I cant believe I lost!
-まけた なんて しんじられない!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
+Minigame Jack ran past me earlier. Winked at my Pokemon. My POKEMON.
+さっき ミニゲームジャックが はしって いった。 わたしの ポケモンに ウインクして。 わたしの ポケモンに だよ。
 It's a fruit-bearing tree.
 みの なる きだ。
 Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 I dont know how to return!
 かえりかたが わからない!
 (she faded from this world passin through you as she did)
@@ -4728,8 +4768,8 @@ No
 [Map135]
 Ew get away!
 うわ あっちへ いって!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
 Im too pretty for you!
 わたしは あなたには きれいすぎるの!
 Im not a pokemon!
@@ -4738,12 +4778,14 @@ Im not a pokemon!
 (かのじょは きみを すりぬけて この せかいから きえていった)
 Get ready for some birds!
 とりポケモンの じゅんびは いい?
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 Birds of a feather flock togther!
 るいは ともを よぶ!
 You wont win!
 かたせない!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 Im gonna beat you next time!
 こんどは かってやる!
 It's a fruit-bearing tree.
@@ -4752,14 +4794,20 @@ Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
 Too many boys come here!
 ここは おとこのこが おおすぎ!
+Rematch? You bet!
+さいせん? もちろん!
 Boys always give me stuff!
 おとこのこって いつも なにか くれるの!
 Wow what a jam keep it playing!
 わあ いい ノリ! ながしつづけて!
 Get ready to fight a man of the sea!
 うみの おとこと たたかう じゅんびは いいか!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
 Im not really a sailor any more...
 もう ほんとうは ふなのりじゃ ないんだけどな…
 Wow who made this song?
@@ -4782,12 +4830,14 @@ Then Stop Following Me!
 なら ついてくるな!
 I traveld a long way to get here!
 ながい たびを して ここまで きたよ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+Let's run it back!
+もう いっかい やろう!
 But my journey has only begun!
 でも ぼくの たびは まだ はじまった ばかり!
 Get ready to fight a man of the sea!
 うみの おとこと たたかう じゅんびは いいか!
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 Your close to my home town!
 ぼくの ふるさとの ちかくだね!
 Bangger Beat Bro!
@@ -4798,12 +4848,14 @@ Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 It looks like Miltank wants to fight!
 ミルタンクが たたかいたそうに している!
 I cannot lose!
 まける わけには いかない!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 My cheatin... I mean Psycic powers didnt help...
 わたしの イカサマ… いえ エスパーの ちからも やくに たたなかった…
 This must be sonics home world!
@@ -4812,6 +4864,8 @@ This must be sonics home world!
 (かれは きみを すりぬけて この せかいから きえていった)
 I love Pikachu!
 ピカチュウ だいすき!
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
 Woah is that a Pikachu? Here take this!
 わあ それ ピカチュウ? はい これ あげる!
 If only you had a Pikachu with you...
@@ -4882,20 +4936,26 @@ No
 [Map140]
 Im so good at swimming Its like I was born at in the sea!
 およぐのが とくいで うみで うまれた みたい!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Ill need an HM for walking if I keep swimming like this!
 このまま およいでたら あるく ための ひでんマシンが ひつように なっちゃう!
 The water pokemon ar less abundant than I had hoped!
 おもってたより みずポケモンが すくない!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
 Just keep swimming, Just keep swimming!
 とにかく およげ およげ!
 I am the swim champion!
 わたしは すいえいの チャンピオン!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 You hurt my water pokemon!
 わたしの みずポケモンを いじめたな!
 I love water pokemon!
 みずポケモンが だいすき!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 Do you know Misty? she is my idol!
 カスミさん しってる? わたしの あこがれ なの!
 Hi im Monica of Monday!
@@ -4908,32 +4968,42 @@ Come find me on Mondays!
 [Map142]
 I got a rare pokemon!
 めずらしい ポケモンを ゲットした!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
 But its not that strong!
 でも あんまり つよくない!
 Im lost!
 まいごに なっちゃった!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
 Right just leave not like i need help or anything!
 そう ほっといて いいよ。 たすけなんて いらないし!
 Theres a switch here, do you press it?
 スイッチが ある。 おす?
 Deltaray would be proud of you!
 デルタレイも きみを ほこりに おもうよ!
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 I am the swim champion!
 わたしは すいえいの チャンピオン!
 You hurt my water pokemon!
 わたしの みずポケモンを いじめたな!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
 (It sounded like it said Grovyle?)
 (ジュプトル と いった ような きがした?)
 (it faded from this world passin through you as it did)
 (それは きみを すりぬけて この せかいから きえていった)
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
 Do you hear that strange song?
 あの ふしぎな うたが きこえる?
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 I swear I hear a song comming from the caves!
 ぜったい どうくつから うたが きこえるよ!
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 (It Speaks into your mind)
 (こころの なかに はなしかけてくる)
 *I Have been traveling the world collecting cards like you do pokemon*
@@ -4948,10 +5018,14 @@ Then Stop Following Me!
 なら ついてくるな!
 You must be a good swimmer to make it here!
 ここまで くるなんて およぎが うまいんだね!
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
 I guess your cheating and riding a pokemon!
 ずるして ポケモンに のってるんでしょ!
 What happens when Magikarp evolve?
 コイキングが しんかすると どうなるの?
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
 I guess you still end up losing
 けっきょく まけるんだな
 Yes
@@ -4998,8 +5072,8 @@ How did we get here... we were in the hype ebola rhyme chamber...
 (かれは きみを すりぬけて この せかいから きえていった)
 The rock over there is a great spot to throw a line!
 あそこの いわは つりに もってこいの ばしょ だ!
-You want a rematch? Ok lets go!
-さいせんか? よし やろう!
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
 The Fishings just so good here!
 ここの つりは さいこう だ!
 Oh when I see a trainer I beg them to whip out his pokemon!
@@ -5042,12 +5116,14 @@ You do have cool pokemon!
 ほんとに かっこいい ポケモン もってる!
 Let me see your team!
 チームを みせて!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
 Wow your really good, try visiting the lake of rage!
 わあ ほんとに つよいね。 いかりのみずうみに いってみたら!
 You wont find trainers stronger than the ones at the lake of rage!
 いかりのみずうみの トレーナーより つよい トレーナーは いないよ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+Let's run it back!
+もう いっかい やろう!
 Aw man your really good!
 うわ きみ ほんとに つよいね!
 You cant beat me!
@@ -5058,12 +5134,14 @@ Oh wow you won!
 わあ かったね!
 These fish are not like the ones at the lake!
 ここの さかなは みずうみの とは ちがう!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
 Good job!
 よくやった!
 You think you can win against me?
 ぼくに かてると おもう?
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
 You beat me good!
 やられたよ!
 #-------------------------------
@@ -5086,16 +5164,20 @@ Come find me on Wednessday's!
 すいようびに また あいに きてね!
 Im seeing red!
 めのまえが まっかだ!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 Im after the red Gyarados I saw the other day!
 このまえ みた あかい ギャラドスを おってるんだ!
 Oh your looking for a fight!
 おっ しょうぶ したいのか!
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
 What did you think of my catch!
 おれの えものは どうだった!
 Get ready for a battle!
 バトルの じゅんびは いいか!
+Let's run it back!
+もう いっかい やろう!
 It was a good fight.
 いい たたかい だった。
 I've never seen so many Gyrados in the lake!
@@ -5106,6 +5188,8 @@ I need to find my friends to protect the world border!
 (かれは きみを すりぬけて この せかいから きえていった)
 And now we have to have a battle!
 さあ バトルだ!
+Rematch? You bet!
+さいせん? もちろん!
 I didnt expect that!
 そうくるとは おもわなかった!
 #-------------------------------
@@ -5122,8 +5206,8 @@ But mark my words, if you keep showing up at crime scenes then im gonna have to 
 だが おぼえておけ。 はんざいの げんばに また あらわれたら じじょうちょうしゅで つれていくからな。
 Were you trying to sneak past me?
 こっそり とおりぬけようと したな?
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 I didnt expect that!
 そうくるとは おもわなかった!
 It's a fruit-bearing tree.
@@ -5134,12 +5218,12 @@ There's nothing here...
 なにも ない…
 Get ready for a battle!
 バトルの じゅんびは いいか!
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
 It was a good fight.
 いい たたかい だった。
 Im excited to fight you!
 きみと たたかうのが たのしみ!
-Fight me!
-しょうぶだ!
 Your comming up on the Ice cave, Its full of Ice!
 もうすぐ こおりの どうくつ。 こおりだらけ だよ!
 Gred...
@@ -5148,18 +5232,24 @@ Gred...
 (かれは きみを すりぬけて この せかいから きえていった)
 I can catch bigger fish than you!
 きみより おおきな さかなを つれるぞ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 Maybe you can catch big fish!
 きみも おおきな さかなが つれるかもね!
 Im gonna win
 かつのは ぼくだ
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
-I cant believe I lost!
-まけた なんて しんじられない!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
+My Pokemon need a nap after that.
+あんな しょうぶの あとじゃ ポケモンたち ひるねが ひつようだ。
 Get ready for some birds!
 とりポケモンの じゅんびは いい?
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 Birds of a feather flock togther!
 るいは ともを よぶ!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 #-------------------------------
 [Map149]
 Only someone who proves themselves may enter here!
@@ -5192,10 +5282,10 @@ No
 いいえ
 #-------------------------------
 [Map150]
-And now we have to have a battle!
-さあ バトルだ!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
+My team's been itching for a fight. Lucky you!
+ぼくの チーム たたかいたくて うずうず してたんだ。 ついてるね!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
 I didnt expect that!
 そうくるとは おもわなかった!
 It's a fruit-bearing tree.
@@ -5204,28 +5294,44 @@ Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
-Did you come from that cave?
-あの どうくつから きたの?
-Want a rematch?
-さいせん する?
+Don't go easy on me. I won't on you!
+てかげん しないで! こっちも しないから!
+Let's run it back!
+もう いっかい やろう!
 I tryed going into that cave but I saw a strange colored zubat so I left!
 あの どうくつに はいろうと したけど へんな いろの ズバットが いたから やめたんだ!
+Hey! You look like you know what you're doing. Prove it!
+おい! なれてる かんじだな。 しょうめい してみろ!
+Rematch? You bet!
+さいせん? もちろん!
 I feel like I've been stuck here forever!
 ずっと ここに とじこめられてる きがする!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Ho ho! Caves are my home! Battle me!
+ほっほっ! どうくつは わしの いえじゃ! しょうぶじゃ!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 Hmm.
 ふむ。
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
-Get ready for a battle!
-バトルの じゅんびは いいか!
-It was a good fight.
-いい たたかい だった。
+Rocks and rumbles! Let's go!
+いわと ごうおん! いくぞ!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
+I've been waiting all day for someone strong to walk by!
+いちにちじゅう つよい ひとが とおるのを まってたんだ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Show me what got you this far!
+ここまで こられた ちからを みせて くれ!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+I lost, but I had fun. That counts, right?
+まけたけど たのしかった。 それで いいよね?
 I just caught a new pokemon!
 あたらしい ポケモンを つかまえた ところ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
 Aw man your really good!
 うわ きみ ほんとに つよいね!
 #-------------------------------
@@ -5242,32 +5348,46 @@ There's nothing here...
 なにも ない…
 #-------------------------------
 [Map153]
-And now we have to have a battle!
-さあ バトルだ!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
+Finally, a real challenge! Let's go!
+やっと ほんものの ちょうせんだ! いくぞ!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
 Do you have the move waterfall by chance?
 もしかして たきのぼりの わざ もってる?
+Battle me! Win or lose, it'll be fun!
+しょうぶ しよう! かっても まけても たのしいよ!
+Let's run it back!
+もう いっかい やろう!
+Good battle. I'm gonna go rethink my whole team.
+いい しょうぶ だった。 チームを ぜんぶ かんがえなおす よ。
 Hmm?
 ん?
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
-Get ready for a battle!
-バトルの じゅんびは いいか!
-It was a good fight.
-いい たたかい だった。
+I've beaten every trainer on this route. You're next.
+この みちの トレーナーは みんな たおした。 つぎは きみだ。
+Rematch! No holding back!
+さいせんだ! てかげん なし!
+You make it look easy. It's not easy!
+かんたんそうに やるね。 かんたん じゃないのに!
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
 Let our fight soar to new heights!
 わたしたちの たたかいを たかく まいあがらせよう!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 Wow I cannot believe you beat Falkner!
 わあ ハヤトに かった なんて しんじられない!
+Don't go easy on me. I won't on you!
+てかげん しないで! こっちも しないから!
+Blood Mewtwo flew over here last week. Snapped trees like twigs. Then Blood Celebi floated by and fixed it all.
+せんしゅう ちのミュウツーが ここを とんでいった。 きを えだみたいに へしおってた。 そのあと ちのセレビィが ふわふわ きて ぜんぶ なおしたんだ。
 I can already see the victor!
 しょうしゃは もう みえてるぜ!
-I cant believe I lost!
-まけた なんて しんじられない!
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
+That was the best battle I've had all week!
+こんしゅう いちばんの しょうぶ だったよ!
 #-------------------------------
 [Map154]
 It's a fruit-bearing tree.
@@ -5276,18 +5396,22 @@ Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
-Get ready for a battle!
-バトルの じゅんびは いいか!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
-It was a good fight.
-いい たたかい だった。
-And now we have to have a battle!
-さあ バトルだ!
-Do you have the move waterfall by chance?
-もしかして たきのぼりの わざ もってる?
+Battle me! Win or lose, it'll be fun!
+しょうぶ しよう! かっても まけても たのしいよ!
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
+Good battle. I'm gonna go rethink my whole team.
+いい しょうぶ だった。 チームを ぜんぶ かんがえなおす よ。
+You're not getting past without a battle!
+しょうぶ しないと ここは とおさないぞ!
+Rematch? You bet!
+さいせん? もちろん!
+Next time I see you, I'll be ready.
+つぎに あうときは じゅんび ばんたん だからな。
 No one catches fish as big as I do!
 わしほど おおきな さかなを つる ものは おらん!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
 Ok my fish was pretty small...
 まあ わしの さかなは けっこう ちいさかった…
 Save Me Mario!
@@ -5296,10 +5420,18 @@ Save Me Mario!
 (かのじょは きみを すりぬけて この せかいから きえていった)
 I can already see the victor!
 しょうしゃは もう みえてるぜ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
-I cant believe I lost!
-まけた なんて しんじられない!
+The Ghost Girl uses Shadow Pokemon. And if she's mad at you, something with blood in it.
+ゴーストガールは ダークポケモンを つかうんだ。 おこってると ちの ポケモンまで だしてくる。
+Our eyes met. You know the rules!
+めと めが あったら しょうぶ! わかってる よね!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+I lost, but I had fun. That counts, right?
+まけたけど たのしかった。 それで いいよね?
+Finally, a real challenge! Let's go!
+やっと ほんものの ちょうせんだ! いくぞ!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 #-------------------------------
 [Map155]
 Welcome to victory road!
@@ -5330,24 +5462,54 @@ You found me!
 (かのじょは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
 [Map157]
+Campfire's out, battle's on!
+たきびは きえた! しょうぶ かいし!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Someone finished the Shadow Lugia hunt and something red woke up in the sea. Blood Lugia, they call it.
+だれかが ダークルギア さがしを おえたら うみで あかい なにかが めざめたんだ。 ちのルギア って よばれてる。
 Im not afraid of the darkness!
 くらやみなんか こわくない!
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Aren't my Pokemon adorable? They're also very strong!
+わたしの ポケモン かわいい でしょ? とっても つよいのよ!
+Some people say they've seen Blood Kyogre out at sea. Only some people can see it, though. Creepy.
+うみで ちのカイオーガを みたって ひとが いる。 でも みえる ひとは かぎられてる らしい。 ぶきみ だよね。
 Im up for a match!
 しょうぶ なら うけて たつ!
-I might need to take them back to the daycare!
-そだてやに つれて いかなきゃ かも!
-And now we have to have a battle!
-さあ バトルだ!
-Do you have the move waterfall by chance?
-もしかして たきのぼりの わざ もってる?
+Hoothoot only come out here at night. They stare at you. Every time.
+ホーホーは ここに よるしか でてこない。 じっと みてくるんだ。 まいかい。
+Training on the road toughens the spirit! Fight me!
+たびの しゅぎょうは こころを きたえる! しょうぶだ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+You've got good eyes. Let's see your team!
+いい めを してるね。 チームを みせて!
+Jack rides the train between Johto and Kanto all day. Doesn't that guy have a job?
+ジャックは いちにちじゅう ジョウトと カントーの あいだを でんしゃで いったり きたり。 あいつ しごと ないのか?
 #-------------------------------
 [Map158]
+Nothing's biting. Guess I'll battle you instead!
+ぜんぜん つれない。 かわりに しょうぶ しよう!
+Rematch? You bet!
+さいせん? もちろん!
+Cast a Super Rod in the pond here. I pulled out a Gyarados once. Once.
+ここの いけで すごいつりざおを なげてみな。 ギャラドスを つりあげた ことが ある。 いちどだけ。
 KEKEKEKEKEKE!
 ケケケケケケ!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+My birds saw you coming from a mile away!
+ぼくの とりたちが とおくから きみに きづいてたよ!
+A huge Pokemon was just standing in the grass yesterday. Everybody was hitting it at once. A mini boss!
+きのう でっかい ポケモンが くさむらに ずっと たってた。 みんなで いっせいに なぐってた。 ミニボスだ!
+Ah, a young trainer! Shall we have a civilized battle?
+おや わかい トレーナー! じょうひんな しょうぶを いたしましょうか?
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Nidoran of both kinds live in the grass here. Cute now. Not later.
+ここの くさむらには オスと メスの ニドランが いる。 いまは かわいい。 あとで かわいく ない。
 #-------------------------------
 [Map159]
 Please dont throw any balls at me!
@@ -5368,6 +5530,12 @@ ALAKAZAM TELEPORT!
 フーディン テレポート!
 #-------------------------------
 [Map160]
+Look how happy my Pokemon are! They'll still beat you!
+みて! わたしの ポケモン こんなに しあわせ! それでも きみには かつよ!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+Bugs everywhere on this route. Caterpie, Weedle, Kakuna... bring a Fire type.
+この みちは むしだらけ。 キャタピー ビードル コクーン... ほのおタイプを つれて いきな。
 KEKEKEKEKEKE!
 ケケケケケケ!
 (she faded from this world passing through you as she did)
@@ -5376,16 +5544,36 @@ What is bowser up to this time!
 クッパは こんどは なにを たくらんでるんだ!
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Don't let the outfit fool you. I bite.
+ふくそうに だまされるな。 かむぞ。
+Rematch? You bet!
+さいせん? もちろん!
+This route has little cut-off paths everywhere. Look for the back ways.
+この みちは あちこちに わきみちが ある。 うらみちを さがしてみな。
+My sea legs are itching for a fight!
+うみの おとこの あしが しょうぶを ほしがってる ぜ!
+See that cave mouth? Diglett's Cave. It runs all the way under the mountains.
+あの どうくつの いりぐち みえる? ディグダのあな だ。 やまの したを ずっと とおってる。
+Class is in session! Today's lesson: battling!
+じゅぎょう かいし! きょうの かもくは ポケモンしょうぶ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Jack rides the train between Johto and Kanto all day. Doesn't that guy have a job?
+ジャックは いちにちじゅう ジョウトと カントーの あいだを でんしゃで いったり きたり。 あいつ しごと ないのか?
 #-------------------------------
 [Map161]
 I wont lose!
 まけないぞ!
-Im on a real bad losing streak!
-ひどい れんぱい ちゅうだ!
+Keep that up and you'll be a legend.
+その ちょうしなら でんせつに なれるよ。
+Hey, good luck out there!
+よう がんばれよ!
 The moon... Its nice...
 つき… きれい…
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+You make it look easy. It's not easy!
+かんたんそうに やるね。 かんたん じゃないのに!
 #-------------------------------
 [Map162]
 Where did jessie and james go?
@@ -5416,28 +5604,78 @@ No
 いいえ
 #-------------------------------
 [Map164]
-Im up for a match!
-しょうぶ なら うけて たつ!
-I might need to take them back to the daycare!
-そだてやに つれて いかなきゃ かも!
+I just evolved my partner! Let's test it!
+あいぼうが しんか した ばかり! ためして みよう!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+The Ghost Guy's whole team is level 100. I lasted two turns. TWO.
+ゴーストガイの チームは ぜんいん レベル100。 ぼくは 2ターン もった。 2ターン だよ。
 Fire Is so much fun!
 ほのおって ほんとに たのしい!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 Burnt out!
 もえつきた!
+Feel the heat!
+あつさを かんじろ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
 Did you see where my digimon went?
 ぼくの デジモン どこへ いったか みなかった?
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+My team's in the top percentage of all Pokemon! Probably!
+ぼくの チームは ポケモンの なかでも トップクラス! たぶん!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Mt. Moon's entrance is at the east end of this route.
+おつきみやまの いりぐちは この みちの ひがしの はし だよ。
+My bugs are way bigger than they used to be. Wanna see?
+ぼくの むし まえより ずっと おおきく なったんだ。 みる?
+If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
+ちのボスが でたら みんなで ちからを あわせろ。 その HPは たたかってる みんなで きょうゆう なんだ。
+Halt! Routine Pokemon inspection! By battle!
+とまれ! ポケモンの ていき けんさだ! しょうぶでな!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Clefairy come down from Mt. Moon at night. Only at night. I've checked.
+ピッピは よるに おつきみやまから おりてくる。 よるだけ。 たしかめた。
 #-------------------------------
 [Map165]
+My flames are hotter than ever. Step right up!
+ぼくの ほのおは いままでで いちばん あつい。 かかって こい!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+There's a Ho-Oh in the Bell Tower that only shows up while Shadow Lugia is flying. And it's not friendly.
+スズのとうには ダークルギアが とんでる あいだだけ あらわれる ホウオウが いる。 しかも ともだちに なれる かんじじゃ ない。
+Battle me and watch my darlings shine!
+しょうぶ して! わたしの こたちの かがやきを みせて あげる!
+You came out of Mt. Moon? Respect. Cerulean City is east.
+おつきみやまを ぬけてきた? そんけいするよ。 ハナダシティは ひがし だ。
 Now where is that KeyHole?
 さて カギあなは どこだ?
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+I don't catch Caterpie anymore. I raise monsters.
+もう キャタピーは つかまえない。 わたしが そだてるのは モンスターよ。
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+There's a red Suicune that lives in the caves. Get too close and it just blinks away to another one.
+どうくつに あかい スイクンが すんでる。 ちかづきすぎると べつの どうくつへ ふっと きえるんだ。
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Ahoy! A landlubber! Let's battle!
+おーい! りくの にんげんか! しょうぶだ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+There's water by the cliffs. Super Rod people swear there are Staryu in it.
+がけの そばに みずが ある。 すごいつりざお つかいは ヒトデマンが いるって いいはってる。
+My collection is the best in Kanto! Battle me!
+ぼくの コレクションは カントーいち! しょうぶだ!
+Meowth on this route steal snacks. Hold your bag tight.
+この みちの ニャースは おやつを ぬすむ。 バッグを しっかり もってな。
 #-------------------------------
 [Map166]
 Stop throwing balls at me!
@@ -5458,8 +5696,24 @@ Im up for a match!
 しょうぶ なら うけて たつ!
 Ok fine we left the part for the powerplant in mistys gym... its in the pool of water...
 わかったわよ はつでんしょの ぶひんは カスミの ジムに おいてきた… プールの なかよ…
+Hey, you didn't see me here. Unless you want to battle.
+おい ここで おれを みなかった ことに しろ。 しょうぶ したいなら べつだけど。
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Keep going north and you'll hit Route 25 and the cape.
+きたへ すすめば 25ばんどうろと みさきに つくよ。
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+I train harder than anyone in Kanto. Let's prove it!
+カントーの だれよりも とっくん してる。 しょうめい してやる!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Everyone calls the bridge here Nugget Bridge. Nobody remembers why.
+みんな ここの はしを ゴールデンボールブリッジ って よぶ。 りゆうは だれも おぼえてない。
+I've already seen how this battle ends. Want to find out?
+この しょうぶの けつまつは もう みえてる。 たしかめて みる?
+Minigame Jack ran past me earlier. Winked at my Pokemon. My POKEMON.
+さっき ミニゲームジャックが はしって いった。 わたしの ポケモンに ウインクして。 わたしの ポケモンに だよ。
 I hid something somewhere and no one can know where it is!
 ぼくは どこかに なにかを かくした。 だれにも ばしょは わからない!
 #-------------------------------
@@ -5468,28 +5722,90 @@ Wario!!!
 ワリオ!!!
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Racing you is boring. Let's battle instead!
+きみと きょうそう なんて つまらない。 しょうぶ しよう!
+Rematch? You bet!
+さいせん? もちろん!
+Bill lives out on the cape. Weird guy. Nice cottage.
+マサキは みさきに すんでる。 かわった やつ。 すてきな こや。
+Stay where you are! ...and battle me!
+うごくな! ...そして しょうぶだ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Venonat in this grass. Bellsprout too. Bring antidotes.
+この くさむらには コンパンが いる。 マダツボミも。 どくけしを もっていきな。
 Go EEVEE!
 いけ イーブイ!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Hey! You look like you know what you're doing. Prove it!
+おい! なれてる かんじだな。 しょうめい してみろ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+At the very end of this route there's a secret garden. Bill's, I think. Go look.
+この みちの いちばん おくに ひみつの にわが ある。 マサキの だと おもう。 みてきな。
+HAAAH! My fists and my Pokemon are one!
+はあああっ! わが こぶしと ポケモンは いったいだ!
+Ask the Ghost Guy nicely in chat and he'll come fix things. Ask him rudely and... good luck.
+チャットで ゴーストガイに ていねいに たのめば なおしに きてくれる。 しつれいに たのんだら... まあ がんばれ。
 #-------------------------------
 [Map169]
+The path is long. Let our battle light it.
+みちは ながい。 われらの しょうぶで てらそう。
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Doors keep vanishing around Kanto. People say Blood Deoxys eats them. Doors!
+カントーじゅうで ドアが きえてるんだ。 ちのデオキシスが たべてる って うわさ。 ドアを だぞ!
+Our eyes met. You know the rules!
+めと めが あったら しょうぶ! わかってる よね!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+If you ever see Blood Deoxys, KEEP MOVING. He circles anyone who stands still too long.
+ちのデオキシスを みかけたら とまらずに すすめ。 ながく じっと してる やつの まわりを ぐるぐる まわるんだ。
+Allow me to demonstrate my research!
+わたしの けんきゅうを ごらんに いれよう!
+Blood Mewtwo flew over here last week. Snapped trees like twigs. Then Blood Celebi floated by and fixed it all.
+せんしゅう ちのミュウツーが ここを とんでいった。 きを えだみたいに へしおってた。 そのあと ちのセレビィが ふわふわ きて ぜんぶ なおしたんだ。
+Let's make some noise!
+さわいで いこうぜ!
+Rematch? You bet!
+さいせん? もちろん!
+The Ghost Girl uses Shadow Pokemon. And if she's mad at you, something with blood in it.
+ゴーストガールは ダークポケモンを つかうんだ。 おこってると ちの ポケモンまで だしてくる。
 It looks Like it lost its trainer!
 トレーナーと はぐれた みたいだ!
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Nice bag you got there. Let's battle for it. Kidding! Mostly.
+いい バッグ もってるな。 それを かけて しょうぶだ。 じょうだん! だいたいは。
+If Minigame Jack teases the Ghost Guy at night, he goes Super. Stay inside when that happens.
+ミニゲームジャックが よるに ゴーストガイを からかうと スーパーに なる。 そう なったら いえに いな。
 Its time to d.d.dddd.Do battle!
 デ デ デュエルの じかんだ!
+Let's see if you're as strong as you look!
+みかけどおり つよいか たしかめて やる!
+When Blood Mewtwo wakes up, Blood Celebi starts breaking things too. When he sleeps, it fixes them. Weird pair.
+ちのミュウツーが めざめると ちのセレビィも ものを こわしはじめる。 ねてる あいだは なおすんだ。 へんな コンビ。
 #-------------------------------
 [Map170]
 Why didnt we get the wish!
 どうして ねがいが かなわなかったんだ!
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+My experiments need data. You'll do!
+わたしの じっけんには データが いる。 きみで いい!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Electabuzz wander this route in the morning. Only in the morning.
+エレブーは あさに この みちを うろついてる。 あさだけ。
 Hmm.
 ふむ。
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+This battle's gonna be a hit! Ready, set, ROCK!
+この しょうぶ だいヒット まちがいなし! いくぜ ロック!
+Find all the Shadow Pokemon in the scavenger hunt and Shadow Lugia comes out. Catch it if you can.
+たからさがしの ダークポケモンを ぜんぶ みつけると ダークルギアが でてくる。 つかまえられる もんなら な。
 #-------------------------------
 [Map172]
 Show me your pokemon!
@@ -5518,6 +5834,30 @@ Harris is weird, how he joind our gang... we dont remember...
 ハリスは へんな やつだ。 どうやって なかまに なったのか… おぼえてない…
 #-------------------------------
 [Map173]
+I knew you'd come this way. I saw it.
+きみが ここを とおるのは わかってた。 みえたんだ。
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+There are Ditto in this grass. They look like whatever you are. Rude.
+この くさむらには メタモンが いる。 あいてと おなじ すがたに なるんだ。 しつれいな。
+I've been waiting all day for someone strong to walk by!
+いちにちじゅう つよい ひとが とおるのを まってたんだ!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+Drowzee come out at night here. Don't fall asleep near them.
+ここは よるに スリープが でる。 そばで ねむっちゃ だめだよ。
+You're not getting past without a battle!
+しょうぶ しないと ここは とおさないぞ!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Saffron City is right through the gate. The guards check everyone.
+ゲートを ぬけたら すぐ ヤマブキシティ。 けいびいんが みんなを しらべてる。
+Shall we dance, trainer?
+おどりましょうか トレーナーさん?
+Rematch? You bet!
+さいせん? もちろん!
+Two ghosts were sitting at a table in the Olivine restaurant. On a date. Ghosts. On a DATE.
+アサギシティの レストランで ゆうれいが ふたり テーブルに すわってた。 デートで。 ゆうれいが。 デート だよ。
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
@@ -5528,6 +5868,12 @@ Harris is weird, how he joind our gang... we dont remember...
 \sign[ui_sign]カードジム!
 #-------------------------------
 [Map175]
+Strong AND stylish. Try to keep up!
+つよくて おしゃれ! ついて こられる?
+Rematch? You bet!
+さいせん? もちろん!
+Celadon is west. Best shopping in Kanto, worst parking.
+タマムシシティは にし。 カントーいちの かいものまち。 ちゅうしゃじょうは さいあく。
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
@@ -5556,6 +5902,20 @@ No
 いいえ
 #-------------------------------
 [Map177]
+This is OUR road. Pay the toll, in battle!
+この みちは おれたちの ものだ。 つうこうりょうは しょうぶで はらえ!
+Rematch? You bet!
+さいせん? もちろん!
+The gate south is the start of Cycling Road. No bike, no road.
+みなみの ゲートが サイクリングロードの いりぐち。 じてんしゃが ないと とおれない。
+Nice wheels. Too bad you're walking.
+いい タイヤだな。 あるいてるのが ざんねんだ。
+Doduo race through this grass. Two heads, zero manners.
+ドードーが この くさむらを かけまわってる。 あたまは ふたつ マナーは ゼロ。
+Show me what got you this far!
+ここまで こられた ちからを みせて くれ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 Bzzt Bzzt.
 ビビッ ビビッ。
 (it faded from this world passing through you as it did)
@@ -5566,22 +5926,62 @@ Whats up Doc.
 どうしたんだい センセイ。
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Don't go easy on me. I won't on you!
+てかげん しないで! こっちも しないから!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+This is the best fishing spot in Kanto. Ask anyone on the pier.
+ここは カントーいちの つりば。 さんばしの だれに きいても そう いうよ。
+I love rare Pokemon! Do you have any? Show me!
+めずらしい ポケモン だいすき! もってる? みせて!
+Rematch? You bet!
+さいせん? もちろん!
+Haunter come out of the grass here at night. Lavender's ghosts wander far.
+ここは よるに くさむらから ゴーストが でてくる。 シオンタウンの ゆうれいは とおくまで さまよう。
 You found me!
 みつかっちゃった!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+The water's great! The battle will be better!
+みず さいこう! しょうぶは もっと さいこうよ!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+You scared the fish away! Now you owe me a battle!
+さかなが にげちゃった! しょうぶで かえして もらうぞ!
+Gloom and Weepinbell grow in the grass here. Smells... interesting.
+ここの くさむらには クサイハナと ウツドンが いる。 においが... なかなか。
 #-------------------------------
 [Map179]
-What?!
-なに?!
-(she faded from this world passing through you as she did)
-(かのじょは きみを すりぬけて この せかいから きえていった)
+The water's great! The battle will be better!
+みず さいこう! しょうぶは もっと さいこうよ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+This maze of fences confuses everyone. Hug the water and keep going.
+この さくの めいろは みんな まよう。 みずぞいに すすめ。
+I've been waiting all day for someone strong to walk by!
+いちにちじゅう つよい ひとが とおるのを まってたんだ!
+Rematch? You bet!
+さいせん? もちろん!
+Venomoth flutter around here at night. Their powder makes you sneeze for days.
+よるには モルフォンが ここを とびまわる。 その こなで なんにちも くしゃみが とまらない。
+Our eyes met. You know the rules!
+めと めが あったら しょうぶ! わかってる よね!
 This place is awesome!
 ここ さいこう!
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Something follows you. Let's see if it battles too.
+なにかが きみに ついてきてる。 それも しょうぶ するか みてやる。
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 #-------------------------------
 [Map180]
+Watch closely! Now you see my Pokemon...
+よく みてて! ほら わたしの ポケモンが...
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Vermilion City is just south. You can smell the sea from here.
+クチバシティは すぐ みなみ。 ここから うみの においが するよ。
 I love Pokemon!
 ポケモン だいすき!
 Pikachu is the best!
@@ -5590,10 +5990,40 @@ Do you have a Pikachu?
 ピカチュウ もってる?
 #-------------------------------
 [Map181]
+If I had the money to build this house I would totally fix it up!
+この いえを たてる おかねが あったら すてきに しあげるのに!
+Wow your really giving me this! Yes now I can build my house!
+うわ ほんとに くれるの! やった これで いえが たてられる!
+Wow its my dream house!
+うわ ゆめの いえだ!
+Thank you so much for helping me! why dont you look inside!
+てつだって くれて ほんとに ありがとう! なかも みて いって!
+If only...
+せめて...
+Check out my new house!
+あたらしい いえ みてよ!
+My house blew up! well there goes a hundred..... er I mean a million dollars!
+いえが ばくはつした! ひゃく..... いや 100まんドルが ぱあだ!
+GYROOOOOOOO!!!!
+ジャイロオオオオオオ!!!!
 \sign[ui_sign]Sheen Contest!
 \sign[ui_sign]つやつやコンテスト!
+Give 999,999?
+999999 あげる?
+No
+いいえ
 #-------------------------------
 [Map182]
+Finally, a real challenge! Let's go!
+やっと ほんものの ちょうせんだ! いくぞ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Vermilion City is just west of here. Smell that sea air?
+クチバシティは すぐ にし。 うみかぜの におい わかる?
+Don't go easy on me. I won't on you!
+てかげん しないで! こっちも しないから!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 I dont know how I got here but its a pretty spot!
 どうやって ここに きたのか わからないけど いい ところ だね!
 (she faded from this world passing through you as she did)
@@ -5602,8 +6032,40 @@ I dont know how I got here but its a pretty spot!
 (あれは なんだ)
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+The spirits told me you'd come...
+きみが くると れいが おしえて くれた...
+So much tall grass on this route. Bring Repels or bring patience.
+この みちは たかい くさだらけ。 むしよけスプレーか がまんづよさを もっていきな。
+Feathers up, everyone! We've got company!
+みんな はねを ひろげて! おきゃくさんだ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Drowzee in the tall grass. Hypno at night. Keep your eyes open.
+たかい くさむらには スリープ。 よるには スリーパー。 めを はなすな。
+#-------------------------------
+[Map183]
+My team's been itching for a fight. Lucky you!
+ぼくの チーム たたかいたくて うずうず してたんだ。 ついてるね!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Haunter float out of the grass here at night. Ask me how I know.
+ここは よるに くさむらから ゴーストが ふわふわ でてくる。 なんで しってるか きいて みな。
+You're not getting past without a battle!
+しょうぶ しないと ここは とおさないぞ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Weepinbell everywhere on this route. They hang from the trees.
+この みちは ウツドンだらけ。 きから ぶらさがってる。
+My team's in the top percentage of all Pokemon! Probably!
+ぼくの チームは ポケモンの なかでも トップクラス! たぶん!
 #-------------------------------
 [Map184]
+Feel the heat!
+あつさを かんじろ!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+This is one of the longest routes in Kanto. Pace yourself.
+ここは カントーで いちばん ながい みちの ひとつ。 ペースを まもってね。
 Would you like to join the baldmans club?
 ハゲおやじクラブに はいらないか?
 Ok heres my pass!
@@ -5612,14 +6074,36 @@ You can now join the club!
 これで クラブに はいれるぞ!
 oh.. ok..
 あ… そう…
+I love rare Pokemon! Do you have any? Show me!
+めずらしい ポケモン だいすき! もってる? みせて!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Fuchsia City is just west. The Safari Zone is worth it.
+セキチクシティは すぐ にし。 サファリゾーンは いく かちが あるよ。
 Have you ever come here on a tuesday? Lets have a battle!
 かようびに ここへ きたことは あるかい? バトルしよう!
 Better Luck next time!
 つぎは がんばってね!
+I can juggle six Poke Balls at once! Wanna see?
+モンスターボールを 6こ いっぺんに ジャグリング できるの! みたい?
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 Im looking for the chaos emeralds!
 カオスエメラルドを さがしてるんだ!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Aren't my Pokemon adorable? They're also very strong!
+わたしの ポケモン かわいい でしょ? とっても つよいのよ!
+Rematch? You bet!
+さいせん? もちろん!
+You're cute, but my team's cuter!
+きみも かわいい けど わたしの チームの ほうが かわいい!
+Vileplume bloom in the grass here at night. Gorgeous. Toxic.
+よるに なると ここの くさむらで ラフレシアが さく。 きれい。 でも どく。
+Hey! You look like you know what you're doing. Prove it!
+おい! なれてる かんじだな。 しょうめい してみろ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Yes
 はい
 No
@@ -5628,18 +6112,56 @@ Duel
 デュエル
 #-------------------------------
 [Map186]
+I've beaten every trainer on this route. You're next.
+この みちの トレーナーは みんな たおした。 つぎは きみだ。
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Cycling Road ends here. Bikers hang out at the bottom.
+サイクリングロードは ここで おわり。 ぼうそうぞくは したで たむろしてる。
+Campfire's out, battle's on!
+たきびは きえた! しょうぶ かいし!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 Eww...
 うえー…
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+This is OUR road. Pay the toll, in battle!
+この みちは おれたちの ものだ。 つうこうりょうは しょうぶで はらえ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Ditto hide in this grass too. Keep an eye out for a weird Rattata.
+この くさむらにも メタモンが かくれてる。 へんな コラッタに ちゅういな。
 #-------------------------------
 [Map187]
+Feathers up, everyone! We've got company!
+みんな はねを ひろげて! おきゃくさんだ!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Bikers rule this road. Don't make eye contact. Too late.
+この みちは ぼうそうぞくが しきってる。 めを あわせるな。 もう おそい。
+Racing you is boring. Let's battle instead!
+きみと きょうそう なんて つまらない。 しょうぶ しよう!
+Ditto pretend to be Doduo down here. You'll never know.
+この あたりの メタモンは ドードーに なりすましてる。 ぜったい わからないよ。
 I think Im lost!?
 まよった みたい!?
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Nice wheels. Too bad you're walking.
+いい タイヤだな。 あるいてるのが ざんねんだ。
+Cycling Road is all downhill. Going up is a nightmare.
+サイクリングロードは ずっと くだりざか。 のぼるのは あくむだ。
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+My team's been itching for a fight. Lucky you!
+ぼくの チーム たたかいたくて うずうず してたんだ。 ついてるね!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+I've beaten every trainer on this route. You're next.
+この みちの トレーナーは みんな たおした。 つぎは きみだ。
+Rematch? You bet!
+さいせん? もちろん!
 #-------------------------------
 [Map189]
 Door is locked!
@@ -5648,22 +6170,70 @@ You used the secret key on this door and it unlocks!
 ひみつの かぎを つかうと ドアが ひらいた!
 #-------------------------------
 [Map190]
+Swim by me? That's a battle!
+ぼくの そばを およぐ? それは しょうぶ だね!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+The water's deep here. Corsola and Staryu bite on a Super Rod.
+ここは ふかいよ。 すごいつりざおで サニーゴや ヒトデマンが つれる。
 (Is this a pokemon?)
 (これは ポケモン?)
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Out here it's just me, the waves, and my team!
+ここには わたしと なみと わたしの チームだけ!
+Tentacruel drift up onto the shore here at night. Watch your step.
+よるに なると ドククラゲが はまべに うちあげられる。 あしもとに きをつけて。
+Racing you is boring. Let's battle instead!
+きみと きょうそう なんて つまらない。 しょうぶ しよう!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+Pallet Town's north. Cinnabar's south, if you can swim that far.
+きたには マサラタウン。 みなみには グレンじま。 そこまで およげれば ね。
 #-------------------------------
 [Map191]
 Hey!
 おい!
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Out here it's just me, the waves, and my team!
+ここには わたしと なみと わたしの チームだけ!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Fuchsia's beach is just north. Swim south and it's open sea.
+セキチクの はまべは すぐ きた。 みなみへ およげば おおうみだよ。
+Swim by me? That's a battle!
+ぼくの そばを およぐ? それは しょうぶ だね!
+Swimmers train out here because nobody can follow them.
+スイマーは だれも ついて こられない ここで とっくん するんだ。
+Battle me! Win or lose, it'll be fun!
+しょうぶ しよう! かっても まけても たのしいよ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Horsea and Shellder bite on a Good Rod out here.
+この あたりでは いいつりざおで タッツーや シェルダーが つれる。
 #-------------------------------
 [Map192]
+Finally, a real challenge! Let's go!
+やっと ほんものの ちょうせんだ! いくぞ!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Starmie live in these waters. Their cores glow at night.
+この うみには スターミーが すんでる。 よるに なると コアが ひかるんだ。
 How do I get off this Island?
 どうやって この しまから でるの?
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+I've been waiting all day for someone strong to walk by!
+いちにちじゅう つよい ひとが とおるのを まってたんだ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Seafoam Islands are right out here. Cold inside. REALLY cold.
+ふたごじまは すぐ そこ。 なかは さむい。 ものすごく さむい。
+You're not getting past without a battle!
+しょうぶ しないと ここは とおさないぞ!
+Nobody comes out this far without a reason. What's yours?
+りゆう なしに こんな とおくまで くる ひとは いない。 きみの りゆうは?
 #-------------------------------
 [Map193]
 Hmm.
@@ -6100,6 +6670,10 @@ Please come back tomorrow for the next LUCKY NUMBER.
 つぎの ラッキーナンバーは また あした きてね。
 I've been waiting for you. Here's the item you won.
 おまちして おりました。 けいひんを どうぞ。
+You shouldn't have come down here.
+こんな ところまで おりて くるべきじゃ なかったな。
+This never happened, got it?
+これは なかった ことに しろ。 いいな?
 What who are you?
 なに だれだ おまえ?
 Your not going upstairs are you?
@@ -6134,6 +6708,14 @@ Head Executive: We gave you every opportunity to join us and still you refuse?
 \v[12]「この とうを のっとって くれて たすかったぜ。 もう たちなおれない。 おまえらの なは ちりだ。
 Head Executive: I never should have taken that interview, How will we ever get Giovanni to rejoin us now...
 かんぶリーダー「あの インタビューを うけるんじゃ なかった。 これで どうやって サカキさまに もどって いただけば…
+You picked the wrong hideout, kid.
+かくれがを まちがえたな こぞう。
+Team Rocket will be back! ...probably.
+ロケットだんは ふっかつ する! ...たぶん。
+Hey! This area's off limits, kid!
+おい! ここは たちいりきんし だぞ こぞう!
+Ugh. Back to guard duty.
+ちぇっ。 また みはりに もどるか。
 Do you want to claim a prize?
 しょうひんを うけとる?
 Please save us from team rocket!
@@ -6144,6 +6726,10 @@ Team rocket is taking over everything!
 ロケットだんが なにもかも のっとって いく!
 The radio is back to normal!
 ラジオが もとに もどった!
+Team Rocket doesn't take visitors!
+ロケットだんは きゃくを うけつけない!
+The boss is gonna kill me...
+ボスに ころされる...
 You wont be able to beat us!
 おれたちには かてないぜ!
 Haha you lost the key?
@@ -6152,12 +6738,20 @@ Well we threw another one in the lake of rage if you can find it!
 まあ もう ひとつ いかりのみずうみに なげこんだから みつけられたらな!
 You found team Rockets Radio Broadcast!
 ロケットだんの ラジオほうそうを みつけた!
+Team Rocket's gonna teach you a lesson!
+ロケットだんが おしおき してやる!
+I'm getting demoted for this.
+こりゃ こうかく だな。
 Use Key?
 カギを つかう?
 The light turns green!
 ランプが みどりに なった!
 Requires a key!
 カギが ひつようだ!
+Oh great, another hero. Let's go.
+やれやれ また ヒーローか。 かかって きな。
+Forgive me, boss!
+ゆるして ください ボス!
 Oh you came to save me!
 あ たすけに きて くれたのか!
 HAHA at least thats what I would say if I was the real manager!
@@ -6166,6 +6760,8 @@ Alright fine the real Manager for the tower is locked in the underground basemen
 しかたない おしえてやる。 ほんものの きょくちょうは ちかつうろに とじこめられてるぜ!
 Here you need this key!
 ほら この カギが いるだろ!
+The boss said nobody gets through. NOBODY.
+ボスは だれも とおすな って いった。 だれもだ。
 Wow you really chased them out of here!
 すごい ほんとうに あいつらを おいだしたんだ!
 And all by yourself! Your a hero!
@@ -6182,6 +6778,8 @@ Thank you for saving us! Here!
 たすけて くれて ありがとう! はい!
 Oh no its team rocket!
 たいへん ロケットだんだ!
+Intruder! Somebody get the boss!
+しんにゅうしゃだ! だれか ボスを よべ!
 Its you again?!? When will you learn to mind your own business?
 また おまえか?!? いつに なったら じぶんの ことだけ きにするように なるんだ?
 You cant destract me from this broadcast!
@@ -6354,8 +6952,8 @@ No
 [Map216]
 Perfect! A kid to train with!
 いいね! いっしょに しゅぎょう できる こどもだ!
-Want a rematch?
-さいせん する?
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 Life can be like that sometimes!
 じんせい そういうことも あるさ!
 I am fire you are rain, now its time to show you pain!
@@ -6366,12 +6964,14 @@ I guess fire can't beat rain...
 ほのおは あめに かてないのね…
 I love pokemon more than you!
 ぼくの ほうが きみより ポケモンが すきだ!
-Fight me!
-しょうぶだ!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
 Every friday I hear a beautiful song comming from the ladder!
 まいしゅう きんようびに はしごから きれいな うたが きこえるんだ!
 I didnt expect anyone to follow me in here!
 まさか ここまで ついてくる ひとが いるとは!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 Well your probably ready for this place!
 きみなら もう ここに くる じゅんびが できてるね!
 #-------------------------------
@@ -6384,10 +6984,12 @@ I will use team rocket to get what I want!
 [Map219]
 How did you get here!
 どうやって ここへ きた!
-Forgive me boss!
-おゆるし ください ボス!
-We cant have a kid like you medeling in our affairs!
-おまえ みたいな ガキに じゃまされて たまるか!
+Ugh. Back to guard duty.
+ちぇっ。 また みはりに もどるか。
+Oh great, another hero. Let's go.
+やれやれ また ヒーローか。 かかって きな。
+This never happened, got it?
+これは なかった ことに しろ。 いいな?
 What are you doing here?
 ここで なにを している?
 We have some business here so you need to leave!
@@ -6406,6 +7008,10 @@ Up ahead there are a lot of rockets and they want to cut off the slowpoke tails!
 この さきに ロケットだんが たくさん いて ヤドンの しっぽを きろうと してるんだ!
 They need help!
 ヤドンたちを たすけて あげて!
+Team Rocket's gonna teach you a lesson!
+ロケットだんが おしおき してやる!
+Team Rocket will be back! ...probably.
+ロケットだんは ふっかつ する! ...たぶん。
 #-------------------------------
 [Map220]
 Look its the rockets badge case!
@@ -6504,10 +7110,14 @@ Hey what are you doing down here?
 ねえ こんな ところで なにしてるの?
 #-------------------------------
 [Map226]
-We cant have a kid like you medeling in our affairs!
-おまえ みたいな ガキに じゃまされて たまるか!
-Forgive me boss!
-おゆるし ください ボス!
+You picked the wrong hideout, kid.
+かくれがを まちがえたな こぞう。
+I'm getting demoted for this.
+こりゃ こうかく だな。
+The boss said nobody gets through. NOBODY.
+ボスは だれも とおすな って いった。 だれもだ。
+Forgive me, boss!
+ゆるして ください ボス!
 Wait you dont look like a team rocket member?
 まって きみ ロケットだんには みえないな?
 Are you here to save me?
@@ -6524,6 +7134,18 @@ Here dont lose it again!
 ほら もう なくすなよ!
 The red hair guy has the key...
 あかい かみの おとこが カギを もってる…
+Intruder! Somebody get the boss!
+しんにゅうしゃだ! だれか ボスを よべ!
+The boss is gonna kill me...
+ボスに ころされる...
+You shouldn't have come down here.
+こんな ところまで おりて くるべきじゃ なかったな。
+Ugh. Back to guard duty.
+ちぇっ。 また みはりに もどるか。
+Team Rocket doesn't take visitors!
+ロケットだんは きゃくを うけつけない!
+This never happened, got it?
+これは なかった ことに しろ。 いいな?
 \v[12]: Ill take that card key oldtimer!
 \v[12]「その カードキーは もらっていくぜ じいさん!
 MANAGER: Are you here to save us?
@@ -6554,18 +7176,32 @@ I keep telling you that Power beats love and hugs but you just dont get it!
 ちからは あいや なれあいに まさるって いってるのに おまえは ぜんぜん わかってない!
 Now get out of my way Im going to stop this team rocket radio show my way!
 さあ どけ。 この ロケットだんの ラジオほうそうは おれの やりかたで とめる!
-We cant have a kid like you medeling in our affairs!
-おまえ みたいな ガキに じゃまされて たまるか!
-Forgive me boss!
-おゆるし ください ボス!
+Hey! This area's off limits, kid!
+おい! ここは たちいりきんし だぞ こぞう!
+I'm getting demoted for this.
+こりゃ こうかく だな。
+Team Rocket's gonna teach you a lesson!
+ロケットだんが おしおき してやる!
+Team Rocket will be back! ...probably.
+ロケットだんは ふっかつ する! ...たぶん。
 Theres a switch here flip it?
 スイッチが ある。 きりかえる?
-Get ready for a fight!
-たたかう じゅんびを しろ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+The boss said nobody gets through. NOBODY.
+ボスは だれも とおすな って いった。 だれもだ。
+The boss is gonna kill me...
+ボスに ころされる...
+Hey, you didn't see me here. Unless you want to battle.
+おい ここで おれを みなかった ことに しろ。 しょうぶ したいなら べつだけど。
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
 You can find alot of goods here!
 ここでは いろんな ものが てにはいるよ!
+Nice bag you got there. Let's battle for it. Kidding! Mostly.
+いい バッグ もってるな。 それを かけて しょうぶだ。 じょうだん! だいたいは。
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+You picked the wrong hideout, kid.
+かくれがを まちがえたな こぞう。
 Yes
 はい
 No
@@ -6866,8 +7502,8 @@ You better not snitch on us!
 おれたちの こと ちくるなよ!
 I love this place!
 ここ だいすき!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Maybe we can fight again some time!
 また いつか たたかおう!
 Looking for bugs right now let me be!
@@ -6900,6 +7536,8 @@ A path opens before you!
 めのまえに みちが ひらけた!
 Lets go!
 いこう!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
 Im like a frog... Im chasing bugs!
 ぼくは カエルみたい… むしを おいかけてる!
 Hey sometimes I come out here to see if anyone is willing to give away their pokemon!
@@ -6930,6 +7568,8 @@ Im sorry but due to the event rules I have to charge for this... If you are in d
 ごめんね イベントの ルールで おかねを もらわなきゃ いけないの… どうしても こまったら コガネの ポケモンセンターへ いってね!
 This place bugs me!
 ここ むしむし してて いやだ!
+Let's run it back!
+もう いっかい やろう!
 Im not really bugged by thins place...
 ここは そんなに いやじゃないけど…
 Is that a Pineco!
@@ -7066,6 +7706,8 @@ Ok I guess your probably cool enough to let in!
 まあ きみなら いれて あげても いいか!
 I hope they do another bug contest soon!
 また すぐ むしとりたいかいが あると いいな!
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 Im more of a fan than a fighter.
 ぼくは たたかうより おうえん する ほう。
 Lets catch some bugs!
@@ -7308,10 +7950,14 @@ NO
 [Map236]
 You will never solve the maze of this Gym!
 この ジムの めいろは とけないぞ!
-You wont win this twice!
-2どは かたせない!
+I need to rethink my whole team.
+チームを ぜんぶ かんがえ なおさないと。
 The maze requires you to pas in front of each trainer!
 めいろでは トレーナー みんなの まえを とおらなきゃ いけない!
+That was a good battle!
+いい しょうぶ だった!
+Well... that went badly.
+うーん... さんざん だったな。
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -7340,6 +7986,8 @@ You have done well!
 よく やった!
 I forsee a good future for you!
 きみには いい みらいが みえる!
+Wow. Nice battle!
+すごい。 いい しょうぶ だった!
 Yes
 はい
 No
@@ -7596,14 +8244,16 @@ NO
 [Map261]
 Im a man of the sea!
 おれは うみの おとこ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 Im a sea man!
 おれは うみおとこ!
 Bangger Beat Bro!
 さいこうの ビートだぜ!
 If your here to bug Amphy shes sick right now!
 アカリちゃんの じゃまを しに きたなら いま びょうき だよ!
+Ready for another one? Because I am!
+もう いっかい どう? わたしは いけるよ!
 Well your unstoppable!
 きみは とまらないね!
 Wow these are the jams from my day!
@@ -7612,20 +8262,24 @@ Wow these are the jams from my day!
 [Map262]
 Feathers will fly!
 はねが まうぞ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+This time's different. I can feel it!
+こんどは ちがうよ。 そんな きがする!
 and Wings will break!
 つばさが おれるぞ!
 Feather Flying jam bro!
 はねが まう ノリの きょくだぜ!
 The Light house is very important!
 とうだいは とても だいじ なんだ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
 Dont cause trouble while your up there!
 うえで めんどうを おこさないでね!
 Wow these are the jams from my day!
 わあ わかい ころの なつかしい きょくだ!
 Sailers need this light house to sail!
 ふなのりは この とうだいが ないと こうかい できないんだ!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
 Lets hope Amphy stays strong!
 アカリちゃんが がんばって くれると いいね!
 Nice song!
@@ -7634,14 +8288,16 @@ Nice song!
 [Map263]
 Sailers need this light house to sail!
 ふなのりは この とうだいが ないと こうかい できないんだ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Lets hope Amphy stays strong!
 アカリちゃんが がんばって くれると いいね!
 Nice song!
 いい きょく!
 Poor Amphy got sick!
 かわいそうに アカリちゃんが びょうきに なった!
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 Im sure Amphy will always get better!
 アカリちゃんは きっと よくなるよ!
 Wow what a jam keep it playing!
@@ -7650,8 +8306,8 @@ Wow what a jam keep it playing!
 [Map264]
 My beaks are sharp!
 わたしの くちばしは するどいぞ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+Let's run it back!
+もう いっかい やろう!
 You bent their beaks!
 くちばしを まげられた!
 Feather Flying jam bro!
@@ -7844,12 +8500,20 @@ NO
 いいえ
 #-------------------------------
 [Map293]
-You wont beat this gym!
-この ジムには かてないよ!
-You wont win this twice!
-2どは かたせない!
+The Leader trained me personally!
+リーダー じきじきに きたえて もらったんだ!
+I need to train more...
+もっと とっくん しないと...
 Watch out the leader is tough!
 きを つけろ。 リーダーは つよいぞ!
+Gym rules: beat me first!
+ジムの きまり: まずは わたしを たおしな!
+Hmph. Next time!
+ふん。 つぎこそは!
+You'll never reach the Leader!
+リーダーには ぜったい たどりつけない ぞ!
+Okay, okay, you win!
+わかった わかった きみの かちだ!
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -7878,6 +8542,8 @@ You have done well!
 よく やった!
 Your strength is top notch but still do some pushups, you look like a gamer!
 きみの ちからは いちりゅう だが うでたてふせも しなさい。 ゲーマーに みえるぞ!
+Wow. Okay. Wow.
+うわ。 そっか。 うわ。
 Yes
 はい
 No
@@ -7934,16 +8600,20 @@ No
 [Map295]
 Lets go!
 いこう!
-Fight me!
-しょうぶだ!
-You beat me good!
-やられたよ!
+I studied our last battle. Let's go!
+まえの しょうぶを けんきゅうしたんだ。 いくよ!
+Blood Meloetta never fights alone. She follows the other blood bosses around like a fan.
+ちのメロエッタは ひとりでは たたかわない。 ほかの ちのボスたちの あとを ファンみたいに ついていくんだ。
 This is a scarry place!
 ここは こわい ところ だね!
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
+I'm gonna stand here and think about my choices.
+ここで じぶんの せんたくを かえりみる ことに するよ。
 #-------------------------------
 [Map296]
 How did I get here?
@@ -7952,10 +8622,10 @@ How did I get here?
 (かのじょは きみを すりぬけて この せかいから きえていった)
 Lets go!
 いこう!
-Fight me!
-しょうぶだ!
-You beat me good!
-やられたよ!
+Rematch? You bet!
+さいせん? もちろん!
+Hey, good luck out there!
+よう がんばれよ!
 #-------------------------------
 [Map297]
 I use to run the fighting gym in kanto but I retired to train out here!
@@ -7964,8 +8634,8 @@ Let me show you my training so far!
 これまでの しゅぎょうの せいかを みせてやろう!
 Rematch!
 さいせんだ!
-You beat me good!
-やられたよ!
+The Ghost Girl uses Shadow Pokemon. And if she's mad at you, something with blood in it.
+ゴーストガールは ダークポケモンを つかうんだ。 おこってると ちの ポケモンまで だしてくる。
 I know that Tyrogue is in good hands!
 バルキーは きみに まかせれば あんしんだ!
 Hey maybe you should be the one to train this pokemon!
@@ -8026,10 +8696,14 @@ NO
 [Map300]
 Try not to freeze!
 こおらないように きを つけて!
-You wont win this twice!
-2どは かたせない!
+You battle like a pro.
+プロみたいな たたかい かただね。
 This place is fun to run around in!
 ここは はしりまわると たのしいよ!
+Okay, you got me.
+まいった きみの かちだ。
+My team gave it everything. So did yours.
+ぼくの チームは ぜんりょく だった。 きみの チームもね。
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -8060,6 +8734,10 @@ Chill out man you won!
 おちつけ。 きみの かち じゃ!
 Cold enough for you?
 さむすぎるかね?
+You're the real deal.
+きみは ほんものだ。
+Wow. Nice battle!
+すごい。 いい しょうぶ だった!
 Yes
 はい
 No
@@ -8100,8 +8778,10 @@ Forgive me boss!
 おゆるし ください ボス!
 Theres a camera here!
 カメラが ある!
-We cant have a kid like you medeling in our affairs!
-おまえ みたいな ガキに じゃまされて たまるか!
+Team Rocket doesn't take visitors!
+ロケットだんは きゃくを うけつけない!
+This never happened, got it?
+これは なかった ことに しろ。 いいな?
 Hmm?
 ん?
 (she faded from this world passin through you as she did)
@@ -8144,10 +8824,10 @@ The door requires a password!
 ドアには あいことばが ひつようだ!
 The door opens!
 ドアが ひらいた!
-We cant have a kid like you medeling in our affairs!
-おまえ みたいな ガキに じゃまされて たまるか!
-Forgive me boss!
-おゆるし ください ボス!
+You shouldn't have come down here.
+こんな ところまで おりて くるべきじゃ なかったな。
+Forgive me, boss!
+ゆるして ください ボス!
 Hold it right there!
 そこまでだ!
 Who do you think you are trying to break into oru transmitter room!
@@ -8178,6 +8858,12 @@ If you take one side Ill take the other!
 きみが かたほうを たのむ。 わたしは もう かたほうを!
 You dont look as tough as that dragonite dude who just passed by!
 さっき とおった カイリューの やつほど つよそうに みえないな!
+Ugh. Back to guard duty.
+ちぇっ。 また みはりに もどるか。
+Intruder! Somebody get the boss!
+しんにゅうしゃだ! だれか ボスを よべ!
+I'm getting demoted for this.
+こりゃ こうかく だな。
 Enter Password
 あいことばを いれる
 Leave
@@ -8330,8 +9016,8 @@ NO
 [Map315]
 Get ready for a fight but watch out my dragons bite!
 たたかう じゅんびは いい? わたしの ドラゴンは かみつくわよ!
-You wont win this twice!
-2どは かたせない!
+Okay, okay, you win!
+わかった わかった きみの かちだ!
 I hope your good at strength puzzles!
 かいりきパズルが とくいだと いいね!
 I am Clair and I love dragons!
@@ -8356,6 +9042,8 @@ Good fight keep it up!
 いい たたかい だったわ。 その ちょうしよ!
 Clair is right there but your against me!
 イブキさんは すぐ そこ だけど あいては わたしよ!
+That was a good battle!
+いい しょうぶ だった!
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -8366,8 +9054,12 @@ You dont have the badges needed for this!
 それには バッジが たりないよ!
 You got caught by me!
 わたしに つかまったわね!
+Not my day. Not my week, either.
+きょうは ついてない。 こんしゅうも ずっと。
 Lava is red, the floor is blue! My dragons are gonna get you!
 ようがんは あか ゆかは あお! わたしの ドラゴンが つかまえに いくわ!
+My team gave it everything. So did yours.
+ぼくの チームは ぜんりょく だった。 きみの チームもね。
 Pokemon poke... Im just kidding...
 ポケモン ポケ… じょうだんだよ…
 (he faded from this world passin through you as he did)
@@ -8390,22 +9082,28 @@ I was once Just hanging out in chat and Items just started falling from the sky!
 まえに チャットで のんびり してたら そらから どうぐが ふってきたんだ!
 #-------------------------------
 [Map318]
-Get ready for a battle!
-バトルの じゅんびは いいか!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
-It was a good fight.
-いい たたかい だった。
+I train harder than anyone in Kanto. Let's prove it!
+カントーの だれよりも とっくん してる。 しょうめい してやる!
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
+If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
+ちのボスが でたら みんなで ちからを あわせろ。 その HPは たたかってる みんなで きょうゆう なんだ。
 We will fight you!
 わたしたちが あいてよ!
-You want a retach? Ok lets go!
-さいせんか? よし やろう!
+Rematch! No holding back!
+さいせんだ! てかげん なし!
 I cant believe we lost!
 まけた なんて しんじられない!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 I like this world!
 この せかいが すき!
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+My team's been itching for a fight. Lucky you!
+ぼくの チーム たたかいたくて うずうず してたんだ。 ついてるね!
+You're going places. I can tell.
+きみは とおくまで いける。 わかるよ。
 #-------------------------------
 [Map319]
 Are you here to take the test?
@@ -8589,7 +9287,27 @@ can you help me?
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
+[Map332]
+Nice bag you got there. Let's battle for it. Kidding! Mostly.
+いい バッグ もってるな。 それを かけて しょうぶだ。 じょうだん! だいたいは。
+Rematch? You bet!
+さいせん? もちろん!
+Only the strongest trainers make it through Victory Road.
+チャンピオンロードを ぬけられるのは さいきょうの トレーナーだけ。
+#-------------------------------
 [Map333]
+Our eyes met. You know the rules!
+めと めが あったら しょうぶ! わかってる よね!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+This is where dreams of the League go to train. Or die trying.
+ここは リーグを ゆめみる ものが きたえる ばしょ。 あるいは ちから つきる ばしょ。
+My experiments need data. You'll do!
+わたしの じっけんには データが いる。 きみで いい!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Graveler roll around this floor. Don't stand in the way.
+この フロアは ゴローンが ころがってる。 まえに たつなよ。
 Grovyle?
 ジュプトル?
 (he faded from this world passing through you as he did)
@@ -8612,6 +9330,12 @@ I went easy on you because I thought victory road might have weakend you...
 チャンピオンロードで つかれてると おもって てかげん してやったんだ…
 But if you think you stand a chance you have another thing comming!
 でも かてると おもってるなら おおまちがい だぜ!
+Splendid! A test subject! I mean, opponent!
+すばらしい! じっけんだい だ! いや たいせんあいて だ!
+Back for round two? I've been training since you left!
+さいせんしに きたの? きみが いってから ずっと とっくん してたんだ!
+Almost to the top. The air feels different up here.
+ちょうじょうは もうすぐ。 ここの くうきは なんだか ちがう。
 #-------------------------------
 [Map335]
 I came here to fight the champion... I couldnt even beat the first member tho...
@@ -8938,8 +9662,8 @@ Great job!
 よく やったな!
 You wont ever get to brock!
 タケシさんの ところまで いけるもんか!
-Good job!
-よくやった!
+Blood Mewtwo flew over here last week. Snapped trees like twigs. Then Blood Celebi floated by and fixed it all.
+せんしゅう ちのミュウツーが ここを とんでいった。 きを えだみたいに へしおってた。 そのあと ちのセレビィが ふわふわ きて ぜんぶ なおしたんだ。
 Yes
 はい
 No
@@ -8952,6 +9676,40 @@ They give a gift to those who have fought the greatest beasts of solo play!
 ひとりで さいきょうの けものたちと たたかった ものには おくりものが あるんだ!
 I once saw a suicune in jhoto... I cant wait to go back...
 まえに ジョウトで スイクンを みたんだ… はやく また いきたいな…
+#-------------------------------
+[Map358]
+Splendid! A test subject! I mean, opponent!
+すばらしい! じっけんだい だ! いや たいせんあいて だ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+People dig fossils out of Mt. Moon. I found a rock. Just a rock.
+おつきみやまでは かせきが ほりだされる。 ぼくが みつけたのは いし。 ただの いし。
+My collection is the best in Kanto! Battle me!
+ぼくの コレクションは カントーいち! しょうぶだ!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+Clefairy dance somewhere deep in here. On full moon nights, they say.
+どこか おくの ほうで ピッピが おどってる。 まんげつの よるに って うわさ。
+Rocks and rumbles! Let's go!
+いわと ごうおん! いくぞ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Zubat everywhere. Bring Repels. Bring a lot of Repels.
+どこも ズバットだらけ。 むしよけスプレーを もってきな。 たっぷりと。
+#-------------------------------
+[Map359]
+Allow me to demonstrate my research!
+わたしの けんきゅうを ごらんに いれよう!
+You again! This time I'm ready!
+また きみか! こんどは じゅんび ばんたんだ!
+Paras grow mushrooms on their backs down here. Don't eat them.
+ここの パラスは せなかで キノコを そだててる。 たべちゃ だめ。
+I knew you'd come this way. I saw it.
+きみが ここを とおるのは わかってた。 みえたんだ。
+Rematch? You bet!
+さいせん? もちろん!
+The ladders in here all look the same. Count them as you go.
+ここの はしごは どれも おなじに みえる。 かぞえながら すすみな。
 #-------------------------------
 [Map361]
 Good morning!
@@ -8996,8 +9754,10 @@ You have to beat me if you wanna fight misty!
 カスミさんと たたかいたいなら わたしを たおして!
 I stand between you and Misty!
 カスミさんへの みちは わたしが ふさぐ!
-Good job!
-よくやった!
+I'm telling everyone I almost won.
+みんなに あと ちょっとで かてたって いっとこ。
+I'm gonna stand here and think about my choices.
+ここで じぶんの せんたくを かえりみる ことに するよ。
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -9026,6 +9786,8 @@ Great job!
 よく やったな!
 James: What are you doing twerp get out of my way!
 コジロウ「なにしてる ジャリボーイ そこを どけ!
+My Pokemon need a nap after that.
+あんな しょうぶの あとじゃ ポケモンたち ひるねが ひつようだ。
 You found the powerplant part!
 はつでんしょの ぶひんを みつけた!
 Yes
@@ -9079,11 +9841,43 @@ Where is the emerald?
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
+[Map371]
+Ho ho! Caves are my home! Battle me!
+ほっほっ! どうくつは わしの いえじゃ! しょうぶじゃ!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Lavender Town is near the far end. Bring a ghost-proof attitude.
+シオンタウンは はんたいがわの はしの ちかく。 ゆうれいに まけない きもちで いきな。
+Don't go easy on me. I won't on you!
+てかげん しないで! こっちも しないから!
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
+Machop train down here. You can hear them grunting in the dark.
+ここでは ワンリキーが きたえてる。 くらやみで うなる こえが きこえる。
+I've calculated a 94 percent chance of victory!
+しょうりの かくりつは 94パーセントと けいさん した!
+You can barely see a thing in here. Flash helps. A lot.
+ここは ほとんど なにも みえない。 フラッシュが あると ずいぶん ちがう。
+#-------------------------------
 [Map372]
 Woof!
 ワン!
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+Allow me to demonstrate my research!
+わたしの けんきゅうを ごらんに いれよう!
+Let's see if you're still that good!
+いまも その つよさか たしかめて やる!
+Two floors of rock and darkness. Keep the wall on your right.
+いわと やみの 2フロア。 かべを みぎてに すすみな。
+Rocks and rumbles! Let's go!
+いわと ごうおん! いくぞ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Onix tunnel through here. That's why the floor's so bumpy.
+イワークが ここを ほりすすんでる。 だから じめんが でこぼこ なんだ。
+Training on the road toughens the spirit! Fight me!
+たびの しゅぎょうは こころを きたえる! しょうぶだ!
 #-------------------------------
 [Map373]
 Good morning!
@@ -9270,8 +10064,24 @@ Hi
 [Map393]
 You cant win this!
 きみには かてないよ!
-Good job!
-よくやった!
+If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
+ちのボスが でたら みんなで ちからを あわせろ。 その HPは たたかってる みんなで きょうゆう なんだ。
+The spirits told me you'd come...
+きみが くると れいが おしえて くれた...
+The spirits are laughing at me...
+れいが わたしを わらってる...
+I'll train harder. Watch me.
+もっと きたえる。 みてろよ。
+Something follows you. Let's see if it battles too.
+なにかが きみに ついてきてる。 それも しょうぶ するか みてやる。
+Hmph. Next time!
+ふん。 つぎこそは!
+You're going places. I can tell.
+きみは とおくまで いける。 わかるよ。
+I'll get you next time!
+つぎは かってやる!
+Someone finished the Shadow Lugia hunt and something red woke up in the sea. Blood Lugia, they call it.
+だれかが ダークルギア さがしを おえたら うみで あかい なにかが めざめたんだ。 ちのルギア って よばれてる。
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -9388,10 +10198,18 @@ Duel
 デュエル
 #-------------------------------
 [Map396]
-You cant win this!
-きみには かてないよ!
-Good job!
-よくやった!
+You're cute, but my team's cuter!
+きみも かわいい けど わたしの チームの ほうが かわいい!
+Hmph. You're kinda good.
+ふん。 なかなか やるじゃない。
+If Minigame Jack teases the Ghost Guy at night, he goes Super. Stay inside when that happens.
+ミニゲームジャックが よるに ゴーストガイを からかうと スーパーに なる。 そう なったら いえに いな。
+I've been waiting all day for someone strong to walk by!
+いちにちじゅう つよい ひとが とおるのを まってたんだ!
+My sandwich is ruined AND I lost!
+サンドイッチは だいなし しかも まけた!
+When Blood Mewtwo wakes up, Blood Celebi starts breaking things too. When he sleeps, it fixes them. Weird pair.
+ちのミュウツーが めざめると ちのセレビィも ものを こわしはじめる。 ねてる あいだは なおすんだ。 へんな コンビ。
 Ah, looks like a challenging trainer. Ready, Zoe?
 あら てごわそうな トレーナー。 いい ゾーイ?
 Ah, looks like a challenging trainer. Ready, Jo?
@@ -9424,6 +10242,12 @@ You have done well!
 よく やった!
 Great job!
 よく やったな!
+Don't let the outfit fool you. I bite.
+ふくそうに だまされるな。 かむぞ。
+Ugh, my hair!
+うえっ わたしの かみが!
+There's a Ho-Oh in the Bell Tower that only shows up while Shadow Lugia is flying. And it's not friendly.
+スズのとうには ダークルギアが とんでる あいだだけ あらわれる ホウオウが いる。 しかも ともだちに なれる かんじじゃ ない。
 Yes
 はい
 No
@@ -9460,10 +10284,18 @@ That abra can tak you tho!
 でも あの ケーシィが つれていって くれるよ!
 #-------------------------------
 [Map404]
-You cant win this!
-きみには かてないよ!
-Good job!
-よくやった!
+I can juggle six Poke Balls at once! Wanna see?
+モンスターボールを 6こ いっぺんに ジャグリング できるの! みたい?
+I dropped everything...
+ぜんぶ おとしちゃった...
+Some people say they've seen Blood Kyogre out at sea. Only some people can see it, though. Creepy.
+うみで ちのカイオーガを みたって ひとが いる。 でも みえる ひとは かぎられてる らしい。 ぶきみ だよね。
+Watch closely! Now you see my Pokemon...
+よく みてて! ほら わたしの ポケモンが...
+You're stronger than you look!
+みかけより つよいね!
+The Ghost Girl logs off whenever she feels like it. Free spirit, I guess.
+ゴーストガールは きが むいたら すぐ ログアウト する。 じゆうな たましい ってやつ かな。
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -9490,6 +10322,12 @@ You have done well!
 よく やった!
 Great job!
 よく やったな!
+You're not getting past without a battle!
+しょうぶ しないと ここは とおさないぞ!
+Well... that went badly.
+うーん... さんざん だったな。
+Blood Meloetta never fights alone. She follows the other blood bosses around like a fan.
+ちのメロエッタは ひとりでは たたかわない。 ほかの ちのボスたちの あとを ファンみたいに ついていくんだ。
 Yes
 はい
 No
@@ -9592,10 +10430,24 @@ Would you get out of my house!
 わたしの いえから でていって くれる?
 #-------------------------------
 [Map413]
-You cant win this!
-きみには かてないよ!
-Good job!
-よくやった!
+I train harder than anyone in Kanto. Let's prove it!
+カントーの だれよりも とっくん してる。 しょうめい してやる!
+Wow. Okay. Wow.
+うわ。 そっか。 うわ。
+That was the best battle I've had all week!
+こんしゅう いちばんの しょうぶ だったよ!
+You've got good eyes. Let's see your team!
+いい めを してるね。 チームを みせて!
+I need to train more...
+もっと とっくん しないと...
+I saw a ghost girl flirting with a sailor. Then a ghost guy showed up. It got AWKWARD.
+ゆうれいの おんなのこが ふなのりを くどいてた。 そしたら ゆうれいの おとこのこが でてきて。 きまずかった。
+Hey! You look like you know what you're doing. Prove it!
+おい! なれてる かんじだな。 しょうめい してみろ!
+You're the real deal.
+きみは ほんものだ。
+There's a red Suicune that lives in the caves. Get too close and it just blinks away to another one.
+どうくつに あかい スイクンが すんでる。 ちかづきすぎると べつの どうくつへ ふっと きえるんだ。
 Do you wish to refight this gym?
 この ジムに さいせん しますか?
 There is already a refight in progress do you wish to continue?
@@ -9604,6 +10456,12 @@ Choose a destination.\ch[1,-1,None, Gym 1,Gym 2,Gym 3,Gym 4,Gym 5, Gym 6, Gym 7,
 いきさきを えらんでね。\ch[1,-1,なし, ジム1,ジム2,ジム3,ジム4,ジム5, ジム6, ジム7, ジム8, ジム9,ジム10,ジム11,ジム12,ジム13,ジム14,ジム15,ジム16]
 You dont have the badges needed for this!
 それには バッジが たりないよ!
+Our eyes met. You know the rules!
+めと めが あったら しょうぶ! わかってる よね!
+I need to rethink my whole team.
+チームを ぜんぶ かんがえ なおさないと。
+A huge Pokemon was just standing in the grass yesterday. Everybody was hitting it at once. A mini boss!
+きのう でっかい ポケモンが くさむらに ずっと たってた。 みんなで いっせいに なぐってた。 ミニボスだ!
 I am Janine and im gonna poisen you
 わたしは アンズ。 どくを あびせて やる
 I have advanced training so lets go!
@@ -9622,6 +10480,12 @@ You have done well!
 よく やった!
 Great job!
 よく やったな!
+Battle me! Win or lose, it'll be fun!
+しょうぶ しよう! かっても まけても たのしいよ!
+You battle like a pro.
+プロみたいな たたかい かただね。
+Find all the Shadow Pokemon in the scavenger hunt and Shadow Lugia comes out. Catch it if you can.
+たからさがしの ダークポケモンを ぜんぶ みつけると ダークルギアが でてくる。 つかまえられる もんなら な。
 Yes
 はい
 No
@@ -9688,8 +10552,8 @@ Answer the question wrong and we fight!
 まちがえたら しょうぶだ!
 Lets go again!
 もう いちど!
-Good job!
-よくやった!
+Ask the Ghost Guy nicely in chat and he'll come fix things. Ask him rudely and... good luck.
+チャットで ゴーストガイに ていねいに たのめば なおしに きてくれる。 しつれいに たのんだら... まあ がんばれ。
 Wrong answer!
 ふせいかい!
 There are 9 certified Pokémon League Badges?
@@ -9700,8 +10564,12 @@ Correct!
 せいかい!
 Are thunder moves effective against ground element-type Pokémon?
 でんきの わざは じめんタイプの ポケモンに きく?
+If you ever see Blood Deoxys, KEEP MOVING. He circles anyone who stands still too long.
+ちのデオキシスを みかけたら とまらずに すすめ。 ながく じっと してる やつの まわりを ぐるぐる まわるんだ。
 Shiny pokemon are determined by their IV's?
 いろちがいの ポケモンは こたいちで きまる?
+There's a ghost who goes around fixing broken doors at night. Calls himself the Ghost Guy.
+よるに こわれた ドアを なおして まわる ゆうれいが いる。 ゴーストガイ って なのってる。
 Poliwag evolves 3 times?
 ニョロモは 3かい しんかする?
 Do you wish to refight this gym?
@@ -9712,6 +10580,8 @@ Choose a destination.\ch[1,-1,None, Gym 1,Gym 2,Gym 3,Gym 4,Gym 5, Gym 6, Gym 7,
 いきさきを えらんでね。\ch[1,-1,なし, ジム1,ジム2,ジム3,ジム4,ジム5, ジム6, ジム7, ジム8, ジム9,ジム10,ジム11,ジム12,ジム13,ジム14,ジム15,ジム16]
 You dont have the badges needed for this!
 それには バッジが たりないよ!
+The Ghost Girl logs off whenever she feels like it. Free spirit, I guess.
+ゴーストガールは きが むいたら すぐ ログアウト する。 じゆうな たましい ってやつ かな。
 I am Blaine lord of the flame!
 わしは ほのおの おう カツラ!
 Lets battle!
@@ -9732,8 +10602,12 @@ Great job!
 よく やったな!
 Pokémon of the same kind and level are not identical?
 おなじ しゅるいで おなじ レベルの ポケモンでも おなじとは かぎらない?
+Two ghosts were sitting at a table in the Olivine restaurant. On a date. Ghosts. On a DATE.
+アサギシティの レストランで ゆうれいが ふたり テーブルに すわってた。 デートで。 ゆうれいが。 デート だよ。
 Caterpie evolves into Butterfree?
 キャタピーは バタフリーに しんかする?
+Doors keep vanishing around Kanto. People say Blood Deoxys eats them. Doors!
+カントーじゅうで ドアが きえてるんだ。 ちのデオキシスが たべてる って うわさ。 ドアを だぞ!
 Yes
 はい
 No
@@ -9788,18 +10662,22 @@ No
 [Map426]
 ATK is the most important stat!
 こうげきが いちばん だいじな のうりょくだ!
-Want a rematch?
-さいせん する?
+You're back! My team's stronger now!
+かえってきたね! ぼくの チーム つよく なったよ!
 I tryed going into that cave but I saw a strange colored zubat so I left!
 あの どうくつに はいろうと したけど へんな いろの ズバットが いたから やめたんだ!
 DEF is the most important stat!
 ぼうぎょが いちばん だいじな のうりょくだ!
+Rematch? You bet!
+さいせん? もちろん!
 Where is the emerald!
 エメラルドは どこだ!
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
 HP is the most important stat!
 HPが いちばん だいじな のうりょくだ!
+Round two? I've been waiting!
+だい2ラウンド? まってたよ!
 #-------------------------------
 [Map428]
 I'm ready to duel with you.
@@ -9856,14 +10734,18 @@ Who wouldn't?
 おさない ひとなんて いる?
 SP. ATK is the most important stat!
 とくこうが いちばん だいじな のうりょくだ!
-Want a rematch?
-さいせん する?
+I knew you'd come back. Let's go again!
+きっと もどってくると おもってた。 もう いっかい!
 I tryed going into that cave but I saw a strange colored zubat so I left!
 あの どうくつに はいろうと したけど へんな いろの ズバットが いたから やめたんだ!
 SP. DEF is the most important stat!
 とくぼうが いちばん だいじな のうりょくだ!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
 Speed is the most important stat!
 すばやさが いちばん だいじな のうりょくだ!
+Back again? I like your style!
+また きたの? きみの スタイル すきだよ!
 Yes
 はい
 No
@@ -10892,3 +11774,111 @@ Yes
 はい
 No
 いいえ
+#-------------------------------
+[Map510]
+Some say they fell through holes in the sky. Some say they were always down there.
+そらの あなから おちてきた って いう ものも いる。 ずっと したに いた って いう ものも いる。
+Nobody knows what they were. Only that nothing like them should exist.
+あれが なんだったのか だれも しらない。 あんな ものが いて いいはずが ない って ことだけ。
+A clown, with its head on fire! It threw its HEAD! The head blew up!
+あたまが もえてる ピエロ! あたまを なげたの! そしたら あたまが ばくはつ した!
+And it laughed the whole time the fireworks went off around it.
+まわりで はなびが あがってる あいだ ずっと わらってた。
+Every year we held the Lantern Festival. Drums, dancing, fireworks till dawn.
+まいとし ちょうちんまつりを やってたんだ。 たいこに おどりに よあけまで はなび。
+That last year we went bigger than ever. The whole town stomping and singing all night long...
+あの さいごの とし いつも いじょうに もりあがった。 まちじゅうで ひとばんじゅう あしを ならして うたって...
+We never knew anything slept beneath our feet. Not one of us. And we woke it.
+あしの したで なにかが ねむってる なんて だれも しらなかった。 ひとりも。 そして それを おこして しまった。
+No... we woke THEM.
+ちがう... おこして しまったのは かれら だった。
+There was a tree made of wires. It stood in the square and the whole sky turned white.
+でんせんで できた きが あった。 ひろばに たつと そらが まっしろに なった。
+Every lantern from the festival burst at once. Then the thunder came.
+まつりの ちょうちんが いっせいに はじけた。 それから かみなりが きた。
+HERE STOOD THE TOWN OF THE LANTERN FESTIVAL.
+ここに ちょうちんまつりの まち ありき。
+WHAT SLEPT BENEATH US WOKE, AND WAR CAME WITH IT. ONE MAN PUT IT BACK TO REST.
+われらの したに ねむる もの めざめ いくさを もたらした。 ひとりの おとこが ふたたび ねむらせた。
+LET NO LIVING SOUL SET FOOT HERE AGAIN. LET NOTHING BREAK THE SILENCE.
+いきる もの ふたたび この ちを ふむ なかれ。 なにものも しずけさを やぶる なかれ。
+A little purple one came first. Cute, almost. It just wanted to play.
+さいしょに きたのは ちいさな むらさきの やつ。 かわいい くらい。 あそびたい だけ だった。
+Then it grew a stinger as long as I am tall, and the sky went purple with poison.
+それから わたしの せたけ ほどの はりが はえて そらが どくで むらさきに なった。
+They didn't come for us, you know. They came for EACH OTHER.
+あいつらは わたしたちを ねらって きたんじゃ ない。 おたがいを ねらって きたんだ。
+A war like that hasn't been seen in a thousand years. We were just... in the way.
+あんな いくさは せんねん ぶり だった。 わたしたちは ただ... じゃまな ところに いただけ。
+Something huge burst out of the ground like a rocket. Arms like bamboo.
+なにか きょだいな ものが ロケットみたいに じめんから とびだした。 うでは たけみたい だった。
+It flew up, up, up... and then it came down on the market.
+うえへ うえへ うえへ... そして いちばの うえに おちてきた。
+...A living one? Here?
+...いきてる ものか? ここに?
+Turn back, traveler. This town was hidden for a reason. No human is meant to set foot here again.
+ひきかえせ たびびと。 この まちは わけが あって かくされた。 にんげんが ふたたび あしを ふみいれては ならない。
+...But you came anyway. Then walk softly. The ground here has ears.
+...それでも きて しまったか。 なら しずかに あるけ。 ここの じめんには みみが ある。
+Fire. Smoke. Screaming. That's all I have left of it.
+ひ。 けむり。 ひめい。 のこってるのは それだけ。
+I don't even remember my own name.
+じぶんの なまえすら おもいだせない。
+One man stood in the square while it all burned. Just one.
+すべてが もえる なか ひろばに ひとりの おとこが たっていた。 たった ひとり。
+He put the beasts back to sleep, one by one, right back under the earth.
+かれは けものたちを ひとつずつ ふたたび ねむらせ つちの したへ もどした。
+Then he hid the whole town, so nobody would ever find it again.
+そして だれにも みつからないように まちごと かくした。
+We never learned his name. ...Do you think he's still out there?
+かれの なまえは わからない まま。 ...まだ どこかに いると おもう?
+A scrap of paper. That's all it was. A little scrap of paper...
+かみきれ。 それだけ だった。 ちいさな かみきれ...
+...that cut the mayor's house clean in half.
+...それが ちょうちょうの いえを まっぷたつに した。
+Oh! You're warm. Nobody's been warm here in a thousand years.
+あら! あったかい。 ここで あったかい ひとなんて せんねんぶり よ。
+Shh... don't stomp. Don't shout. And whatever you do, don't celebrate.
+しーっ... あしを ならさないで。 さけばないで。 そして ぜったいに おいわい しないで。
+I was dancing. Then the ground opened up, and everything was orange.
+おどってたの。 そしたら じめんが われて ぜんぶ オレンジいろに なった。
+...Then nothing.
+...それから なにも。
+I remember a jellyfish made of glass, drifting through the smoke like it owned the sky.
+ガラスで できた クラゲを おぼえてる。 そらは じぶんの ものだ という ように けむりの なかを ただよってた。
+Anyone it touched... wasn't themselves anymore. They laughed at the fire. LAUGHED.
+さわられた ものは... もう べつじん だった。 ひを みて わらってた。 わらってたんだ。
+They're still down there. Sleeping. When it's quiet you can hear them breathing.
+まだ したに いる。 ねむってる。 しずかな ときは いきの おとが きこえる。
+Big noises stir them. Fights. Brawls. If anything ever battles in this town again...
+おおきな おとで めを さます。 けんか。 らんとう。 もし この まちで また しょうぶが あったら...
+...run.
+...にげろ。
+It ATE the bridge. Then the well. Then the festival stage.
+はしを たべた。 つぎに いど。 つぎに まつりの ぶたい。
+It never stopped eating. I don't think it ever CAN stop.
+たべるのを やめなかった。 やめられない んだと おもう。
+Smoke so thick you couldn't see your own hand... and shapes moving in it.
+じぶんの てすら みえない ほど こい けむり... その なかで うごく かげ。
+Big shapes. Wrong shapes. Shapes that don't belong in this world.
+おおきな かげ。 おかしな かげ。 この せかいの もの じゃない かげ。
+A giant. All muscle, red as a wound. It flexed... and the bell tower just fell over.
+きょじん。 きんにくの かたまりで きずぐちの ように あかい。 ちからこぶを つくったら... かねの とうが たおれた。
+It posed afterwards. I swear on my grave, it posed.
+そのあと ポーズを とった。 はかに かけて ちかう ポーズを とったんだ。
+Mama says don't stomp. The ground has ears.
+ママが あしを ならしちゃ だめ だって。 じめんには みみが あるの。
+I asked what the monsters were called. Nobody knows. Grandpa calls them the Beasts from Beyond.
+かいぶつの なまえを きいたの。 だれも しらない。 おじいちゃんは かなたの けもの って よんでる。
+The old wall at the south end stood up and walked.
+みなみの はしの ふるい かべが たちあがって あるきだした。
+It was never a wall. It was THEM, stacked up on each other, waiting.
+かべ なんかじゃ なかった。 あいつらが つみかさなって まってたんだ。
+I heard roaring from under the floor. I thought it was the festival drums.
+ゆかの したから うなりごえが した。 まつりの たいこ だと おもった。
+It wasn't the drums.
+たいこ じゃ なかった。
+Something white and so thin, and so FAST. I blinked and the fountain was in pieces.
+しろくて ほそくて とても はやい なにか。 まばたき したら ふんすいが こなごなに なってた。
+It looked at us like we were dirt on its shoe.
+わたしたちを くつの どろでも みる ような めで みてた。

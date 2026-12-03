@@ -415,7 +415,10 @@ module TCG
       end
       start = nil
       reason = nil
+      # (tcg_ai_start: the player said yes and their game plays it, e.g.
+      # Minigame Jack: server handlers/jack_challenge.js)
       cbs = [["tcg_start",    NetworkClient.on("tcg_start")    { |d| start = d }],
+             ["tcg_ai_start", NetworkClient.on("tcg_ai_start") { |d| ai = d if d["duel_id"].to_s == duel_id.to_s }],
              ["tcg_declined", NetworkClient.on("tcg_declined") { |d| reason = _INTL("{1} declined the duel.", d["from"]) }],
              ["tcg_ended",    NetworkClient.on("tcg_ended")    { |d| reason = d["reason"].to_s }]]
       msg_win = Window_AdvancedTextPokemon.new(_INTL("Waiting for {1}... (B: cancel)", target))
@@ -426,10 +429,11 @@ module TCG
           NetworkClient.send_msg({ action: "tcg_decline", duel_id: duel_id })
           reason = _INTL("You cancelled the duel.")
         end
-        start || reason
+        start || ai || reason
       end
       msg_win.dispose
       cbs.each { |ev, cb| NetworkClient.remove(ev, cb) }
+      return run_ai_duel(ai) if ai && !reason
       if start
         run_duel(start)
       else

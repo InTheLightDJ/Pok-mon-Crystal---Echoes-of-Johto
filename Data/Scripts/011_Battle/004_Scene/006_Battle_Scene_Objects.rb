@@ -228,6 +228,31 @@ class Battle::Scene::PokemonDataBox < Sprite
     end
   end
 
+  # a "k" in the number font's style (2px blocks, 12px tall), drawn in code
+  # since icon_numbers has no letters
+  K_GLYPH = ["XX....", "XX..XX", "XX.XX.", "XXXX..", "XX.XX.", "XX..XX"]
+
+  def number_color
+    @number_color ||= @numbersBitmap.bitmap.get_pixel(4, 0)
+  end
+
+  # value right-aligned at endX: as is under 10000, else thousands + "k"
+  def draw_short_hp(value, btmp, endX, startY)
+    value = value.to_i
+    charWidth = @numbersBitmap.width / 11
+    if value < 10_000
+      pbDrawNumber(value, btmp, endX, startY, :right)
+      return
+    end
+    kx = endX - charWidth
+    pbDrawNumber(value / 1000, btmp, kx, startY, :right)
+    K_GLYPH.each_with_index do |row, r|
+      row.each_char.with_index do |c, i|
+        btmp.fill_rect(kx + 2 + (i * 2), startY + (r * 2), 2, 2, number_color) if c == "X"
+      end
+    end
+  end
+
   def draw_background
     self.bitmap.blt(0, 0, @databoxBitmap.bitmap, Rect.new(0, 0, @databoxBitmap.width, @databoxBitmap.height))
   end
@@ -325,7 +350,15 @@ class Battle::Scene::PokemonDataBox < Sprite
     @hpNumbers.bitmap.clear
     return if !@battler.pokemon
     # Show HP numbers
-    if @show_hp_numbers
+    if @show_hp_numbers && @battler.opposes?(0)
+      # "Enemy HP" option: only the HP left (no "/ max", which runs off the
+      # screen for huge bosses); 10000 and up as thousands: 123998 -> "123k"
+      # (blood bosses: their real shared HP, 001_BloodMewtwo.rb shown_hp)
+      shown = self.hp
+      b = @battler.battle
+      shown = b.shown_hp(@battler, shown) if b.respond_to?(:shown_hp)
+      draw_short_hp(shown, @hpNumbers.bitmap, 117, 2)
+    elsif @show_hp_numbers
       pbDrawNumber(self.hp, @hpNumbers.bitmap, 55, 2, :right)
       pbDrawNumber(-1, @hpNumbers.bitmap, 54, 2)   # / char
       if @battler.totalhp >= 100

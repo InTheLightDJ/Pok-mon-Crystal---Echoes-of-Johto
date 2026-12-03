@@ -26,6 +26,7 @@
 GHOST_TRAINER_TYPE       = :POKEMONTRAINER_305
 GHOST_TRAINER_NAME       = "???"
 GHOST_TRAINER_CHARSET    = "trainer_POKEMONTRAINER_305"
+GHOST_TRAINER_SUPER_CHARSET = "trainer_POKEMONTRAINER_SUPERGHOST"   # his Super form (server: ghost_trainer.js goSuper)
 GHOST_TRAINER_MOVE_SPEED = 3        # 0.25 s a tile: must match MS_PER_TILE (250) on the server
 GHOST_TRAINER_OPACITY    = 210      # a little see-through
 GHOST_TRAINER_LEVEL      = 100
@@ -33,6 +34,13 @@ GHOST_TRAINER_TEAM_SIZE  = 5        # plus the ace
 GHOST_TRAINER_ACES       = [:BURRIEDALIVE, :DARKMEW, :FOSSEL, :FOSSIL, :MISSIGNO, :GHOST, :GHOSTLY]
 GHOST_TRAINER_TELEPORT_OUT_MS = 2500   # must match TELEPORT_OUT_MS on the server
 GHOST_TRAINER_ARRIVE_MS       = 2000   # must match ARRIVE_MS on the server
+# his packets and words (the Ghost Girl, 003_GhostGirl.rb, is a copy of this
+# module with her own)
+GHOST_TRAINER_CFG = {
+  key: :GHOSTGUY, char_name: "Ghost Guy (airborne)", charset: GHOST_TRAINER_CHARSET,
+  found: "ghost_trainer_found", won: "ghost_trainer_won", engage: "ghost_trainer_engage", reward: "ghost_trainer_reward",
+  tag: "ghost_tag", who: "The Ghost Guy", caught: "He's carrying you off to {2}...", dropped: "dropped you off in {2}!"
+}
 
 module GhostTrainer
   # { map_id:, path:, ms_per_tile:, exit_dir:, teleport_out:, arrive:, started: }
@@ -46,6 +54,8 @@ module GhostTrainer
   class << self
     attr_reader :state
 
+    def cfg; GHOST_TRAINER_CFG; end
+
     def active?; !@state.nil?; end
 
     def name
@@ -58,12 +68,16 @@ module GhostTrainer
       @state = { map_id: d["map_id"].to_i, path: d["path"].map { |p| p.map(&:to_i) },
                  ms_per_tile: [d["ms_per_tile"].to_i, 1].max, exit_dir: d["exit_dir"].to_i,
                  teleport_out: d["teleport_out"] == true, arrive: d["arrive"] == true,
-                 chase: d["chase"], carrying: d["carrying"], hide: d["hide"] == true,
+                 chase: d["chase"], carrying: d["carrying"], hide: d["hide"] == true, super: d["super"] == true,
+                 doing: d["doing"].to_s, doing_left: d["doing_left"].to_i, doing_at: System.unscaled_uptime,
                  started: System.unscaled_uptime - (d["elapsed_ms"].to_i / 1000.0) }
       @tagged = false unless @state[:chase] || @state[:hide]
-      # a new walk: drawn afresh, unless he's still stepping across onto this map
-      # (or chasing someone on this one: he just turns after them)
-      return if @char && !@sprite&.disposed? && @state[:chase] && !@state[:arrive] && @char.map.map_id == @state[:map_id]
+      @char.character_name = charset if @char
+      # a new walk: drawn afresh, unless it's on the map he's on (he just carries
+      # on from where he is: no snap mid-step, as the Ghost Girl re-aims after
+      # him every moment while following) or he's still stepping across onto
+      # this map
+      return if @char && !@sprite&.disposed? && !@state[:arrive] && @char.map.map_id == @state[:map_id]
       destroy_sprite unless @char && @char.moving? && @char.map.map_id != @state[:map_id] && !@state[:arrive]
     end
 
@@ -162,7 +176,7 @@ module GhostTrainer
         destroy_sprite
         vp = Spriteset_Map.viewport
         return unless vp
-        @char = GhostTrainerCharacter.new(map)
+        @char = GhostTrainerCharacter.new(map, charset, cfg)
         @char.moveto(*position[0, 2])
         @sprite = Sprite_Character.new(vp, @char)
       end
@@ -248,16 +262,57 @@ module GhostTrainer
                     !$game_temp.message_window_showing && !$game_temp.in_menu
       if @carry_msg && carried?
         @carry_msg = false
-        pbMessage(_INTL("The Ghost Guy caught you!\nHe's carrying you off to {1}...", @watch[:place]))
+        pbMessage(_INTL("{1} caught you!\n" + cfg[:caught], cfg[:who], @watch[:place]))
       elsif @dropped_msg && $game_map.map_id == @dropped_msg[0]
         place = @dropped_msg[1]
         @dropped_msg = nil
-        pbMessage(_INTL("The Ghost Guy dropped you off in {1}!", place))
+        pbMessage(_INTL("{1} " + cfg[:dropped], cfg[:who], place))
       end
+    end
+
+    #---------------------------------------------------------------------------
+    # Watching: what he's up to (the server says: doing, doing_left), top left
+    #---------------------------------------------------------------------------
+    def status_text
+      s = @state or return nil
+      head = cfg[:who].to_s.sub(/\AThe /, "")
+      if s[:doing_left] > 0
+        left = s[:doing_left] - ((System.unscaled_uptime - s[:doing_at]) * 1000).to_i
+        head += left > 0 ? _INTL(" ({1} min left)", (left / 60_000.0).ceil) : _INTL(" (wrapping up)")
+      end
+      [head, s[:doing].empty? ? _INTL("Wandering") : s[:doing]]
+    end
+
+    def status_dispose
+      @status_sprite&.dispose
+      @status_vp&.dispose
+      @status_sprite = @status_vp = @status_txt = nil
+    end
+
+    def status_tick
+      txt = watching? && !carried? && $scene.is_a?(Scene_Map) ? status_text : nil
+      return status_dispose unless txt
+      if !@status_sprite || @status_sprite.disposed?
+        @status_vp = Viewport.new(0, 0, Graphics.width, 56)
+        @status_vp.z = 99_999
+        @status_sprite = BitmapSprite.new(Graphics.width, 56, @status_vp)
+        @status_txt = nil
+      end
+      return if @status_txt == txt
+      @status_txt = txt
+      b = @status_sprite.bitmap
+      b.clear
+      pbSetSmallFont(b)
+      w = [[b.text_size(txt[0]).width, b.text_size(txt[1]).width].max + 16, Graphics.width - 8].min
+      b.fill_rect(4, 4, w, 46, Color.new(0, 0, 0, 160))
+      name = cfg[:key] == :GHOSTGIRL ? Color.new(255, 160, 210) : Color.new(190, 160, 255)
+      pbDrawTextPositions(b, [[txt[0], 12, 6, :left, name, Color.new(40, 20, 50)],
+                              [txt[1], 12, 26, :left, Color.new(248, 248, 248), Color.new(40, 40, 40)]])
     end
 
     def watch_tick
       carry_messages
+      status_tick
       return unless watching?
       if @watch[:carried]
         # he isn't carrying me any more and no drop came (3 seconds): let go where he is
@@ -296,7 +351,7 @@ module GhostTrainer
       if @state[:chase] || @state[:carrying] || @state[:hide]
         if (me?(@state[:chase]) || @state[:hide]) && !@tagged && @char.opacity >= GHOST_TRAINER_OPACITY / 2 && (($game_player.x - @char.x).abs + ($game_player.y - @char.y).abs) <= 1
           @tagged = true
-          NetworkClient.send_msg({ action: "ghost_tag", map_id: $game_map.map_id })
+          NetworkClient.send_msg({ action: cfg[:tag], map_id: $game_map.map_id })
         end
         # walked off: may tag again (if the server didn't count that one)
         @tagged = false if (($game_player.x - @char.x).abs + ($game_player.y - @char.y).abs) > 2
@@ -332,12 +387,77 @@ module GhostTrainer
       end
     end
 
+    def super_form?; @state && @state[:super]; end
+    def charset
+      super_form? && pbResolveBitmap("Graphics/Characters/#{GHOST_TRAINER_SUPER_CHARSET}") ? GHOST_TRAINER_SUPER_CHARSET : cfg[:charset]
+    end
+
+    # the Super form's team: the strongest Ghost/Dark team there is, perfect
+    # IVs, full EVs, the right natures, items and moves
+    SUPER_TEAM = [
+      [:SPECTRIER, :GRIMNEIGH,       :TIMID,   :LIFEORB,      [:NASTYPLOT, :SHADOWBALL, :DARKPULSE, :WILLOWISP],      [:SPECIAL_ATTACK, :SPEED]],
+      [:GHOLDENGO, :GOODASGOLD,      :MODEST,  :CHOICESPECS,  [:MAKEITRAIN, :SHADOWBALL, :FOCUSBLAST, :TRICK],        [:SPECIAL_ATTACK, :HP]],
+      [:KINGAMBIT, :SUPREMEOVERLORD, :ADAMANT, :BLACKGLASSES, [:SWORDSDANCE, :KOWTOWCLEAVE, :SUCKERPUNCH, :IRONHEAD], [:ATTACK, :HP]],
+      [:DRAGAPULT, :CLEARBODY,       :JOLLY,   :CHOICEBAND,   [:DRAGONDARTS, :PHANTOMFORCE, :UTURN, :SUCKERPUNCH],    [:ATTACK, :SPEED]],
+      [:LUNALA,    :SHADOWSHIELD,    :TIMID,   :LEFTOVERS,    [:MOONGEISTBEAM, :MOONBLAST, :CALMMIND, :MOONLIGHT],    [:SPECIAL_ATTACK, :SPEED]],
+      [:DARKRAI,   :BADDREAMS,       :TIMID,   :FOCUSSASH,    [:DARKVOID, :NASTYPLOT, :DARKPULSE, :SLUDGEBOMB],       [:SPECIAL_ATTACK, :SPEED]],
+    ]
+    def super_pokemon(row, trainer)
+      species, ability, nature, item, moves, evs = row
+      return nil unless GameData::Species.exists?(species)
+      pkmn = Pokemon.new(species, GHOST_TRAINER_LEVEL, trainer)
+      pkmn.ability = ability if GameData::Ability.exists?(ability)
+      pkmn.nature  = nature
+      pkmn.item    = item if GameData::Item.exists?(item)
+      GameData::Stat.each_main { |st| pkmn.iv[st.id] = Pokemon::IV_STAT_LIMIT; pkmn.ev[st.id] = 0 }
+      evs.each { |st| pkmn.ev[st] = Pokemon::EV_STAT_LIMIT }
+      pkmn.ev[:DEFENSE] = 4
+      known = moves.select { |m| GameData::Move.exists?(m) }
+      unless known.empty?
+        pkmn.forget_all_moves
+        known.each { |m| pkmn.learn_move(m) }
+      end
+      pkmn.calc_stats
+      pkmn
+    end
+
+    # his normal team, tuned too: perfect IVs, 252 in its better attacking stat
+    # and in Speed (bulky slow ones: in HP instead), 4 in HP or Defense, and a
+    # nature that raises the stat it hits with or Speed and lowers the one it
+    # doesn't use
+    def tuned(pkmn)
+      base = pkmn.species_data.base_stats
+      physical = base[:ATTACK] > base[:SPECIAL_ATTACK]
+      atk = physical ? :ATTACK : :SPECIAL_ATTACK
+      fast = base[:SPEED] >= 70
+      GameData::Stat.each_main { |st| pkmn.iv[st.id] = Pokemon::IV_STAT_LIMIT; pkmn.ev[st.id] = 0 }
+      pkmn.ev[atk] = Pokemon::EV_STAT_LIMIT
+      if fast
+        pkmn.ev[:SPEED] = Pokemon::EV_STAT_LIMIT
+        pkmn.ev[:HP]    = 4
+        pkmn.nature = physical ? (base[:ATTACK] >= 110 ? :ADAMANT : :JOLLY) : (base[:SPECIAL_ATTACK] >= 110 ? :MODEST : :TIMID)
+      else
+        pkmn.ev[:HP]      = Pokemon::EV_STAT_LIMIT
+        pkmn.ev[:DEFENSE] = 4
+        pkmn.nature = physical ? :ADAMANT : :MODEST
+      end
+      pkmn.calc_stats
+      pkmn
+    end
+
+    def make_super_trainer
+      trainer = NPCTrainer.new(_INTL("Super Ghost"), GHOST_TRAINER_TYPE)
+      trainer.party = SUPER_TEAM.map { |row| super_pokemon(row, trainer) }.compact
+      trainer.lose_text = _INTL("...no... NO! ...fine. You win. This time.")
+      trainer
+    end
+
     def make_trainer
       trainer = NPCTrainer.new(GHOST_TRAINER_NAME, GHOST_TRAINER_TYPE)
       aces = GHOST_TRAINER_ACES.select { |s| GameData::Species.exists?(s) }
       team = team_pool.sample(GHOST_TRAINER_TEAM_SIZE)
       team << aces.sample unless aces.empty?
-      trainer.party = team.map { |s| Pokemon.new(s, GHOST_TRAINER_LEVEL, trainer) }
+      trainer.party = team.map { |s| tuned(Pokemon.new(s, GHOST_TRAINER_LEVEL, trainer)) }
       trainer.lose_text = "..."
       trainer
     end
@@ -348,10 +468,10 @@ module GhostTrainer
         return
       end
       result = nil
-      cb = NetworkClient.on("ghost_trainer_engage") { |d| result = d }
-      NetworkClient.send_msg({ action: "ghost_trainer_found", map_id: $game_map.map_id })
+      cb = NetworkClient.on(cfg[:engage]) { |d| result = d }
+      NetworkClient.send_msg({ action: cfg[:found], map_id: $game_map.map_id })
       300.times { Graphics.update; Input.update; NetworkClient.update; break if result }
-      NetworkClient.remove("ghost_trainer_engage", cb)
+      NetworkClient.remove(cfg[:engage], cb)
       unless result
         pbMessage(_INTL("Couldn't reach the server. Try again in a moment."))
         return
@@ -364,8 +484,11 @@ module GhostTrainer
         return
       end
       return unless GameData::TrainerType.exists?(GHOST_TRAINER_TYPE)
+      @engage = result          # the server's word on this battle (the Ghost Girl: mad)
       setBattleRule("single")
-      outcome = TrainerBattle.start_core(make_trainer)
+      team = result["super"] ? make_super_trainer : make_trainer
+      team = make_trainer if team.party.empty?
+      outcome = TrainerBattle.start_core(team)
       claim_reward if outcome == Battle::Outcome::WIN
     end
 
@@ -373,10 +496,10 @@ module GhostTrainer
     # (with no answer they stay there, for the prize claim NPC)
     def claim_reward
       result = nil
-      cb = NetworkClient.on("ghost_trainer_reward") { |d| result = d }
-      NetworkClient.send_msg({ action: "ghost_trainer_won" })
+      cb = NetworkClient.on(cfg[:reward]) { |d| result = d }
+      NetworkClient.send_msg({ action: cfg[:won] })
       300.times { Graphics.update; Input.update; NetworkClient.update; break if result }
-      NetworkClient.remove("ghost_trainer_reward", cb)
+      NetworkClient.remove(cfg[:reward], cb)
       return unless result && result["ok"]
       @quiet_until = System.unscaled_uptime + 60 * 60
       NetworkAuction.request_claim
@@ -390,11 +513,12 @@ end
 # Him on the map: walks through everything (as the hunt's boss flies)
 #===============================================================================
 class GhostTrainerCharacter < ShadowLugiaCharacter
-  def name; "Ghost Guy (airborne)"; end
+  def name; @ghost_name || "Ghost Guy (airborne)"; end
 
-  def initialize(map)
-    super(map, :GHOSTGUY, GHOST_TRAINER_CHARSET)
-    self.move_speed = GHOST_TRAINER_MOVE_SPEED
+  def initialize(map, charset = GhostTrainer.charset, cfg = GHOST_TRAINER_CFG)
+    @ghost_name = cfg[:char_name]
+    super(map, cfg[:key], charset)
+    self.move_speed = cfg[:move_speed] || GHOST_TRAINER_MOVE_SPEED
     @step_anime = false
     @opacity    = GHOST_TRAINER_OPACITY
   end
@@ -414,13 +538,17 @@ EventHandlers.add(:on_frame_update, :ghost_trainer, proc { GhostTrainer.watch_ti
 
 # while watching him the player doesn't walk or talk to anything
 module GhostTrainerWatchPlayer
+  def ghost_watching?
+    GhostTrainer.watching? || (defined?(GhostGirl) && GhostGirl.watching?)
+  end
+
   def update_command_new
-    return if GhostTrainer.watching?
+    return if ghost_watching?
     super
   end
 
   def update_event_triggering
-    if GhostTrainer.watching?
+    if ghost_watching?
       $game_temp.interact_calling = false
       return
     end

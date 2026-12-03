@@ -177,6 +177,13 @@ module NetworkTrade
       'ribbons'   => pkmn.ribbons.map(&:to_s),
       'form'      => pkmn.form,
       'happiness' => pkmn.happiness,
+      # status and PP: an online battle has to start from the same state on
+      # both screens (a paralysed Pokémon sent without its paralysis moved
+      # at full speed on the other screen)
+      'status'       => pkmn.status.to_s,
+      'status_count' => pkmn.statusCount,
+      'pp'           => pkmn.moves.map { |m| m ? m.pp : nil }.compact,
+      'ppup'         => pkmn.moves.map { |m| m ? m.ppup : nil }.compact,
       'contest'   => {
         'cool'   => pkmn.cool,   'beauty' => pkmn.beauty,
         'cute'   => pkmn.cute,   'smart'  => pkmn.smart,
@@ -247,8 +254,19 @@ module NetworkTrade
       pkmn.giveRibbon(sym) if GameData::Ribbon.exists?(sym)
     end
 
+    # PP Ups first (they change total PP), then PP
+    (data['ppup'] || []).each_with_index { |v, i| pkmn.moves[i].ppup = v.to_i if pkmn.moves[i] }
+    (data['pp'] || []).each_with_index { |v, i| pkmn.moves[i].pp = v.to_i if pkmn.moves[i] }
+
     pkmn.calc_stats
     pkmn.hp = data['hp'].to_i if data['hp']  # restore pre-battle HP (after calc_stats sets totalhp)
+    if data['status'] && data['status'] != '' && pkmn.hp > 0
+      st = data['status'].to_sym
+      if st == :NONE || GameData::Status.exists?(st)
+        pkmn.status      = st
+        pkmn.statusCount = data['status_count'].to_i
+      end
+    end
     pkmn
   end
 

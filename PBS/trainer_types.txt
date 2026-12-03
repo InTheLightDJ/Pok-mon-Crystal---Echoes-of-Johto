@@ -2692,3 +2692,199 @@ Gender = Male
 BaseMoney = 60
 BattleBGM = sactuaray
 VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_312]
+Name = Ember Hex
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[GHOSTGIRL2]
+Name = GhostGirl
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[GHOSTGIRL3]
+Name = Scorned GhostGirl
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[GHOSTGIRL4]
+Name = Moonlit GhostGirl
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_313]
+Name = ARLE
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_314]
+Name = AXEL
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_315]
+Name = BARRY
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_316]
+Name = CREWMATE
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_317]
+Name = CYNTHIA
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_318]
+Name = FUNKY KONG
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_319]
+Name = GIOVANNI
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_320]
+Name = KRYSTAL
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_321]
+Name = KUMATORA
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_322]
+Name = LYN
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_323]
+Name = MARCO
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_324]
+Name = MAYA
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_325]
+Name = MEGAMAN EXE
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_326]
+Name = PEPPY
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_327]
+Name = PEPSIMAN
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_328]
+Name = QUOTE
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_329]
+Name = SARIA
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_330]
+Name = SLIPPY
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_331]
+Name = STEVEN STONE
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_332]
+Name = TAKUYA
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_333]
+Name = VIVIAN
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_334]
+Name = WALLACE
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_335]
+Name = WALLY
+Gender = Male
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare
+#-------------------------------
+[POKEMONTRAINER_336]
+Name = YOUMU
+Gender = Female
+BaseMoney = 60
+BattleBGM = sactuaray
+VictoryBGM = Victory Fanfare

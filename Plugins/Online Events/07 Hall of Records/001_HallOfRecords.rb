@@ -22,12 +22,17 @@ module HallOfRecords
     "online"      => "Most Players Online",
     "bug"         => "Bug Catching Contest",
     "fishing"     => "Lake of Rage Fishing Contest",
-    "lazor"       => "Lazor Ball"
+    "lazor"       => "Lazor Ball",
+    "tower_bt50"  => "Battle Tower - Battles Lv. 50",
+    "tower_bt100" => "Battle Tower - Battles Lv. 100",
+    "tower_cards" => "Battle Tower - Card Duels",
+    "tower_triad" => "Battle Tower - Triple Triad"
   }
   ROWS_PER_PAGE = 6
   ROUND_KEYS = ["td"]   # the score is a round reached, not points
   DATE_KEYS  = ["online"]   # the name is a date (YYYY-MM-DD) and the score a number of players
   WEIGHT_KEYS = ["fishing"] # the score is a total weight (lbs.)
+  TOWER_KEYS = ["tower_bt50", "tower_bt100", "tower_cards", "tower_triad"]   # wins in a row (21 doors a floor)
   WHITE  = Color.new(248, 248, 248)
   GREY   = Color.new(180, 180, 200)
   GOLD   = Color.new(240, 205, 60)
@@ -121,6 +126,9 @@ module HallOfRecords
       score = if ROUND_KEYS.include?(key) then _INTL("Round {1}", r["score"])
               elsif DATE_KEYS.include?(key) then _INTL("{1} players", r["score"])
               elsif WEIGHT_KEYS.include?(key) then _INTL("{1} lbs.", r["score"].to_i.to_s_formatted)
+              elsif TOWER_KEYS.include?(key)
+                w = r["score"].to_i
+                _INTL("{1} wins (Floor {2}, Door {3})", w, ((w - 1) / 21) + 1, ((w - 1) % 21) + 1)
               else r["score"].to_i.to_s_formatted
               end
       name = DATE_KEYS.include?(key) ? date_text(r["name"]) : r["name"].to_s

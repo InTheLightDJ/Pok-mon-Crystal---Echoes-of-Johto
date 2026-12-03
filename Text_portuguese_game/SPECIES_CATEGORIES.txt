@@ -160,6 +160,18 @@ Demon
 Demônio
 Bloodsoaked
 Ensanguentado
+Bloodmoon
+Lua Sangue
+Bloodplasma
+Plasma Sangue
+Bloodquake
+Tremor Sangue
+Bloodtide
+Maré Sangue
+Bloodsky
+Céu Sangue
+Bloodwish
+Desejo Sangue
 God
 Deus
 Sphere

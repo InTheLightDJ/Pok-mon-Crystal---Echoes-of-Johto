@@ -8,8 +8,14 @@
 #   307 GhostGuy     308 Callie       309 Coyote    310 Killua
 #   311 Kris         312 Marie        313 Rock Volnutt
 #   314 Ghost Admin  315 Ghost Mod    (Ghost Guy wins: server handlers/ghost_trainer.js)
+#   316 Ember Hex    317 GhostGirl    318 Scorned GhostGirl   319 Moonlit GhostGirl
+#                                     (Ghost Girl wins: the same file)
+#   320-343 (POKEMONTRAINER_313-336): Arle, Axel, Barry, Crewmate, Cynthia,
+#     Funky Kong, Giovanni, Krystal, Kumatora, Lyn, Marco, Maya, MegaMan EXE,
+#     Peppy, Pepsiman, Quote, Saria, Slippy, Steven Stone, Takuya, Vivian,
+#     Wallace, Wally, Youmu (the Auction House: server handlers/auction.js)
 #===============================================================================
-LAST_GIVEN_PLAYER_ID = 315
+LAST_GIVEN_PLAYER_ID = 343
 
 def pbGiveAdded
   newly_unlocked = []

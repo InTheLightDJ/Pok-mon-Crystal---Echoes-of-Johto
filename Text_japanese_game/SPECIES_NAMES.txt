@@ -282,6 +282,28 @@ Blood Meloetta
 ちのメロエッタ
 Blood Deoxys
 ちのデオキシス
+Blood Cresselia
+ちのクレセリア
+Blood Suicune
+ちのスイクン
+Blood Lugia
+ちのルギア
+Blood Darkrai
+ちのダークライ
+Blood Rotom
+ちのロトム
+Blood Ho-Oh
+ちのホウオウ
+Blood Groudon
+ちのグラードン
+Blood Kyogre
+ちのカイオーガ
+Blood Rayquaza
+ちのレックウザ
+Blood Jirachi
+ちのジラーチ
+Blacktose
+ブラックトース
 Sapusaur
 サプサウル
 Charcolt

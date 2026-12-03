@@ -499,8 +499,9 @@ PortionName = bag of Stardust
 PortionNamePlural = bags of Stardust
 Pocket = 1
 Price = 3000
+FieldUse = Direct
 Flags = Fling_30
-Description = Pretty, red sand. Sell high.
+Description = Pretty, red sand. Use it for a sparkle trail, a holo card or a star at night. Spends like 3 tokens.
 #-------------------------------
 [STARPIECE]
 Name = Star Piece

@@ -282,6 +282,28 @@ Blood Meloetta
 Meloetta Sanguinario
 Blood Deoxys
 Deoxys Sanguinario
+Blood Cresselia
+Cresselia Sanguinario
+Blood Suicune
+Suicune Sanguinario
+Blood Lugia
+Lugia Sanguinario
+Blood Darkrai
+Darkrai Sanguinario
+Blood Rotom
+Rotom Sanguinario
+Blood Ho-Oh
+Ho-Oh Sanguinario
+Blood Groudon
+Groudon Sanguinario
+Blood Kyogre
+Kyogre Sanguinario
+Blood Rayquaza
+Rayquaza Sanguinario
+Blood Jirachi
+Jirachi Sanguinario
+Blacktose
+Blacktose
 Sapusaur
 Sapusaur
 Charcolt

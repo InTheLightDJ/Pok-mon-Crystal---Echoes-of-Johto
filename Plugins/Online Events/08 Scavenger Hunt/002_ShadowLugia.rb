@@ -51,16 +51,18 @@ module ShadowLugia
     # Its flight ends with a step across the map edge (exit_dir) onto the
     # connected map's tile (here one tile outside this map), a tile's time
     # after it reaches the edge.
+    # A point's 4th number (2/4/6/8, the Ghost couple's dates): it faces that
+    # way while it waits there.
     def position_at(path, ms_per_tile, ms, exit_dir = 0)
       t = ms
       dir = 2
-      path.each_with_index do |(x, y, hover), i|
+      path.each_with_index do |(x, y, hover, face), i|
         t -= hover
         q = path[i + 1]
         if !q && t >= ms_per_tile && exit_dir > 0
           return [x + (exit_dir == 6 ? 1 : exit_dir == 4 ? -1 : 0), y + (exit_dir == 2 ? 1 : exit_dir == 8 ? -1 : 0), exit_dir]
         end
-        return [x, y, dir] if t < 0 || !q
+        return [x, y, [2, 4, 6, 8].include?(face) ? face : dir] if t < 0 || !q
         dx, dy = q[0] - x, q[1] - y
         steps = dx.abs + dy.abs
         walked = (t / ms_per_tile).floor
@@ -73,7 +75,7 @@ module ShadowLugia
         t -= steps * ms_per_tile
       end
       last = path[-1]
-      [last[0], last[1], dir]
+      [last[0], last[1], [2, 4, 6, 8].include?(last[3]) ? last[3] : dir]
     end
 
     # where it is now; ahead = where it'll be a tile's time from now (the tile

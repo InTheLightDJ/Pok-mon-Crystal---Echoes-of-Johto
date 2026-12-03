@@ -520,6 +520,23 @@ module LazorBall
       end
       e[:pips].x = e[:char].screen_x - 10
       e[:pips].y = e[:char].screen_y - 44
+      update_tag(e, vp) if e[:info]["tag"]
+    end
+
+    # a player-like NPC (Minigame Jack): his name over his lives, like a player's tag
+    def update_tag(e, vp)
+      unless e[:tag]
+        e[:tag] = Sprite.new(vp)
+        name = e[:info]["name"].to_s
+        b = Bitmap.new(120, 18)
+        pbSetSmallFont(b)
+        pbDrawShadowText(b, 0, 0, 120, 18, name, Color.new(248, 248, 248), Color.new(40, 40, 40), 1)
+        e[:tag].bitmap = b
+        e[:tag].ox = 60
+        e[:tag].z = 999_998
+      end
+      e[:tag].x = e[:char].screen_x
+      e[:tag].y = e[:char].screen_y - 62
     end
 
     def place(sprite, fx, fy, dy = 0)
@@ -536,7 +553,9 @@ module LazorBall
       e[:sprite]&.dispose
       e[:pips]&.bitmap&.dispose
       e[:pips]&.dispose
-      e[:sprite] = e[:char] = e[:pips] = nil
+      e[:tag]&.bitmap&.dispose
+      e[:tag]&.dispose
+      e[:sprite] = e[:char] = e[:pips] = e[:tag] = nil
     end
 
     def clear_things

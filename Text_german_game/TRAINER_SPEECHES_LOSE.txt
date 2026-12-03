@@ -22,6 +22,8 @@ You didn't have to win so convincingly!
 Du hättest nicht so überzeugend gewinnen müssen!
 Our teamwork failed!
 Unsere Teamarbeit hat versagt!
+Okay, you got me.
+Okay, du hast mich erwischt.
 Not too shabby.
 Nicht übel.
 Not again!
@@ -30,5 +32,103 @@ Not Again!
 Nicht schon wieder!
 A good battle indeed!
 Wirklich ein guter Kampf!
+Wow. Okay. Wow.
+Wow. Okay. Wow.
+Hmph. Next time!
+Hmpf. Nächstes Mal!
+My team gave it everything. So did yours.
+Mein Team hat alles gegeben. Deins auch.
+I need to rethink my whole team.
+Ich muss mein ganzes Team überdenken.
+Well... that went badly.
+Na ja... das ging schief.
+I'll get you next time!
+Nächstes Mal krieg ich dich!
+Okay, okay, you win!
+Okay, okay, du hast gewonnen!
+That was over fast. Too fast.
+Das ging schnell. Zu schnell.
+I need to train more...
+Ich muss mehr trainieren...
+That was a good battle!
+Das war ein guter Kampf!
+Not my day. Not my week, either.
+Nicht mein Tag. Auch nicht meine Woche.
+Wow. Nice battle!
+Wow. Schöner Kampf!
+You're stronger than you look!
+Du bist stärker, als du aussiehst!
+You're the real deal.
+Du bist echt was Besonderes.
+You battle like a pro.
+Du kämpfst wie ein Profi.
+You walk the path well.
+Du gehst den Weg gut.
+Top percentage... of losers. Ugh.
+Zu den besten... Verlierern. Ugh.
+My sandwich is ruined AND I lost!
+Mein Sandwich ist ruiniert UND ich habe verloren!
+The one that got away... again.
+Der, der mir entwischt ist... schon wieder.
+My birds got grounded...
+Meine Vögel haben Startverbot...
+I got rolled!
+Ich wurde überrollt!
+Fizzled out...
+Verpufft...
+My precious collection!
+Meine kostbare Sammlung!
+My bugs got squashed...
+Meine Käfer wurden zerquetscht...
+This never happened, got it?
+Das ist nie passiert, kapiert?
+Team Rocket will be back! ...probably.
+Team Rocket kommt wieder! ...wahrscheinlich.
+I'm getting demoted for this.
+Dafür werde ich bestimmt degradiert.
+Forgive me, boss!
+Verzeihung, Boss!
 You did it! you waisted this much of your life!
 Du hast es geschafft! So viel deines Lebens hast du verschwendet!
+You're free to go.
+Du darfst gehen.
+Ugh, my hair!
+Ugh, meine Haare!
+Hmph. You're kinda good.
+Hmpf. Du bist ganz gut.
+I dropped everything...
+Mir ist alles runtergefallen...
+I'm gonna fail this test...
+Diese Prüfung vermassle ich...
+I didn't foresee THAT.
+DAS habe ich nicht vorhergesehen.
+The spirits are laughing at me...
+Die Geister lachen mich aus...
+What a beautiful battle.
+Was für ein schöner Kampf.
+Sunk!
+Versenkt!
+Splendid! A fine victory.
+Prächtig! Ein feiner Sieg.
+I'm all washed up!
+Ich bin erledigt!
+Glub glub...
+Blubb blubb...
+My training... was not enough! OSU!
+Mein Training... hat nicht gereicht! OSU!
+My calculations were wrong?!
+Meine Berechnungen waren falsch?!
+Ugh. Back to guard duty.
+Ugh. Zurück zum Wachdienst.
+Fascinating. Infuriating, but fascinating.
+Faszinierend. Ärgerlich, aber faszinierend.
+The boss is gonna kill me...
+Der Boss bringt mich um...
+Fine, fine, keep your stuff.
+Schon gut, schon gut, behalt dein Zeug.
+Flat tire. Again.
+Platten. Schon wieder.
+You get an A+!
+Du kriegst eine Eins plus!
+My strings snapped!
+Meine Saiten sind gerissen!

@@ -22,6 +22,8 @@ You didn't have to win so convincingly!
 Tu n'avais pas besoin de gagner aussi nettement !
 Our teamwork failed!
 Notre travail d'équipe a échoué !
+Okay, you got me.
+D'accord, tu m'as eu.
 Not too shabby.
 Pas mal du tout.
 Not again!
@@ -30,5 +32,103 @@ Not Again!
 Pas Encore !
 A good battle indeed!
 Un bon combat, vraiment !
+Wow. Okay. Wow.
+Waouh. D'accord. Waouh.
+Hmph. Next time!
+Hmpf. La prochaine fois !
+My team gave it everything. So did yours.
+Mon équipe a tout donné. La tienne aussi.
+I need to rethink my whole team.
+Je dois revoir toute mon équipe.
+Well... that went badly.
+Bon... ça s'est mal passé.
+I'll get you next time!
+La prochaine fois, je t'aurai !
+Okay, okay, you win!
+D'accord, d'accord, tu as gagné !
+That was over fast. Too fast.
+C'était rapide. Trop rapide.
+I need to train more...
+Je dois m'entraîner davantage...
+That was a good battle!
+C'était un bon combat !
+Not my day. Not my week, either.
+Pas mon jour. Pas ma semaine non plus.
+Wow. Nice battle!
+Waouh. Beau combat !
+You're stronger than you look!
+Tu es plus fort que tu en as l'air !
+You're the real deal.
+Tu es le vrai de vrai.
+You battle like a pro.
+Tu te bats comme un pro.
+You walk the path well.
+Tu suis bien le chemin.
+Top percentage... of losers. Ugh.
+Parmi les meilleurs... perdants. Pff.
+My sandwich is ruined AND I lost!
+Mon sandwich est fichu ET j'ai perdu !
+The one that got away... again.
+Celui qui m'a échappé... encore.
+My birds got grounded...
+Mes oiseaux sont cloués au sol...
+I got rolled!
+Je me suis fait rouler dessus !
+Fizzled out...
+Pschhh... éteint...
+My precious collection!
+Ma précieuse collection !
+My bugs got squashed...
+Mes insectes ont été écrasés...
+This never happened, got it?
+Ça ne s'est jamais passé, compris ?
+Team Rocket will be back! ...probably.
+La Team Rocket reviendra ! ...probablement.
+I'm getting demoted for this.
+Je vais être rétrogradé pour ça.
+Forgive me, boss!
+Pardonnez-moi, boss !
 You did it! you waisted this much of your life!
 Tu l'as fait ! Tu as gaspillé tout ce temps de ta vie !
+You're free to go.
+Tu peux circuler.
+Ugh, my hair!
+Beurk, mes cheveux !
+Hmph. You're kinda good.
+Hmpf. Tu te débrouilles pas mal.
+I dropped everything...
+J'ai tout fait tomber...
+I'm gonna fail this test...
+Je vais rater cet examen...
+I didn't foresee THAT.
+ÇA, je ne l'avais pas prévu.
+The spirits are laughing at me...
+Les esprits se moquent de moi...
+What a beautiful battle.
+Quel beau combat.
+Sunk!
+Coulé !
+Splendid! A fine victory.
+Splendide ! Une belle victoire.
+I'm all washed up!
+Je suis fichu !
+Glub glub...
+Glou glou...
+My training... was not enough! OSU!
+Mon entraînement... n'a pas suffi ! OSU !
+My calculations were wrong?!
+Mes calculs étaient faux ?!
+Ugh. Back to guard duty.
+Pff. Retour à la garde.
+Fascinating. Infuriating, but fascinating.
+Fascinant. Exaspérant, mais fascinant.
+The boss is gonna kill me...
+Le boss va me tuer...
+Fine, fine, keep your stuff.
+Bon, bon, garde tes affaires.
+Flat tire. Again.
+Crevé. Encore.
+You get an A+!
+Tu as un 20 sur 20 !
+My strings snapped!
+Mes cordes ont lâché !

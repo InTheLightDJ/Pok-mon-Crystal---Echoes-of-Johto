@@ -224,6 +224,10 @@ module NetworkAuction
     bidder     = status['bidder']
     time_left  = status['time_left']  || 0
     tokens     = status['tokens']     || 0
+    # Stardust in the bag counts too (handlers/stardust.js: 1 is worth 3 tokens, it pays first)
+    dust       = ($bag.quantity(:STARDUST) rescue 0)
+    spendable  = tokens + dust * 3
+    dust_line  = dust > 0 ? "  +  #{dust} Stardust (#{dust * 3})" : ""
 
     bidder_line = bidder ? "Highest bidder: #{bidder}" : "No bids yet!"
 
@@ -231,9 +235,9 @@ module NetworkAuction
                     "Starting bid: #{start_bid} tokens\n" \
                     "Current bid: #{curr_bid} tokens\n" \
                     "#{bidder_line}\n" \
-                    "Time left: #{time_left}s  |  Your tokens: #{tokens}"))
+                    "Time left: #{time_left}s  |  Your tokens: #{tokens}#{dust_line}"))
 
-    if tokens <= curr_bid
+    if spendable <= curr_bid
       pbMessage(_INTL("You don't have enough tokens to outbid the current offer."))
       return
     end
@@ -241,7 +245,7 @@ module NetworkAuction
     return unless pbConfirmMessage(_INTL("Would you like to place a bid?"))
 
     min_bid = curr_bid + 1
-    max_digits = [tokens.to_s.length, 4].max
+    max_digits = [spendable.to_s.length, 4].max
     pbMessage(_INTL("Enter your bid (min #{min_bid}).\nUse arrows to change digits, Z to confirm, X to cancel."))
     amount = _choose_number(min_bid, max_digits)
 
@@ -252,8 +256,8 @@ module NetworkAuction
       return
     end
 
-    if amount > tokens
-      pbMessage(_INTL("You only have #{tokens} tokens — that bid is too high."))
+    if amount > spendable
+      pbMessage(_INTL("You only have #{tokens} tokens#{dust > 0 ? " and #{dust} Stardust" : ""} — that bid is too high."))
       return
     end
 
@@ -373,5 +377,8 @@ NetworkClient.on('auction_won') do |data|
   qty  = data['quantity'] || 1
   item = "#{qty}x #{item}" if qty > 1
   cost = data['cost']
-  pbMessage(_INTL("Congratulations! You won the auction for #{item} at #{cost} tokens!\nVisit the Auction House NPC to claim your prize."))
+  dust = data['paid_dust'].to_i
+  t    = data['paid_tokens'].to_i
+  paid = dust > 0 ? " (paid with #{dust} Stardust#{t > 0 ? " and #{t} tokens" : ""})" : ""
+  pbMessage(_INTL("Congratulations! You won the auction for #{item} at #{cost} tokens#{paid}!\nVisit the Auction House NPC to claim your prize."))
 end

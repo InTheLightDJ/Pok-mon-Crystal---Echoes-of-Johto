@@ -3163,3 +3163,283 @@ SurfCharset = trainer_POKEMONTRAINER_MODS_SURF
 DiveCharset = trainer_POKEMONTRAINER_MODS_SURF
 FishCharset = boy_fish_offset
 SurfFishCharset = trainer_POKEMONTRAINER_MODS_SURF
+#-------------------------------
+[316]
+TrainerType = POKEMONTRAINER_312
+WalkCharset = trainer_POKEMONTRAINER_312
+RunCharset = trainer_POKEMONTRAINER_312
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_312_surf
+DiveCharset = trainer_POKEMONTRAINER_312_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_312_surf
+#-------------------------------
+[317]
+TrainerType = GHOSTGIRL2
+WalkCharset = trainer_POKEMONTRAINER_GHOSTGIRL2
+RunCharset = trainer_POKEMONTRAINER_GHOSTGIRL2
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_GHOSTGIRL2_surf
+DiveCharset = trainer_POKEMONTRAINER_GHOSTGIRL2_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_GHOSTGIRL2_surf
+#-------------------------------
+[318]
+TrainerType = GHOSTGIRL3
+WalkCharset = trainer_POKEMONTRAINER_GHOSTGIRL3
+RunCharset = trainer_POKEMONTRAINER_GHOSTGIRL3
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_GHOSTGIRL3_surf
+DiveCharset = trainer_POKEMONTRAINER_GHOSTGIRL3_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_GHOSTGIRL3_surf
+#-------------------------------
+[319]
+TrainerType = GHOSTGIRL4
+WalkCharset = trainer_POKEMONTRAINER_GHOSTGIRL4
+RunCharset = trainer_POKEMONTRAINER_GHOSTGIRL4
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_GHOSTGIRL4_surf
+DiveCharset = trainer_POKEMONTRAINER_GHOSTGIRL4_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_GHOSTGIRL4_surf
+#-------------------------------
+[320]
+TrainerType = POKEMONTRAINER_313
+WalkCharset = trainer_POKEMONTRAINER_313
+RunCharset = trainer_POKEMONTRAINER_313
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_313_surf
+DiveCharset = trainer_POKEMONTRAINER_313_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_313_surf
+#-------------------------------
+[321]
+TrainerType = POKEMONTRAINER_314
+WalkCharset = trainer_POKEMONTRAINER_314
+RunCharset = trainer_POKEMONTRAINER_314
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_314_surf
+DiveCharset = trainer_POKEMONTRAINER_314_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_314_surf
+#-------------------------------
+[322]
+TrainerType = POKEMONTRAINER_315
+WalkCharset = trainer_POKEMONTRAINER_315
+RunCharset = trainer_POKEMONTRAINER_315
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_315_surf
+DiveCharset = trainer_POKEMONTRAINER_315_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_315_surf
+#-------------------------------
+[323]
+TrainerType = POKEMONTRAINER_316
+WalkCharset = trainer_POKEMONTRAINER_316
+RunCharset = trainer_POKEMONTRAINER_316
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_316_surf
+DiveCharset = trainer_POKEMONTRAINER_316_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_316_surf
+#-------------------------------
+[324]
+TrainerType = POKEMONTRAINER_317
+WalkCharset = trainer_POKEMONTRAINER_317
+RunCharset = trainer_POKEMONTRAINER_317
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_317_surf
+DiveCharset = trainer_POKEMONTRAINER_317_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_317_surf
+#-------------------------------
+[325]
+TrainerType = POKEMONTRAINER_318
+WalkCharset = trainer_POKEMONTRAINER_318
+RunCharset = trainer_POKEMONTRAINER_318
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_318_surf
+DiveCharset = trainer_POKEMONTRAINER_318_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_318_surf
+#-------------------------------
+[326]
+TrainerType = POKEMONTRAINER_319
+WalkCharset = trainer_POKEMONTRAINER_319
+RunCharset = trainer_POKEMONTRAINER_319
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_319_surf
+DiveCharset = trainer_POKEMONTRAINER_319_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_319_surf
+#-------------------------------
+[327]
+TrainerType = POKEMONTRAINER_320
+WalkCharset = trainer_POKEMONTRAINER_320
+RunCharset = trainer_POKEMONTRAINER_320
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_320_surf
+DiveCharset = trainer_POKEMONTRAINER_320_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_320_surf
+#-------------------------------
+[328]
+TrainerType = POKEMONTRAINER_321
+WalkCharset = trainer_POKEMONTRAINER_321
+RunCharset = trainer_POKEMONTRAINER_321
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_321_surf
+DiveCharset = trainer_POKEMONTRAINER_321_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_321_surf
+#-------------------------------
+[329]
+TrainerType = POKEMONTRAINER_322
+WalkCharset = trainer_POKEMONTRAINER_322
+RunCharset = trainer_POKEMONTRAINER_322
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_322_surf
+DiveCharset = trainer_POKEMONTRAINER_322_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_322_surf
+#-------------------------------
+[330]
+TrainerType = POKEMONTRAINER_323
+WalkCharset = trainer_POKEMONTRAINER_323
+RunCharset = trainer_POKEMONTRAINER_323
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_323_surf
+DiveCharset = trainer_POKEMONTRAINER_323_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_323_surf
+#-------------------------------
+[331]
+TrainerType = POKEMONTRAINER_324
+WalkCharset = trainer_POKEMONTRAINER_324
+RunCharset = trainer_POKEMONTRAINER_324
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_324_surf
+DiveCharset = trainer_POKEMONTRAINER_324_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_324_surf
+#-------------------------------
+[332]
+TrainerType = POKEMONTRAINER_325
+WalkCharset = trainer_POKEMONTRAINER_325
+RunCharset = trainer_POKEMONTRAINER_325
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_325_surf
+DiveCharset = trainer_POKEMONTRAINER_325_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_325_surf
+#-------------------------------
+[333]
+TrainerType = POKEMONTRAINER_326
+WalkCharset = trainer_POKEMONTRAINER_326
+RunCharset = trainer_POKEMONTRAINER_326
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_326_surf
+DiveCharset = trainer_POKEMONTRAINER_326_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_326_surf
+#-------------------------------
+[334]
+TrainerType = POKEMONTRAINER_327
+WalkCharset = trainer_POKEMONTRAINER_327
+RunCharset = trainer_POKEMONTRAINER_327
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_327_surf
+DiveCharset = trainer_POKEMONTRAINER_327_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_327_surf
+#-------------------------------
+[335]
+TrainerType = POKEMONTRAINER_328
+WalkCharset = trainer_POKEMONTRAINER_328
+RunCharset = trainer_POKEMONTRAINER_328
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_328_surf
+DiveCharset = trainer_POKEMONTRAINER_328_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_328_surf
+#-------------------------------
+[336]
+TrainerType = POKEMONTRAINER_329
+WalkCharset = trainer_POKEMONTRAINER_329
+RunCharset = trainer_POKEMONTRAINER_329
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_329_surf
+DiveCharset = trainer_POKEMONTRAINER_329_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_329_surf
+#-------------------------------
+[337]
+TrainerType = POKEMONTRAINER_330
+WalkCharset = trainer_POKEMONTRAINER_330
+RunCharset = trainer_POKEMONTRAINER_330
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_330_surf
+DiveCharset = trainer_POKEMONTRAINER_330_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_330_surf
+#-------------------------------
+[338]
+TrainerType = POKEMONTRAINER_331
+WalkCharset = trainer_POKEMONTRAINER_331
+RunCharset = trainer_POKEMONTRAINER_331
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_331_surf
+DiveCharset = trainer_POKEMONTRAINER_331_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_331_surf
+#-------------------------------
+[339]
+TrainerType = POKEMONTRAINER_332
+WalkCharset = trainer_POKEMONTRAINER_332
+RunCharset = trainer_POKEMONTRAINER_332
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_332_surf
+DiveCharset = trainer_POKEMONTRAINER_332_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_332_surf
+#-------------------------------
+[340]
+TrainerType = POKEMONTRAINER_333
+WalkCharset = trainer_POKEMONTRAINER_333
+RunCharset = trainer_POKEMONTRAINER_333
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_333_surf
+DiveCharset = trainer_POKEMONTRAINER_333_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_333_surf
+#-------------------------------
+[341]
+TrainerType = POKEMONTRAINER_334
+WalkCharset = trainer_POKEMONTRAINER_334
+RunCharset = trainer_POKEMONTRAINER_334
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_334_surf
+DiveCharset = trainer_POKEMONTRAINER_334_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_334_surf
+#-------------------------------
+[342]
+TrainerType = POKEMONTRAINER_335
+WalkCharset = trainer_POKEMONTRAINER_335
+RunCharset = trainer_POKEMONTRAINER_335
+CycleCharset = boy_bike
+SurfCharset = trainer_POKEMONTRAINER_335_surf
+DiveCharset = trainer_POKEMONTRAINER_335_surf
+FishCharset = boy_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_335_surf
+#-------------------------------
+[343]
+TrainerType = POKEMONTRAINER_336
+WalkCharset = trainer_POKEMONTRAINER_336
+RunCharset = trainer_POKEMONTRAINER_336
+CycleCharset = girl_bike
+SurfCharset = trainer_POKEMONTRAINER_336_surf
+DiveCharset = trainer_POKEMONTRAINER_336_surf
+FishCharset = girl_fish_offset
+SurfFishCharset = trainer_POKEMONTRAINER_336_surf

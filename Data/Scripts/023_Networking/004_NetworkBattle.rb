@@ -7,6 +7,10 @@
 #   srand(turn_seed) before attack phase so speed-tie resolution, damage rolls,
 #   accuracy, and crits are calculated identically on both screens.
 #
+#   (The seed now feeds the battle's own Random, network_rng — see
+#   033_NetworkBattleSync.rb — so animations can't knock the dice out of step,
+#   and network battles skip the one-sided obedience roll.)
+#
 #   Sharing a seed only works if both clients start from identical battle
 #   conditions, though — prepare_battle (Overworld_BattleStarting.rb) otherwise
 #   pulls defaultWeather/defaultTerrain/environment from each player's OWN
@@ -221,8 +225,13 @@ class Battle::NetworkPvP < Battle
     end
 
     # 4. Re-seed RNG so speed ties, damage rolls, accuracy, and crits are
-    #    calculated identically on both clients this turn.
-    srand(@current_turn_seed) if @current_turn_seed
+    #    calculated identically on both clients this turn. The battle's own
+    #    dice (network_rng, 033_NetworkBattleSync.rb) are what battle logic
+    #    uses; the animations can't draw from them.
+    if @current_turn_seed
+      srand(@current_turn_seed)
+      @net_rng = Random.new(@current_turn_seed)
+    end
 
     # 5. Let NetworkAI apply the received opponent move (@net_opp_move_pending)
     pbCommandPhaseLoop(false)
@@ -350,11 +359,14 @@ class Battle::NetworkPvP < Battle
   end
 
   # Clean up callbacks when battle finishes (called by _run_battle).
+  # Only this battle's own listeners go: 'disconnected' also has the login's
+  # and Auto Reconnect's listeners, which must stay.
   def net_cleanup
     NetworkClient.off('battle_moves_ready')
     NetworkClient.off('battle_opp_switch_result')
     NetworkClient.off('battle_ended')
-    NetworkClient.off('disconnected')
+    NetworkClient.remove('disconnected', @net_disconnect_cb) if @net_disconnect_cb
+    @net_disconnect_cb = nil
     NetworkClient.off('battle_hp_sync')
     NetworkClient.off('battle_hp_update')
   end
@@ -377,7 +389,7 @@ class Battle::NetworkPvP < Battle
     end
     NetworkClient.on('battle_opp_switch_result') { |d| @opp_switch_queue << d['party_slot'].to_i }
     NetworkClient.on('battle_ended')             { |d| @battle_ended_reason = d['reason']; @battle_ended_outcome = d['outcome']; @battle_ended_ext = true }
-    NetworkClient.on('disconnected')             { |_| @lost_connection = true; @battle_ended_ext = true }
+    @net_disconnect_cb = NetworkClient.on('disconnected') { |_| @lost_connection = true; @battle_ended_ext = true }
     NetworkClient.on('battle_hp_sync')           { |d| @hp_sync_data = d['hp']; @hp_sync_received = true }
     NetworkClient.on('battle_hp_update')         { |d| @hp_update_queue << d }
   end
@@ -733,6 +745,7 @@ module NetworkBattle
       battle_id
     )
     battle.is_challenger  = is_challenger
+    battle.net_rng        = Random.new(seed)   # its own dice (033_NetworkBattleSync.rb)
     battle.party1starts   = party_starts
     battle.party2starts   = [0]
     battle.ally_items     = ally_items
