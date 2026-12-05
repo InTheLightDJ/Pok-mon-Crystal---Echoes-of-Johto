@@ -10,7 +10,7 @@
 #     yet, so a menu that's still off (and a hidden player) is put back
 #===============================================================================
 module WatchSafety
-  WATCHERS = [:MinigameJackWatch, :GhostTrainer, :BloodCresselia, :BloodDarkrai]
+  WATCHERS = [:MinigameJackWatch, :GhostTrainer, :GhostGirl, :BloodCresselia, :BloodDarkrai]
 
   def self.busy?
     WATCHERS.any? do |m|

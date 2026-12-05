@@ -26,7 +26,9 @@
 
     // Enable F12 to make the game soft reset.
     //
-    // "enableReset": true,
+    // Off: a soft reset re-ran every plugin's alias on top of itself
+    // ("stack level too deep", Shadow Pokémon catchable). Close and reopen instead.
+    "enableReset": false,
 
     // Enable F1 to open the keybinding menu.
     //

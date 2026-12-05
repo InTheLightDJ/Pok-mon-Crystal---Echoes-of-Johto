@@ -587,6 +587,9 @@ module WorldChatter
     ]
   }
 
+  # a holiday: the people with no chats of their own (only holiday ones: CHATS has no :holiday)
+  HOLIDAY_ANY = { key: :holiday, who: [], if: -> { true }, chance: 0.25 }
+
   @queue   = []
   @bubbles = []
   @near    = []
@@ -602,7 +605,9 @@ module WorldChatter
       false
     end
 
+    # (not the wild Pokémon walking around: Overworld Encounters' Game_PokeEvent)
     def visible?(ev)
+      return false if defined?(Game_PokeEvent) && ev.is_a?(Game_PokeEvent)
       !ev.character_name.to_s.empty? && !ev.instance_variable_get(:@erased) &&
         ev.opacity.to_i > 0 && !ev.transparent
     end
@@ -617,11 +622,14 @@ module WorldChatter
 
     def group_for(ev)
       map = $game_map.map_id
-      GROUPS.find do |g|
-        who = g[:who]
+      g = GROUPS.find do |gr|
+        who = gr[:who]
         hit = who.is_a?(Proc) ? who.call(map, ev) : who.include?([map, ev.id])
-        hit && g[:if].call
+        hit && gr[:if].call
       end
+      # a holiday (20 Holidays): anyone with something to say
+      g ||= HOLIDAY_ANY if defined?(Holidays) && Holidays.anyone?(ev)
+      g
     rescue StandardError
       nil
     end
@@ -649,6 +657,11 @@ module WorldChatter
     end
 
     def pick(g)
+      # a holiday (20 Holidays): often a holiday chat
+      if defined?(Holidays)
+        hol = (Holidays.chat_for(g[:key], g[:also]) rescue nil)
+        return hol if hol
+      end
       pool = (CHATS[g[:key]] || []).map { |c| [g[:key], c] }
       pool += (CHATS[g[:also]] || []).map { |c| [g[:also], c] } if g[:also]
       return nil if pool.empty?

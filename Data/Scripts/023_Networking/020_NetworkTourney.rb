@@ -555,6 +555,7 @@ module NetworkTourney
       battle_id
     )
     battle.is_challenger  = is_p1
+    battle.net_rng        = Random.new(seed)   # its own dice from the first turn (033_NetworkBattleSync.rb)
     battle.party1starts   = party_starts
     battle.party2starts   = [0]
     battle.ally_items     = ally_items
@@ -824,8 +825,10 @@ class Battle::TourneyPvP < Battle::NetworkPvP
     end
   end
 
+  # each round's own view: HP and status (the server settles both games'
+  # reports and sends each back in its own order, handlers/tourney.js)
   def _send_hp_sync
-    hp = @battlers.map { |b| b ? { 'hp' => b.hp } : nil }
+    hp = @battlers.map { |b| b ? { 'hp' => b.hp, 'status' => b.status.to_s } : nil }
     NetworkClient.send_msg({ action: 'tourney_turn_sync', battle_id: @battle_id, hp: hp })
   end
 

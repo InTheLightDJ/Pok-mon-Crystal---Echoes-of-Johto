@@ -147,11 +147,41 @@ module ScavengerHuntBattle
     super
     return if opponent
     foes = Array(p2).compact
-    @disablePokeBalls = true if foes.any? { |p| p.respond_to?(:event_look) && p.event_look == "SHADOW" }
+    shadow = foes.any? { |p| p.respond_to?(:event_look) && p.event_look == "SHADOW" }
+    @disablePokeBalls = true if shadow
+    hunt_shadow = foes.any? { |p| p.respond_to?(:event_look) && p.event_look == "SHADOW" && !(p.respond_to?(:footprint_find) && p.footprint_find) }
+    hunt_shadow ? ScavengerHunt.save_chains : ScavengerHunt.forget_chains   # (a footprint's Shadow Pokémon: its trail is a chain, left alone)
     ScavengerHunt.battle_started(foes)
   end
 end
 Battle.prepend(ScavengerHuntBattle)
+
+# A Shadow Pokémon doesn't count for chaining (002_Chaining: catch combo, rescue
+# chain): after the battle both go back to what they were before it, so meeting
+# Shadow Deoxys again and again can't build a Deoxys chain (nor break yours).
+# Runs after 002_Chaining's :update_chains (plugins load after Data/Scripts).
+module ScavengerHunt
+  class << self
+    def save_chains
+      return unless $game_temp
+      @saved_chains = [$game_temp.rescue_chain&.dup, $game_temp.catch_combo&.dup]
+    end
+
+    def forget_chains
+      @saved_chains = nil
+    end
+
+    def restore_chains
+      return unless @saved_chains && $game_temp
+      $game_temp.rescue_chain, $game_temp.catch_combo = @saved_chains
+      @saved_chains = nil
+    end
+  end
+end
+
+EventHandlers.add(:on_wild_battle_end, :scavenger_hunt_no_chain,
+  proc { |_species, _level, _decision| ScavengerHunt.restore_chains }
+)
 
 module GameData
   class Species

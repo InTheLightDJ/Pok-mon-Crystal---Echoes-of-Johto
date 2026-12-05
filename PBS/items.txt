@@ -4098,6 +4098,15 @@ BattleUse = OnFoe
 Flags = PokeBall
 Description = This ball was designed by a talking Fox.
 #-------------------------------
+[GHOSTBALL]
+Name = Ghost Ball
+NamePlural = Ghost Balls
+Pocket = 3
+Price = 3000
+BattleUse = OnFoe
+Flags = PokeBall
+Description = A cold Ball the ghosts hand out. Nobody knows what it really does. The ghosts just smile.
+#-------------------------------
 [RIFTBALL]
 Name = Rift Ball
 NamePlural = Rift Balls

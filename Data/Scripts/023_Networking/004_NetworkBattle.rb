@@ -489,7 +489,8 @@ class Battle::NetworkPvP < Battle
         NetworkBattleLog.note("HP desync corrected: #{b.name} #{b.hp} -> #{new_hp}") rescue nil
         b.hp = new_hp
       end
-      new_status = (data['status'] || 'NONE').to_s.to_sym
+      # (no status in the report: leave ours; an older tournament game sends HP only)
+      new_status = data.key?('status') ? (data['status'] || 'NONE').to_s.to_sym : b.status
       if b.status != new_status
         NetworkBattleLog.note("Status desync corrected: #{b.name} #{b.status} -> #{new_status}") rescue nil
         b.status = new_status

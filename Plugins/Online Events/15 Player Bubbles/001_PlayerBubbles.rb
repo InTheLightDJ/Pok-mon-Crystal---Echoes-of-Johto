@@ -42,6 +42,35 @@ module PlayerBubbles
             lazor:   ["lazor ball!!", "pew pew", "lets go team"] }
   AGAIN = ["Again", "...", "again!", "one more", "ugh. again", "ok last one", "run it back", "one more time",
            "...again", "this time for sure", "*sigh*", "come onnn"]
+  # after a hello, now and then a little chat: :a me, :b them (each game picks
+  # its own, like the hellos). The last one is a story
+  CHAT_CHANCE = 30         # %
+  PEER_CHATS = [
+    [[:a, "where u headed"], [:b, "goldenrod"], [:a, "game corner?"], [:b, "...maybe"]],
+    [[:b, "nice team"], [:a, "thx! took forever"], [:b, "worth it"]],
+    [[:a, "u see the auction?"], [:b, "an npc outbid me AGAIN"], [:a, "same lol"]],
+    [[:b, "any blood bosses out?"], [:a, "dont jinx it"]],
+    [[:a, "u doing the tourney?"], [:b, "if my team survives"], [:a, "good luck"]],
+    [[:b, "watch out, ghost guy is around"], [:a, "he scared me last time"], [:b, "he scares everyone"]],
+    [[:a, "trade later?"], [:b, "what u got"], [:a, "a lot of rattata"], [:b, "...pass"]],
+    [[:b, "u got any potions"], [:a, "1"], [:b, "...keep it"]],
+    [[:a, "this fog is crazy"], [:b, "listen to the radio"], [:a, "the professor show?"], [:b, "ya"]],
+    [[:b, "lol nice outfit"], [:a, "ty its new"], [:b, "fire"]],
+    [[:a, "beat the battle tower yet"], [:b, "lost on 6"], [:a, "6 is the worst"]],
+    [[:b, "i saw minigame jack lose like 500 coins"], [:a, "classic jack"]],
+    [[:a, "hows ur dex"], [:b, "almost done"], [:a, "flex"]],
+    [[:b, "the ghost girl winked at me"], [:a, "ghost guy is gonna haunt u"], [:b, "worth it"]],
+    [[:a, "lazor ball later?"], [:b, "im in"], [:a, "bet"]],
+    [[:b, "where do u find dratini"], [:a, "dragons den"], [:b, "ty!"]],
+    [[:a, "i just caught a shiny!!"], [:b, "NO WAY"], [:a, "jk its a normal pidgey"], [:b, "..."]],
+    [[:b, "afk for a sec"], [:a, "k"]],
+    [[:a, "brb gotta heal"], [:b, "same"], [:a, "race u to the center"]],
+    [[:b, "gg on the last battle"], [:a, "gg! that was close"], [:b, "rematch soon"]],
+    # the story
+    [[:a, "ok dont laugh"], [:b, "what"], [:a, "i went to the burned tower at night"], [:b, "why would u do that"],
+     [:a, "something whispered my name"], [:b, "ghost guy?"], [:a, "it said '... wanna buy a door?'"], [:b, "LOL it was him"],
+     [:a, "i bought the door"], [:b, "WHY"], [:a, "it was a really good door"]]
+  ]
   MACHINE_SCRIPT = { "pbSlotMachine" => :slots, "pbJackpotMachine" => :jackpot, "pbCardSlots" => :cards,
                      "pbPokemonPinballRS" => :pinball, "pbPokemonPinball" => :pinball, "pbMiningGame" => :mining, "pbVoltorbFlip" => :voltorb,
                      "pbTowerDefense" => :tower, "pbRhythmGame" => :rhythm, "pbPokemonStadium" => :stadium,
@@ -69,6 +98,15 @@ module PlayerBubbles
     end
 
     def fill(text, u); text.gsub("{u}", u.to_s); end
+
+    # a "hi" to u / a reply to u: a holiday's or a mod's now and then (20 Holidays)
+    def greet_line(u)
+      (defined?(Holidays) && (Holidays.greet(u) rescue nil)) || GREET.sample
+    end
+
+    def reply_line(u)
+      (defined?(Holidays) && (Holidays.reply(u) rescue nil)) || REPLY.sample
+    end
 
     # the players drawn on this map: { name => character }
     def peers
@@ -105,12 +143,13 @@ module PlayerBubbles
            now - (@greeted[key] || -GREET_AGAIN) >= GREET_AGAIN && !$game_player.transparent
           @greeted[key] = now
           if rand(2) == 0
-            say($game_player, fill(GREET.sample, name))
-            say(c, fill(REPLY.sample, mine), 1.4) if rand(100) < REPLY_CHANCE
+            say($game_player, fill(greet_line(name), name))
+            say(c, fill(reply_line(mine), mine), 1.4) if rand(100) < REPLY_CHANCE
           else
-            say(c, fill(GREET.sample, mine))
-            say($game_player, fill(REPLY.sample, name), 1.4) if rand(100) < REPLY_CHANCE
+            say(c, fill(greet_line(mine), mine))
+            say($game_player, fill(reply_line(name), name), 1.4) if rand(100) < REPLY_CHANCE
           end
+          chat_with(c) if !jack?(name) && rand(100) < CHAT_CHANCE
         end
         next if jack?(name)      # (he has his own lines)
         # someone standing at a machine a while: playing, now and then a line
@@ -124,6 +163,15 @@ module PlayerBubbles
           st[3] = now + rand(PEER_PLAY_MIN..PEER_PLAY_MAX)
           say(c, (rand(3) == 0 ? START[kind] : AGAIN).sample)
         end
+      end
+    end
+
+    # a little chat after the hello: one line after another, over each of you
+    def chat_with(c)
+      t = 5.6                  # after the hello and its reply (each up to 4.1s)
+      PEER_CHATS.sample.each do |who, text|
+        say(who == :a ? $game_player : c, text, t)
+        t += JackBubble.pieces(text).sum { |p| JackBubble.life_for(p) } + 0.3
       end
     end
 
@@ -163,8 +211,10 @@ module PlayerBubbles
         end
       end
       now = System.uptime
-      while (q = @queue.first) && q[0] <= now
-        @queue.shift
+      due, @queue = @queue.partition { |q| q[0] <= now }   # (a chat's later lines wait; a new hello doesn't)
+      here = due.any? { |q| q[1] != $game_player } ? peers.values : []
+      due.each do |q|
+        next if q[1] != $game_player && !here.include?(q[1])   # they left: their side of the chat goes too
         @bubbles << JackBubble.new(q[1], q[2], q[3])
       end
       @bubbles.each(&:update)
