@@ -772,14 +772,38 @@ EventHandlers.add(:on_frame_update, :in_the_light_radio_tick,
 # --- Game Update News data/state ---
 module RadioUpdateNews
   # Edit your segments here
+  # Keep only the last few updates (newest first) and keep it to hints:
+  # never name secret bosses, hidden places or who's behind them.
   SEGS = [
-    { title: "v1.1.0", lines: [
-      "Online CHAT: connect to the server and talk to other trainers in real time!",
-      "Type /help in the chat window for a full list of commands.",
-      "Online TRADING: use /trade to swap Pokemon with another player.",
-      "Online BATTLES: use /battle to challenge a trainer to a full 6v6 match.",
-      "TRIPLE TRIAD is here! Collect cards and challenge NPCs - or use /triad for PvP!",
-      "Roaming Legendaries now roam Johto - listen for the special music when one is near.",
+    { title: "v2.8.2", lines: [
+      "The Auction House regulars are getting serious - they grow stronger as the month goes on!",
+      "Word is a few booster packs have been turning up on the auction block...",
+      "Tag players: ready up before the round! And everybody runs once the chase is on.",
+      "The Bug Contest and Lake of Rage boards got a fresh coat of paint.",
+      "Tournament short a player? A certain ghostly girl might just sign up...",
+      "The game got a lot lighter - quicker downloads, same great tunes!",
+      "Stay tuned for more updates!"
+    ]},
+    { title: "v2.8.1", lines: [
+      "Musicians, rejoice! Some say a melody can be played on more than just the radio...",
+      "The ghosts have opened a little shop. Ask them nicely - they might even share a freebie!",
+      "There's talk of a strange new Poke Ball. The ghosts won't say what it does...",
+      "Holidays feel a little more festive around Johto now.",
+      "Be kind to the ghosts... or you may find yourself somewhere you can't leave.",
+      "Stay tuned for more updates!"
+    ]},
+    { title: "v2.8.0", lines: [
+      "Ghost Guy isn't alone anymore - say hi to Ghost Girl!",
+      "Trainers can chat right on the overworld now. Say hello!",
+      "Team Up with a friend and take on battles together.",
+      "Tournaments and the Battle Tower are open - who will be champion?",
+      "New outfits are in. Time for a new look!",
+      "Stay tuned for more updates!"
+    ]},
+    { title: "v2.7.0", lines: [
+      "Something stirs in the dark... more blood-red giants have awoken.",
+      "Ask Ghost Guy anything - he knows more than he lets on.",
+      "Some say there's a town where no living soul is meant to go...",
       "Stay tuned for more updates!"
     ]}
   ]

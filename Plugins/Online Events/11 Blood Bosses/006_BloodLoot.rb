@@ -45,6 +45,7 @@ module BloodLoot
     end
 
     def hand_over(d)
+      return PoipoleEgg.hand_over(d) if d["kind"].to_s == "poipole"   # (022_Poipole.rb; the ack still goes)
       sp = d["boss"].to_s.to_sym
       boss = GameData::Species.exists?(sp) ? GameData::Species.get(sp).name : d["boss"].to_s
       pbMessage(_INTL("{1} left something behind!", boss))

@@ -118,6 +118,7 @@ class TourneyBracketScreen
   FIGHT     = Color.new(232, 64, 56)
   CLEAR     = Color.new(0, 0, 0, 0)
   SLOT_H    = 18
+  SLOT_TEXT_DY = 3   # the name's drop inside its box (centres the narrow font)
   TOP       = 52
   BOTTOM    = 268
 
@@ -226,7 +227,7 @@ class TourneyBracketScreen
             end
     color = Color.new(24, 96, 176) if me && kind == :plain
     text = kind == :empty ? "- - -" : kind == :bye ? "BYE" : name.to_s
-    pbDrawTextPositions(b, [[TourneyBracketScreen.fit(b, text, w - 6), x + 4, y, :left, color, CLEAR]])
+    pbDrawTextPositions(b, [[TourneyBracketScreen.fit(b, text, w - 6), x + 4, y + SLOT_TEXT_DY, :left, color, CLEAR]])
     b.fill_rect(x + 3, y + SLOT_H / 2, b.text_size(TourneyBracketScreen.fit(b, text, w - 6)).width + 2, 1, DIM) if kind == :loser
   end
 

@@ -653,7 +653,8 @@ end
 
 #------------------------------------------------------------------------------
 # pause menu SERVER: the same entry as 023_Networking/004_NetworkMenu.rb with
-# "Card Duel" added after Triad
+# "Card Duel" added after Triad. This replaces that entry, so anything added
+# there (like Team Up) has to be added here too.
 #------------------------------------------------------------------------------
 if defined?(NetworkClient)
   MenuHandlers.add(:pause_menu, :server, {
@@ -675,7 +676,7 @@ if defined?(NetworkClient)
 
       cmd = pbMessage(
         _INTL("What would you like to do?"),
-        [_INTL("Trade"), _INTL("Battle"), _INTL("Triad"), _INTL("Card Duel"), _INTL("Chat"), _INTL("Cancel")], 6
+        [_INTL("Trade"), _INTL("Battle"), _INTL("Triad"), _INTL("Card Duel"), _INTL("Team Up"), _INTL("Chat"), _INTL("Cancel")], 7
       )
 
       if cmd == 0
@@ -705,6 +706,12 @@ if defined?(NetworkClient)
         menu.pbEndScene
         next true
       elsif cmd == 4
+        # Team Up (034_NetworkTeam.rb): lead or help a team of two
+        menu.pbHideMenu
+        NetworkTeam.menu
+        menu.pbEndScene
+        next true
+      elsif cmd == 5
         # Kill any existing EojChat Edge window, then open fresh.
         # This fixes zombie SSE connections where the window looks open but chat is dead.
         begin

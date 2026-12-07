@@ -29,13 +29,15 @@ module WeeklyWeather
 
     def refresh_weather
       return unless $game_screen && $game_map
+      # (@ours: the weather we set, so a wish's new weather replaces it and
+      # leaving clears it)
       if here?
-        if $game_screen.weather_type == :None
+        if $game_screen.weather_type == :None || (@ours && $game_screen.weather_type == @ours && @ours != weather_sym)
           $game_screen.weather(weather_sym, 6, 0)
-          @ours = true
+          @ours = weather_sym
         end
       elsif @ours
-        $game_screen.weather(:None, 0, 0) if $game_screen.weather_type == weather_sym
+        $game_screen.weather(:None, 0, 0) if $game_screen.weather_type == @ours
         @ours = false
       end
     end

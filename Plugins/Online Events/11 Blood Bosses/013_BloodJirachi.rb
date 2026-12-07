@@ -186,7 +186,7 @@ module BloodWish
       end
       cmds = [_INTL("Blood Boss"), _INTL("HM"), _INTL("Ball"), _INTL("Egg"), _INTL("Server Tokens"),
               _INTL("Money/Coins"), _INTL("New Skin"), _INTL("TM"), _INTL("Card"), _INTL("Ribbon"),
-              _INTL("Item"), _INTL("Glitch Hurt"), _INTL("Shiny"), _INTL("Cancel")]
+              _INTL("Item"), _INTL("Glitch Hurt"), _INTL("Shiny"), _INTL("Weather"), _INTL("Cancel")]
       choice = screen.scene.pbShowCommands(_INTL("{1} can grant {2} more wish(es).", pkmn.name, left), cmds)
       done = case choice
              when 0 then wish_boss(screen)
@@ -202,6 +202,7 @@ module BloodWish
              when 10 then wish_item(screen)
              when 11 then wish_server(screen, "glitch")
              when 12 then wish_server(screen, "shiny")
+             when 13 then wish_weather(screen)
              else false
              end
       used(pkmn, screen) if done
@@ -223,7 +224,7 @@ module BloodWish
       r = ask({ action: "blood_jirachi_wish_boss", key: bosses[i]["key"] }, "blood_jirachi_wish_result")
       return no_answer(screen) unless r
       unless r["ok"]
-        screen.pbDisplay(_INTL("{1} is already awake.", bosses[i]["name"]))
+        screen.pbDisplay(r["text"] || _INTL("{1} is already awake.", bosses[i]["name"]))
         return false
       end
       screen.pbDisplay(_INTL("The wish was granted...\n{1} has awoken!", bosses[i]["name"]))
@@ -284,7 +285,11 @@ module BloodWish
     def wish_tokens(screen)
       return need_online(screen) unless online?
       r = ask({ action: "blood_jirachi_wish_tokens" }, "blood_jirachi_wish_result")
-      return no_answer(screen) unless r && r["ok"]
+      return no_answer(screen) unless r
+      unless r["ok"]
+        screen.pbDisplay(r["text"] || _INTL("The wish couldn't be granted."))
+        return false
+      end
       screen.pbDisplay(_INTL("The wish was granted...\nYou got {1} Server Tokens!", r["tokens"].to_i))
       true
     end
@@ -392,6 +397,45 @@ module BloodWish
       true
     end
 
+    # Weather: the server's weather event (place, weather, rare Pokémon) for
+    # everyone (server weekly_weather.js wish; choices from its packet)
+    def wish_weather(screen)
+      return need_online(screen) unless online?
+      opts = defined?(WeeklyWeather) && WeeklyWeather.data && WeeklyWeather.data["wish_options"]
+      unless opts.is_a?(Hash)
+        NetworkClient.send_msg({ action: "weekly_weather_hello" })
+        30.times { Graphics.update; Input.update; NetworkClient.update }
+        opts = WeeklyWeather.data && WeeklyWeather.data["wish_options"] if defined?(WeeklyWeather)
+      end
+      return no_answer(screen) unless opts.is_a?(Hash)
+      places   = opts["places"] || []
+      weathers = opts["weathers"] || []
+      sets     = opts["spawns"] || []
+      return no_answer(screen) if places.empty? || weathers.empty? || sets.empty?
+      p = screen.scene.pbShowCommands(_INTL("Where should the weather go?"), places.map { |x| x["name"].to_s } + [_INTL("Cancel")])
+      return false if p < 0 || p >= places.length
+      w = screen.scene.pbShowCommands(_INTL("What weather?"), weathers.map { |x| x["name"].to_s } + [_INTL("Cancel")])
+      return false if w < 0 || w >= weathers.length
+      labels = sets.map do |s|
+        (s["species"] || []).first(3).map { |sp|
+          GameData::Species.exists?(sp.to_s.to_sym) ? GameData::Species.get(sp.to_s.to_sym).name : sp.to_s.capitalize
+        }.join(", ") + "..."
+      end
+      s = screen.scene.pbShowCommands(_INTL("Which Pokémon should come with it?"), labels + [_INTL("Cancel")])
+      return false if s < 0 || s >= sets.length
+      return false unless screen.pbConfirm(_INTL("Wish for {1} over {2}?\nIt changes the weather for everyone!",
+                                                 weathers[w]["name"], places[p]["name"]))
+      r = ask({ action: "blood_jirachi_wish_extra", kind: "weather", place: places[p]["key"],
+                weather: weathers[w]["key"], spawns: sets[s]["key"] }, "blood_jirachi_wish_result")
+      return no_answer(screen) unless r
+      unless r["ok"]
+        screen.pbDisplay(r["text"] || _INTL("The wish couldn't be granted."))
+        return false
+      end
+      screen.pbDisplay(_INTL("The wish was granted...\n{1}", r["text"]))
+      true
+    end
+
     def need_online(screen)
       screen.pbDisplay(_INTL("That wish needs you to be online."))
       false
@@ -402,16 +446,27 @@ module BloodWish
       false
     end
 
-    # a wish was made: one fewer; the last one and he's gone
+    # a wish was made: one fewer; the last one and he's gone. Then the game
+    # saves at once, so quitting without saving can't bring a wish back (and
+    # the save's count stays in step with the server's, blood_jirachi.js)
     def used(pkmn, screen = nil)
       pkmn.blood_wishes = pkmn.blood_wishes - 1
-      return if pkmn.blood_wishes > 0
-      text = _INTL("That was {1}'s last wish...\nIt scattered into stardust and was gone.", pkmn.name)
-      screen ? screen.pbDisplay(text) : pbMessage(text)
-      idx = $player.party.index(pkmn)
-      $player.party.delete_at(idx) if idx
-      NetworkClient.send_msg({ action: "blood_jirachi_last_wish" }) if online?
-      screen.pbHardRefresh if screen && screen.respond_to?(:pbHardRefresh)
+      if pkmn.blood_wishes <= 0
+        text = _INTL("That was {1}'s last wish...\nIt scattered into stardust and was gone.", pkmn.name)
+        screen ? screen.pbDisplay(text) : pbMessage(text)
+        idx = $player.party.index(pkmn)
+        $player.party.delete_at(idx) if idx
+        NetworkClient.send_msg({ action: "blood_jirachi_last_wish" }) if online?
+        screen.pbHardRefresh if screen && screen.respond_to?(:pbHardRefresh)
+      end
+      quick_save
+    end
+
+    def quick_save
+      ok = Game.save(safe: true) if defined?(Game) && Game.respond_to?(:save)
+      echoln("[BloodWish] #{ok ? 'saved' : "couldn't save"}")
+    rescue StandardError => e
+      echoln("[BloodWish] save: #{e.message}")
     end
   end
 end

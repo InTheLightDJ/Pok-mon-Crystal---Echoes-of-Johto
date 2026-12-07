@@ -63,7 +63,8 @@ module NetworkAuction
 
   def self.request_claim
     @@claim_ready = false
-    NetworkClient.send_msg({ action: 'auction_claim' })
+    # tcg_pack: booster packs (the server holds them for clients that can't open them)
+    NetworkClient.send_msg({ action: 'auction_claim', supports: ['tcg_pack'] })
   end
 
   def self.wait_claim(frames = 150)
@@ -161,6 +162,14 @@ module NetworkAuction
         rescue => e
           puts "[Auction] Egg delivery failed for #{prize['item_id']}: #{e.message}"
           pbMessage(_INTL("There was an issue with your Egg. Please contact an admin."))
+        end
+      when 'tcg_pack'
+        begin
+          count = [prize['quantity'].to_i, 1].max
+          count.times { |n| pbTCGOpenBooster(prize['item_id'].to_s, n > 0) }
+        rescue => e
+          puts "[Auction] Pack delivery failed for #{prize['item_id']}: #{e.message}"
+          pbMessage(_INTL("There was an issue opening your booster pack. Please contact an admin."))
         end
       when 'wardrobe'
         char_id = prize['item_id'].to_i
@@ -286,6 +295,10 @@ module NetworkAuction
       return
     end
     unless data['success'] && data['prizes'] && !data['prizes'].empty?
+      if data['held'].to_i > 0 && data['message']
+        pbMessage(data['message'].to_s)
+        return
+      end
       pbMessage(_INTL("You have no prizes waiting to be claimed."))
       return
     end
