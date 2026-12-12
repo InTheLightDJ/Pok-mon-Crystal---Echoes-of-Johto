@@ -8316,20 +8316,18 @@ Nobody's wanted right now.
 Ninguém está sendo procurado agora.
 The streets are safe... for now.
 As ruas estão seguras... por enquanto.
-No. {1}
-Nº {1}
-REWARD
-RECOMPENSA
 On the loose
 À solta
 In hiding
 Escondido
-Walk up to them and press the action button!
-Chegue perto e aperte o botão de ação!
+REWARD
+RECOMPENSA
 You've brought in {1}. Next reward at {2}.
 Você já capturou {1}. Próximo prêmio em {2}.
 You've brought in {1}. A true legend!
 Você já capturou {1}. Uma verdadeira lenda!
+Walk up to them and press the action button!
+Chegue perto e aperte o botão de ação!
 The poster is too faded to read... (Connect to the server to see who's wanted.)
 O cartaz está desbotado demais para ler... (Conecte-se ao servidor para ver quem é procurado.)
 The poster is too faded to read... (Couldn't reach the server.)

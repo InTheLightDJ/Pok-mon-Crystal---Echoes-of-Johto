@@ -8316,20 +8316,18 @@ Nobody's wanted right now.
 Al momento non è ricercato nessuno.
 The streets are safe... for now.
 Le strade sono sicure... per ora.
-No. {1}
-N. {1}
-REWARD
-TAGLIA
 On the loose
 A piede libero
 In hiding
 Nascosto
-Walk up to them and press the action button!
-Avvicinati e premi il pulsante d'azione!
+REWARD
+TAGLIA
 You've brought in {1}. Next reward at {2}.
 Ne hai catturati {1}. Prossimo premio a {2}.
 You've brought in {1}. A true legend!
 Ne hai catturati {1}. Una vera leggenda!
+Walk up to them and press the action button!
+Avvicinati e premi il pulsante d'azione!
 The poster is too faded to read... (Connect to the server to see who's wanted.)
 Il manifesto è troppo sbiadito per leggerlo... (Collegati al server per vedere chi è ricercato.)
 The poster is too faded to read... (Couldn't reach the server.)

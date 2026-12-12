@@ -7572,6 +7572,8 @@ OK. Right this way, please.
 Bene. Da questa parte, prego.
 Okay, as a Magical Ticket Inspector, I will wait.
 Va bene, da Controllore Magico, aspetterò.
+You cannot ride the train with a bounty!
+Non puoi salire sul treno con una taglia sulla testa!
 We have arrived in JOHTO REGION.
 Siamo arrivati nella REGIONE DI JOHTO.
 We hope to see you again.
@@ -7590,6 +7592,8 @@ OK. Right this way, please.
 Bene. Da questa parte, prego.
 Okay, as a Magical Ticket Inspector, I will wait.
 Va bene, da Controllore Magico, aspetterò.
+You cannot ride the train with a bounty!
+Non puoi salire sul treno con una taglia sulla testa!
 We have arrived in KANTO REGION.
 Siamo arrivati nella REGIONE DI KANTO.
 We hope to see you again.

@@ -8316,20 +8316,18 @@ Nobody's wanted right now.
 いまは おたずねものは いない。
 The streets are safe... for now.
 まちは へいわ… いまの ところは。
-No. {1}
-{1}い
-REWARD
-しょうきん
 On the loose
 にげている
 In hiding
 かくれている
-Walk up to them and press the action button!
-ちかづいて Aボタンを おそう!
+REWARD
+しょうきん
 You've brought in {1}. Next reward at {2}.
 つかまえた かず: {1}。 つぎの ごほうびは {2}。
 You've brought in {1}. A true legend!
 つかまえた かず: {1}。 まさに でんせつ!
+Walk up to them and press the action button!
+ちかづいて Aボタンを おそう!
 The poster is too faded to read... (Connect to the server to see who's wanted.)
 ポスターが かすれて よめない… (サーバーに つなぐと おたずねものが わかる。)
 The poster is too faded to read... (Couldn't reach the server.)

@@ -7572,6 +7572,8 @@ OK. Right this way, please.
 はい。 こちらへ どうぞ。
 Okay, as a Magical Ticket Inspector, I will wait.
 わかりました。 まほうの けんさつがかりとして おまちします。
+You cannot ride the train with a bounty!
+しょうきんくびは でんしゃに のれないよ!
 We have arrived in JOHTO REGION.
 ジョウトちほうに とうちゃく しました。
 We hope to see you again.
@@ -7590,6 +7592,8 @@ OK. Right this way, please.
 はい。 こちらへ どうぞ。
 Okay, as a Magical Ticket Inspector, I will wait.
 わかりました。 まほうの けんさつがかりとして おまちします。
+You cannot ride the train with a bounty!
+しょうきんくびは でんしゃに のれないよ!
 We have arrived in KANTO REGION.
 カントーちほうに とうちゃく しました。
 We hope to see you again.

@@ -8316,20 +8316,18 @@ Nobody's wanted right now.
 Personne n'est recherché pour l'instant.
 The streets are safe... for now.
 Les rues sont sûres... pour l'instant.
-No. {1}
-N° {1}
-REWARD
-RÉCOMPENSE
 On the loose
 En cavale
 In hiding
 Planqué
-Walk up to them and press the action button!
-Approche-toi et appuie sur le bouton d'action !
+REWARD
+RÉCOMPENSE
 You've brought in {1}. Next reward at {2}.
 Tu en as attrapé {1}. Prochaine récompense à {2}.
 You've brought in {1}. A true legend!
 Tu en as attrapé {1}. Une vraie légende !
+Walk up to them and press the action button!
+Approche-toi et appuie sur le bouton d'action !
 The poster is too faded to read... (Connect to the server to see who's wanted.)
 L'affiche est trop délavée pour être lue... (Connecte-toi au serveur pour voir qui est recherché.)
 The poster is too faded to read... (Couldn't reach the server.)
