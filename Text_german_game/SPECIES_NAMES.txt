@@ -290,6 +290,8 @@ Blood Lugia
 Blut-Lugia
 Blood Darkrai
 Blut-Darkrai
+Blood Gengar
+Blut-Gengar
 Blood Rotom
 Blut-Rotom
 Blood Ho-Oh
@@ -310,6 +312,16 @@ Charcolt
 Charcolt
 Rainer
 Rainer
+Blood Ursaluna
+Blut-Ursaluna
+Blood Beedrill
+Blut-Bibor
+Blood Dusknoir
+Blut-Zwirrfinst
+Blood Entei
+Blut-Entei
+Blood Raikou
+Blut-Raikou
 Bulbasaur
 Bisasam
 Ivysaur

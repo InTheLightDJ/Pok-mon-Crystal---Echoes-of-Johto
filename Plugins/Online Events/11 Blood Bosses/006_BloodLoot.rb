@@ -51,6 +51,10 @@ module BloodLoot
       pbMessage(_INTL("{1} left something behind!", boss))
       (d["items"] || []).each do |item, qty|
         sym = item.to_s.to_sym
+        if sym == :TCGPACK                       # an Ultra Beast's TCG booster: opened right here
+          [qty.to_i, 1].max.times { |n| give_tcg_pack(n > 0) }
+          next
+        end
         pbReceiveItem(sym, [qty.to_i, 1].max) if GameData::Item.exists?(sym)
       end
       give_egg(d["egg"].to_s.to_sym) if d["egg"]
@@ -60,6 +64,17 @@ module BloodLoot
       end
     ensure
       NetworkClient.send_msg({ action: "blood_loot_ack", id: d["id"] })
+    end
+
+    def give_tcg_pack(another)
+      if defined?(pbTCGOpenBooster)
+        pbTCGOpenBooster(:RANDOM_BOOSTER, another)
+      else
+        pbReceiveItem(:BOOSTERPACK)
+      end
+    rescue StandardError => e
+      echoln("[BloodLoot] TCG pack failed: #{e.message}")
+      pbReceiveItem(:BOOSTERPACK)
     end
 
     def give_egg(species)

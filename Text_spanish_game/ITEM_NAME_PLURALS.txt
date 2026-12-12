@@ -16,6 +16,10 @@ GS Balls
 GS Balls
 Plip Balls
 Plip Balls
+Ghost Balls
+Fantasma Balls
+Super Ghost Balls
+Superfantasma Balls
 Rift Balls
 Grieta Balls
 TM101s
@@ -222,6 +226,100 @@ Blood Ball Tops
 Mitades Superiores de Sangre Ball
 Blood Ball Bottoms
 Mitades Inferiores de Sangre Ball
+Metal Hunks
+Chatarras
+Fish Slime
+Babas de Pez
+Purple Goo
+Pringue Morado
+Plastics
+Plásticos
+Leaves
+Hojas
+Pollen
+Polen
+Gunpowder
+Pólvora
+Fruit
+Frutas
+Scales
+Escamas
+Wax
+Cera
+Ghost Wraps
+Vendas Fantasma
+Trash
+Basura
+Paper
+Papel
+Rock Chunks
+Trozos de Roca
+Sand
+Arena
+Feathers
+Plumas
+Fur Tufts
+Mechones de Pelo
+Ice Crystals
+Cristales de Hielo
+Spark Coils
+Bobinas Chispa
+Bone Bits
+Trozos de Hueso
+Silk Thread
+Hilo de Seda
+Mushroom Caps
+Sombreretes
+Sweet Sap
+Savia Dulce
+Dark Shards
+Fragmentos Oscuros
+Mind Gel
+Gel Mental
+Muscle Fiber
+Fibra Muscular
+Dragon Embers
+Ascuas Dragón
+Pixie Dust
+Polvo de Hada
+Ancient Shards
+Fragmentos Antiguos
+Shiny Dust
+Polvo Variocolor
+Lucky Clovers
+Tréboles de la Suerte
+Star Cores
+Núcleos Estelares
+Mystic Essence
+Esencia Mística
+Scabs
+Costras
+Super Trash
+Superbasura
+Alloy Ingots
+Lingotes de Aleación
+Amber Resin
+Resina Ámbar
+Prism Shards
+Fragmentos Prisma
+Synth Seeds
+Semillas Sintéticas
+Synth Shells
+Cáscaras Sintéticas
+Mint Sprigs
+Ramitas de Menta
+Blank Discs
+Discos Virgen
+Fusion Cores
+Núcleos Fusión
+Void Cores
+Núcleos Vacío
+Chaos Gel
+Gel Caótico
+Vital Nectar
+Néctar Vital
+Golden Nuggets
+Pepitas Doradas
 Repels
 Repelentes
 Super Repels

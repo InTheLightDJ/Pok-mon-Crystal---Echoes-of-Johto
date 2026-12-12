@@ -23,19 +23,7 @@ class PokemonPokedexInfo_Scene
     if @region < 0                                 # Use player's current region
       @region = (mappos) ? mappos[0] : 0                      # Region 0 default
     end
-    @mapdata = GameData::TownMap.get(@region)
-    @sprites["areamap"].setBitmap("Graphics/UI/Town Map/#{@mapdata.filename}")
-    @sprites["areamap"].x += (Graphics.width - @sprites["areamap"].bitmap.width) / 2
-    @sprites["areamap"].y += (Graphics.height - @sprites["areamap"].bitmap.height) / 2
-    Settings::REGION_MAP_EXTRAS.each do |hidden|
-      next if hidden[0] != @region || hidden[1] <= 0 || !$game_switches[hidden[1]]
-      pbDrawImagePositions(
-        @sprites["areamap"].bitmap,
-        [["Graphics/UI/Town Map/#{hidden[4]}",
-          hidden[2] * PokemonRegionMap_Scene::SQUARE_WIDTH,
-          hidden[3] * PokemonRegionMap_Scene::SQUARE_HEIGHT]]
-      )
-    end
+    pbSetAreaRegion(@region)
     @sprites["nestlocation"] = BitmapSprite.new(Graphics.width, Graphics.height, @viewport)
     @sprites["formfront"] = PokemonSprite.new(@viewport)
     @sprites["formfront"].setOffset(PictureOrigin::CENTER)
@@ -64,6 +52,33 @@ class PokemonPokedexInfo_Scene
     @available = pbGetAvailableForms
     drawPage(@page)
     pbFadeInAndShow(@sprites) { pbUpdate }
+  end
+
+  # The Area page's Town Map: Q/W (AUX1/AUX2) switch regions, like the Pokégear map.
+  def pbSetAreaRegion(region)
+    @region  = region
+    @mapdata = GameData::TownMap.get(@region)
+    @sprites["areamap"].setBitmap("Graphics/UI/Town Map/#{@mapdata.filename}")
+    @sprites["areamap"].x = (Graphics.width - @sprites["areamap"].bitmap.width) / 2
+    @sprites["areamap"].y = (Graphics.height - @sprites["areamap"].bitmap.height) / 2
+    Settings::REGION_MAP_EXTRAS.each do |hidden|
+      next if hidden[0] != @region || hidden[1] <= 0 || !$game_switches[hidden[1]]
+      pbDrawImagePositions(
+        @sprites["areamap"].bitmap,
+        [["Graphics/UI/Town Map/#{hidden[4]}",
+          hidden[2] * PokemonRegionMap_Scene::SQUARE_WIDTH,
+          hidden[3] * PokemonRegionMap_Scene::SQUARE_HEIGHT]]
+      )
+    end
+  end
+
+  def pbSwitchAreaRegion(direction)
+    regions = []
+    regions << regions.length while GameData::TownMap.exists?(regions.length)
+    return false if regions.length <= 1
+    idx = regions.index(@region) || 0
+    pbSetAreaRegion(regions[(idx + direction) % regions.length])
+    return true
   end
 
   # For standalone access, shows first page only.
@@ -403,7 +418,7 @@ class PokemonPokedexInfo_Scene
       )
       textpos.push([_INTL("Area unknown"), Graphics.width / 2, (Graphics.height / 2), :center, base, shadow])
     end
-    textpos.push([_INTL("{1}'s nest", GameData::Species.get(@species).name),
+    textpos.push([_INTL("{1}'s nest ({2})", GameData::Species.get(@species).name, @mapdata.name),
                   Graphics.width / 2, 3, :center, Color.new(248, 248, 248), base])
     pbDrawTextPositions(overlay, textpos)
   end
@@ -521,6 +536,11 @@ class PokemonPokedexInfo_Scene
             pbChooseForm
             dorefresh = true
           end
+        end
+      elsif @page == 2 && (Input.trigger?(Input::AUX1) || Input.trigger?(Input::AUX2))
+        if pbSwitchAreaRegion(Input.trigger?(Input::AUX1) ? -1 : 1)
+          pbPlayCursorSE
+          dorefresh = true
         end
       elsif Input.trigger?(Input::UP)
         @entrypage = 0

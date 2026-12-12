@@ -16,6 +16,10 @@ GS Balls
 GS-Bälle
 Plip Balls
 Plip-Bälle
+Ghost Balls
+Geisterbälle
+Super Ghost Balls
+Super-Geisterbälle
 Rift Balls
 Riss-Bälle
 TM101s
@@ -222,6 +226,100 @@ Blood Ball Tops
 Blutball-Oberteile
 Blood Ball Bottoms
 Blutball-Unterteile
+Metal Hunks
+Metallklumpen
+Fish Slime
+Fischschleim
+Purple Goo
+Lila Schleim
+Plastics
+Plastik
+Leaves
+Blätter
+Pollen
+Pollen
+Gunpowder
+Schwarzpulver
+Fruit
+Früchte
+Scales
+Schuppen
+Wax
+Wachs
+Ghost Wraps
+Geisterbinden
+Trash
+Müll
+Paper
+Papier
+Rock Chunks
+Felsbrocken
+Sand
+Sand
+Feathers
+Federn
+Fur Tufts
+Fellbüschel
+Ice Crystals
+Eiskristalle
+Spark Coils
+Funkenspulen
+Bone Bits
+Knochenstücke
+Silk Thread
+Seidenfaden
+Mushroom Caps
+Pilzhüte
+Sweet Sap
+Süßer Saft
+Dark Shards
+Dunkelsplitter
+Mind Gel
+Geistgel
+Muscle Fiber
+Muskelfasern
+Dragon Embers
+Drachenglut
+Pixie Dust
+Feenstaub
+Ancient Shards
+Uraltsplitter
+Shiny Dust
+Schillerstaub
+Lucky Clovers
+Glücksklee
+Star Cores
+Sternenkerne
+Mystic Essence
+Mystikessenz
+Scabs
+Schorf
+Super Trash
+Supermüll
+Alloy Ingots
+Legierungsbarren
+Amber Resin
+Bernsteinharz
+Prism Shards
+Prismasplitter
+Synth Seeds
+Kunstsamen
+Synth Shells
+Kunstschalen
+Mint Sprigs
+Minzzweige
+Blank Discs
+Leere Discs
+Fusion Cores
+Fusionskerne
+Void Cores
+Leerenkerne
+Chaos Gel
+Chaosgel
+Vital Nectar
+Lebensnektar
+Golden Nuggets
+Goldklumpen
 Repels
 Schutz
 Super Repels

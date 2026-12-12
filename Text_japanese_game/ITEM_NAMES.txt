@@ -16,6 +16,10 @@ GS Ball
 GSボール
 Plip Ball
 プリップボール
+Ghost Ball
+ゴーストボール
+Super Ghost Ball
+スーパーゴーストボール
 Rift Ball
 リフトボール
 TM101
@@ -222,6 +226,100 @@ Blood Ball Top
 ブラッドボールのうえ
 Blood Ball Bottom
 ブラッドボールのした
+Metal Hunk
+てつくず
+Fish Slime
+さかなのぬめり
+Purple Goo
+むらさきヘドロ
+Plastics
+プラスチック
+Leaf
+はっぱ
+Pollen
+かふん
+Gunpowder
+かやく
+Fruit
+くだもの
+Scales
+うろこ
+Wax
+ろう
+Ghost Wrap
+ゴーストほうたい
+Trash
+ゴミ
+Paper
+かみ
+Rock Chunk
+いわのかけら
+Sand
+すな
+Feather
+はね
+Fur Tuft
+けのたば
+Ice Crystal
+こおりのけっしょう
+Spark Coil
+スパークコイル
+Bone Bit
+ほねのかけら
+Silk Thread
+きぬいと
+Mushroom Cap
+キノコのかさ
+Sweet Sap
+あまいじゅえき
+Dark Shard
+やみのかけら
+Mind Gel
+サイコゲル
+Muscle Fiber
+きんにくせんい
+Dragon Ember
+ドラゴンのひだね
+Pixie Dust
+ようせいのこな
+Ancient Shard
+いにしえのかけら
+Shiny Dust
+いろちがいのこな
+Lucky Clover
+よつばのクローバー
+Star Core
+ほしのコア
+Mystic Essence
+しんぴのエキス
+Scabs
+かさぶた
+Super Trash
+スーパーゴミ
+Alloy Ingot
+ごうきんインゴット
+Amber Resin
+こはくのじゅし
+Prism Shard
+プリズムのかけら
+Synth Seed
+じんこうのタネ
+Synth Shell
+じんこうのカラ
+Mint Sprig
+ミントのえだ
+Blank Disc
+からのディスク
+Fusion Core
+フュージョンコア
+Void Core
+ボイドコア
+Chaos Gel
+カオスゲル
+Vital Nectar
+いのちのみつ
+Golden Nugget
+おうごんのかたまり
 Repel
 むしよけスプレー
 Super Repel

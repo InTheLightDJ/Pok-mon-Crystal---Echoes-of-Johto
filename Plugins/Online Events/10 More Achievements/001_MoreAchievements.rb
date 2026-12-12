@@ -14,6 +14,8 @@
 #   25 hunt_boss_catch     caught the hunt's boss (server)
 #   26 slots_holiday_card  3 of a holiday card in a row on the Card Slots
 #   27 skins_all           owns every player skin (server: leaderboard.js)
+#   28 cops_robbers        Cops and Robbers: from the event,
+#                          Script: pbGrantAchievement(:cops_robbers)
 #
 # pbGrantAchievement sends it quietly (pbGiveAchievement shows DEBUG
 # messages); the server ignores ones the player already has. Offline: nothing.
@@ -28,6 +30,7 @@ ACHIEVEMENT_IDS[24] = 'hunt_complete'
 ACHIEVEMENT_IDS[25] = 'hunt_boss_catch'
 ACHIEVEMENT_IDS[26] = 'slots_holiday_card'
 ACHIEVEMENT_IDS[27] = 'skins_all'
+ACHIEVEMENT_IDS[28] = 'cops_robbers'
 
 # id: an index of ACHIEVEMENT_IDS or its name (:tcg_beat_e4)
 def pbGrantAchievement(id)

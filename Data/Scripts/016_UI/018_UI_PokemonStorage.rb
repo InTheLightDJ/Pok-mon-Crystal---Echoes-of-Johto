@@ -1515,6 +1515,7 @@ class PokemonStorageScreen
             cmdItem     = -1
             cmdMark     = -1
             cmdRelease  = -1
+            cmdBreak    = -1
             cmdDebug    = -1
             if heldpoke
               helptext = _INTL("{1} is selected.", heldpoke.name)
@@ -1528,6 +1529,7 @@ class PokemonStorageScreen
             commands[cmdItem = commands.length]     = _INTL("Item")
             commands[cmdMark = commands.length]     = _INTL("Mark")
             commands[cmdRelease = commands.length]  = _INTL("Release")
+            commands[cmdBreak = commands.length]    = _INTL("Break Down")
             commands[cmdDebug = commands.length]    = _INTL("Debug") if $DEBUG
             commands[commands.length]               = _INTL("Cancel")
             command = pbShowCommands(helptext, commands)
@@ -1547,6 +1549,8 @@ class PokemonStorageScreen
               pbMark(selected, @heldpkmn)
             elsif cmdRelease >= 0 && command == cmdRelease   # Release
               pbRelease(selected, @heldpkmn)
+            elsif cmdBreak >= 0 && command == cmdBreak   # Break Down (10 Crafting)
+              pbBreakDown(selected, @heldpkmn)
             elsif cmdDebug >= 0 && command == cmdDebug   # Debug
               pbPokemonDebug((@heldpkmn) ? @heldpkmn : pokemon, selected, heldpoke)
             end
@@ -1583,12 +1587,14 @@ class PokemonStorageScreen
                                     _INTL("Stats"),
                                     _INTL("Mark"),
                                     _INTL("Release"),
+                                    _INTL("Break Down"),
                                     _INTL("Cancel")])
           case command
           when 0 then pbWithdraw(selected, nil)
           when 1 then pbSummary(selected, nil)
           when 2 then pbMark(selected, nil)
           when 3 then pbRelease(selected, nil)
+          when 4 then pbBreakDown(selected, nil)
           end
         end
       end
@@ -1614,12 +1620,14 @@ class PokemonStorageScreen
                                     _INTL("Stats"),
                                     _INTL("Mark"),
                                     _INTL("Release"),
+                                    _INTL("Break Down"),
                                     _INTL("Cancel")])
           case command
           when 0 then pbStore([-1, selected], nil)
           when 1 then pbSummary([-1, selected], nil)
           when 2 then pbMark([-1, selected], nil)
           when 3 then pbRelease([-1, selected], nil)
+          when 4 then pbBreakDown([-1, selected], nil)
           end
         end
       end
@@ -1849,30 +1857,35 @@ class PokemonStorageScreen
       pbDisplay(_INTL("{1} was released.", pkmnname))
       pbDisplay(_INTL("Bye-bye, {1}!", pkmnname))
       $stats.pokemon_release_count += 1
-      # If releasing a caught roamer, reset it so it roams again
-      Settings::ROAMING_SPECIES.each_with_index do |data, i|
-        next unless pokemon.isSpecies?(data[0])
-        if $PokemonGlobal.roamPokemonCaught[i]
-          # Was previously caught through the normal roamer encounter system
-          $PokemonGlobal.roamPokemon[i]       = nil
-          $PokemonGlobal.roamPokemonCaught[i] = false
-          $PokemonGlobal.roamPosition[i]      = nil
-          pbDisplay(_INTL("{1} has returned to the wild!", pkmnname))
-          break
-        elsif data[0] == :SUICUNE && !$game_switches[94]
-          # Suicune was caught via its stationary story encounter (not as a roamer).
-          # Releasing it for the first time activates it as a roamer.
-          $game_switches[94]                  = true
-          $PokemonGlobal.roamPokemon[i]       = nil
-          $PokemonGlobal.roamPokemonCaught[i] = false
-          $PokemonGlobal.roamPosition[i]      = nil
-          pbDisplay(_INTL("{1} has returned to the wild!", pkmnname))
-          break
-        end
-      end
+      pbReturnRoamerAfterRelease(pokemon, pkmnname)
       @scene.pbRefresh
     end
     return
+  end
+
+  # A caught roamer that's released (or broken down) goes back to roaming
+  def pbReturnRoamerAfterRelease(pokemon, pkmnname)
+    # If releasing a caught roamer, reset it so it roams again
+    Settings::ROAMING_SPECIES.each_with_index do |data, i|
+      next unless pokemon.isSpecies?(data[0])
+      if $PokemonGlobal.roamPokemonCaught[i]
+        # Was previously caught through the normal roamer encounter system
+        $PokemonGlobal.roamPokemon[i]       = nil
+        $PokemonGlobal.roamPokemonCaught[i] = false
+        $PokemonGlobal.roamPosition[i]      = nil
+        pbDisplay(_INTL("{1} has returned to the wild!", pkmnname))
+        break
+      elsif data[0] == :SUICUNE && !$game_switches[94]
+        # Suicune was caught via its stationary story encounter (not as a roamer).
+        # Releasing it for the first time activates it as a roamer.
+        $game_switches[94]                  = true
+        $PokemonGlobal.roamPokemon[i]       = nil
+        $PokemonGlobal.roamPokemonCaught[i] = false
+        $PokemonGlobal.roamPosition[i]      = nil
+        pbDisplay(_INTL("{1} has returned to the wild!", pkmnname))
+        break
+      end
+    end
   end
 
   def pbChooseMove(pkmn, helptext, index = 0)

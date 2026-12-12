@@ -840,6 +840,10 @@ A special Ball designed to catch Bugs.
 むしポケモンを つかまえるための とくべつな ボール。
 This ball was designed by a talking Fox.
 しゃべる キツネが つくった ボール。
+A cold Ball the ghosts hand out. Nobody knows what it really does. The ghosts just smile.
+ゆうれいたちが くばる つめたい ボール。 ほんとうは なにが おこるのか だれも しらない。 ゆうれいは ほほえむ だけ。
+Two Ghost Balls pressed into one. It's freezing to the touch. The ghosts stop smiling when they see it.
+ゴーストボールを ふたつ おしかためた ボール。 さわると こおるように つめたい。 これを みると ゆうれいは わらわなくなる。
 This ball works well on pokemon with teleport, flee, or run away.
 テレポートや にげあしを もつ ポケモンに よく きく ボール。
 1st turn: Focus; 2nd turn: Attack.
@@ -1514,5 +1518,99 @@ The top half of a Blood Ball. Fused with the bottom half and a Blood Shard, it m
 ブラッドボールの うえ はんぶん。 したの はんぶんと ちのかけらと あわせると ブラッドボールが できる。
 The bottom half of a Blood Ball. Fused with the top half and a Blood Shard, it makes a whole one.
 ブラッドボールの した はんぶん。 うえの はんぶんと ちのかけらと あわせると ブラッドボールが できる。
+A heavy hunk of scrap metal. A crafting good for the PC's Crafting Box.
+おもたい てつの くず。 パソコンの クラフトボックスで つかう そざい。
+Slippery slime from a fish Pokémon. A crafting good for the PC's Crafting Box.
+さかなポケモンの ヌルヌルした ぬめり。 パソコンの クラフトボックスで つかう そざい。
+Sticky, smelly purple goo. A crafting good for the PC's Crafting Box.
+ベタベタで くさい むらさきの ヘドロ。 パソコンの クラフトボックスで つかう そざい。
+Bendy, shiny plastic bits. A crafting good for the PC's Crafting Box.
+まがる ピカピカの プラスチックの かけら。 パソコンの クラフトボックスで つかう そざい。
+A fresh green leaf. A crafting good for the PC's Crafting Box.
+みずみずしい みどりの はっぱ。 パソコンの クラフトボックスで つかう そざい。
+A pinch of yellow pollen. A crafting good for the PC's Crafting Box.
+ひとつまみの きいろい かふん。 パソコンの クラフトボックスで つかう そざい。
+A pouch of black powder. Keep it away from Fire types! A crafting good for the PC's Crafting Box.
+くろい こなの ふくろ。 ほのおタイプに ちかづけないこと! パソコンの クラフトボックスで つかう そざい。
+A ripe, juicy fruit. A crafting good for the PC's Crafting Box.
+よく うれた ジューシーな くだもの。 パソコンの クラフトボックスで つかう そざい。
+A handful of hard, shiny scales. A crafting good for the PC's Crafting Box.
+かたくて ひかる うろこ ひとつかみ。 パソコンの クラフトボックスで つかう そざい。
+A lump of soft candle wax. A crafting good for the PC's Crafting Box.
+やわらかい ろうそくの ろう。 パソコンの クラフトボックスで つかう そざい。
+An old wrap that's cold to the touch. A crafting good for the PC's Crafting Box.
+さわると つめたい ふるい ほうたい。 パソコンの クラフトボックスで つかう そざい。
+Just trash... or is it? A crafting good for the PC's Crafting Box.
+ただの ゴミ... ほんとうに? パソコンの クラフトボックスで つかう そざい。
+A clean sheet of paper. A crafting good for the PC's Crafting Box.
+まっさらな かみ いちまい。 パソコンの クラフトボックスで つかう そざい。
+A chunk of solid rock. A crafting good for the PC's Crafting Box.
+かたい いわの かけら。 パソコンの クラフトボックスで つかう そざい。
+A pile of fine sand. A crafting good for the PC's Crafting Box.
+こまかい すなの やま。 パソコンの クラフトボックスで つかう そざい。
+A soft, light feather. A crafting good for the PC's Crafting Box.
+やわらかくて かるい はね。 パソコンの クラフトボックスで つかう そざい。
+A fluffy tuft of fur. A crafting good for the PC's Crafting Box.
+フワフワの けの たば。 パソコンの クラフトボックスで つかう そざい。
+A crystal of ice that's slow to melt. A crafting good for the PC's Crafting Box.
+なかなか とけない こおりの けっしょう。 パソコンの クラフトボックスで つかう そざい。
+A coil that still crackles with electricity. A crafting good for the PC's Crafting Box.
+まだ でんきで パチパチいう コイル。 パソコンの クラフトボックスで つかう そざい。
+A small piece of bone. A crafting good for the PC's Crafting Box.
+ちいさな ほねの かけら。 パソコンの クラフトボックスで つかう そざい。
+A spool of strong, fine silk. A crafting good for the PC's Crafting Box.
+ほそくて じょうぶな きぬいと。 パソコンの クラフトボックスで つかう そざい。
+A spongy mushroom cap. A crafting good for the PC's Crafting Box.
+フカフカの キノコの かさ。 パソコンの クラフトボックスで つかう そざい。
+Thick, sweet sap. A crafting good for the PC's Crafting Box.
+ドロッと あまい じゅえき。 パソコンの クラフトボックスで つかう そざい。
+A shard that seems to soak up light. A crafting good for the PC's Crafting Box.
+ひかりを すいこむような かけら。 パソコンの クラフトボックスで つかう そざい。
+A wobbly gel that hums when you think. A crafting good for the PC's Crafting Box.
+かんがえると ブーンと なる プルプルの ゲル。 パソコンの クラフトボックスで つかう そざい。
+A tough, springy fiber. A crafting good for the PC's Crafting Box.
+じょうぶで よく のびる せんい。 パソコンの クラフトボックスで つかう そざい。
+An ember that never goes out. A crafting good for the PC's Crafting Box.
+けっして きえない ひだね。 パソコンの クラフトボックスで つかう そざい。
+Sparkly pink dust. A crafting good for the PC's Crafting Box.
+キラキラした ピンクの こな。 パソコンの クラフトボックスで つかう そざい。
+A shard from long, long ago. A rare crafting good for the PC's Crafting Box.
+とおい とおい むかしの かけら。 パソコンの クラフトボックスで つかう めずらしい そざい。
+Dust that glitters like a shiny Pokémon. A rare crafting good for the PC's Crafting Box.
+いろちがいの ポケモンのように かがやく こな。 パソコンの クラフトボックスで つかう めずらしい そざい。
+A four-leaf clover. Lucky! A rare crafting good for the PC's Crafting Box.
+よつばの クローバー。 ラッキー! パソコンの クラフトボックスで つかう めずらしい そざい。
+The glowing heart of a fallen star. A very rare crafting good for the PC's Crafting Box.
+おちた ほしの ひかる しん。 パソコンの クラフトボックスで つかう とても めずらしい そざい。
+A drop of pure, strange power. A very rare crafting good for the PC's Crafting Box.
+ふしぎな ちからの しずく。 パソコンの クラフトボックスで つかう とても めずらしい そざい。
+Dark, crusty scabs. Gross... but they might fit into something red. A crafting good for the PC's Crafting Box.
+くろくて ガサガサの かさぶた。 きもちわるい... でも なにか あかい ものに つかえるかも。 パソコンの クラフトボックスで つかう そざい。
+Trash so packed down it gleams. Rumor says gold hides inside. Can only be made in the Crafting Box.
+ピカピカに なるまで おしかためた ゴミ。 なかに きんが かくれているとか。 クラフトボックスでしか つくれない。
+A bar of tough mixed metal. Can only be made in the Crafting Box.
+じょうぶな ごうきんの ぼう。 クラフトボックスでしか つくれない。
+Sticky golden resin. Old things love it. Can only be made in the Crafting Box.
+ベタベタの こがねいろの じゅし。 ふるい ものが だいすき。 クラフトボックスでしか つくれない。
+A shard that splits light into rainbows. Can only be made in the Crafting Box.
+ひかりを にじに わける かけら。 クラフトボックスでしか つくれない。
+A man-made seed. Add something to it and it grows into a Berry. Can only be made in the Crafting Box.
+じんこうの タネ。 なにかを くわえると きのみに そだつ。 クラフトボックスでしか つくれない。
+An empty man-made Apricorn shell. Color it with something. Can only be made in the Crafting Box.
+からっぽの じんこう ぼんぐりの カラ。 なにかで いろを つけよう。 クラフトボックスでしか つくれない。
+A cool sprig of mint. Mix it with goods to shape a Pokémon's nature. Can only be made in the Crafting Box.
+ひんやりした ミントの えだ。 そざいと まぜて ポケモンの せいかくを かえる。 クラフトボックスでしか つくれない。
+A disc with nothing on it yet. Can only be made in the Crafting Box.
+まだ なにも はいっていない ディスク。 クラフトボックスでしか つくれない。
+A core where a star and pure power became one. Can only be made in the Crafting Box.
+ほしと ふしぎな ちからが ひとつに なった コア。 クラフトボックスでしか つくれない。
+A core of nothing at all. It feels heavy anyway. Can only be made in the Crafting Box.
+なにも ない コア。 なのに ずっしり おもい。 クラフトボックスでしか つくれない。
+A gel that never looks the same twice. Who knows what it'll make? Can only be made in the Crafting Box.
+みるたびに すがたが かわる ゲル。 なにが できるかは だれにも わからない。 クラフトボックスでしか つくれない。
+A nectar full of life. Can only be made in the Crafting Box.
+いのちに みちた みつ。 クラフトボックスでしか つくれない。
+A nugget of gleaming gold, dug out of Super Trash. Sell high.
+スーパーゴミから ほりだした ピカピカの きん。 たかく うれる。
 A sack used to gather and hold volcanic ash.
 つもった かざんばいを あつめるための ふくろ。

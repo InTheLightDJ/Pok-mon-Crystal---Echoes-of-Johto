@@ -840,6 +840,10 @@ A special Ball designed to catch Bugs.
 Una Ball especial diseñada para atrapar Bichos.
 This ball was designed by a talking Fox.
 Esta Ball la diseñó un Zorro que habla.
+A cold Ball the ghosts hand out. Nobody knows what it really does. The ghosts just smile.
+Una Ball fría que reparten los fantasmas. Nadie sabe qué hace de verdad. Los fantasmas solo sonríen.
+Two Ghost Balls pressed into one. It's freezing to the touch. The ghosts stop smiling when they see it.
+Dos Fantasma Ball fundidas en una. Está helada al tacto. Los fantasmas dejan de sonreír al verla.
 This ball works well on pokemon with teleport, flee, or run away.
 Funciona bien con Pokémon con Teletransporte, Huida o Fuga.
 1st turn: Focus; 2nd turn: Attack.
@@ -1514,5 +1518,99 @@ The top half of a Blood Ball. Fused with the bottom half and a Blood Shard, it m
 La mitad superior de una Sangre Ball. Fundida con la mitad inferior y un Fragmento de Sangre, forma una entera.
 The bottom half of a Blood Ball. Fused with the top half and a Blood Shard, it makes a whole one.
 La mitad inferior de una Sangre Ball. Fundida con la mitad superior y un Fragmento de Sangre, forma una entera.
+A heavy hunk of scrap metal. A crafting good for the PC's Crafting Box.
+Un pesado trozo de chatarra. Material para la Caja de Creación del PC.
+Slippery slime from a fish Pokémon. A crafting good for the PC's Crafting Box.
+Baba resbaladiza de un Pokémon pez. Material para la Caja de Creación del PC.
+Sticky, smelly purple goo. A crafting good for the PC's Crafting Box.
+Un pringue morado, pegajoso y apestoso. Material para la Caja de Creación del PC.
+Bendy, shiny plastic bits. A crafting good for the PC's Crafting Box.
+Trocitos de plástico flexibles y brillantes. Material para la Caja de Creación del PC.
+A fresh green leaf. A crafting good for the PC's Crafting Box.
+Una hoja verde y fresca. Material para la Caja de Creación del PC.
+A pinch of yellow pollen. A crafting good for the PC's Crafting Box.
+Una pizca de polen amarillo. Material para la Caja de Creación del PC.
+A pouch of black powder. Keep it away from Fire types! A crafting good for the PC's Crafting Box.
+Una bolsita de polvo negro. ¡Mantenla lejos de los tipo Fuego! Material para la Caja de Creación del PC.
+A ripe, juicy fruit. A crafting good for the PC's Crafting Box.
+Una fruta madura y jugosa. Material para la Caja de Creación del PC.
+A handful of hard, shiny scales. A crafting good for the PC's Crafting Box.
+Un puñado de escamas duras y brillantes. Material para la Caja de Creación del PC.
+A lump of soft candle wax. A crafting good for the PC's Crafting Box.
+Un pedazo de cera blanda de vela. Material para la Caja de Creación del PC.
+An old wrap that's cold to the touch. A crafting good for the PC's Crafting Box.
+Una vieja venda fría al tacto. Material para la Caja de Creación del PC.
+Just trash... or is it? A crafting good for the PC's Crafting Box.
+Solo basura... ¿o no? Material para la Caja de Creación del PC.
+A clean sheet of paper. A crafting good for the PC's Crafting Box.
+Una hoja de papel limpia. Material para la Caja de Creación del PC.
+A chunk of solid rock. A crafting good for the PC's Crafting Box.
+Un trozo de roca sólida. Material para la Caja de Creación del PC.
+A pile of fine sand. A crafting good for the PC's Crafting Box.
+Un montoncito de arena fina. Material para la Caja de Creación del PC.
+A soft, light feather. A crafting good for the PC's Crafting Box.
+Una pluma suave y ligera. Material para la Caja de Creación del PC.
+A fluffy tuft of fur. A crafting good for the PC's Crafting Box.
+Un mechón de pelo esponjoso. Material para la Caja de Creación del PC.
+A crystal of ice that's slow to melt. A crafting good for the PC's Crafting Box.
+Un cristal de hielo que tarda en derretirse. Material para la Caja de Creación del PC.
+A coil that still crackles with electricity. A crafting good for the PC's Crafting Box.
+Una bobina que aún chisporrotea de electricidad. Material para la Caja de Creación del PC.
+A small piece of bone. A crafting good for the PC's Crafting Box.
+Un trocito de hueso. Material para la Caja de Creación del PC.
+A spool of strong, fine silk. A crafting good for the PC's Crafting Box.
+Un carrete de seda fina y resistente. Material para la Caja de Creación del PC.
+A spongy mushroom cap. A crafting good for the PC's Crafting Box.
+Un sombrerete de seta esponjoso. Material para la Caja de Creación del PC.
+Thick, sweet sap. A crafting good for the PC's Crafting Box.
+Savia espesa y dulce. Material para la Caja de Creación del PC.
+A shard that seems to soak up light. A crafting good for the PC's Crafting Box.
+Un fragmento que parece absorber la luz. Material para la Caja de Creación del PC.
+A wobbly gel that hums when you think. A crafting good for the PC's Crafting Box.
+Un gel tembloroso que zumba cuando piensas. Material para la Caja de Creación del PC.
+A tough, springy fiber. A crafting good for the PC's Crafting Box.
+Una fibra dura y elástica. Material para la Caja de Creación del PC.
+An ember that never goes out. A crafting good for the PC's Crafting Box.
+Una ascua que nunca se apaga. Material para la Caja de Creación del PC.
+Sparkly pink dust. A crafting good for the PC's Crafting Box.
+Un polvo rosa y brillante. Material para la Caja de Creación del PC.
+A shard from long, long ago. A rare crafting good for the PC's Crafting Box.
+Un fragmento de hace muchísimo tiempo. Material raro para la Caja de Creación del PC.
+Dust that glitters like a shiny Pokémon. A rare crafting good for the PC's Crafting Box.
+Polvo que brilla como un Pokémon variocolor. Material raro para la Caja de Creación del PC.
+A four-leaf clover. Lucky! A rare crafting good for the PC's Crafting Box.
+Un trébol de cuatro hojas. ¡Qué suerte! Material raro para la Caja de Creación del PC.
+The glowing heart of a fallen star. A very rare crafting good for the PC's Crafting Box.
+El corazón brillante de una estrella caída. Material muy raro para la Caja de Creación del PC.
+A drop of pure, strange power. A very rare crafting good for the PC's Crafting Box.
+Una gota de poder puro y extraño. Material muy raro para la Caja de Creación del PC.
+Dark, crusty scabs. Gross... but they might fit into something red. A crafting good for the PC's Crafting Box.
+Costras oscuras y resecas. Qué asco... pero quizá sirvan para algo rojo. Material para la Caja de Creación del PC.
+Trash so packed down it gleams. Rumor says gold hides inside. Can only be made in the Crafting Box.
+Basura tan prensada que reluce. Dicen que esconde oro. Solo se puede hacer en la Caja de Creación.
+A bar of tough mixed metal. Can only be made in the Crafting Box.
+Una barra de metal mixto muy resistente. Solo se puede hacer en la Caja de Creación.
+Sticky golden resin. Old things love it. Can only be made in the Crafting Box.
+Resina dorada y pegajosa. A las cosas antiguas les encanta. Solo se puede hacer en la Caja de Creación.
+A shard that splits light into rainbows. Can only be made in the Crafting Box.
+Un fragmento que divide la luz en arcoíris. Solo se puede hacer en la Caja de Creación.
+A man-made seed. Add something to it and it grows into a Berry. Can only be made in the Crafting Box.
+Una semilla artificial. Añádele algo y crecerá una Baya. Solo se puede hacer en la Caja de Creación.
+An empty man-made Apricorn shell. Color it with something. Can only be made in the Crafting Box.
+Una cáscara de Bonguri artificial y vacía. Coloréala con algo. Solo se puede hacer en la Caja de Creación.
+A cool sprig of mint. Mix it with goods to shape a Pokémon's nature. Can only be made in the Crafting Box.
+Una ramita de menta fresca. Mézclala con materiales para moldear la naturaleza de un Pokémon. Solo se puede hacer en la Caja de Creación.
+A disc with nothing on it yet. Can only be made in the Crafting Box.
+Un disco que aún no tiene nada. Solo se puede hacer en la Caja de Creación.
+A core where a star and pure power became one. Can only be made in the Crafting Box.
+Un núcleo donde una estrella y el poder puro se unieron. Solo se puede hacer en la Caja de Creación.
+A core of nothing at all. It feels heavy anyway. Can only be made in the Crafting Box.
+Un núcleo hecho de nada. Aun así, pesa. Solo se puede hacer en la Caja de Creación.
+A gel that never looks the same twice. Who knows what it'll make? Can only be made in the Crafting Box.
+Un gel que nunca se ve igual dos veces. ¿Quién sabe qué saldrá de él? Solo se puede hacer en la Caja de Creación.
+A nectar full of life. Can only be made in the Crafting Box.
+Un néctar lleno de vida. Solo se puede hacer en la Caja de Creación.
+A nugget of gleaming gold, dug out of Super Trash. Sell high.
+Una pepita de oro reluciente sacada de la Superbasura. Véndela cara.
 A sack used to gather and hold volcanic ash.
 Bolsa en la que recoger la ceniza de volcán sedimentada en el suelo.

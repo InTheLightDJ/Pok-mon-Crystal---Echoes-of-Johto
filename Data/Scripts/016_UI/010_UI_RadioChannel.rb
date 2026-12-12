@@ -176,7 +176,7 @@ RadioHandlers.add(:radio_show, :oak_talk_show, {
                           route.push(enc)
                         }
                         enc_data = route.sample
-                        return "" if !enc_data
+                        next pbGetRadioFormatLine(window, ["Oak : Hmm... no Pokémon spotted in this area!"], ["Mary : PROF.OAK'S POKEMON TALK! With me, MARY!"]) if !enc_data
                         get_species_from_table = lambda do |encounter_table|
                           return nil if !encounter_table || encounter_table.length == 0
                           len = [encounter_table.length, 4].min   # From first 4 slots only
@@ -191,7 +191,7 @@ RadioHandlers.add(:radio_show, :oak_talk_show, {
                           }
                         end
                         if !species
-                          return [["Oak : Hmm... no Pokémon spotted in this area!"]]
+                          next pbGetRadioFormatLine(window, ["Oak : Hmm... no Pokémon spotted in this area!"], ["Mary : PROF.OAK'S POKEMON TALK! With me, MARY!"])
                         end
                         mapname = pbGetMapNameFromId(enc_data.map)
                         
@@ -775,6 +775,15 @@ module RadioUpdateNews
   # Keep only the last few updates (newest first) and keep it to hints:
   # never name secret bosses, hidden places or who's behind them.
   SEGS = [
+    { title: "v2.9.0", lines: [
+      "Outlaws, beware! Bounty hunters are on the prowl - and they don't give up easy.",
+      "Check your PC - there's a new box in there for crafting all sorts of things.",
+      "Got a spare Poke Ball? Try throwing it at the wild Pokemon wandering around!",
+      "The daily wheel got bigger, with real prizes to spin for.",
+      "The ghosts could use a hand now and then. Bring them what they ask for!",
+      "A few new stations hit the dial. Some of them are best heard after dark...",
+      "Stay tuned for more updates!"
+    ]},
     { title: "v2.8.2", lines: [
       "The Auction House regulars are getting serious - they grow stronger as the month goes on!",
       "Word is a few booster packs have been turning up on the auction block...",
@@ -798,12 +807,6 @@ module RadioUpdateNews
       "Team Up with a friend and take on battles together.",
       "Tournaments and the Battle Tower are open - who will be champion?",
       "New outfits are in. Time for a new look!",
-      "Stay tuned for more updates!"
-    ]},
-    { title: "v2.7.0", lines: [
-      "Something stirs in the dark... more blood-red giants have awoken.",
-      "Ask Ghost Guy anything - he knows more than he lets on.",
-      "Some say there's a town where no living soul is meant to go...",
       "Stay tuned for more updates!"
     ]}
   ]

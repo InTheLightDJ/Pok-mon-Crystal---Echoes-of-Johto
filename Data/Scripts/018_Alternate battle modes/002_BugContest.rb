@@ -25,6 +25,7 @@ class BugContestState
   attr_accessor :lastPokemon
   attr_accessor :timer_start
   attr_accessor :species_chain, :boss_spawned
+  attr_accessor :blood_catch   # a blood boss caught during the contest (species)
 
   CONTESTANT_NAMES = [
     _INTL("Bug Catcher Ed"),
@@ -99,6 +100,7 @@ class BugContestState
     @reception    = []
     @species_chain = Hash.new(0)
     @boss_spawned = false
+    @blood_catch  = nil
   end
 
   def inProgress?
@@ -156,10 +158,18 @@ class BugContestState
 def pbJudge
   judgearray = []
   # Player row first if caught something
-  if @lastPokemon
+  # the day's bugs, the year, Blood Beedrill (021_NetworkBugContest.rb BugDays)
+  year_pts = BugDays.year_bonus
+  beedrill = BugDays.beedrill_here?
+  # a blood boss as the entry: the judge won't score it (pbStartJudging says so)
+  blood_entry = @lastPokemon && BugDays.blood?(@lastPokemon)
+  @blood_catch = @lastPokemon.species if blood_entry
+  if @lastPokemon && !blood_entry
     score = pbBugContestScore(@lastPokemon)
     score += 100 if @lastPokemon.shiny?
     score += $game_variables[43]
+    score += BugDays.bonus(@lastPokemon) + year_pts
+    score += rand(1..50) if beedrill
     judgearray.push([-1, @lastPokemon.species, score, @lastPokemon.shiny?])
   end
 
@@ -182,7 +192,7 @@ def pbJudge
     species = enc[0]
     shiny_flag = rand(100) < 5
     # [contestant_id, species, score, shiny, name_override]
-    judgearray.push([10_000 + i, species, fixed_score, shiny_flag, name])
+    judgearray.push([10_000 + i, species, fixed_score + year_pts + (beedrill ? rand(1..50) : 0), shiny_flag, name])
   end
 
   # ---- RANDOMIZED normal contestants ----
@@ -208,6 +218,8 @@ def pbJudge
     if score > $PokemonGlobal.bug_contest_player_highest_score + 20
       score = $PokemonGlobal.bug_contest_player_highest_score + 20 + rand(-10...10)
     end
+    score += BugDays.bonus(pokemon) + year_pts
+    score += rand(1..50) if beedrill
     judgearray.push([cont, pokemon.species, score, pokemon.shiny?])
   end
 
@@ -272,6 +284,18 @@ end
         $game_map.need_refresh = true   # in case player moves to the same map
       end
     end
+    pbBloodBugJudge if @blood_catch
+  end
+
+  # a blood boss caught during the contest: worth nothing here
+  def pbBloodBugJudge
+    name = GameData::Species.exists?(@blood_catch) ? GameData::Species.get(@blood_catch).name : _INTL("that")
+    pbMessage(_INTL("JUDGE: Wait, wait, WAIT! Who is THIS bug?!"))
+    pbMessage(_INTL("JUDGE: A {1}?! This bug is worth a gazillion points!!!!", name))
+    pbMessage(_INTL("JUDGE: ...Nah. We can't score this one. Its nature is too evil for a bug."))
+    pbMessage(_INTL("JUDGE: That's not a bug. That's something else entirely. Keep it away from my clipboard."))
+  rescue StandardError
+    nil
   end
 
   def pbIsContestant?(i)
@@ -286,6 +310,8 @@ end
     @lastContest = nil
     @timer_start = System.unscaled_uptime
     @places = []
+    @blood_catch = nil
+    BugDays.refresh(true) rescue nil   # today's bugs, fresh from the server
     chosenpkmn = $player.party[@chosenPokemon]
     $player.party.length.times do |i|
       @otherparty.push($player.party[i]) if i != @chosenPokemon

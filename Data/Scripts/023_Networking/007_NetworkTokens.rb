@@ -142,19 +142,31 @@ NetworkTokens.register_market_sold_handler
 class Scene_DailyWheel
   # Must match WHEEL array in handlers/dailylogin.js (same index order).
   WHEEL = [
-    { type: :tokens, amount: 1  },   # 0
-    { type: :tokens, amount: 5  },   # 1
-    { type: :tokens, amount: 1  },   # 2
-    { type: :tokens, amount: 10 },   # 3
-    { type: :item                },  # 4
-    { type: :tokens, amount: 1  },   # 5
-    { type: :tokens, amount: 5  },   # 6
-    { type: :tokens, amount: 25 },   # 7
-    { type: :tokens, amount: 1  },   # 8
-    { type: :tokens, amount: 10 },   # 9
-    { type: :tokens, amount: 5  },   # 10
-    { type: :tokens, amount: 1  },   # 11
+    { type: :tokens, amount: 1  },     # 0
+    { type: :item, tier: :common   },  # 1
+    { type: :tokens, amount: 5  },     # 2
+    { type: :item, tier: :uncommon },  # 3
+    { type: :item, tier: :common   },  # 4
+    { type: :tokens, amount: 1  },     # 5
+    { type: :tokens, amount: 10 },     # 6
+    { type: :item, tier: :common   },  # 7
+    { type: :item, tier: :rare     },  # 8
+    { type: :tokens, amount: 1  },     # 9
+    { type: :tokens, amount: 5  },     # 10
+    { type: :item, tier: :common   },  # 11
+    { type: :item, tier: :uncommon },  # 12
+    { type: :tokens, amount: 25 },     # 13
+    { type: :tokens, amount: 1  },     # 14
+    { type: :item, tier: :jackpot  },  # 15
+    { type: :tokens, amount: 10 },     # 16
+    { type: :item, tier: :common   },  # 17
+    { type: :tokens, amount: 5  },     # 18
+    { type: :item, tier: :uncommon },  # 19
+    { type: :tokens, amount: 1  },     # 20
   ].freeze
+
+  TIER_LABEL = { common: "Common Item", uncommon: "Uncommon Item", rare: "Rare Item!", jackpot: "JACKPOT!!" }.freeze
+  TIER_COLOR = { common: [170, 220, 170], uncommon: [120, 190, 255], rare: [220, 140, 255], jackpot: [255, 120, 90] }.freeze
 
   SLOT_H  = 30
   VISIBLE = 5
@@ -299,7 +311,7 @@ class Scene_DailyWheel
 
   def _seg_label(seg)
     return "+#{seg[:amount]} Token#{seg[:amount] == 1 ? '' : 's'}" if seg[:type] == :tokens
-    "Random Item"
+    TIER_LABEL[seg[:tier]] || "Random Item"
   end
 
   def _build_drum_list
@@ -328,7 +340,8 @@ class Scene_DailyWheel
 
       @drum_bmp.font.size  = 14
       @drum_bmp.font.bold  = in_center
-      @drum_bmp.font.color = in_center ? Color.new(255, 240, 80) : Color.new(190, 190, 210)
+      tc = TIER_COLOR[seg[:tier]]
+      @drum_bmp.font.color = in_center ? Color.new(255, 240, 80) : (tc ? Color.new(*tc) : Color.new(190, 190, 210))
       @drum_bmp.draw_text(4, y + 7, DRUM_W - 8, SLOT_H - 10, label, 1)
     end
   end
@@ -371,6 +384,7 @@ class Scene_DailyWheel
       return
     end
 
+    DailyPrize.resolve(result)   # RANDOMTM -> a real TM, before the name is shown
     @result = result
     _start_spin(result['segment'].to_i)
   end
@@ -405,9 +419,7 @@ class Scene_DailyWheel
     r = @result
     return unless r
     if r['item_id']
-      sym  = r['item_id'].to_s.upcase.to_sym rescue nil
-      name = (sym && GameData::Item.exists?(sym)) ? GameData::Item.get(sym).name : r['item_id'].to_s
-      _draw_footer("Won a #{name}! Press Enter.")
+      _draw_footer("Won #{DailyPrize.text(r)}! Press Enter.")
     elsif r['tokens'].to_i > 0
       t = r['tokens'].to_i
       _draw_footer("Won +#{t} Token#{t == 1 ? '' : 's'}! Press Enter.")
@@ -427,11 +439,76 @@ class Scene_DailyWheel
     # caller (_try_login) after this scene is fully disposed — calling pbMessage
     # here while @vp (z=9000) is still active hides the dialog behind the wheel.
     if r['item_id']
-      sym = r['item_id'].to_s.upcase.to_sym rescue nil
-      if sym && GameData::Item.exists?(sym)
-        $bag.add(sym, 1) rescue nil
-        Game.save(safe: true) rescue nil
-      end
+      DailyPrize.give(r)
+      Game.save(safe: true) rescue nil
     end
+  end
+end
+
+#===============================================================================
+# DailyPrize — what a wheel item prize is and how it's handed over.
+#   item_id  an item id, or RANDOMTM (resolved to a TM on arrival), or
+#            TCGDESTINY (a Destiny TCG pack whose rare slot is always a
+#            legendary card; opened on the map by DailyBonusMessage, kept in
+#            $PokemonGlobal.daily_tcg_packs until then so quitting can't lose it)
+#   qty      how many (old servers send none: 1)
+#===============================================================================
+class PokemonGlobalMetadata
+  attr_writer :daily_tcg_packs
+  def daily_tcg_packs; @daily_tcg_packs || 0; end
+end
+
+module DailyPrize
+  module_function
+
+  def sym(r); r['item_id'].to_s.upcase.to_sym; end
+  def qty(r); [r['qty'].to_i, 1].max; end
+
+  def resolve(r)
+    return unless r && sym(r) == :RANDOMTM
+    tms = []
+    GameData::Item.each { |it| tms << it.id if it.is_TM? }
+    r['item_id'] = tms.empty? ? "TM01" : tms.sample.to_s
+  rescue StandardError
+    nil
+  end
+
+  def text(r)
+    s = sym(r)
+    n = qty(r)
+    return "a Destiny TCG Pack with a legendary card" if s == :TCGDESTINY
+    return r['item_id'].to_s unless GameData::Item.exists?(s)
+    it = GameData::Item.get(s)
+    return "#{n} #{it.name_plural}" if n > 1
+    name = it.name
+    begin
+      name = "#{name} #{GameData::Move.get(it.move).name}" if it.is_TM? && it.move && GameData::Move.exists?(it.move)
+    rescue StandardError
+      name = it.name
+    end
+    (name =~ /\A[AEIOU]/i ? "an " : "a ") + name
+  end
+
+  def give(r)
+    s = sym(r)
+    if s == :TCGDESTINY
+      $PokemonGlobal.daily_tcg_packs += 1
+    elsif GameData::Item.exists?(s)
+      $bag.add(s, qty(r))
+    end
+  rescue StandardError
+    nil
+  end
+
+  # opened from DailyBonusMessage once the player is on the map
+  def open_packs
+    while $PokemonGlobal && $PokemonGlobal.daily_tcg_packs > 0
+      $PokemonGlobal.daily_tcg_packs -= 1
+      legends = TCG::SpecialPacks.legendaries
+      pbTCGOpenBooster(legends.empty? ? :RANDOM_BOOSTER : DESTINY(legends.sample, 1))
+      Game.save(safe: true) rescue nil
+    end
+  rescue StandardError => e
+    echoln("[DailyPrize] TCG pack failed: #{e.message}") rescue nil
   end
 end

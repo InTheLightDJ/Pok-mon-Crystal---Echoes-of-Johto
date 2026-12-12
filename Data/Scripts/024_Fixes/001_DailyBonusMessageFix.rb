@@ -31,9 +31,13 @@ module DailyBonusMessage
 
     def show(r)
       if r['item_id']
-        sym  = r['item_id'].to_s.upcase.to_sym rescue nil
-        name = (sym && GameData::Item.exists?(sym)) ? GameData::Item.get(sym).name : r['item_id'].to_s
-        pbMessage(_INTL("Daily Login Bonus!\nYou received a {1}!", name))
+        if r['tier'].to_s == "jackpot"
+          pbMEPlay("Slots big win") rescue nil
+          pbMessage(_INTL("JACKPOT!!\nYou received {1}!", DailyPrize.text(r)))
+        else
+          pbMessage(_INTL("Daily Login Bonus!\nYou received {1}!", DailyPrize.text(r)))
+        end
+        DailyPrize.open_packs
       elsif r['tokens'].to_i > 0
         t = r['tokens'].to_i
         pbMessage(_INTL("Daily Login Bonus!\nYou received +{1} Server Token{2}!", t, t == 1 ? '' : 's'))
@@ -52,11 +56,18 @@ class Scene_DailyWheel
 end
 
 EventHandlers.add(:on_frame_update, :show_daily_bonus_message, proc {
-  next unless DailyBonusMessage.pending
+  # a jackpot TCG pack saved but never opened (game closed before the message)
+  leftover = !DailyBonusMessage.pending && $PokemonGlobal && $PokemonGlobal.daily_tcg_packs > 0
+  next unless DailyBonusMessage.pending || leftover
   next unless $scene.is_a?(Scene_Map)
   next if $game_temp.in_menu || $game_temp.in_battle || $game_temp.message_window_showing
   next if $game_player.move_route_forcing || pbMapInterpreterRunning?
   next unless DailyBonusMessage.ready?
+  if leftover
+    DailyBonusMessage.pending = nil   # resets the wait for next time
+    DailyPrize.open_packs
+    next
+  end
   r = DailyBonusMessage.pending
   DailyBonusMessage.pending = nil
   DailyBonusMessage.show(r) rescue nil

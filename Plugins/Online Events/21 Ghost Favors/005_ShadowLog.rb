@@ -77,7 +77,7 @@ module GhostBallLog
     end
 
     def menu?
-      $PokemonGlobal && (log.any? || ($bag && $bag.has?(:GHOSTBALL)))
+      $PokemonGlobal && (log.any? || ($bag && ($bag.has?(:GHOSTBALL) || (GameData::Item.exists?(:SUPERGHOSTBALL) && $bag.has?(:SUPERGHOSTBALL)))))
     end
 
     def show

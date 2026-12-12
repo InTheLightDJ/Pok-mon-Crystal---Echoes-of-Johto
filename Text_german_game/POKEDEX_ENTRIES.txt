@@ -290,6 +290,8 @@ A Lugia drenched in blood that rose from the deep after a shadow was sealed away
 Ein blutgetränktes Lugia, das aus der Tiefe aufstieg, nachdem ein Schatten versiegelt wurde. Es jagt jeden, der in seine Höhle gerät. Nichts, was ein Trainer tut, kann es verwunden; nur Blut-Suicune kann es.
 A Darkrai soaked in blood. Wherever it lingers the light drains away, and it haunts one trainer at a time from the edge of sight until the dark is complete. Then it strikes.
 Ein blutgetränktes Darkrai. Wo es verweilt, schwindet das Licht, und es verfolgt immer nur einen Trainer vom Rand des Blickfelds aus, bis die Dunkelheit vollkommen ist. Dann schlägt es zu.
+Blood Darkrai's shadow, given a grin. It drinks the light out of ghosts and sleeping trainers' Pokémon, and grows fatter with every sip.
+Blut-Darkrais Schatten, mit einem Grinsen. Er trinkt das Licht aus Geistern und den Pokémon schlafender Trainer und wird mit jedem Schluck dicker.
 A Rotom whose plasma ran red. It crawled out of a jackpot machine as the coins fell. Only a jolt of lightning can hurt it.
 Ein Rotom, dessen Plasma sich rot färbte. Es kroch aus einem Jackpot-Automaten, als die Münzen fielen. Nur ein Blitzschlag kann ihm schaden.
 A Ho-Oh whose rainbow burned to red. It circles the sky only while the shadowed Lugia flies, and is gone the moment the shadow falls. Only darkness can smother it.
@@ -310,6 +312,16 @@ The form Charizard takes in another dimension. Its flames burn as black as charc
 Die Gestalt, die Glurak in einer anderen Dimension annimmt. Seine Flammen brennen schwarz wie Holzkohle. Hat es seine Beute in einer Linie vor sich, stürmt es geradewegs hindurch.
 The form Blastoise takes in another dimension. Storm clouds gather wherever it goes. It weaves from side to side as it charges, so its prey never knows where it will be.
 Die Gestalt, die Turtok in einer anderen Dimension annimmt. Wo es hingeht, ziehen Gewitterwolken auf. Beim Angriff schlängelt es sich hin und her, sodass seine Beute nie weiß, wo es sein wird.
+An Ursaluna that drank in the light of a blood moon. It only walks on nights a fortune teller has foretold, and it hates Ursaring above all else. Only an Ursaring can bring it down.
+Ein Ursaluna, das das Licht eines Blutmonds getrunken hat. Es wandelt nur in Nächten, die eine Wahrsagerin vorhergesagt hat, und hasst Ursaring über alles. Nur ein Ursaring kann es zu Fall bringen.
+A Beedrill whose venom turned to blood. It joins other blood-soaked beasts in their fights, then flies home to the National Park to hunt. Only fire drives it off.
+Ein Bibor, dessen Gift zu Blut wurde. Es mischt sich in die Kämpfe anderer blutgetränkter Bestien und fliegt dann zum Jagen heim in den Nationalpark. Nur Feuer vertreibt es.
+Blood Darkrai's gatherer. It swallows the souls of ghosts and sleeping trainers' Pokémon into its belly, and grows heavier with every one.
+Blut-Darkrais Sammler. Er verschlingt die Seelen von Geistern und den Pokémon schlafender Trainer und wird mit jeder schwerer.
+An Entei stained with blood that prowls the deepest caves and hunts the bird of the Bell Tower. Its fire scorches nothing while it's awake, but in its sleep it burns from the inside.
+Ein blutbeflecktes Entei, das durch die tiefsten Höhlen streift und den Vogel des Glockenturms jagt. Im Wachzustand versengt sein Feuer nichts, doch im Schlaf brennt es von innen.
+A Raikou stained with blood that stalks the deepest caves and hunts the forest's time traveler. Lightning slides off its hide, unless poison has already crept into its veins.
+Ein blutbeflecktes Raikou, das in den tiefsten Höhlen lauert und den Zeitreisenden des Waldes jagt. Blitze gleiten an seinem Fell ab, außer wenn schon Gift in seinen Adern ist.
 They patrol their territory in pairs. I believe the igneous rock components in the fur of this species are the result of volcanic activity in its habitat.
 Sie patrouillieren paarweise in ihrem Revier. Ich glaube, die Bestandteile aus Eruptivgestein in ihrem Fell sind eine Folge der vulkanischen Aktivität in ihrem Lebensraum.
 Snaps at its foes with fangs cloaked in blazing flame. Despite its bulk, it deftly feints every which way, leading opponents on a deceptively merry chase as it all but dances around them.

@@ -29,6 +29,8 @@
 GHOST_TOWN_MAP     = 510
 GHOST_TOWN_BADGES  = 8         # the gate trees never fall for a player with fewer badges than this
 ULTRA_TURN_CAP     = 600       # must match TURN_CAP (ultra_beasts.js)
+ULTRA_KILLERS      = [:TYPENULL, :SILVALLY]   # beast killers: the cap is doubled with one out
+ULTRA_KILLER_MULT  = 2         # must match KILLER_MULT (ultra_beasts.js)
 ULTRA_LEVEL_BONUS  = 5
 ULTRA_EXP_MULT     = 3
 ULTRA_BALL         = :BEASTBALL
@@ -431,7 +433,13 @@ class Battle::UltraBeastEncounter < Battle::BloodMewtwoEncounter
   def net; "ultra"; end
   def weaknesses; []; end
   def open_damage?; true; end
-  def damage_cap; ULTRA_TURN_CAP; end
+  # Type: Null and Silvally were made to fight these: with one out on your
+  # side, the battle can take ULTRA_KILLER_MULT times as much a turn
+  def beast_killer_out?
+    @battlers.any? { |b| b && b.index.even? && !b.fainted? && ULTRA_KILLERS.include?(b.species) }
+  end
+  def damage_cap; beast_killer_out? ? ULTRA_TURN_CAP * ULTRA_KILLER_MULT : ULTRA_TURN_CAP; end
+  def damage_extra; beast_killer_out? ? { killer: true } : {}; end
   def catchable?; true; end
   def ball_block_text; _INTL("Only a Beast Ball can hold {1}!", @boss_name); end
   def wounds_text(boss); _INTL("{1} shrugs it off! It can't be hurt any more this turn!", boss.pbThis); end

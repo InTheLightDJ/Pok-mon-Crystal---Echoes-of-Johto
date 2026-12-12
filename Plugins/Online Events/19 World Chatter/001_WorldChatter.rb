@@ -54,6 +54,11 @@ module WorldChatter
     { key: :vermilion, who: [[181, 13]],                 if: -> { ss(181, 13, "C") }, chance: 0.6 },
     { key: :ghosttown, who: ->(m, e) { m == 510 && e.name.to_s.start_with?("GhostTown") }, if: -> { true }, chance: 0.35 },
     { key: :daycare,   who: [[34, 3], [124, 1], [29, 8]], if: -> { (DayCare.count > 0 rescue false) }, chance: 0.5 },
+    # the day's favorite / least favorite bug (BugDays, 021_NetworkBugContest.rb):
+    # a hidden thing, only ever hinted at here, in the National Park.
+    # {3} the favorite, {4} the least favorite
+    { key: :bugday,    who: ->(m, e) { BugDays::PARK.include?(m) }, if: -> { BugDays.chatty? }, chance: 0.6,
+      args: -> { [BugDays.fav_name, BugDays.least_name] } },
     { key: :bugwon,    who: ->(m, e) { [36, 37, 232, 233, 234].include?(m) }, if: -> { $stats.bug_contest_wins.to_i > 0 }, chance: 0.5, also: :bug },
     { key: :bug,       who: ->(m, e) { [36, 37, 232, 233, 234].include?(m) }, if: -> { $stats.bug_contest_count.to_i > 0 }, chance: 0.5 },
     { key: :nurse,     who: ->(m, e) { WorldChatter.runs?(e, "pbSetPokemonCenter") }, if: -> { true }, chance: 0.35 },
@@ -412,6 +417,18 @@ module WorldChatter
       [[:n, "My Caterpie came in last. It tried its best."], [:p, "That's what counts!"]],
       [[:n, "The park's never been so busy. Everyone wants that prize!"]]
     ],
+    bugday: [
+      [[:n, "Psst. Today's bug is {3}."], [:p, "Says who?"], [:n, "The judges. Don't tell anyone!"]],
+      [[:n, "The judges were gushing over a {3} this morning."], [:p, "Good to know!"]],
+      [[:p, "Any tips for today?"], [:n, "Catch a {3}. Trust me on this one."]],
+      [[:n, "A big {3} could be worth more than usual today..."], [:p, "Really?"], [:n, "You didn't hear it from me."]],
+      [[:n, "Today's bug is {3}! Tomorrow? Who knows."]],
+      [[:n, "Whatever you do, don't hand the judge a {4} today."], [:p, "What's wrong with {4}?"], [:n, "Ask the judge. Actually, don't."]],
+      [[:n, "My {4} scored awful. The judge just frowned at it."], [:p, "Ouch..."]],
+      [[:n, "The judges can't stand {4} today. No idea why."], [:p, "Poor thing."]],
+      [[:p, "Which bug should I go for?"], [:n, "{3}, today. And steer clear of {4}."]],
+      [[:n, "I hear the judges pick a new favorite bug every day."], [:p, "And today's?"], [:n, "{3}! The bigger, the better."]]
+    ],
     bugwon: [
       [[:n, "Hey, it's the champ from last time!"], [:p, "Heh, it was just luck."]],
       [[:n, "Everyone's still talking about your winning catch!"], [:p, "It was a big one!"]],
@@ -692,10 +709,11 @@ module WorldChatter
       (g[:cast] || {}).each_value { |id| @last_at[[$game_map.map_id, id]] = System.uptime }
       pname = $player.name rescue ""
       rname = $game_variables[RIVAL_VAR].to_s
+      extra = g[:args] ? (g[:args].call rescue []) : []   # {3}, {4}...
       t = System.uptime
       chat.each_with_index do |(who, line), i|
         char = chars[i]
-        text = _INTL(line, pname, rname)
+        text = _INTL(line, pname, rname, *extra)
         JackBubble.pieces(text).each do |piece|
           life = JackBubble.life_for(piece)
           @queue << [t, char, piece, life]

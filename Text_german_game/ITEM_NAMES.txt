@@ -16,6 +16,10 @@ GS Ball
 GS-Ball
 Plip Ball
 Plip-Ball
+Ghost Ball
+Geisterball
+Super Ghost Ball
+Super-Geisterball
 Rift Ball
 Riss-Ball
 TM101
@@ -222,6 +226,100 @@ Blood Ball Top
 Blutball-Oberteil
 Blood Ball Bottom
 Blutball-Unterteil
+Metal Hunk
+Metallklumpen
+Fish Slime
+Fischschleim
+Purple Goo
+Lila Schleim
+Plastics
+Plastik
+Leaf
+Blatt
+Pollen
+Pollen
+Gunpowder
+Schwarzpulver
+Fruit
+Frucht
+Scales
+Schuppen
+Wax
+Wachs
+Ghost Wrap
+Geisterbinde
+Trash
+Müll
+Paper
+Papier
+Rock Chunk
+Felsbrocken
+Sand
+Sand
+Feather
+Feder
+Fur Tuft
+Fellbüschel
+Ice Crystal
+Eiskristall
+Spark Coil
+Funkenspule
+Bone Bit
+Knochenstück
+Silk Thread
+Seidenfaden
+Mushroom Cap
+Pilzhut
+Sweet Sap
+Süßer Saft
+Dark Shard
+Dunkelsplitter
+Mind Gel
+Geistgel
+Muscle Fiber
+Muskelfaser
+Dragon Ember
+Drachenglut
+Pixie Dust
+Feenstaub
+Ancient Shard
+Uraltsplitter
+Shiny Dust
+Schillerstaub
+Lucky Clover
+Glücksklee
+Star Core
+Sternenkern
+Mystic Essence
+Mystikessenz
+Scabs
+Schorf
+Super Trash
+Supermüll
+Alloy Ingot
+Legierungsbarren
+Amber Resin
+Bernsteinharz
+Prism Shard
+Prismasplitter
+Synth Seed
+Kunstsamen
+Synth Shell
+Kunstschale
+Mint Sprig
+Minzzweig
+Blank Disc
+Leere Disc
+Fusion Core
+Fusionskern
+Void Core
+Leerenkern
+Chaos Gel
+Chaosgel
+Vital Nectar
+Lebensnektar
+Golden Nugget
+Goldklumpen
 Repel
 Schutz
 Super Repel

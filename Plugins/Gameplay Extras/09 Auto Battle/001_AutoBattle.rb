@@ -18,8 +18,8 @@
 #              Never the last one able to fight: that one acts as None.
 #   - A win knocks the wild Pokémon out and gives 15% less Exp. than a normal
 #     battle would (EXP_RATE; Lucky Egg, Exp. Charm, traded Pokémon and Exp.
-#     All count as usual) and the same EVs (Pokérus too). Level-ups, new moves
-#     and evolutions happen as usual.
+#     All count as usual) and the same EVs (Pokérus too). Level-ups pop up in blue
+#     text like the Exp. (no text box); new moves and evolutions happen as usual.
 #   - A loss: "Too strong!" The wild Pokémon wanders off and isn't picked again.
 #   - It leaves alone: shinies, legendaries / mythicals / Ultra Beasts, roamers
 #     (including the server's roaming spawn), Halloween costume spawns, Pokémon
@@ -368,9 +368,18 @@ module AutoBattle
     return [main_exp, leveled]
   end
 
-  def level_ups(leveled)
+  # Level-ups show as blue popups (no text box): over the follower for itself,
+  # over the player for Exp. All party members, one after another
+  def level_ups(leveled, main = nil)
+    pbSEPlay("Pkmn level up")
+    leveled.each_with_index do |(p, _), i|
+      if main && p.equal?(main) && follower
+        popup(follower, _INTL("Lv. {1}!", p.level), BLUE, 0.5 + (i * 0.4))
+      else
+        popup($game_player, _INTL("{1} Lv. {2}!", p.name, p.level), BLUE, 0.5 + (i * 0.4))
+      end
+    end
     leveled.each do |p, old_level|
-      pbMessage(_INTL("\\se[Pkmn level up]{1} grew to Lv. {2}!", p.name, p.level))
       ((old_level + 1)..p.level).each do |lv|
         p.getMoveList.each { |m| pbLearnMove(p, m[1], true) if m[0] == lv }
       end
@@ -394,15 +403,16 @@ module AutoBattle
   class Popup
     LIFE = 1.3
 
-    def initialize(char, text, color)
+    def initialize(char, text, color, delay = 0)
       @char = char
+      @delay = delay
       @viewport = Viewport.new(0, 0, Graphics.width, Graphics.height)
       @viewport.z = 99_998
       @sprite = Sprite.new(@viewport)
-      @sprite.bitmap = Bitmap.new(112, 24)
+      @sprite.bitmap = Bitmap.new(160, 24)
       pbSetSmallFont(@sprite.bitmap)
-      pbDrawOutlineText(@sprite.bitmap, 0, 0, 112, 24, text, color, Color.new(32, 32, 32), 1)
-      @sprite.ox = 56
+      pbDrawOutlineText(@sprite.bitmap, 0, 0, 160, 24, text, color, Color.new(32, 32, 32), 1)
+      @sprite.ox = 80
       @sprite.oy = 24
       @start = System.uptime
       update
@@ -410,7 +420,9 @@ module AutoBattle
 
     def update
       return if disposed?
-      t = System.uptime - @start
+      t = System.uptime - @start - @delay
+      @sprite.visible = (t >= 0)
+      t = 0 if t < 0
       return dispose if t > LIFE || !$scene.is_a?(Scene_Map)
       @sprite.x = @char.screen_x
       @sprite.y = @char.screen_y - 30 - (t * 14).to_i
@@ -430,17 +442,17 @@ module AutoBattle
     end
   end
 
-  def popup(char, text, color = WHITE)
-    @popups.push(Popup.new(char, text, color))
+  def popup(char, text, color = WHITE, delay = 0)
+    @popups.push(Popup.new(char, text, color, delay))
   end
 
   #-----------------------------------------------------------------------------
   # Each frame
   #-----------------------------------------------------------------------------
   def update
-    return if @busy
     @popups.each(&:update)
     @popups.reject!(&:disposed?)
+    return if @busy
     return if !$scene.is_a?(Scene_Map)
     if @state && (!on? || $game_map.map_id != @map_id || !ready_follower)
       return reset
@@ -585,7 +597,7 @@ module AutoBattle
     if leveled.any?
       @busy = true
       begin
-        level_ups(leveled)
+        level_ups(leveled, pk)
       ensure
         @busy = false
       end

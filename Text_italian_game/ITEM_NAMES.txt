@@ -16,6 +16,10 @@ GS Ball
 GS Ball
 Plip Ball
 Plip Ball
+Ghost Ball
+Spettro Ball
+Super Ghost Ball
+Superspettro Ball
 Rift Ball
 Squarcio Ball
 TM101
@@ -222,6 +226,100 @@ Blood Ball Top
 Metà Superiore di Sangue Ball
 Blood Ball Bottom
 Metà Inferiore di Sangue Ball
+Metal Hunk
+Rottame
+Fish Slime
+Bava di Pesce
+Purple Goo
+Melma Viola
+Plastics
+Plastica
+Leaf
+Foglia
+Pollen
+Polline
+Gunpowder
+Polvere da Sparo
+Fruit
+Frutto
+Scales
+Squame
+Wax
+Cera
+Ghost Wrap
+Benda Spettrale
+Trash
+Spazzatura
+Paper
+Carta
+Rock Chunk
+Pezzo di Roccia
+Sand
+Sabbia
+Feather
+Piuma
+Fur Tuft
+Ciuffo di Pelo
+Ice Crystal
+Cristallo Gelido
+Spark Coil
+Bobina Scintilla
+Bone Bit
+Pezzo d'Osso
+Silk Thread
+Filo di Seta
+Mushroom Cap
+Cappello di Fungo
+Sweet Sap
+Linfa Dolce
+Dark Shard
+Frammento Oscuro
+Mind Gel
+Gel Mentale
+Muscle Fiber
+Fibra Muscolare
+Dragon Ember
+Brace di Drago
+Pixie Dust
+Polvere Fatata
+Ancient Shard
+Frammento Antico
+Shiny Dust
+Polvere Cromatica
+Lucky Clover
+Quadrifoglio
+Star Core
+Nucleo Stellare
+Mystic Essence
+Essenza Mistica
+Scabs
+Croste
+Super Trash
+Superspazzatura
+Alloy Ingot
+Lingotto di Lega
+Amber Resin
+Resina d'Ambra
+Prism Shard
+Frammento Prisma
+Synth Seed
+Seme Sintetico
+Synth Shell
+Guscio Sintetico
+Mint Sprig
+Rametto di Menta
+Blank Disc
+Disco Vuoto
+Fusion Core
+Nucleo Fusione
+Void Core
+Nucleo del Vuoto
+Chaos Gel
+Gel Caotico
+Vital Nectar
+Nettare Vitale
+Golden Nugget
+Pepita Dorata
 Repel
 Repellente
 Super Repel

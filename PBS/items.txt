@@ -4107,6 +4107,15 @@ BattleUse = OnFoe
 Flags = PokeBall
 Description = A cold Ball the ghosts hand out. Nobody knows what it really does. The ghosts just smile.
 #-------------------------------
+[SUPERGHOSTBALL]
+Name = Super Ghost Ball
+NamePlural = Super Ghost Balls
+Pocket = 3
+Price = 6000
+BattleUse = OnFoe
+Flags = PokeBall
+Description = Two Ghost Balls pressed into one. It's freezing to the touch. The ghosts stop smiling when they see it.
+#-------------------------------
 [RIFTBALL]
 Name = Rift Ball
 NamePlural = Rift Balls
@@ -7611,3 +7620,379 @@ NamePlural = Blood Ball Bottoms
 Pocket = 1
 Price = 0
 Description = The bottom half of a Blood Ball. Fused with the top half and a Blood Shard, it makes a whole one.
+#-------------------------------
+[METALHUNK]
+Name = Metal Hunk
+NamePlural = Metal Hunks
+Pocket = 1
+Price = 60
+Flags = CraftingGood,Fling_10
+Description = A heavy hunk of scrap metal. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[FISHSLIME]
+Name = Fish Slime
+NamePlural = Fish Slime
+Pocket = 1
+Price = 40
+Flags = CraftingGood,Fling_10
+Description = Slippery slime from a fish Pokémon. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[PURPLEGOO]
+Name = Purple Goo
+NamePlural = Purple Goo
+Pocket = 1
+Price = 60
+Flags = CraftingGood,Fling_10
+Description = Sticky, smelly purple goo. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[PLASTICS]
+Name = Plastics
+NamePlural = Plastics
+Pocket = 1
+Price = 60
+Flags = CraftingGood,Fling_10
+Description = Bendy, shiny plastic bits. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[LEAF]
+Name = Leaf
+NamePlural = Leaves
+Pocket = 1
+Price = 30
+Flags = CraftingGood,Fling_10
+Description = A fresh green leaf. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[POLLEN]
+Name = Pollen
+NamePlural = Pollen
+Pocket = 1
+Price = 40
+Flags = CraftingGood,Fling_10
+Description = A pinch of yellow pollen. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[GUNPOWDER]
+Name = Gunpowder
+NamePlural = Gunpowder
+Pocket = 1
+Price = 80
+Flags = CraftingGood,Fling_10
+Description = A pouch of black powder. Keep it away from Fire types! A crafting good for the PC's Crafting Box.
+#-------------------------------
+[FRUIT]
+Name = Fruit
+NamePlural = Fruit
+Pocket = 1
+Price = 40
+Flags = CraftingGood,Fling_10
+Description = A ripe, juicy fruit. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[SCALES]
+Name = Scales
+NamePlural = Scales
+Pocket = 1
+Price = 60
+Flags = CraftingGood,Fling_10
+Description = A handful of hard, shiny scales. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[WAX]
+Name = Wax
+NamePlural = Wax
+Pocket = 1
+Price = 50
+Flags = CraftingGood,Fling_10
+Description = A lump of soft candle wax. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[GHOSTWRAP]
+Name = Ghost Wrap
+NamePlural = Ghost Wraps
+Pocket = 1
+Price = 150
+Flags = CraftingGood,Fling_10
+Description = An old wrap that's cold to the touch. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[TRASH]
+Name = Trash
+NamePlural = Trash
+Pocket = 1
+Price = 10
+Flags = CraftingGood,Fling_10
+Description = Just trash... or is it? A crafting good for the PC's Crafting Box.
+#-------------------------------
+[PAPER]
+Name = Paper
+NamePlural = Paper
+Pocket = 1
+Price = 30
+Flags = CraftingGood,Fling_10
+Description = A clean sheet of paper. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[ROCKCHUNK]
+Name = Rock Chunk
+NamePlural = Rock Chunks
+Pocket = 1
+Price = 30
+Flags = CraftingGood,Fling_10
+Description = A chunk of solid rock. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[SAND]
+Name = Sand
+NamePlural = Sand
+Pocket = 1
+Price = 20
+Flags = CraftingGood,Fling_10
+Description = A pile of fine sand. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[FEATHER]
+Name = Feather
+NamePlural = Feathers
+Pocket = 1
+Price = 40
+Flags = CraftingGood,Fling_10
+Description = A soft, light feather. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[FURTUFT]
+Name = Fur Tuft
+NamePlural = Fur Tufts
+Pocket = 1
+Price = 40
+Flags = CraftingGood,Fling_10
+Description = A fluffy tuft of fur. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[ICECRYSTAL]
+Name = Ice Crystal
+NamePlural = Ice Crystals
+Pocket = 1
+Price = 60
+Flags = CraftingGood,Fling_10
+Description = A crystal of ice that's slow to melt. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[SPARKCOIL]
+Name = Spark Coil
+NamePlural = Spark Coils
+Pocket = 1
+Price = 80
+Flags = CraftingGood,Fling_10
+Description = A coil that still crackles with electricity. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[BONEBIT]
+Name = Bone Bit
+NamePlural = Bone Bits
+Pocket = 1
+Price = 50
+Flags = CraftingGood,Fling_10
+Description = A small piece of bone. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[SILKTHREAD]
+Name = Silk Thread
+NamePlural = Silk Thread
+Pocket = 1
+Price = 50
+Flags = CraftingGood,Fling_10
+Description = A spool of strong, fine silk. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[MUSHROOMCAP]
+Name = Mushroom Cap
+NamePlural = Mushroom Caps
+Pocket = 1
+Price = 50
+Flags = CraftingGood,Fling_10
+Description = A spongy mushroom cap. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[SWEETSAP]
+Name = Sweet Sap
+NamePlural = Sweet Sap
+Pocket = 1
+Price = 80
+Flags = CraftingGood,Fling_10
+Description = Thick, sweet sap. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[DARKSHARD]
+Name = Dark Shard
+NamePlural = Dark Shards
+Pocket = 1
+Price = 80
+Flags = CraftingGood,Fling_10
+Description = A shard that seems to soak up light. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[MINDGEL]
+Name = Mind Gel
+NamePlural = Mind Gel
+Pocket = 1
+Price = 80
+Flags = CraftingGood,Fling_10
+Description = A wobbly gel that hums when you think. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[MUSCLEFIBER]
+Name = Muscle Fiber
+NamePlural = Muscle Fiber
+Pocket = 1
+Price = 80
+Flags = CraftingGood,Fling_10
+Description = A tough, springy fiber. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[DRAGONEMBER]
+Name = Dragon Ember
+NamePlural = Dragon Embers
+Pocket = 1
+Price = 200
+Flags = CraftingGood,Fling_10
+Description = An ember that never goes out. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[PIXIEDUST]
+Name = Pixie Dust
+NamePlural = Pixie Dust
+Pocket = 1
+Price = 100
+Flags = CraftingGood,Fling_10
+Description = Sparkly pink dust. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[ANCIENTSHARD]
+Name = Ancient Shard
+NamePlural = Ancient Shards
+Pocket = 1
+Price = 400
+Flags = CraftingGood,Fling_10
+Description = A shard from long, long ago. A rare crafting good for the PC's Crafting Box.
+#-------------------------------
+[SHINYDUST]
+Name = Shiny Dust
+NamePlural = Shiny Dust
+Pocket = 1
+Price = 600
+Flags = CraftingGood,Fling_10
+Description = Dust that glitters like a shiny Pokémon. A rare crafting good for the PC's Crafting Box.
+#-------------------------------
+[LUCKYCLOVER]
+Name = Lucky Clover
+NamePlural = Lucky Clovers
+Pocket = 1
+Price = 800
+Flags = CraftingGood,Fling_10
+Description = A four-leaf clover. Lucky! A rare crafting good for the PC's Crafting Box.
+#-------------------------------
+[STARCORE]
+Name = Star Core
+NamePlural = Star Cores
+Pocket = 1
+Price = 2000
+Flags = CraftingGood,Fling_10
+Description = The glowing heart of a fallen star. A very rare crafting good for the PC's Crafting Box.
+#-------------------------------
+[MYSTICESSENCE]
+Name = Mystic Essence
+NamePlural = Mystic Essence
+Pocket = 1
+Price = 2000
+Flags = CraftingGood,Fling_10
+Description = A drop of pure, strange power. A very rare crafting good for the PC's Crafting Box.
+#-------------------------------
+[SCABS]
+Name = Scabs
+NamePlural = Scabs
+Pocket = 1
+Price = 0
+Flags = CraftingGood,Fling_10
+Description = Dark, crusty scabs. Gross... but they might fit into something red. A crafting good for the PC's Crafting Box.
+#-------------------------------
+[SUPERTRASH]
+Name = Super Trash
+NamePlural = Super Trash
+Pocket = 1
+Price = 10
+Flags = CraftingGood,Fling_10
+Description = Trash so packed down it gleams. Rumor says gold hides inside. Can only be made in the Crafting Box.
+#-------------------------------
+[ALLOYINGOT]
+Name = Alloy Ingot
+NamePlural = Alloy Ingots
+Pocket = 1
+Price = 300
+Flags = CraftingGood,Fling_10
+Description = A bar of tough mixed metal. Can only be made in the Crafting Box.
+#-------------------------------
+[AMBERRESIN]
+Name = Amber Resin
+NamePlural = Amber Resin
+Pocket = 1
+Price = 200
+Flags = CraftingGood,Fling_10
+Description = Sticky golden resin. Old things love it. Can only be made in the Crafting Box.
+#-------------------------------
+[PRISMSHARD]
+Name = Prism Shard
+NamePlural = Prism Shards
+Pocket = 1
+Price = 400
+Flags = CraftingGood,Fling_10
+Description = A shard that splits light into rainbows. Can only be made in the Crafting Box.
+#-------------------------------
+[SYNTHSEED]
+Name = Synth Seed
+NamePlural = Synth Seeds
+Pocket = 1
+Price = 150
+Flags = CraftingGood,Fling_10
+Description = A man-made seed. Add something to it and it grows into a Berry. Can only be made in the Crafting Box.
+#-------------------------------
+[SYNTHSHELL]
+Name = Synth Shell
+NamePlural = Synth Shells
+Pocket = 1
+Price = 150
+Flags = CraftingGood,Fling_10
+Description = An empty man-made Apricorn shell. Color it with something. Can only be made in the Crafting Box.
+#-------------------------------
+[MINTSPRIG]
+Name = Mint Sprig
+NamePlural = Mint Sprigs
+Pocket = 1
+Price = 300
+Flags = CraftingGood,Fling_10
+Description = A cool sprig of mint. Mix it with goods to shape a Pokémon's nature. Can only be made in the Crafting Box.
+#-------------------------------
+[BLANKDISC]
+Name = Blank Disc
+NamePlural = Blank Discs
+Pocket = 1
+Price = 1000
+Flags = CraftingGood,Fling_10
+Description = A disc with nothing on it yet. Can only be made in the Crafting Box.
+#-------------------------------
+[FUSIONCORE]
+Name = Fusion Core
+NamePlural = Fusion Cores
+Pocket = 1
+Price = 3000
+Flags = CraftingGood,Fling_10
+Description = A core where a star and pure power became one. Can only be made in the Crafting Box.
+#-------------------------------
+[VOIDCORE]
+Name = Void Core
+NamePlural = Void Cores
+Pocket = 1
+Price = 1500
+Flags = CraftingGood,Fling_10
+Description = A core of nothing at all. It feels heavy anyway. Can only be made in the Crafting Box.
+#-------------------------------
+[CHAOSGEL]
+Name = Chaos Gel
+NamePlural = Chaos Gel
+Pocket = 1
+Price = 500
+Flags = CraftingGood,Fling_10
+Description = A gel that never looks the same twice. Who knows what it'll make? Can only be made in the Crafting Box.
+#-------------------------------
+[VITALNECTAR]
+Name = Vital Nectar
+NamePlural = Vital Nectar
+Pocket = 1
+Price = 600
+Flags = CraftingGood,Fling_10
+Description = A nectar full of life. Can only be made in the Crafting Box.
+#-------------------------------
+[GOLDNUGGET]
+Name = Golden Nugget
+NamePlural = Golden Nuggets
+Pocket = 1
+Price = 20000
+Flags = Fling_30
+Description = A nugget of gleaming gold, dug out of Super Trash. Sell high.

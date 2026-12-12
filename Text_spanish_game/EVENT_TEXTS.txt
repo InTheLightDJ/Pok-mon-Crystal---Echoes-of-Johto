@@ -3005,14 +3005,6 @@ SÍ
 NO
 NO
 #-------------------------------
-[Map090]
-And now we have to have a battle!
-¡Y ahora tenemos que combatir!
-Well if your up for a rematch then so am I!
-¡Pues si tú quieres la revancha, yo también!
-Do you have the move waterfall by chance?
-¿No tendrás por casualidad el movimiento Cascada?
-#-------------------------------
 [Map092]
 \sign[ui_sign]NEW BARK TOWN.
 \sign[ui_sign]PUEBLO PRIMAVERA.
@@ -3052,16 +3044,24 @@ I dont know how I got here!
 (se desvaneció de este mundo atravesándote al hacerlo)
 \sign[ui_sign]PROF. ELMS LAB
 \sign[ui_sign]LABORATORIO DEL PROF. ELM
+Prof. Elm's lab is the big one. He's always going on about how Pokemon evolve.
+El laboratorio del Prof. Elm es el grande. Siempre está hablando de cómo evolucionan los Pokémon.
 Yes
 Sí
 No
 No
 #-------------------------------
 [Map093]
+Watch a movie?
+¿Vemos una peli?
 My Daddy is Prof. Elm, he works alot but I can always go visit him!
 Mi papá es el Prof. Elm. ¡Trabaja mucho, pero siempre puedo ir a visitarlo!
 Pikachu is an evolved pokemon and one of my favorites!
 ¡Pikachu es un pokémon evolucionado y uno de mis favoritos!
+Yes
+Sí
+No
+No
 #-------------------------------
 [Map094]
 Oh hey your choosing your starter today!
@@ -3374,6 +3374,14 @@ Whats that you think I need to raise these pokemon with love?
 ¿Qué dices? ¿Que tengo que criar a estos pokémon con amor?
 If you wanna raise weak pokemon be my guest but dont tell me how to rasie mine!
 Si quieres criar pokémon débiles, adelante, ¡pero no me digas cómo criar a los míos!
+No recipe and no luck? Plastics with anything else usually turns into a Potion.
+¿Sin receta y sin suerte? Plásticos con cualquier otra cosa suele dar una Poción.
+That's how I stock my whole first aid kit.
+Así lleno todo mi botiquín.
+I tossed nothing but Berries into the Crafting Box. Berry Juice. Every single time.
+Metí solo Bayas en la Caja de Creación. Zumo de Baya. Todas y cada una de las veces.
+Not complaining. I love Berry Juice.
+No me quejo. Me encanta el Zumo de Baya.
 Yes
 Sí
 No
@@ -3580,6 +3588,12 @@ Hey! It's a BERRY!
 ¡Eh! ¡Es una BAYA!
 There's nothing here...
 Aquí no hay nada...
+Sprout Tower sways but never falls. The monks say a giant Bellsprout holds it up.
+La Torre Bellsprout se balancea pero nunca cae. Los monjes dicen que la sostiene un Bellsprout gigante.
+Team Rocket ran this region once. Then a kid from Pallet Town took them apart, one hideout at a time.
+El Team Rocket controló esta región una vez. Luego un chaval de Pueblo Paleta los desmanteló, guarida por guarida.
+Nobody knows where that kid went. Somebody said Mt. Silver.
+Nadie sabe adónde fue ese chaval. Alguien dijo que al Monte Plateado.
 #-------------------------------
 [Map109]
 I just recolored my pokemon!
@@ -3796,30 +3810,26 @@ Careful this place has strong members!
 ¡Cuidado, aquí hay miembros muy fuertes!
 #-------------------------------
 [Map115]
-Trainers must fight if their eyes lock!
-¡Los entrenadores deben luchar si se cruzan sus miradas!
-Well if your up for a rematch then so am I!
-¡Pues si tú quieres la revancha, yo también!
-Its a rule that trainers must fight!
-¡Es una regla que los entrenadores deben luchar!
+Ill duel you kid!
+¡Me batiré en duelo contigo, chaval!
 I couldnt beat Falkner so I came out here to train!
 No pude vencer a Pegaso, ¡así que vine aquí a entrenar!
 You want a rematch? Ok lets go!
 ¿Quieres la revancha? ¡Vale, vamos allá!
 I bet theres a way to remove that tree over there!
 ¡Seguro que hay una forma de quitar ese árbol de ahí!
-Ill duel you kid!
-¡Me batiré en duelo contigo, chaval!
+Trainers must fight if their eyes lock!
+¡Los entrenadores deben luchar si se cruzan sus miradas!
+Well if your up for a rematch then so am I!
+¡Pues si tú quieres la revancha, yo también!
+Its a rule that trainers must fight!
+¡Es una regla que los entrenadores deben luchar!
 Hey I came up here to get away from the battles for a bit!
 ¡Oye, he subido aquí para alejarme un rato de los combates!
 If you ever need a break and want to escape from a wild battle use this TM!
 Si alguna vez necesitas un descanso y quieres huir de un combate contra un salvaje, ¡usa esta MT!
-I just stopped at the pokecenter so Im ready!
-Acabo de pasar por el centro pokémon, ¡así que estoy listo!
-Theres an old fisherman in the pokecenter!
-¡Hay un viejo pescador en el centro pokémon!
-I dont even want to fight when a grove like this is playing!
-¡Ni siquiera me apetece luchar cuando suena un ritmo como este!
+This is my favorite club!
+¡Este es mi club favorito!
 Hey I notice your a trainer!
 ¡Eh, veo que eres entrenador!
 There is currently an issue in Azalea town so you should go fight falkner first!
@@ -3828,8 +3838,12 @@ Is that falkners badge?
 ¿Esa es la medalla de Pegaso?
 Well you have earned my respect im sure you can handle yourselves now!
 Bueno, te has ganado mi respeto. ¡Seguro que ya sabes apañártelas solo!
-This is my favorite club!
-¡Este es mi club favorito!
+I just stopped at the pokecenter so Im ready!
+Acabo de pasar por el centro pokémon, ¡así que estoy listo!
+Theres an old fisherman in the pokecenter!
+¡Hay un viejo pescador en el centro pokémon!
+I dont even want to fight when a grove like this is playing!
+¡Ni siquiera me apetece luchar cuando suena un ritmo como este!
 (It Speaks into your mind)
 (Te habla directamente a la mente)
 *I Have been traveling the world collecting cards like you do pokemon*
@@ -3842,14 +3856,14 @@ Haha with this new card Im even stronger!
 ¡Jaja, con esta carta nueva soy aún más fuerte!
 Then Stop Following Me!
 ¡Pues deja de seguirme!
+Im the head of this club! Lets have a battle!
+¡Soy el jefe de este club! ¡Combatamos!
 Wait you beat Falkner! I must test you!
 ¡Espera, has vencido a Pegaso! ¡Debo ponerte a prueba!
 You again! This time I'm ready!
 ¡Otra vez tú! ¡Esta vez estoy listo!
 Wow I cannot believe you beat Falkner!
 ¡Vaya, no me puedo creer que hayas vencido a Pegaso!
-Im the head of this club! Lets have a battle!
-¡Soy el jefe de este club! ¡Combatamos!
 Hey your a member of the club?
 ¡Eh! ¿Eres miembro del club?
 Ok welcome to this place...
@@ -3866,14 +3880,14 @@ Ah so we have a younger member here! ok ill battle you!
 ¡Ah, así que tenemos a un miembro más joven! ¡Vale, combatiré contigo!
 Round two? I've been waiting!
 ¿Segunda ronda? ¡Te estaba esperando!
+When you get old like me you stop wanting to see pokemon battle all the time.
+Cuando te haces mayor como yo, dejas de querer ver combates pokémon a todas horas.
 Oh? I'm on the phone... What a battle? Ok!
 ¿Eh? Estoy al teléfono... ¿Qué, un combate? ¡Vale!
 Oh? I'm on the phone... What a rematch? Ok!
 ¿Eh? Estoy al teléfono... ¿Qué, la revancha? ¡Vale!
 Let me finish my call now!
 ¡Ahora déjame terminar mi llamada!
-When you get old like me you stop wanting to see pokemon battle all the time.
-Cuando te haces mayor como yo, dejas de querer ver combates pokémon a todas horas.
 Hi im Frieda of friday!
 ¡Hola, soy Frieda de los viernes!
 Please accept this gift!
@@ -4002,12 +4016,16 @@ You keep showing your pokemon love even in defeat so there is no way you will ev
 Sigues mostrando amor a tus pokémon incluso en la derrota, ¡así que jamás llegarás a ser campeón!
 Im off, you better stay out of my way!
 Me largo. ¡Más te vale no ponerte en mi camino!
+Professor Oak was a champion trainer once, believe it or not. Now he does radio shows.
+Aunque no lo creas, el Profesor Oak fue campeón. Ahora hace programas de radio.
 Bug type gym
 Gimnasio de tipo bicho
-The gym leader is gone, im just being a good person and letting people know!
-El líder del gimnasio no está. ¡Solo estoy siendo buena persona y avisando a la gente!
+Kurt from Azalea pops up out of nowhere sometimes. Says he's just out looking for Apricorns.
+Kurt, el de Pueblo Azalea, aparece de la nada a veces. Dice que solo está buscando Bonguri.
 Charcoal bros!
 ¡Hermanos Carbón!
+The gym leader is gone, im just being a good person and letting people know!
+El líder del gimnasio no está. ¡Solo estoy siendo buena persona y avisando a la gente!
 \sign[ui_sign]Card Gym!
 \sign[ui_sign]¡Gimnasio de Cartas!
 Slowpoke well!
@@ -4372,18 +4390,18 @@ For some reason the trade didnt work perhaps you tried using an egg?
 Por alguna razón el intercambio no ha funcionado. ¿Quizá intentaste usar un huevo?
 \sign[ui_sign]House of Friendship!
 \sign[ui_sign]¡Casa de la Amistad!
-What do you want?
-¿Qué quieres?
 \sign[ui_sign]Card Gym!
 \sign[ui_sign]¡Gimnasio de Cartas!
-\sign[ui_sign]Underground Basement!
-\sign[ui_sign]¡Sótano subterráneo!
+What do you want?
+¿Qué quieres?
 \sign[ui_sign]Beauty Contest!
 \sign[ui_sign]¡Concurso de Belleza!
-Is your game broken? Well I have just the cure!
-¿Tu juego está roto? ¡Pues tengo justo lo que necesitas!
+\sign[ui_sign]Underground Basement!
+\sign[ui_sign]¡Sótano subterráneo!
 \sign[ui_sign]Bike Shop
 \sign[ui_sign]Tienda de Bicis
+Is your game broken? Well I have just the cure!
+¿Tu juego está roto? ¡Pues tengo justo lo que necesitas!
 I was in kanto now im here?
 ¿Estaba en Kanto y ahora estoy aquí?
 (she faded from this world passing through you as she did)
@@ -4396,12 +4414,20 @@ I was in kanto now im here?
 \sign[ui_sign]¡Estación de tren!
 \sign[ui_sign]GOLDENROD CITY GYM!
 \sign[ui_sign]¡GIMNASIO DE CIUDAD TRIGAL!
-\sign[ui_sign]Radio Tower!
-\sign[ui_sign]¡Torre Radio!
 I hear theres a secret tunnel somewhere full of unown of really high levels!
 ¡He oído que en algún sitio hay un túnel secreto lleno de Unown de nivel altísimo!
+\sign[ui_sign]Radio Tower!
+\sign[ui_sign]¡Torre Radio!
 \sign[ui_sign]Game Corner!
 \sign[ui_sign]¡Casino!
+A ship sails between Vermilion and Olivine. I took it once.
+Hay un barco que navega entre Ciudad Carmín y Ciudad Olivo. Lo cogí una vez.
+Seasick the whole time. Loved it.
+Mareado todo el viaje. Me encantó.
+Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
+La emisora 13.5 de la radio da las noticias de actualización. Mi nieto la escucha como si fuera deporte.
+Whitney's Miltank has made grown trainers cry. I'm a grown trainer.
+El Miltank de Blanca ha hecho llorar a entrenadores adultos. Yo soy un entrenador adulto.
 trade
 intercambiar
 No
@@ -4760,6 +4786,12 @@ Oh you really found it!
 ¡Oh, de verdad lo has encontrado!
 Thank you so much! I need to give this to her father!
 ¡Muchísimas gracias! ¡Tengo que dárselo a su padre!
+A Poke Ball and some Fish Slime make a Dive Ball.
+Una Poké Ball y algo de Baba de Pez hacen una Buceo Ball.
+Smells like the sea forever, though.
+Eso sí, huele a mar para siempre.
+You can throw a Poke Ball right at a Pokemon you see walking around. Saves wading through grass.
+Puedes lanzar una Poké Ball directamente a un Pokémon que veas andando por ahí. Te ahorras meterte en la hierba.
 Yes
 Sí
 No
@@ -4882,6 +4914,10 @@ No
 \sign[ui_sign]¡Concurso de Dulzura!
 (she faded from this world passing through you as she did)
 (se desvaneció de este mundo atravesándote al hacerlo)
+Boats leave Olivine for Vermilion. Kanto's just a nap away.
+Salen barcos de Ciudad Olivo hacia Ciudad Carmín. Kanto está a una siesta de distancia.
+The Lighthouse has an Ampharos at the top. Its light keeps the ships safe.
+El Faro tiene un Ampharos en lo alto. Su luz mantiene a salvo los barcos.
 #-------------------------------
 [Map138]
 There isnt anything in here!
@@ -5050,6 +5086,14 @@ My husband Chuck runs the gym, If your gonna fight him I suggest using a flying 
 Mi marido Aníbal dirige el gimnasio. ¡Si vas a luchar contra él, te recomiendo usar un tipo volador!
 Oh hey you beat him here take this!
 ¡Oh, oye, le has vencido! ¡Toma, quédate esto!
+Don't throw Trash away! Four Trash make Super Trash.
+¡No tires la Basura! Cuatro de Basura hacen una Superbasura.
+Super Trash and a Metal Hunk usually make a Nugget. My whole savings came out of a garbage can.
+La Superbasura y una Chatarra suelen dar una Pepita. Todos mis ahorros salieron de un cubo de basura.
+Silph Co. makes most of the Poke Balls in Kanto. The Master Ball was theirs too.
+Silph S.A. fabrica la mayoría de las Poké Balls de Kanto. La Master Ball también era suya.
+Hardly anyone has ever held one.
+Casi nadie ha tenido una en la mano.
 #-------------------------------
 [Map144]
 Did you come from that cave?
@@ -5096,6 +5140,12 @@ Oh ok then... I thought kids these days were loaded...
 Ah, vale, entonces... Creía que los niños de hoy en día iban forrados...
 The gym leader cant be bothered right now!
 ¡El líder del gimnasio no está para nadie ahora mismo!
+The shop here sells RageCandyBars. Best snack in Johto.
+La tienda de aquí vende Caramelos Furia. El mejor tentempié de Johto.
+My daughter collects trading cards. There are card shops and even card gyms in Kanto now.
+Mi hija colecciona cartas. Ahora en Kanto hay tiendas de cartas y hasta gimnasios de cartas.
+She beat me with a deck of Magikarp. I don't want to talk about it.
+Me ganó con una baraja de Magikarp. No quiero hablar de ello.
 Yes $300
 Sí, 300 $
 No
@@ -5254,8 +5304,14 @@ Sabía que volverías. ¡Otra vez!
 [Map149]
 Only someone who proves themselves may enter here!
 ¡Solo quien demuestre su valía puede entrar aquí!
+There are shops nobody advertises. You just have to know which door to knock on.
+Hay tiendas que nadie anuncia. Solo tienes que saber a qué puerta llamar.
 You may now enter the cave by order of the gym leader!
 ¡Por orden de la líder del gimnasio, ya puedes entrar en la cueva!
+A Potion, a Repel and a colorful Berry make Nectar.
+Una Poción, un Repelente y una Baya de colores hacen Néctar.
+Don't ask what the Repel is for. It just works.
+No preguntes para qué es el Repelente. Simplemente funciona.
 Hey why dont you take out your radio and check it out!
 ¡Oye! ¿Por qué no sacas la radio y le echas un vistazo?
 Oh yeah the gym leader is out right now...
@@ -5452,6 +5508,8 @@ Yeah your not going through!
 Sí, tú no pasas.
 #-------------------------------
 [Map156]
+Viridian has a card gym now too. Some kids never make it to the real one.
+Ciudad Verde también tiene ahora un gimnasio de cartas. Algunos chavales nunca llegan al de verdad.
 Huh?
 ¿Eh?
 (he faded from this world passing through you as he did)
@@ -5460,6 +5518,14 @@ You found me!
 ¡Me has encontrado!
 (she faded from this world passin through you as she did)
 (se desvaneció de este mundo atravesándote al hacerlo)
+Got a Pokemon you'll never use? Open a PC box and pick Break Down.
+¿Tienes un Pokémon que nunca vas a usar? Abre una caja del PC y elige Desmontar.
+It turns into crafting goods. Fish leave Fish Slime, candles leave Wax. Sad, but useful.
+Se convierte en materiales de creación. Los peces dejan Baba de Pez y las velas dejan Cera. Triste, pero útil.
+Sixteen badges. Eight in Johto, eight in Kanto.
+Dieciséis medallas. Ocho en Johto y ocho en Kanto.
+Collect them all and people will finally stop calling you kid. Probably.
+Consíguelas todas y por fin dejarán de llamarte chaval. Seguramente.
 #-------------------------------
 [Map157]
 Campfire's out, battle's on!
@@ -5528,6 +5594,10 @@ Ok well Im off to investigate an issue here in kanto!
 ¡Bueno, me voy a investigar un asunto aquí en Kanto!
 ALAKAZAM TELEPORT!
 ¡ALAKAZAM, TELETRANSPORTE!
+Pallet Town is small, but two champions came from here. Must be the water.
+Pueblo Paleta es pequeño, pero de aquí salieron dos campeones. Será el agua.
+Prof. Oak's lab is the big building. He's off doing radio shows half the week.
+El laboratorio del Prof. Oak es el edificio grande. Media semana está fuera haciendo programas de radio.
 #-------------------------------
 [Map160]
 Look how happy my Pokemon are! They'll still beat you!
@@ -5584,6 +5654,16 @@ Where did jessie and james go?
 (se desvaneció de este mundo atravesándote al hacerlo)
 (she faded from this world passin through you as she did)
 (se desvaneció de este mundo atravesándote al hacerlo)
+Rock Chunk, Fruit and Sweet Sap in the Crafting Box make Pewter Crunchies.
+Trozo de Roca, Fruta y Savia Dulce en la Caja de Creación hacen Rokikos.
+Hometown pride! Tastes like a rock with fruit on it.
+¡Orgullo local! Sabe a roca con fruta encima.
+Fruit, Trash and Plastics make Leftovers. Yes, from Trash.
+Fruta, Basura y Plásticos hacen Restos. Sí, de la Basura.
+Don't think about it during a battle.
+No lo pienses durante un combate.
+Every mix you figure out goes in your Recipe Book. After that, the box tells you what it makes before you craft.
+Cada mezcla que descubres va a tu Recetario. A partir de ahí, la caja te dice qué hará antes de crear.
 #-------------------------------
 [Map163]
 Oh hey you beat brock!
@@ -5610,6 +5690,12 @@ You again! This time I'm ready!
 ¡Otra vez tú! ¡Esta vez estoy listo!
 The Ghost Guy's whole team is level 100. I lasted two turns. TWO.
 Todo el equipo de Ghost Guy es de nivel 100. Aguanté dos turnos. DOS.
+Halt! Routine Pokemon inspection! By battle!
+¡Alto! ¡Inspección rutinaria de Pokémon! ¡Mediante combate!
+My team's been waiting for you!
+¡Mi equipo te estaba esperando!
+Clefairy come down from Mt. Moon at night. Only at night. I've checked.
+Los Clefairy bajan de Mt. Moon de noche. Solo de noche. Lo he comprobado.
 Fire Is so much fun!
 ¡El fuego es divertidísimo!
 Ready for another one? Because I am!
@@ -5636,12 +5722,6 @@ My bugs are way bigger than they used to be. Wanna see?
 Mis bichos son mucho más grandes que antes. ¿Quieres verlos?
 If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
 Si aparece un Jefe Sangriento, uníos. Su salud se comparte entre todos los que luchan contra él.
-Halt! Routine Pokemon inspection! By battle!
-¡Alto! ¡Inspección rutinaria de Pokémon! ¡Mediante combate!
-My team's been waiting for you!
-¡Mi equipo te estaba esperando!
-Clefairy come down from Mt. Moon at night. Only at night. I've checked.
-Los Clefairy bajan de Mt. Moon de noche. Solo de noche. Lo he comprobado.
 #-------------------------------
 [Map165]
 My flames are hotter than ever. Step right up!
@@ -5686,6 +5766,14 @@ Stop throwing balls at me!
 \sign[ui_sign]¡Gimnasio de Cartas!
 \sign[ui_sign]Smart Contest!
 \sign[ui_sign]¡Concurso de Ingenio!
+Bill lives out on the cape past Nugget Bridge. If you see a Pokemon in a lab coat, that's probably him.
+Bill vive en el cabo, pasado el Puente Pepita. Si ves un Pokémon con bata de laboratorio, seguramente es él.
+There's a contest hall in town. My Psyduck entered.
+En el pueblo hay una sala de concursos. Mi Psyduck participó.
+It got a ribbon for trying.
+Le dieron una cinta por intentarlo.
+Misty's gym has a pool. I fell in once. During a battle. Not mine.
+El gimnasio de Misty tiene piscina. Una vez me caí. En pleno combate. Que ni siquiera era mío.
 #-------------------------------
 [Map167]
 James hid something somewhere and no one can know where it is!
@@ -5807,6 +5895,12 @@ This battle's gonna be a hit! Ready, set, ROCK!
 Find all the Shadow Pokemon in the scavenger hunt and Shadow Lugia comes out. Catch it if you can.
 Encuentra todos los Pokémon Oscuros de la búsqueda y aparecerá Lugia Oscuro. Atrápalo si puedes.
 #-------------------------------
+[Map171]
+Back when the Saffron gates were shut, folks dug the underground paths so they could still get around.
+Cuando las puertas de Ciudad Azafrán estaban cerradas, la gente cavó los pasajes subterráneos para poder moverse.
+Mr. Fuji takes in Pokemon nobody else wants. He's got more Pokemon than chairs.
+El Sr. Fuji acoge a los Pokémon que nadie quiere. Tiene más Pokémon que sillas.
+#-------------------------------
 [Map172]
 Show me your pokemon!
 ¡Enséñame tus pokémon!
@@ -5866,6 +5960,12 @@ Había dos fantasmas sentados a una mesa en el restaurante de Ciudad Olivo. En u
 \sign[ui_sign]¡Concurso de Dureza!
 \sign[ui_sign]Card Gym!
 \sign[ui_sign]¡Gimnasio de Cartas!
+Saffron is the biggest city in Kanto. Silph Co. sits right in the middle.
+Ciudad Azafrán es la ciudad más grande de Kanto. Silph S.A. está justo en el centro.
+The Magnet Train station is here. Goldenrod in minutes. My grandpa still walks.
+Aquí está la estación del Magnetotrén. Ciudad Trigal en minutos. Mi abuelo sigue yendo andando.
+Mt. Moon is named for the rocks that fell from the sky. Clefairy dance around them at night.
+El Mt. Moon se llama así por las rocas que cayeron del cielo. Los Clefairy bailan a su alrededor por la noche.
 #-------------------------------
 [Map175]
 Strong AND stylish. Try to keep up!
@@ -5888,10 +5988,18 @@ I am not currently the king but ill get there again!
 Ahora mismo no soy el rey, ¡pero volveré a serlo!
 I love pokemon more than you do!
 ¡Quiero a los pokémon más que tú!
+Kanto and Johto used to feel so far apart. Now the Magnet Train gets you to Goldenrod in minutes.
+Kanto y Johto parecían muy lejos. Ahora el Magnetotrén te deja en Ciudad Trigal en minutos.
+Celadon is the city of rainbows. Well, the city of shopping. Rainbows sometimes.
+Ciudad Azulona es la ciudad del arcoíris. Bueno, la ciudad de las compras. A veces, de arcoíris.
 Nobody beliieves me!
 ¡Nadie me cree!
 (she faded from this world passing through you as she did)
 (se desvaneció de este mundo atravesándote al hacerlo)
+A fishing buddy swears a Poke Ball and two Fish Slime make a Lure Ball.
+Un compañero de pesca jura que una Poké Ball y dos de Baba de Pez hacen una Cebo Ball.
+He says a lot of things. That one turned out true.
+Dice muchas cosas. Esa resultó ser verdad.
 Dont you dare throw anything at me!
 ¡Ni se te ocurra lanzarme nada!
 (she faded from this world passin through you as she did)
@@ -5990,6 +6098,10 @@ Do you have a Pikachu?
 ¿Tienes un Pikachu?
 #-------------------------------
 [Map181]
+Sweet Sap and Fruit make a little Exp. Candy.
+Savia Dulce y Fruta hacen un pequeño Caramelo Exp.
+My Rattata ate a dozen. Now it won't leave the kitchen.
+Mi Rattata se comió una docena. Ahora no quiere salir de la cocina.
 If I had the money to build this house I would totally fix it up!
 ¡Si tuviera dinero para construir esta casa, la dejaría preciosa!
 Wow your really giving me this! Yes now I can build my house!
@@ -6004,8 +6116,12 @@ Check out my new house!
 ¡Mira mi casa nueva!
 My house blew up! well there goes a hundred..... er I mean a million dollars!
 ¡Mi casa ha explotado! Pues adiós a cien..... digo, ¡un millón de dólares!
+The Pokemon Fan Club is in town. Don't ask the chairman about his Rapidash unless you have all day.
+El Club de Fans de Pokémon está en el pueblo. No le preguntes al presidente por su Rapidash a menos que tengas todo el día.
 GYROOOOOOOO!!!!
 ¡¡¡¡GYROOOOOOOO!!!!
+Every trainer you've beaten will fight you again. Rematch them. They've been practicing.
+Todos los entrenadores a los que has vencido volverán a luchar contigo. Pide la revancha. Han estado entrenando.
 \sign[ui_sign]Sheen Contest!
 \sign[ui_sign]¡Concurso de Brillo!
 Give 999,999?
@@ -6110,6 +6226,16 @@ No
 No
 Duel
 Duelo
+#-------------------------------
+[Map185]
+Fuchsia's gym is full of invisible walls. The leader thinks it's funny.
+El gimnasio de Ciudad Fucsia está lleno de paredes invisibles. Al líder le hace gracia.
+The Safari Zone gate is up north. Bring patience. And bait.
+La entrada de la Zona Safari está al norte. Trae paciencia. Y cebo.
+Bigger Pokemon leave better goods. Level 50 and up leave two of their main good.
+Los Pokémon más grandes dejan mejores materiales. Los de nivel 50 o más dejan dos de su material principal.
+My Snorlax would leave a truckload. Not that I'd ever. Right, buddy?
+Mi Snorlax dejaría un camión entero. No es que fuera a hacerlo. ¿Verdad, colega?
 #-------------------------------
 [Map186]
 I've beaten every trainer on this route. You're next.
@@ -6298,6 +6424,32 @@ This side is the blue table, the other side is the red table!
 ¡Este lado es la mesa azul, el otro lado es la mesa roja!
 Make sure your playing the right tables!
 ¡Asegúrate de jugar en la mesa correcta!
+\G\CNGot coins you don't need? I'll buy them for $5 each!
+\G\CN¿Tienes fichas que no necesitas? ¡Te las compro a $5 cada una!
+\G\CNYou don't have 10 coins.
+\G\CNNo tienes 10 fichas.
+\G\CNWhoa! Your wallet can't hold any more money.
+\G\CN¡Vaya! Tu cartera no puede contener más dinero.
+\G\CNThank you!\nHere's $50!
+\G\CN¡Gracias!\n¡Aquí tienes $50!
+\G\CNYou don't have 100 coins.
+\G\CNNo tienes 100 fichas.
+\G\CNThank you!\nHere's $500!
+\G\CN¡Gracias!\n¡Aquí tienes $500!
+\G\CNYou don't have 1000 coins.
+\G\CNNo tienes 1000 fichas.
+\G\CNThank you!\nHere's $5,000!
+\G\CN¡Gracias!\n¡Aquí tienes $5,000!
+\G\CNYou don't have 10000 coins.
+\G\CNNo tienes 10000 fichas.
+\G\CNThank you!\nHere's $50,000!
+\G\CN¡Gracias!\n¡Aquí tienes $50,000!
+Your a high spender heres a free gift!
+¡Gastas a lo grande! ¡Aquí tienes un regalo!
+\G\CNYou don't have 100000 coins.
+\G\CNNo tienes 100000 fichas.
+\G\CNThank you!\nHere's $500,000!
+\G\CN¡Gracias!\n¡Aquí tienes $500,000!
 Why not try some cards!
 ¡Por qué no pruebas con las cartas!
 Im on a luckey streak!
@@ -6414,6 +6566,18 @@ TM60 - 4500 coins
 MT60 - 4500 fichas
 TM57 - 4000 coins
 MT57 - 4000 fichas
+10 coins [$50]
+10 fichas [$50]
+100 coins [$500]
+100 fichas [$500]
+1000 coins [$5,000]
+1000 fichas [$5,000]
+10000 coins [$50,000]
+10000 fichas [$50,000]
+100000 coins [$500,000]
+100000 fichas [$500,000]
+Leave
+Irse
 ABRA - 280 COINS
 ABRA - 280 FICHAS
 CLEFAIRY - 500 COINS
@@ -8438,8 +8602,6 @@ I better go find them right away!
 ¡Más vale que vaya a buscarle ahora mismo!
 #-------------------------------
 [Map280]
-I'm too tired to do my job, sorry.
-Estoy demasiado cansado para hacer mi trabajo, lo siento.
 (he faded from this world passin through you as he did)
 (se desvaneció de este mundo atravesándote al hacerlo)
 #-------------------------------
@@ -9484,6 +9646,12 @@ Where the heck is my mom?
 ¿¡Dónde narices está mi madre!?
 (Fight Red?)
 (¿Luchar contra Rojo?)
+Tune your radio to 6.5. Every week a fog rolls in somewhere, and they tell you where.
+Sintoniza la radio en el 6.5. Cada semana llega niebla a algún sitio, y te dicen dónde.
+Break down a shiny and you get Shiny Dust.
+Si desmontas un variocolor, consigues Polvo Variocolor.
+I could never do it. I just look at mine. Every day.
+Yo nunca podría. Me limito a mirar el mío. Todos los días.
 Yes
 Sí
 No
@@ -9492,6 +9660,10 @@ No
 [Map344]
 My brother gary is my grampas grandson!
 ¡Mi hermano Gary es el nieto de mi abuelo!
+I heard crafted Pokemon don't always stay put. Make one, close the PC, and it bolts!
+He oído que los Pokémon creados no siempre se quedan quietos. ¡Creas uno, cierras el PC y sale pitando!
+Then it's loose in the grass or a cave somewhere. Better catch it quick.
+Luego anda suelto por la hierba o alguna cueva. Mejor atrápalo rápido.
 #-------------------------------
 [Map345]
 There isnt anything in here!
@@ -9514,6 +9686,14 @@ The creator may make the downstairs a player pvp tournement one day when battles
 ¡Puede que algún día el creador convierta el piso de abajo en un torneo JcJ cuando los combates no tengan ni un solo fallo!
 Some people say theres an active valcano underneath blaines gym... But I dont believe a word of it!
 Hay quien dice que hay un volcán activo debajo del gimnasio de Blaine... ¡Pero yo no me creo ni una palabra!
+Anything with Trash going in is a coin flip. Real recipes always make the same thing.
+Cualquier cosa con Basura es lanzar una moneda. Las recetas de verdad siempre dan lo mismo.
+I like the coin flips. Low stakes.
+A mí me gustan los volados. Poco en juego.
+My son checks the World Rankings every morning. He's a hundred and something.
+Mi hijo mira la Clasificación Mundial cada mañana. Va ciento y pico.
+He says that's basically first.
+Dice que eso es prácticamente ser el primero.
 #-------------------------------
 [Map348]
 Good morning!
@@ -9676,6 +9856,12 @@ They give a gift to those who have fought the greatest beasts of solo play!
 ¡Dan un regalo a quienes han luchado contra las mayores bestias del modo en solitario!
 I once saw a suicune in jhoto... I cant wait to go back...
 Una vez vi un Suicune en Johto... ¡Estoy deseando volver...!
+Some trainers team up two on two now. My husband and I tried it.
+Ahora algunos entrenadores forman equipo dos contra dos. Mi marido y yo lo probamos.
+We battled each other by accident.
+Acabamos luchando el uno contra el otro sin querer.
+Brock's gym is all Rock types. Water or Grass, kid. Water or Grass.
+El gimnasio de Brock es todo de tipo Roca. Agua o Planta, chaval. Agua o Planta.
 #-------------------------------
 [Map358]
 Splendid! A test subject! I mean, opponent!
@@ -9808,6 +9994,14 @@ Have you ever heard of a game called pokemon shadow?
 ¿Has oído hablar alguna vez de un juego llamado pokémon shadow?
 Some poeple say its the best game of our time!
 ¡Hay quien dice que es el mejor juego de nuestra época!
+Every TM can be crafted now, if you can make a blank disc and find the right goods.
+Ahora se puede crear cualquier MT, si sabes hacer un disco virgen y encuentras los materiales adecuados.
+My son tried to make Earthquake. He made a coaster.
+Mi hijo intentó hacer Terremoto. Le salió un posavasos.
+Two Potions in the Crafting Box make a Super Potion. Two Repels and some Purple Goo make a Super Repel.
+Dos Pociones en la Caja de Creación hacen una Superpoción. Dos Repelentes y algo de Pringue Morado hacen un Superrepelente.
+Two of a kind usually makes the next one up. Usually.
+Dos iguales suelen dar el siguiente nivel. Suelen.
 #-------------------------------
 [Map365]
 Were closed... a shop all the way in Goldenrod put us outta business...
@@ -9840,6 +10034,10 @@ Where is the emerald?
 [Map369]
 (he faded from this world passing through you as he did)
 (se desvaneció de este mundo atravesándote al hacerlo)
+#-------------------------------
+[Map370]
+I use to have a machine that would turn people into pokemon!
+¡Antes tenía una máquina que convertía a la gente en Pokémon!
 #-------------------------------
 [Map371]
 Ho ho! Caves are my home! Battle me!
@@ -9972,6 +10170,12 @@ There really isnt anything cool happening in kanto...
 En Kanto no pasa nada interesante de verdad...
 Did you know the bug contest in jhoto has boss bugs that sometimes show up?
 ¿Sabías que en el concurso de bichos de Johto a veces aparecen bichos jefe?
+A near miss isn't always a miss. If a smaller recipe is hiding in your mix, it usually comes out anyway.
+Fallar por poco no siempre es fallar. Si hay una receta más pequeña escondida en tu mezcla, suele salir de todos modos.
+Let your lead Pokemon fight when something jumps out of the grass. It knows what it's doing.
+Deja que tu Pokémon de cabeza luche cuando algo salte de la hierba. Sabe lo que hace.
+Let your Pokemon walk behind you. They notice things you don't.
+Deja que tus Pokémon caminen detrás de ti. Se fijan en cosas que tú no ves.
 #-------------------------------
 [Map378]
 Dead!
@@ -10052,10 +10256,18 @@ Este gimnasio está siendo inspeccionado ahora mismo... Parece que apuestan en l
 [Map390]
 I miss the gym that let us bet on pokemon matches!
 ¡Echo de menos el gimnasio que nos dejaba apostar en los combates pokémon!
+Saffron has a card shop and a card gym. My kids spend their allowance before they leave the house.
+Ciudad Azafrán tiene una tienda de cartas y un gimnasio de cartas. Mis hijos se gastan la paga antes de salir de casa.
 #-------------------------------
 [Map391]
 There are too many houses to fill so thank the creator when You can!
 Hay demasiadas casas que llenar, ¡así que dale las gracias al creador cuando puedas!
+My grandpa says Pokemon used to be scared of people. Now my Meowth steals my slippers. Progress.
+Mi abuelo dice que antes los Pokémon les tenían miedo a las personas. Ahora mi Meowth me roba las zapatillas. Progreso.
+Bill invented the PC storage system. Every Pokemon you've ever boxed passes through his work.
+Bill inventó el sistema de almacenamiento del PC. Todos los Pokémon que has guardado en una caja pasan por su trabajo.
+That's a lot of trust in a guy who once turned himself into a Pokemon.
+Es mucha confianza en un tipo que una vez se convirtió en Pokémon.
 #-------------------------------
 [Map392]
 Hi
@@ -10257,6 +10469,10 @@ No
 Listen Im making this game as fast as I can without any long breaks in between ask anyone...
 Escucha, estoy haciendo este juego lo más rápido que puedo, sin largos descansos entre medias, pregúntale a quien quieras...
 #-------------------------------
+[Map398]
+Celadon's department store has everything. I went in for a Potion and came out with a desk.
+Los grandes almacenes de Ciudad Azulona tienen de todo. Entré a por una Poción y salí con un escritorio.
+#-------------------------------
 [Map399]
 Dont you dare throw anything at me!
 ¡Ni se te ocurra lanzarme nada!
@@ -10380,6 +10596,22 @@ Sometimes I like to troll people!
 ¡A veces me gusta trolear a la gente!
 Would you get out of my house!
 ¡¿Quieres salir de mi casa?!
+Johto folks carve balls out of Apricorns. Down here we drop an Apricorn and a Poke Ball in the Crafting Box.
+En Johto tallan balls con Bonguri. Aquí abajo echamos un Bonguri y una Poké Ball en la Caja de Creación.
+Same ball. Way less carving.
+La misma ball. Mucho menos tallado.
+They say the best goods in the box can make a Master Ball.
+Dicen que los mejores materiales de la caja pueden hacer una Master Ball.
+I've been mixing for three years. I have a lot of Trash.
+Llevo tres años mezclando. Tengo muchísima Basura.
+Johto trainers think Kanto is all cities. Stand on Route 25 at sunset and say that again.
+Los entrenadores de Johto creen que Kanto es todo ciudades. Ponte en la Ruta 25 al atardecer y repítelo.
+Ships dock here in Vermilion. Sailors tell stories, and they get bigger every round.
+Los barcos atracan aquí, en Ciudad Carmín. Los marineros cuentan historias, y cada ronda son más grandes.
+Lt. Surge hid the switches for his gym door in trash cans.
+El Teniente Surge escondió los interruptores de la puerta de su gimnasio en cubos de basura.
+Honestly, I respect it.
+Sinceramente, lo respeto.
 #-------------------------------
 [Map409]
 It's free today.\nJust come on board!
@@ -10428,6 +10660,12 @@ My dad told me to watch the house while he went on a pokemon journey...
 Mi padre me dijo que vigilara la casa mientras él se iba de viaje pokémon...
 Would you get out of my house!
 ¡¿Quieres salir de mi casa?!
+Everyone in Fuchsia is a ninja, kid.
+En Ciudad Fucsia todos son ninjas, chaval.
+...Except me. I do taxes.
+...Menos yo. Yo hago declaraciones de la renta.
+Prof. Oak and Prof. Elm ask trainers for certain Pokemon. Bring one and they pay you in Server Tokens.
+El Prof. Oak y el Prof. Elm piden ciertos Pokémon a los entrenadores. Llévales uno y te pagan en Fichas del Servidor.
 #-------------------------------
 [Map413]
 I train harder than anyone in Kanto. Let's prove it!
@@ -11396,6 +11634,12 @@ Im in last place so im just gonna play pokemon shadow instead...
 Voy en último lugar, así que mejor me pongo a jugar a pokémon shadow...
 Did you know theres a guy still making pokeballs for apricorns?
 ¿Sabías que hay un tipo que todavía hace poké balls con bonguris?
+Lavender is quiet. People come here to remember their Pokemon.
+Pueblo Lavanda es tranquilo. La gente viene a recordar a sus Pokémon.
+Trainers all over talk to each other through the SERVER menu now.
+Ahora los entrenadores de todas partes hablan entre sí con el menú SERVIDOR.
+Back in my day we just yelled across the street.
+En mis tiempos, nos gritábamos de un lado de la calle al otro.
 #-------------------------------
 [Map483]
 Do you see the really long cords on the floor?
@@ -11820,6 +12064,10 @@ Turn back, traveler. This town was hidden for a reason. No human is meant to set
 Vuelve atrás, viajero. Este pueblo se ocultó por una razón. Ningún humano debe volver a pisarlo.
 ...But you came anyway. Then walk softly. The ground here has ears.
 ...Pero has venido de todos modos. Entonces camina con cuidado. El suelo aquí tiene oídos.
+This looks like a really old instrument... Want to play it?
+Parece un instrumento muy antiguo... ¿Quieres tocarlo?
+(This is just a for fun tool right now, i wated to do something with it but i dont like it yet)
+(Por ahora es solo una herramienta para divertirse. Quería hacer algo con ella, pero aún no me convence.)
 Fire. Smoke. Screaming. That's all I have left of it.
 Fuego. Humo. Gritos. Es todo lo que me queda de aquello.
 I don't even remember my own name.
@@ -11882,3 +12130,87 @@ Something white and so thin, and so FAST. I blinked and the fountain was in piec
 Algo blanco, tan delgado y tan RÁPIDO. Parpadeé y la fuente estaba hecha pedazos.
 It looked at us like we were dirt on its shoe.
 Nos miró como si fuéramos barro en su zapato.
+Yes
+Sí
+No
+No
+#-------------------------------
+[Map513]
+Grandpa: I promised to visit my grandson this week, I should take him fishing today!
+Abuelo: Prometí visitar a mi nieto esta semana. ¡Debería llevarlo a pescar hoy!
+Ah such a nice day for it too!
+¡Ah, y qué buen día hace para ello!
+Well here we are!
+¡Bueno, aquí estamos!
+Grandson: Thank you for taking me fishing grandpa!
+Nieto: ¡Gracias por llevarme a pescar, abuelo!
+GrandPa: No problem, You should learn the art of fishing young!
+Abuelo: ¡No hay de qué! ¡Hay que aprender el arte de la pesca de joven!
+GrandPa: Ok This is my secret spot right in this little bay!
+Abuelo: Vale, este es mi sitio secreto, aquí mismo en esta pequeña bahía.
+Grandpa: When you get older youl be able to cast out by that island and catch som real big fish!
+Abuelo: ¡Cuando seas mayor podrás lanzar hasta esa isla y pescar peces enormes de verdad!
+Grandpa: Woah you already got a magikarp, Nic....
+Abuelo: Vaya, ya has pescado un Magikarp, qué bi....
+Grandson: GO PURPLE BALL!
+Nieto: ¡ADELANTE, BALL MORADA!
+Grandpa:... NOOOOOooooo.....
+Abuelo:... NOOOOOooooo.....
+Grandpa... Well this isnt going to be fun to explain...
+Abuelo... Bueno, esto no va a ser divertido de explicar...
+Grandpa: Well I guess we better go show your dad what we... caught...
+Abuelo: Bueno, supongo que más vale ir a enseñarle a tu padre lo que hemos... pescado...
+Grandpa:Well here goes nothing... (At least he had fun)...
+Abuelo: Bueno, allá vamos... (Al menos se lo pasó bien)...
+Huh you think I had something to do with the break-in at Elms lab?
+¿Eh? ¿Crees que tuve algo que ver con el robo en el laboratorio de Elm?
+Well if your gonna make accusations you better be able to back them up!
+Bueno, si vas a acusarme, ¡más te vale poder demostrarlo!
+Looks like I got a good pokemon!
+¡Parece que me ha tocado un buen pokémon!
+The next time we run into each other Ill be even stronger!
+¡La próxima vez que nos crucemos seré aún más fuerte!
+This is dumb this pokemon was weak!
+¡Qué tontería, este pokémon era débil!
+Whats that you think I need to raise these pokemon with love?
+¿Qué dices? ¿Que tengo que criar a estos pokémon con amor?
+If you wanna raise weak pokemon be my guest but dont tell me how to rasie mine!
+Si quieres criar pokémon débiles, adelante, ¡pero no me digas cómo criar a los míos!
+#-------------------------------
+[Map514]
+Grandpa: Hey guys I wanted to take my grandson out fishing for the day!
+Abuelo: ¡Hola, chicos! ¡Quería llevar a mi nieto a pescar hoy!
+Grandpa look at the ball I got for my birthday! Its purple!
+¡Abuelo, mira la ball que me regalaron por mi cumpleaños! ¡Es morada!
+Dad: Thats a Master ball buddy, remember i told you they are very rare!
+Papá: Esa es una Master Ball, campeón. ¡Recuerda que te dije que son muy raras!
+Dad: If you ever run into a dangerous situation with a very scary pokemon you can use that to catch it and then youll forever be safe!
+Papá: ¡Si alguna vez te ves en una situación peligrosa con un Pokémon que da mucho miedo, puedes usarla para atraparlo y estarás a salvo para siempre!
+Dad: Yeah he can go just dont bring home anything today. Hes still not ready to raise a pokemon.
+Papá: Sí, puede ir, pero hoy no traigáis nada a casa. Todavía no está listo para criar un Pokémon.
+Grandpa: Of course, its catch and release day!
+Abuelo: ¡Claro, hoy es día de pescar y soltar!
+Oh hey your choosing your starter today!
+¡Anda, hoy eliges a tu inicial!
+I hope you pick a good one!
+¡Espero que elijas uno bueno!
+This town has always been so peaceful!
+¡Este pueblo siempre ha sido muy tranquilo!
+#-------------------------------
+[Map515]
+You baged a pokeball!
+¡Has guardado una Poké Ball!
+Get a pokeball first!
+¡Primero consigue una Poké Ball!
+Either stand here and serve your time or make yourself some pokeballs but do better!
+¡O te quedas aquí cumpliendo tu condena o te haces unas Poké Balls, pero espabila!
+Are you here to visit someone?
+¿Vienes a visitar a alguien?
+Bag pokeball
+Guardar Poké Ball
+No
+No
+Pick up pokeball
+Recoger Poké Ball
+Make pokeball
+Hacer Poké Ball

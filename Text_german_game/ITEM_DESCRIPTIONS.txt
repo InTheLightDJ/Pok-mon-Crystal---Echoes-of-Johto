@@ -840,6 +840,10 @@ A special Ball designed to catch Bugs.
 Ein spezieller Ball zum Fangen von Käfern.
 This ball was designed by a talking Fox.
 Dieser Ball wurde von einem sprechenden Fuchs entworfen.
+A cold Ball the ghosts hand out. Nobody knows what it really does. The ghosts just smile.
+Ein kalter Ball, den die Geister verteilen. Niemand weiß, was er wirklich tut. Die Geister lächeln nur.
+Two Ghost Balls pressed into one. It's freezing to the touch. The ghosts stop smiling when they see it.
+Zwei Geisterbälle, zu einem gepresst. Eiskalt anzufassen. Wenn die Geister ihn sehen, hören sie auf zu lächeln.
 This ball works well on pokemon with teleport, flee, or run away.
 Dieser Ball wirkt gut bei Pokémon mit Teleport, Flucht oder Angsthase.
 1st turn: Focus; 2nd turn: Attack.
@@ -1514,5 +1518,99 @@ The top half of a Blood Ball. Fused with the bottom half and a Blood Shard, it m
 Die obere Hälfte eines Blutballs. Mit der unteren Hälfte und einem Blutsplitter verschmolzen ergibt sie einen ganzen.
 The bottom half of a Blood Ball. Fused with the top half and a Blood Shard, it makes a whole one.
 Die untere Hälfte eines Blutballs. Mit der oberen Hälfte und einem Blutsplitter verschmolzen ergibt sie einen ganzen.
+A heavy hunk of scrap metal. A crafting good for the PC's Crafting Box.
+Ein schwerer Klumpen Altmetall. Bastelmaterial für die Bastelkiste des PCs.
+Slippery slime from a fish Pokémon. A crafting good for the PC's Crafting Box.
+Glitschiger Schleim eines Fisch-Pokémon. Bastelmaterial für die Bastelkiste des PCs.
+Sticky, smelly purple goo. A crafting good for the PC's Crafting Box.
+Klebriger, stinkender lila Schleim. Bastelmaterial für die Bastelkiste des PCs.
+Bendy, shiny plastic bits. A crafting good for the PC's Crafting Box.
+Biegsame, glänzende Plastikstücke. Bastelmaterial für die Bastelkiste des PCs.
+A fresh green leaf. A crafting good for the PC's Crafting Box.
+Ein frisches grünes Blatt. Bastelmaterial für die Bastelkiste des PCs.
+A pinch of yellow pollen. A crafting good for the PC's Crafting Box.
+Eine Prise gelber Pollen. Bastelmaterial für die Bastelkiste des PCs.
+A pouch of black powder. Keep it away from Fire types! A crafting good for the PC's Crafting Box.
+Ein Beutel schwarzes Pulver. Halt es von Feuer-Pokémon fern! Bastelmaterial für die Bastelkiste des PCs.
+A ripe, juicy fruit. A crafting good for the PC's Crafting Box.
+Eine reife, saftige Frucht. Bastelmaterial für die Bastelkiste des PCs.
+A handful of hard, shiny scales. A crafting good for the PC's Crafting Box.
+Eine Handvoll harter, glänzender Schuppen. Bastelmaterial für die Bastelkiste des PCs.
+A lump of soft candle wax. A crafting good for the PC's Crafting Box.
+Ein Klumpen weiches Kerzenwachs. Bastelmaterial für die Bastelkiste des PCs.
+An old wrap that's cold to the touch. A crafting good for the PC's Crafting Box.
+Eine alte Binde, kalt anzufassen. Bastelmaterial für die Bastelkiste des PCs.
+Just trash... or is it? A crafting good for the PC's Crafting Box.
+Nur Müll... oder doch nicht? Bastelmaterial für die Bastelkiste des PCs.
+A clean sheet of paper. A crafting good for the PC's Crafting Box.
+Ein sauberes Blatt Papier. Bastelmaterial für die Bastelkiste des PCs.
+A chunk of solid rock. A crafting good for the PC's Crafting Box.
+Ein Brocken festen Gesteins. Bastelmaterial für die Bastelkiste des PCs.
+A pile of fine sand. A crafting good for the PC's Crafting Box.
+Ein Häufchen feiner Sand. Bastelmaterial für die Bastelkiste des PCs.
+A soft, light feather. A crafting good for the PC's Crafting Box.
+Eine weiche, leichte Feder. Bastelmaterial für die Bastelkiste des PCs.
+A fluffy tuft of fur. A crafting good for the PC's Crafting Box.
+Ein flauschiges Fellbüschel. Bastelmaterial für die Bastelkiste des PCs.
+A crystal of ice that's slow to melt. A crafting good for the PC's Crafting Box.
+Ein Eiskristall, der nur langsam schmilzt. Bastelmaterial für die Bastelkiste des PCs.
+A coil that still crackles with electricity. A crafting good for the PC's Crafting Box.
+Eine Spule, die noch vor Strom knistert. Bastelmaterial für die Bastelkiste des PCs.
+A small piece of bone. A crafting good for the PC's Crafting Box.
+Ein kleines Knochenstück. Bastelmaterial für die Bastelkiste des PCs.
+A spool of strong, fine silk. A crafting good for the PC's Crafting Box.
+Eine Rolle feiner, reißfester Seide. Bastelmaterial für die Bastelkiste des PCs.
+A spongy mushroom cap. A crafting good for the PC's Crafting Box.
+Ein schwammiger Pilzhut. Bastelmaterial für die Bastelkiste des PCs.
+Thick, sweet sap. A crafting good for the PC's Crafting Box.
+Dicker, süßer Saft. Bastelmaterial für die Bastelkiste des PCs.
+A shard that seems to soak up light. A crafting good for the PC's Crafting Box.
+Ein Splitter, der das Licht zu schlucken scheint. Bastelmaterial für die Bastelkiste des PCs.
+A wobbly gel that hums when you think. A crafting good for the PC's Crafting Box.
+Ein wackeliges Gel, das summt, wenn du denkst. Bastelmaterial für die Bastelkiste des PCs.
+A tough, springy fiber. A crafting good for the PC's Crafting Box.
+Eine zähe, federnde Faser. Bastelmaterial für die Bastelkiste des PCs.
+An ember that never goes out. A crafting good for the PC's Crafting Box.
+Eine Glut, die nie erlischt. Bastelmaterial für die Bastelkiste des PCs.
+Sparkly pink dust. A crafting good for the PC's Crafting Box.
+Glitzernder rosa Staub. Bastelmaterial für die Bastelkiste des PCs.
+A shard from long, long ago. A rare crafting good for the PC's Crafting Box.
+Ein Splitter aus längst vergangener Zeit. Seltenes Bastelmaterial für die Bastelkiste des PCs.
+Dust that glitters like a shiny Pokémon. A rare crafting good for the PC's Crafting Box.
+Staub, der wie ein schillerndes Pokémon glitzert. Seltenes Bastelmaterial für die Bastelkiste des PCs.
+A four-leaf clover. Lucky! A rare crafting good for the PC's Crafting Box.
+Ein vierblättriges Kleeblatt. Glück gehabt! Seltenes Bastelmaterial für die Bastelkiste des PCs.
+The glowing heart of a fallen star. A very rare crafting good for the PC's Crafting Box.
+Das leuchtende Herz eines gefallenen Sterns. Sehr seltenes Bastelmaterial für die Bastelkiste des PCs.
+A drop of pure, strange power. A very rare crafting good for the PC's Crafting Box.
+Ein Tropfen reiner, seltsamer Kraft. Sehr seltenes Bastelmaterial für die Bastelkiste des PCs.
+Dark, crusty scabs. Gross... but they might fit into something red. A crafting good for the PC's Crafting Box.
+Dunkler, krustiger Schorf. Igitt... aber er passt vielleicht in etwas Rotes. Bastelmaterial für die Bastelkiste des PCs.
+Trash so packed down it gleams. Rumor says gold hides inside. Can only be made in the Crafting Box.
+Müll, so fest gepresst, dass er glänzt. Angeblich steckt Gold darin. Nur in der Bastelkiste herstellbar.
+A bar of tough mixed metal. Can only be made in the Crafting Box.
+Ein Barren aus zähem Mischmetall. Nur in der Bastelkiste herstellbar.
+Sticky golden resin. Old things love it. Can only be made in the Crafting Box.
+Klebriges goldenes Harz. Alte Dinge lieben es. Nur in der Bastelkiste herstellbar.
+A shard that splits light into rainbows. Can only be made in the Crafting Box.
+Ein Splitter, der Licht in Regenbögen zerlegt. Nur in der Bastelkiste herstellbar.
+A man-made seed. Add something to it and it grows into a Berry. Can only be made in the Crafting Box.
+Ein künstlicher Samen. Gib etwas dazu, und eine Beere wächst daraus. Nur in der Bastelkiste herstellbar.
+An empty man-made Apricorn shell. Color it with something. Can only be made in the Crafting Box.
+Eine leere, künstliche Aprikoko-Schale. Färbe sie mit etwas. Nur in der Bastelkiste herstellbar.
+A cool sprig of mint. Mix it with goods to shape a Pokémon's nature. Can only be made in the Crafting Box.
+Ein kühler Minzzweig. Misch ihn mit Material, um das Wesen eines Pokémon zu formen. Nur in der Bastelkiste herstellbar.
+A disc with nothing on it yet. Can only be made in the Crafting Box.
+Eine Disc, auf der noch nichts drauf ist. Nur in der Bastelkiste herstellbar.
+A core where a star and pure power became one. Can only be made in the Crafting Box.
+Ein Kern, in dem ein Stern und reine Kraft eins wurden. Nur in der Bastelkiste herstellbar.
+A core of nothing at all. It feels heavy anyway. Can only be made in the Crafting Box.
+Ein Kern aus absolut nichts. Trotzdem fühlt er sich schwer an. Nur in der Bastelkiste herstellbar.
+A gel that never looks the same twice. Who knows what it'll make? Can only be made in the Crafting Box.
+Ein Gel, das nie zweimal gleich aussieht. Wer weiß, was daraus wird? Nur in der Bastelkiste herstellbar.
+A nectar full of life. Can only be made in the Crafting Box.
+Ein Nektar voller Leben. Nur in der Bastelkiste herstellbar.
+A nugget of gleaming gold, dug out of Super Trash. Sell high.
+Ein glänzender Goldklumpen, aus Supermüll gegraben. Teuer verkaufen!
 A sack used to gather and hold volcanic ash.
 Eine Tasche, mit der du herabgerieselte Vulkanasche aufsammeln kannst.

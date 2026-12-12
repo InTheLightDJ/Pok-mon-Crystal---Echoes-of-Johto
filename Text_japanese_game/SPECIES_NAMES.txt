@@ -290,6 +290,8 @@ Blood Lugia
 ちのルギア
 Blood Darkrai
 ちのダークライ
+Blood Gengar
+ちのゲンガー
 Blood Rotom
 ちのロトム
 Blood Ho-Oh
@@ -310,6 +312,16 @@ Charcolt
 チャーコルト
 Rainer
 レイナー
+Blood Ursaluna
+ちのガチグマ
+Blood Beedrill
+ちのスピアー
+Blood Dusknoir
+ちのヨノワール
+Blood Entei
+ちのエンテイ
+Blood Raikou
+ちのライコウ
 Bulbasaur
 フシギダネ
 Ivysaur

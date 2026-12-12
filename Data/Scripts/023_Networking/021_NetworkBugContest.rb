@@ -27,6 +27,7 @@ NetworkClient.on('bug_contest_board') do |data|
   board = data['board']
   next unless board.is_a?(Array)
   $PokemonGlobal.bug_contest_board = board if $PokemonGlobal
+  BugDays.receive(data['day'])
   BugContestBoard.receive(data)
   # If this was a qualifying score, congratulate the player
   if data['qualified'] == true && BugContestBoard.submitted
@@ -40,6 +41,115 @@ end
 NetworkClient.on('auth_ok') do |_data|
   NetworkClient.send_msg({ action: 'bug_contest_scores_request' })
 end
+
+# ── The day's bugs (server: bugcontest.js today()) ────────────────────────────
+#
+# Hidden: nothing shows it but the National Park people's hints (World
+# Chatter :bugday, park maps only). In judging (002_BugContest.rb pbJudge),
+# for the player and every NPC alike:
+#   the day's favorite bug:        + its level .. its level x2 (random)
+#   the day's least favorite bug:  - its level
+#   always:                        + the server's year, last 3 digits (2026 -> 26)
+#   Blood Beedrill in the park when it ENDS: + 1..50 each (rolled separately)
+# A blood boss caught as the entry scores nothing (the judge won't have it).
+module BugDays
+  PARK = [232, 233, 234, 429]   # where the hints are heard
+  REFRESH_GAP = 30              # seconds between asks on entering the park
+  @day = nil                    # { fav:, least:, year:, ends: (ms) }
+  @year = nil                   # the server's year (kept once known)
+  @asked_at = nil
+
+  class << self
+    def receive(d)
+      return unless d.is_a?(Hash)
+      @year = d['year'].to_i if d['year'].to_i > 0
+      fav = d['fav'].to_s.to_sym
+      least = d['least'].to_s.to_sym
+      return unless GameData::Species.exists?(fav) && GameData::Species.exists?(least)
+      @day = { fav: fav, least: least, ends: d['ends'].to_i }
+    rescue StandardError
+      nil
+    end
+
+    # today's pick, or nil (not heard from the server, or the day's over)
+    def today
+      return nil unless @day
+      return nil if @day[:ends] > 0 && Time.now.to_f * 1000 >= @day[:ends]
+      @day
+    end
+
+    def online?
+      (NetworkClient.connected? rescue false) && (NetworkAuth.logged_in? rescue false)
+    end
+
+    # ask the server (the board answer carries the day)
+    def refresh(force = false)
+      return unless online?
+      now = System.uptime
+      return if !force && today && @asked_at
+      return if !force && @asked_at && now - @asked_at < REFRESH_GAP
+      @asked_at = now
+      NetworkClient.send_msg({ action: 'bug_contest_scores_request' })
+    rescue StandardError
+      nil
+    end
+
+    def fav_name;   (d = today) ? GameData::Species.get(d[:fav]).name : "";   end
+    def least_name; (d = today) ? GameData::Species.get(d[:least]).name : ""; end
+
+    # a park chat about it (World Chatter): now and then, only in the park
+    def chatty?(map_id = $game_map&.map_id)
+      return false unless PARK.include?(map_id)
+      refresh unless today   # (asks at most every REFRESH_GAP seconds)
+      !today.nil? && rand < 0.5
+    end
+
+    # the day's favor for this caught bug
+    def bonus(pkmn)
+      d = today or return 0
+      lvl = pkmn.level.to_i
+      return lvl + rand(lvl + 1) if pkmn.species == d[:fav]   # lvl..lvl*2
+      return -lvl if pkmn.species == d[:least]
+      0
+    end
+
+    # the year's last 3 digits (the server's year; this PC's if never heard)
+    def year_bonus
+      (@year || Time.now.year) % 1000
+    end
+
+    # Blood Beedrill awake in the park as the contest ends
+    def beedrill_here?
+      return false unless defined?(BloodBeedrill) && BloodBeedrill.active?
+      st = BloodBeedrill::WANDERER.instance_variable_get(:@state)
+      st.is_a?(Hash) && st[:map_id] ? BLOOD_BEEDRILL_PARK.include?(st[:map_id]) : true
+    rescue StandardError
+      false
+    end
+
+    def blood?(pkmn)
+      defined?(BLOOD_BOSS_SPECIES) && BLOOD_BOSS_SPECIES.include?(pkmn.species)
+    rescue StandardError
+      false
+    end
+  end
+end
+
+# a blood boss caught in its own battle during the contest: the judge hears of it
+class Battle
+  alias _bugdays_pbStorePokemon pbStorePokemon unless method_defined?(:_bugdays_pbStorePokemon)
+
+  def pbStorePokemon(pkmn)
+    if pbInBugContest? && BugDays.blood?(pkmn)
+      pbBugContestState.blood_catch = pkmn.species rescue nil
+    end
+    _bugdays_pbStorePokemon(pkmn)
+  end
+end
+
+EventHandlers.add(:on_enter_map, :bug_days_refresh, proc { |_old|
+  BugDays.refresh if BugDays::PARK.include?($game_map.map_id)
+})
 
 # ── Submit score after a 1st-place finish ─────────────────────────────────────
 

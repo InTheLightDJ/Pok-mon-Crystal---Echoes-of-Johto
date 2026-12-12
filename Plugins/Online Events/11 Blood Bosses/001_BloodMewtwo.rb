@@ -341,11 +341,15 @@ def pbBloodBossBattle(net, species, moves, battle_class, boss_name, exact_hp = f
   else
     boss.hp = [(result["hp"].to_f / max_units * boss.totalhp).round, 1].max
   end
+  # Blood Beedrill may join it: a double battle (025_BloodBeedrill.rb)
+  helper = (defined?(BloodBeedrill) && !exact_hp) ? BloodBeedrill.join_battle(net, level) : nil
+  foes = helper ? [boss, helper] : [boss]
 
   player_trainers, ally_items, player_party, party_starts =
-    BattleCreationHelperMethods.set_up_player_trainers([boss])
+    BattleCreationHelperMethods.set_up_player_trainers(foes)
   scene  = BattleCreationHelperMethods.create_battle_scene
-  battle = battle_class.new(scene, player_party, [boss], player_trainers, boss_name, max_units)
+  battle = battle_class.new(scene, player_party, foes, player_trainers, boss_name, max_units)
+  battle.blood_helper_index = 3 if helper
   battle.party1starts   = party_starts
   battle.party2starts   = [0]
   battle.ally_items     = ally_items
@@ -353,13 +357,17 @@ def pbBloodBossBattle(net, species, moves, battle_class, boss_name, exact_hp = f
   battle.internalBattle = true
   battle.expGain        = true
   battle.moneyGain      = false
+  if helper
+    able = $player.party.compact.count { |p| p.hp > 0 && !p.egg? }
+    setBattleRule(able >= 2 ? "double" : "1v2")
+  end
   setBattleRule("single") if $game_temp.battle_rules["size"].nil?
   BattleCreationHelperMethods.prepare_battle(battle)
   $game_temp.clear_battle_rules
   bgm = (pbGetWildBattleBGM([boss]) rescue $data_system.battle_bgm)
   EventHandlers.trigger(:on_start_battle)
   outcome = Battle::Outcome::UNDECIDED
-  pbBattleAnimation(bgm, 0, [boss]) do
+  pbBattleAnimation(bgm, 0, foes) do
     pbSceneStandby { outcome = battle.pbStartBattle }
     BattleCreationHelperMethods.after_battle(outcome, false)
   end
@@ -428,6 +436,8 @@ class Battle::BloodMewtwoEncounter < Battle
   # this battle can't take more than damage_cap (server HP) from it a turn
   def open_damage?; false; end
   def damage_cap; 0; end
+  # more fields for the "#{net}_damage" report (016_GhostTown.rb: beast killers)
+  def damage_extra; {}; end
   def damage_allowance
     left = damage_cap - to_units(@turn_damage.to_i)
     left <= 0 ? 0 : (left.to_f * local_max / @max_units).floor
@@ -546,7 +556,7 @@ class Battle::BloodMewtwoEncounter < Battle
   def _sync_with_server(units, boss)
     @sync_received = false
     @sync_data     = nil
-    NetworkClient.send_msg({ action: "#{net}_damage", damage: units })
+    NetworkClient.send_msg({ action: "#{net}_damage", damage: units }.merge(damage_extra))
     120.times do
       Graphics.update; Input.update; NetworkClient.update
       break if @sync_received

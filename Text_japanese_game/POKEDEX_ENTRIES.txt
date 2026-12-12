@@ -290,6 +290,8 @@ A Lugia drenched in blood that rose from the deep after a shadow was sealed away
 ちに そまった ルギア。 ある かげが ふういん された あと ふかい そこから あらわれた。 どうくつに はいった ものを おそう。 トレーナーには きずつけられず ちのスイクン だけが きずつけられる。
 A Darkrai soaked in blood. Wherever it lingers the light drains away, and it haunts one trainer at a time from the edge of sight until the dark is complete. Then it strikes.
 ちに そまった ダークライ。 とどまる ところの ひかりを うばい しかいの はしから ひとりの トレーナーに つきまとう。 やみが かんぜんに なった とき おそいかかる。
+Blood Darkrai's shadow, given a grin. It drinks the light out of ghosts and sleeping trainers' Pokémon, and grows fatter with every sip.
+ちのダークライの かげに えがおが ついたもの。 ゆうれいや ねむる トレーナーの ポケモンから ひかりを すいとり ひとくちごとに ふとっていく。
 A Rotom whose plasma ran red. It crawled out of a jackpot machine as the coins fell. Only a jolt of lightning can hurt it.
 プラズマが あかく そまった ロトム。 コインが あふれる なか ジャックポットの マシンから はいでてきた。 きずつけられるのは かみなりの いちげきだけ。
 A Ho-Oh whose rainbow burned to red. It circles the sky only while the shadowed Lugia flies, and is gone the moment the shadow falls. Only darkness can smother it.
@@ -310,6 +312,16 @@ The form Charizard takes in another dimension. Its flames burn as black as charc
 べつの じげんで リザードンが なった すがた。 その ほのおは すみのように くろい。 えものと いっちょくせんに ならぶと まっすぐ つっこんでいく。
 The form Blastoise takes in another dimension. Storm clouds gather wherever it goes. It weaves from side to side as it charges, so its prey never knows where it will be.
 べつの じげんで カメックスが なった すがた。 いく ところに あらしの くもが あつまる。 ジグザグに つっこむので えものは どこに くるか わからない。
+An Ursaluna that drank in the light of a blood moon. It only walks on nights a fortune teller has foretold, and it hates Ursaring above all else. Only an Ursaring can bring it down.
+ちのつきの ひかりを のんだ ガチグマ。 うらないしが よげんした よるにだけ あるき なによりも リングマを にくむ。 たおせるのは リングマ だけ。
+A Beedrill whose venom turned to blood. It joins other blood-soaked beasts in their fights, then flies home to the National Park to hunt. Only fire drives it off.
+どくが ちに かわった スピアー。 ほかの ちまみれの けものの たたかいに くわわり しぜんこうえんへ とんで かえって かりをする。 おいはらえるのは ほのお だけ。
+Blood Darkrai's gatherer. It swallows the souls of ghosts and sleeping trainers' Pokémon into its belly, and grows heavier with every one.
+ちのダークライの あつめや。 ゆうれいや ねむる トレーナーの ポケモンの たましいを はらに のみこみ ひとつごとに おもくなる。
+An Entei stained with blood that prowls the deepest caves and hunts the bird of the Bell Tower. Its fire scorches nothing while it's awake, but in its sleep it burns from the inside.
+ちに そまった エンテイ。 もっとも ふかい どうくつを うろつき スズのとうの とりを かる。 おきている あいだ ほのおは なにも こがさないが ねむると からだの なかから もえる。
+A Raikou stained with blood that stalks the deepest caves and hunts the forest's time traveler. Lightning slides off its hide, unless poison has already crept into its veins.
+ちに そまった ライコウ。 もっとも ふかい どうくつに ひそみ もりの ときわたりを かる。 かみなりは からだを すべりおちるが どくが まわっていれば べつ。
 They patrol their territory in pairs. I believe the igneous rock components in the fur of this species are the result of volcanic activity in its habitat.
 ふたりで なわばりを みまわる。 けに ふくまれる かせいがんは すみかの かざんの えいきょうだと おもう。
 Snaps at its foes with fangs cloaked in blazing flame. Despite its bulk, it deftly feints every which way, leading opponents on a deceptively merry chase as it all but dances around them.

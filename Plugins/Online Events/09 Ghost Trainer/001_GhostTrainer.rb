@@ -363,7 +363,8 @@ module GhostTrainer
       elsif !@battle_triggered && !$game_system.map_interpreter.running? && !$game_temp.in_menu &&
             !$game_temp.message_window_showing
         @battle_triggered = true
-        start_battle if System.unscaled_uptime >= @quiet_until
+        # Options > Ghost Battles Off: walk right through them
+        start_battle if System.unscaled_uptime >= @quiet_until && $PokemonSystem.ghost_battles == 0
       end
     end
 
@@ -556,3 +557,22 @@ module GhostTrainerWatchPlayer
   end
 end
 Game_Player.prepend(GhostTrainerWatchPlayer)
+
+#===============================================================================
+# Options > Ghost Battles (on by default): Off lets you walk through the Ghost
+# Guy and the Ghost Girl without a battle (tag and carry games still work)
+#===============================================================================
+class PokemonSystem
+  attr_writer :ghost_battles
+  def ghost_battles; @ghost_battles ||= 0; end   # 0 = on, 1 = off
+end
+
+MenuHandlers.add(:options_menu, :ghost_battles, {
+  "name"        => _INTL("Ghost Battles"),
+  "order"       => 68,
+  "type"        => EnumOption,
+  "parameters"  => [_INTL("On"), _INTL("Off")],
+  "description" => _INTL("Off: touching the Ghost Guy or Ghost Girl doesn't start a battle."),
+  "get_proc"    => proc { next $PokemonSystem.ghost_battles },
+  "set_proc"    => proc { |value, _scene| $PokemonSystem.ghost_battles = value }
+})

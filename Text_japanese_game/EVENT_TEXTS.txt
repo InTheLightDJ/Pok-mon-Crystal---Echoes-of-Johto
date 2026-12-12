@@ -3005,14 +3005,6 @@ YES
 NO
 いいえ
 #-------------------------------
-[Map090]
-And now we have to have a battle!
-さあ バトルだ!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
-Do you have the move waterfall by chance?
-もしかして たきのぼりの わざ もってる?
-#-------------------------------
 [Map092]
 \sign[ui_sign]NEW BARK TOWN.
 \sign[ui_sign]ワカバタウン
@@ -3052,16 +3044,24 @@ I dont know how I got here!
 (かのじょは きみを すりぬけて この せかいから きえていった)
 \sign[ui_sign]PROF. ELMS LAB
 \sign[ui_sign]ウツギ ポケモン けんきゅうじょ
+Prof. Elm's lab is the big one. He's always going on about how Pokemon evolve.
+ウツギはかせの けんきゅうじょは あの おおきい たてもの。 いつも ポケモンの しんかの はなしばかり してる。
 Yes
 はい
 No
 いいえ
 #-------------------------------
 [Map093]
+Watch a movie?
+えいがを みる?
 My Daddy is Prof. Elm, he works alot but I can always go visit him!
 パパは ウツギはかせ なの。 いそがしいけど いつでも あいに いけるの!
 Pikachu is an evolved pokemon and one of my favorites!
 ピカチュウは しんかした ポケモンで わたしの おきにいり なの!
+Yes
+はい
+No
+いいえ
 #-------------------------------
 [Map094]
 Oh hey your choosing your starter today!
@@ -3374,6 +3374,14 @@ Whats that you think I need to raise these pokemon with love?
 なんだ? ポケモンは あいじょうを もって そだてろって?
 If you wanna raise weak pokemon be my guest but dont tell me how to rasie mine!
 よわい ポケモンを そだてたいなら かってに しろ。 でも おれの そだてかたに くちを だすな!
+No recipe and no luck? Plastics with anything else usually turns into a Potion.
+レシピも うんも ない? プラスチックと なにかを まぜると たいてい キズぐすりに なる。
+That's how I stock my whole first aid kit.
+わたしの きゅうきゅうばこは ぜんぶ これで そろえてる。
+I tossed nothing but Berries into the Crafting Box. Berry Juice. Every single time.
+クラフトボックスに きのみしか いれなかった。 きのみジュース。 まいかい まいかい。
+Not complaining. I love Berry Juice.
+もんくは ないよ。 きのみジュース だいすき だし。
 Yes
 はい
 No
@@ -3580,6 +3588,12 @@ Hey! It's a BERRY!
 おっ! きのみだ!
 There's nothing here...
 なにも ない…
+Sprout Tower sways but never falls. The monks say a giant Bellsprout holds it up.
+マダツボミのとうは ゆれるけど たおれない。 おぼうさんいわく きょだいな マダツボミが ささえてるんだって。
+Team Rocket ran this region once. Then a kid from Pallet Town took them apart, one hideout at a time.
+むかし ロケットだんが この ちほうを しきってた。 でも マサラタウンの こどもが アジトを ひとつずつ つぶしたんだ。
+Nobody knows where that kid went. Somebody said Mt. Silver.
+その こが どこへ いったかは だれも しらない。 シロガネやま だって いう ひとも いた。
 #-------------------------------
 [Map109]
 I just recolored my pokemon!
@@ -3796,30 +3810,26 @@ Careful this place has strong members!
 きを つけよ。 ここには つよい ものが おる!
 #-------------------------------
 [Map115]
-Trainers must fight if their eyes lock!
-めと めが あったら トレーナーは たたかわなきゃ!
-Well if your up for a rematch then so am I!
-さいせんしたいなら おれも うけて たつぜ!
-Its a rule that trainers must fight!
-トレーナーは たたかうのが きまり!
+Ill duel you kid!
+デュエルしようぜ こぞう!
 I couldnt beat Falkner so I came out here to train!
 ハヤトに かてなかったから ここで しゅぎょう してるんだ!
 You want a rematch? Ok lets go!
 さいせんか? よし やろう!
 I bet theres a way to remove that tree over there!
 あそこの きを どかす ほうほうが きっと あるはず!
-Ill duel you kid!
-デュエルしようぜ こぞう!
+Trainers must fight if their eyes lock!
+めと めが あったら トレーナーは たたかわなきゃ!
+Well if your up for a rematch then so am I!
+さいせんしたいなら おれも うけて たつぜ!
+Its a rule that trainers must fight!
+トレーナーは たたかうのが きまり!
 Hey I came up here to get away from the battles for a bit!
 バトルから すこし はなれたくて ここに きたんだ!
 If you ever need a break and want to escape from a wild battle use this TM!
 やすみたくて やせいの バトルから にげたい ときは この わざマシンを つかって!
-I just stopped at the pokecenter so Im ready!
-ポケモンセンターに よったから じゅんびは ばっちり!
-Theres an old fisherman in the pokecenter!
-ポケモンセンターに つりの じいさんが いるよ!
-I dont even want to fight when a grove like this is playing!
-こんな ノリの きょくが ながれてたら たたかう きも おきないよ!
+This is my favorite club!
+ここは わたしの おきにいりの クラブ!
 Hey I notice your a trainer!
 おや きみは トレーナー だね!
 There is currently an issue in Azalea town so you should go fight falkner first!
@@ -3828,8 +3838,12 @@ Is that falkners badge?
 それは ハヤトの バッジ?
 Well you have earned my respect im sure you can handle yourselves now!
 きみは みとめるよ。 もう じぶんたちで だいじょうぶ だね!
-This is my favorite club!
-ここは わたしの おきにいりの クラブ!
+I just stopped at the pokecenter so Im ready!
+ポケモンセンターに よったから じゅんびは ばっちり!
+Theres an old fisherman in the pokecenter!
+ポケモンセンターに つりの じいさんが いるよ!
+I dont even want to fight when a grove like this is playing!
+こんな ノリの きょくが ながれてたら たたかう きも おきないよ!
 (It Speaks into your mind)
 (こころの なかに はなしかけてくる)
 *I Have been traveling the world collecting cards like you do pokemon*
@@ -3842,14 +3856,14 @@ Haha with this new card Im even stronger!
 はは この あたらしい カードで もっと つよく なったぞ!
 Then Stop Following Me!
 なら ついてくるな!
+Im the head of this club! Lets have a battle!
+わたしが この クラブの リーダー! バトルしよう!
 Wait you beat Falkner! I must test you!
 まって ハヤトに かったのか! ためさせて もらう!
 You again! This time I'm ready!
 また きみか! こんどは じゅんび ばんたんだ!
 Wow I cannot believe you beat Falkner!
 わあ ハヤトに かった なんて しんじられない!
-Im the head of this club! Lets have a battle!
-わたしが この クラブの リーダー! バトルしよう!
 Hey your a member of the club?
 おや きみも クラブの メンバー?
 Ok welcome to this place...
@@ -3866,14 +3880,14 @@ Ah so we have a younger member here! ok ill battle you!
 ほう わかい メンバーが おるな! よし あいてを しよう!
 Round two? I've been waiting!
 だい2ラウンド? まってたよ!
+When you get old like me you stop wanting to see pokemon battle all the time.
+わしみたいに としを とると いつも ポケモンバトルを みたいとは おもわなく なるんじゃ。
 Oh? I'm on the phone... What a battle? Ok!
 あら? でんわ ちゅう… なに バトル? いいわよ!
 Oh? I'm on the phone... What a rematch? Ok!
 あら? でんわ ちゅう… なに さいせん? いいわよ!
 Let me finish my call now!
 でんわを おわらせて くれる?
-When you get old like me you stop wanting to see pokemon battle all the time.
-わしみたいに としを とると いつも ポケモンバトルを みたいとは おもわなく なるんじゃ。
 Hi im Frieda of friday!
 やあ わたしは きんようびの フリーダ!
 Please accept this gift!
@@ -4002,12 +4016,16 @@ You keep showing your pokemon love even in defeat so there is no way you will ev
 まけても ポケモンを かわいがってばかり いるから おまえは ぜったい チャンピオンに なれないぜ!
 Im off, you better stay out of my way!
 おれは いく。 じゃまするなよ!
+Professor Oak was a champion trainer once, believe it or not. Now he does radio shows.
+しんじられない かもしれないけど オーキドはかせは むかし チャンピオン だったんだ。 いまは ラジオばんぐみを やってる。
 Bug type gym
 むしタイプの ジム
-The gym leader is gone, im just being a good person and letting people know!
-ジムリーダーは るす。 しんせつで おしえてあげてる だけ だよ!
+Kurt from Azalea pops up out of nowhere sometimes. Says he's just out looking for Apricorns.
+ヒワダの ガンテツさんは ときどき とつぜん あらわれる。 ぼんぐりを さがしてる だけ だって。
 Charcoal bros!
 すみやき きょうだい!
+The gym leader is gone, im just being a good person and letting people know!
+ジムリーダーは るす。 しんせつで おしえてあげてる だけ だよ!
 \sign[ui_sign]Card Gym!
 \sign[ui_sign]カードジム!
 Slowpoke well!
@@ -4372,18 +4390,18 @@ For some reason the trade didnt work perhaps you tried using an egg?
 なんでか こうかんが うまく いかへんかった。 タマゴを つかおうと したんちゃう?
 \sign[ui_sign]House of Friendship!
 \sign[ui_sign]なかよしハウス!
-What do you want?
-なにか よう?
 \sign[ui_sign]Card Gym!
 \sign[ui_sign]カードジム!
-\sign[ui_sign]Underground Basement!
-\sign[ui_sign]ちかつうろ!
+What do you want?
+なにか よう?
 \sign[ui_sign]Beauty Contest!
 \sign[ui_sign]うつくしさコンテスト!
-Is your game broken? Well I have just the cure!
-ゲームが こわれた? いい なおしかたが あるよ!
+\sign[ui_sign]Underground Basement!
+\sign[ui_sign]ちかつうろ!
 \sign[ui_sign]Bike Shop
 \sign[ui_sign]じてんしゃや
+Is your game broken? Well I have just the cure!
+ゲームが こわれた? いい なおしかたが あるよ!
 I was in kanto now im here?
 カントーに いたのに なんで ここに?
 (she faded from this world passing through you as she did)
@@ -4396,12 +4414,20 @@ I was in kanto now im here?
 \sign[ui_sign]リニアえき!
 \sign[ui_sign]GOLDENROD CITY GYM!
 \sign[ui_sign]コガネシティ ポケモンジム!
-\sign[ui_sign]Radio Tower!
-\sign[ui_sign]ラジオとう!
 I hear theres a secret tunnel somewhere full of unown of really high levels!
 レベルの すごく たかい アンノーンが いっぱいの ひみつの トンネルが どこかに あるって きいたよ!
+\sign[ui_sign]Radio Tower!
+\sign[ui_sign]ラジオとう!
 \sign[ui_sign]Game Corner!
 \sign[ui_sign]ゲームコーナー!
+A ship sails between Vermilion and Olivine. I took it once.
+クチバと アサギの あいだを ふねが はしってる。 いちど のったことが ある。
+Seasick the whole time. Loved it.
+ずっと ふなよい。 さいこう だった。
+Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
+ラジオの 13.5ばんで アップデートの ニュースを やってる。 まごが スポーツちゅうけい みたいに きいてる。
+Whitney's Miltank has made grown trainers cry. I'm a grown trainer.
+アカネの ミルタンクは おとなの トレーナーを なかせてきた。 わたしも おとなの トレーナー です。
 trade
 こうかん
 No
@@ -4760,6 +4786,12 @@ Oh you really found it!
 ほんとうに みつけたのか!
 Thank you so much! I need to give this to her father!
 ほんとうに ありがとう! おやじさんに わたさなきゃ!
+A Poke Ball and some Fish Slime make a Dive Ball.
+モンスターボールと さかなのぬめりで ダイブボールが できる。
+Smells like the sea forever, though.
+でも ずっと うみの においが するけどね。
+You can throw a Poke Ball right at a Pokemon you see walking around. Saves wading through grass.
+あるいてる ポケモンに そのまま モンスターボールを なげられる。 くさむらを あるかなくて すむよ。
 Yes
 はい
 No
@@ -4882,6 +4914,10 @@ No
 \sign[ui_sign]かわいさコンテスト!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Boats leave Olivine for Vermilion. Kanto's just a nap away.
+アサギから クチバへ ふねが でてる。 カントーは ひとねむり すれば つくよ。
+The Lighthouse has an Ampharos at the top. Its light keeps the ships safe.
+とうだいの てっぺんには デンリュウが いる。 その ひかりが ふねを まもってるんだ。
 #-------------------------------
 [Map138]
 There isnt anything in here!
@@ -5050,6 +5086,14 @@ My husband Chuck runs the gym, If your gonna fight him I suggest using a flying 
 おっとの シジマが ジムを やってるの。 たたかうなら ひこうタイプが おすすめよ!
 Oh hey you beat him here take this!
 あら かったのね。 はい これ どうぞ!
+Don't throw Trash away! Four Trash make Super Trash.
+ゴミを すてないで! ゴミ 4こで スーパーゴミに なる。
+Super Trash and a Metal Hunk usually make a Nugget. My whole savings came out of a garbage can.
+スーパーゴミと てつくずで たいてい きんのたまが できる。 わたしの ちょきんは ぜんぶ ゴミばこから でてきた。
+Silph Co. makes most of the Poke Balls in Kanto. The Master Ball was theirs too.
+カントーの ボールは ほとんど シルフカンパニー せい。 マスターボールも あそこの だった。
+Hardly anyone has ever held one.
+てに した ひとは ほとんど いない。
 #-------------------------------
 [Map144]
 Did you come from that cave?
@@ -5096,6 +5140,12 @@ Oh ok then... I thought kids these days were loaded...
 あ そう… さいきんの こどもは おかねもち だと おもってたのに…
 The gym leader cant be bothered right now!
 ジムリーダーは いま てが はなせないんだ!
+The shop here sells RageCandyBars. Best snack in Johto.
+ここの みせでは いかりまんじゅうを うってる。 ジョウトで いちばんの おやつ。
+My daughter collects trading cards. There are card shops and even card gyms in Kanto now.
+むすめが トレーディングカードを あつめてる。 いまの カントーには カードショップも カードジムも ある。
+She beat me with a deck of Magikarp. I don't want to talk about it.
+コイキングの デッキで まけた。 その はなしは したくない。
 Yes $300
 はい $300
 No
@@ -5254,8 +5304,14 @@ I knew you'd come back. Let's go again!
 [Map149]
 Only someone who proves themselves may enter here!
 じつりょくを しめした ものだけが ここに はいれる!
+There are shops nobody advertises. You just have to know which door to knock on.
+せんでん してない みせも ある。 どの ドアを たたけば いいか しってれば いい。
 You may now enter the cave by order of the gym leader!
 ジムリーダーの めいれいで どうくつに はいって よろしい!
+A Potion, a Repel and a colorful Berry make Nectar.
+キズぐすりと むしよけスプレーと いろつきの きのみで ミツが できる。
+Don't ask what the Repel is for. It just works.
+なんで むしよけスプレーが いるのかは きかないで。 とにかく できるの。
 Hey why dont you take out your radio and check it out!
 ねえ ラジオを だして きいてみなよ!
 Oh yeah the gym leader is out right now...
@@ -5452,6 +5508,8 @@ Yeah your not going through!
 いや きみは とおさないよ!
 #-------------------------------
 [Map156]
+Viridian has a card gym now too. Some kids never make it to the real one.
+トキワにも カードジムが できた。 ほんものの ジムまで たどりつかない こも いる。
 Huh?
 え?
 (he faded from this world passing through you as he did)
@@ -5460,6 +5518,14 @@ You found me!
 みつかっちゃった!
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Got a Pokemon you'll never use? Open a PC box and pick Break Down.
+ぜったい つかわない ポケモンが いる? パソコンの ボックスで ぶんかいを えらんで。
+It turns into crafting goods. Fish leave Fish Slime, candles leave Wax. Sad, but useful.
+クラフトそざいに なるんだ。 さかなは さかなのぬめり、 ろうそくは ろうを のこす。 かなしいけど べんり。
+Sixteen badges. Eight in Johto, eight in Kanto.
+バッジは 16こ。 ジョウトに 8こ、 カントーに 8こ。
+Collect them all and people will finally stop calling you kid. Probably.
+ぜんぶ あつめたら もう こども あつかい されなくなる。 たぶんね。
 #-------------------------------
 [Map157]
 Campfire's out, battle's on!
@@ -5528,6 +5594,10 @@ Ok well Im off to investigate an issue here in kanto!
 じゃあ わたしは カントーの もんだいを しらべに いくわ!
 ALAKAZAM TELEPORT!
 フーディン テレポート!
+Pallet Town is small, but two champions came from here. Must be the water.
+マサラタウンは ちいさいけど チャンピオンが ふたりも でた。 みずが いいのかな。
+Prof. Oak's lab is the big building. He's off doing radio shows half the week.
+オーキドはかせの けんきゅうじょは あの おおきな たてもの。 しゅうの はんぶんは ラジオの しごとで いない。
 #-------------------------------
 [Map160]
 Look how happy my Pokemon are! They'll still beat you!
@@ -5584,6 +5654,16 @@ Where did jessie and james go?
 (かれは きみを すりぬけて この せかいから きえていった)
 (she faded from this world passin through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Rock Chunk, Fruit and Sweet Sap in the Crafting Box make Pewter Crunchies.
+いわのかけらと くだものと あまいじゅえきを クラフトボックスに いれると ニビあられが できる。
+Hometown pride! Tastes like a rock with fruit on it.
+ふるさとの ほこり! くだものを のせた いしの あじ。
+Fruit, Trash and Plastics make Leftovers. Yes, from Trash.
+くだものと ゴミと プラスチックで たべのこしが できる。 そう、 ゴミから。
+Don't think about it during a battle.
+バトルちゅうは かんがえないように。
+Every mix you figure out goes in your Recipe Book. After that, the box tells you what it makes before you craft.
+みつけた くみあわせは ぜんぶ レシピブックに のる。 それからは つくる まえに ボックスが なにが できるか おしえてくれる。
 #-------------------------------
 [Map163]
 Oh hey you beat brock!
@@ -5610,6 +5690,12 @@ You again! This time I'm ready!
 また きみか! こんどは じゅんび ばんたんだ!
 The Ghost Guy's whole team is level 100. I lasted two turns. TWO.
 ゴーストガイの チームは ぜんいん レベル100。 ぼくは 2ターン もった。 2ターン だよ。
+Halt! Routine Pokemon inspection! By battle!
+とまれ! ポケモンの ていき けんさだ! しょうぶでな!
+My team's been waiting for you!
+ぼくの チームが きみを まってたよ!
+Clefairy come down from Mt. Moon at night. Only at night. I've checked.
+ピッピは よるに おつきみやまから おりてくる。 よるだけ。 たしかめた。
 Fire Is so much fun!
 ほのおって ほんとに たのしい!
 Ready for another one? Because I am!
@@ -5636,12 +5722,6 @@ My bugs are way bigger than they used to be. Wanna see?
 ぼくの むし まえより ずっと おおきく なったんだ。 みる?
 If a Blood Boss shows up, team up. Their health is shared by everyone fighting them.
 ちのボスが でたら みんなで ちからを あわせろ。 その HPは たたかってる みんなで きょうゆう なんだ。
-Halt! Routine Pokemon inspection! By battle!
-とまれ! ポケモンの ていき けんさだ! しょうぶでな!
-My team's been waiting for you!
-ぼくの チームが きみを まってたよ!
-Clefairy come down from Mt. Moon at night. Only at night. I've checked.
-ピッピは よるに おつきみやまから おりてくる。 よるだけ。 たしかめた。
 #-------------------------------
 [Map165]
 My flames are hotter than ever. Step right up!
@@ -5686,6 +5766,14 @@ Stop throwing balls at me!
 \sign[ui_sign]カードジム!
 \sign[ui_sign]Smart Contest!
 \sign[ui_sign]かしこさコンテスト!
+Bill lives out on the cape past Nugget Bridge. If you see a Pokemon in a lab coat, that's probably him.
+マサキは ゴールデンボールブリッジの さきの みさきに すんでる。 しろいふくの ポケモンを みかけたら たぶん かれだよ。
+There's a contest hall in town. My Psyduck entered.
+まちに コンテストかいじょうが ある。 うちの コダックも でたよ。
+It got a ribbon for trying.
+がんばったで しょうの リボンを もらった。
+Misty's gym has a pool. I fell in once. During a battle. Not mine.
+カスミの ジムには プールが ある。 いちど おちた。 バトルちゅうに。 じぶんの バトルでも ないのに。
 #-------------------------------
 [Map167]
 James hid something somewhere and no one can know where it is!
@@ -5807,6 +5895,12 @@ This battle's gonna be a hit! Ready, set, ROCK!
 Find all the Shadow Pokemon in the scavenger hunt and Shadow Lugia comes out. Catch it if you can.
 たからさがしの ダークポケモンを ぜんぶ みつけると ダークルギアが でてくる。 つかまえられる もんなら な。
 #-------------------------------
+[Map171]
+Back when the Saffron gates were shut, folks dug the underground paths so they could still get around.
+ヤマブキの ゲートが しまってた ころ みんなで ちかつうろを ほって いききしてたんだ。
+Mr. Fuji takes in Pokemon nobody else wants. He's got more Pokemon than chairs.
+フジろうじんは だれも ほしがらない ポケモンを ひきとってる。 いすより ポケモンの ほうが おおい。
+#-------------------------------
 [Map172]
 Show me your pokemon!
 ポケモンを みせて!
@@ -5866,6 +5960,12 @@ Two ghosts were sitting at a table in the Olivine restaurant. On a date. Ghosts.
 \sign[ui_sign]たくましさコンテスト!
 \sign[ui_sign]Card Gym!
 \sign[ui_sign]カードジム!
+Saffron is the biggest city in Kanto. Silph Co. sits right in the middle.
+ヤマブキは カントーで いちばん おおきな まち。 まんなかに シルフカンパニーが ある。
+The Magnet Train station is here. Goldenrod in minutes. My grandpa still walks.
+ここは リニアの えき。 コガネまで すぐ。 うちの じいちゃんは いまだに あるいていく。
+Mt. Moon is named for the rocks that fell from the sky. Clefairy dance around them at night.
+おつきみやまの なまえは そらから おちてきた いしから きてる。 よるには ピッピが そのまわりで おどるんだ。
 #-------------------------------
 [Map175]
 Strong AND stylish. Try to keep up!
@@ -5888,10 +5988,18 @@ I am not currently the king but ill get there again!
 いまは キングじゃ ないけど また なってやる!
 I love pokemon more than you do!
 ぼくの ほうが きみより ポケモンが すきだ!
+Kanto and Johto used to feel so far apart. Now the Magnet Train gets you to Goldenrod in minutes.
+むかしは カントーと ジョウトが とおく かんじた。 いまは リニアで コガネまで すぐ。
+Celadon is the city of rainbows. Well, the city of shopping. Rainbows sometimes.
+タマムシは にじいろの まち。 まあ かいものの まち だね。 ときどき にじ。
 Nobody beliieves me!
 だれも しんじて くれない!
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+A fishing buddy swears a Poke Ball and two Fish Slime make a Lure Ball.
+つりなかまが いうには モンスターボールと さかなのぬめり 2こで ルアーボールが できる らしい。
+He says a lot of things. That one turned out true.
+あいつは いろいろ いうけど それは ほんとう だった。
 Dont you dare throw anything at me!
 なにか なげたら ゆるさないよ!
 (she faded from this world passin through you as she did)
@@ -5990,6 +6098,10 @@ Do you have a Pikachu?
 ピカチュウ もってる?
 #-------------------------------
 [Map181]
+Sweet Sap and Fruit make a little Exp. Candy.
+あまいじゅえきと くだもので ちいさな けいけんアメが できる。
+My Rattata ate a dozen. Now it won't leave the kitchen.
+うちの コラッタが 12こ たべた。 いまでは だいどころから でてこない。
 If I had the money to build this house I would totally fix it up!
 この いえを たてる おかねが あったら すてきに しあげるのに!
 Wow your really giving me this! Yes now I can build my house!
@@ -6004,8 +6116,12 @@ Check out my new house!
 あたらしい いえ みてよ!
 My house blew up! well there goes a hundred..... er I mean a million dollars!
 いえが ばくはつした! ひゃく..... いや 100まんドルが ぱあだ!
+The Pokemon Fan Club is in town. Don't ask the chairman about his Rapidash unless you have all day.
+まちに ポケモン だいすきクラブが ある。 いちにち ひまじゃ なければ かいちょうに ギャロップの ことは きかないほうが いい。
 GYROOOOOOOO!!!!
 ジャイロオオオオオオ!!!!
+Every trainer you've beaten will fight you again. Rematch them. They've been practicing.
+まかした トレーナーは みんな また たたかって くれる。 さいせんしよう。 れんしゅう してきてるよ。
 \sign[ui_sign]Sheen Contest!
 \sign[ui_sign]つやつやコンテスト!
 Give 999,999?
@@ -6110,6 +6226,16 @@ No
 いいえ
 Duel
 デュエル
+#-------------------------------
+[Map185]
+Fuchsia's gym is full of invisible walls. The leader thinks it's funny.
+セキチクの ジムは みえない かべだらけ。 リーダーは それが おもしろいらしい。
+The Safari Zone gate is up north. Bring patience. And bait.
+サファリゾーンの ゲートは きたに ある。 にんたいを もっていこう。 あと エサも。
+Bigger Pokemon leave better goods. Level 50 and up leave two of their main good.
+おおきい ポケモンほど いい そざいを のこす。 レベル50 いじょうなら メインの そざいが 2こ でる。
+My Snorlax would leave a truckload. Not that I'd ever. Right, buddy?
+うちの カビゴンなら トラック いっぱい でるだろうな。 そんなこと しないけどね。 な、 あいぼう?
 #-------------------------------
 [Map186]
 I've beaten every trainer on this route. You're next.
@@ -6298,6 +6424,32 @@ This side is the blue table, the other side is the red table!
 こっちが あおの テーブル むこうが あかの テーブルだよ!
 Make sure your playing the right tables!
 ただしい テーブルで あそんでね!
+\G\CNGot coins you don't need? I'll buy them for $5 each!
+\G\CNいらない コインは ある? 1まい $5で かいとるよ!
+\G\CNYou don't have 10 coins.
+\G\CNコインが 10まい ないよ。
+\G\CNWhoa! Your wallet can't hold any more money.
+\G\CNおっと! さいふに もう おかねが はいらない。
+\G\CNThank you!\nHere's $50!
+\G\CNありがとう!\nはい $50!
+\G\CNYou don't have 100 coins.
+\G\CNコインが 100まい ないよ。
+\G\CNThank you!\nHere's $500!
+\G\CNありがとう!\nはい $500!
+\G\CNYou don't have 1000 coins.
+\G\CNコインが 1000まい ないよ。
+\G\CNThank you!\nHere's $5,000!
+\G\CNありがとう!\nはい $5,000!
+\G\CNYou don't have 10000 coins.
+\G\CNコインが 10000まい ないよ。
+\G\CNThank you!\nHere's $50,000!
+\G\CNありがとう!\nはい $50,000!
+Your a high spender heres a free gift!
+ずいぶん つかうねえ! おまけを あげる!
+\G\CNYou don't have 100000 coins.
+\G\CNコインが 100000まい ないよ。
+\G\CNThank you!\nHere's $500,000!
+\G\CNありがとう!\nはい $500,000!
 Why not try some cards!
 カードも やってみなよ!
 Im on a luckey streak!
@@ -6414,6 +6566,18 @@ TM60 - 4500 coins
 わざマシン60 - 4500コイン
 TM57 - 4000 coins
 わざマシン57 - 4000コイン
+10 coins [$50]
+10まい [$50]
+100 coins [$500]
+100まい [$500]
+1000 coins [$5,000]
+1000まい [$5,000]
+10000 coins [$50,000]
+10000まい [$50,000]
+100000 coins [$500,000]
+100000まい [$500,000]
+Leave
+でる
 ABRA - 280 COINS
 ケーシィ - 280コイン
 CLEFAIRY - 500 COINS
@@ -8438,8 +8602,6 @@ I better go find them right away!
 すぐ さがしに いかなきゃ!
 #-------------------------------
 [Map280]
-I'm too tired to do my job, sorry.
-つかれて しごとが できないよ ごめん。
 (he faded from this world passin through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
 #-------------------------------
@@ -9484,6 +9646,12 @@ Where the heck is my mom?
 ママは いったい どこに いるんだ?
 (Fight Red?)
 (レッドと たたかう?)
+Tune your radio to 6.5. Every week a fog rolls in somewhere, and they tell you where.
+ラジオを 6.5に あわせて。 まいしゅう どこかに きりが でて その ばしょを おしえてくれる。
+Break down a shiny and you get Shiny Dust.
+いろちがいを ぶんかいすると いろちがいのこなが でる。
+I could never do it. I just look at mine. Every day.
+わたしには むり。 じぶんのを ながめてる だけ。 まいにち。
 Yes
 はい
 No
@@ -9492,6 +9660,10 @@ No
 [Map344]
 My brother gary is my grampas grandson!
 にいさんの グリーンは おじいちゃんの まごなの!
+I heard crafted Pokemon don't always stay put. Make one, close the PC, and it bolts!
+クラフトで つくった ポケモンは じっと してない ことも あるって。 つくって パソコンを とじたら にげだすんだ!
+Then it's loose in the grass or a cave somewhere. Better catch it quick.
+そしたら くさむらか どうくつの どこかに いる。 はやく つかまえたほうが いい。
 #-------------------------------
 [Map345]
 There isnt anything in here!
@@ -9514,6 +9686,14 @@ The creator may make the downstairs a player pvp tournement one day when battles
 いつか バトルの バグが なくなったら つくった ひとが したの かいを プレイヤーの PvP たいかいに するかもね!
 Some people say theres an active valcano underneath blaines gym... But I dont believe a word of it!
 カツラの ジムの したには かっかざんが あるって いう ひとも いるけど ぜんぜん しんじてないよ!
+Anything with Trash going in is a coin flip. Real recipes always make the same thing.
+ゴミを いれたら うんだめし。 ちゃんとした レシピは いつも おなじ ものが できる。
+I like the coin flips. Low stakes.
+うんだめし すきだよ。 たいして そんしないし。
+My son checks the World Rankings every morning. He's a hundred and something.
+むすこは まいあさ せかいランキングを みてる。 100なん とか いだって。
+He says that's basically first.
+ほぼ 1い だって いってる。
 #-------------------------------
 [Map348]
 Good morning!
@@ -9676,6 +9856,12 @@ They give a gift to those who have fought the greatest beasts of solo play!
 ひとりで さいきょうの けものたちと たたかった ものには おくりものが あるんだ!
 I once saw a suicune in jhoto... I cant wait to go back...
 まえに ジョウトで スイクンを みたんだ… はやく また いきたいな…
+Some trainers team up two on two now. My husband and I tried it.
+いまは 2たい2で チームを くむ トレーナーも いる。 おっとと ためして みたの。
+We battled each other by accident.
+まちがえて おたがいに たたかっちゃった。
+Brock's gym is all Rock types. Water or Grass, kid. Water or Grass.
+タケシの ジムは いわタイプ ばかり。 みずか くさ だよ。 みずか くさ。
 #-------------------------------
 [Map358]
 Splendid! A test subject! I mean, opponent!
@@ -9808,6 +9994,14 @@ Have you ever heard of a game called pokemon shadow?
 ポケモン シャドウって ゲーム きいたこと ある?
 Some poeple say its the best game of our time!
 いまの じだいで いちばんの ゲームだって いう ひとも いるよ!
+Every TM can be crafted now, if you can make a blank disc and find the right goods.
+からのディスクを つくって ただしい そざいを みつければ どの わざマシンも クラフト できる。
+My son tried to make Earthquake. He made a coaster.
+むすこが じしんを つくろうとして コースターを つくった。
+Two Potions in the Crafting Box make a Super Potion. Two Repels and some Purple Goo make a Super Repel.
+キズぐすり 2こを クラフトボックスに いれると いいキズぐすりに なる。 むしよけスプレー 2こと むらさきヘドロで シルバースプレー。
+Two of a kind usually makes the next one up. Usually.
+おなじ もの 2こで たいてい ひとつ うえの ものに なる。 たいていね。
 #-------------------------------
 [Map365]
 Were closed... a shop all the way in Goldenrod put us outta business...
@@ -9840,6 +10034,10 @@ Where is the emerald?
 [Map369]
 (he faded from this world passing through you as he did)
 (かれは きみを すりぬけて この せかいから きえていった)
+#-------------------------------
+[Map370]
+I use to have a machine that would turn people into pokemon!
+ひとを ポケモンに かえる きかいを もってたんだ!
 #-------------------------------
 [Map371]
 Ho ho! Caves are my home! Battle me!
@@ -9972,6 +10170,12 @@ There really isnt anything cool happening in kanto...
 カントーでは ほんとに たいした ことが おきないよ…
 Did you know the bug contest in jhoto has boss bugs that sometimes show up?
 ジョウトの むしとりたいかいには ときどき ボスの むしが でるって しってた?
+A near miss isn't always a miss. If a smaller recipe is hiding in your mix, it usually comes out anyway.
+おしい だけで はずれ とは かぎらない。 まぜた なかに ちいさい レシピが かくれていれば たいてい それが できる。
+Let your lead Pokemon fight when something jumps out of the grass. It knows what it's doing.
+くさむらから なにか とびだしてきたら せんとうの ポケモンに まかせて。 ちゃんと わかってるから。
+Let your Pokemon walk behind you. They notice things you don't.
+ポケモンを うしろから ついてこさせて。 きみが きづかない ことに きづいて くれるよ。
 #-------------------------------
 [Map378]
 Dead!
@@ -10052,10 +10256,18 @@ This gym is under inspection right now... They seem to be betting on pokemon mat
 [Map390]
 I miss the gym that let us bet on pokemon matches!
 ポケモンの しあいで かけが できた ジムが なつかしい!
+Saffron has a card shop and a card gym. My kids spend their allowance before they leave the house.
+ヤマブキには カードショップと カードジムが ある。 うちの こたちは いえを でる まえに おこづかいを つかいきる。
 #-------------------------------
 [Map391]
 There are too many houses to fill so thank the creator when You can!
 うめる いえが おおすぎる。 だから できる ときに つくった ひとに かんしゃしてね!
+My grandpa says Pokemon used to be scared of people. Now my Meowth steals my slippers. Progress.
+じいちゃんが いうには むかしの ポケモンは ひとを こわがってた。 いまでは うちの ニャースが スリッパを ぬすむ。 しんぽだね。
+Bill invented the PC storage system. Every Pokemon you've ever boxed passes through his work.
+マサキが パソコンの あずかりシステムを つくった。 ボックスに いれた ポケモンは みんな かれの しくみを とおってる。
+That's a lot of trust in a guy who once turned himself into a Pokemon.
+じぶんを ポケモンに しちゃった ひとを ずいぶん しんじてるよね。
 #-------------------------------
 [Map392]
 Hi
@@ -10257,6 +10469,10 @@ No
 Listen Im making this game as fast as I can without any long breaks in between ask anyone...
 いいかい ながい やすみも とらずに できるだけ はやく この ゲームを つくってるんだ。 だれに きいても いいよ…
 #-------------------------------
+[Map398]
+Celadon's department store has everything. I went in for a Potion and came out with a desk.
+タマムシデパートには なんでも ある。 キズぐすりを かいに いって つくえを かって でてきた。
+#-------------------------------
 [Map399]
 Dont you dare throw anything at me!
 なにか なげたら ゆるさないよ!
@@ -10380,6 +10596,22 @@ Sometimes I like to troll people!
 ときどき ひとを からかうのが すき!
 Would you get out of my house!
 わたしの いえから でていって くれる?
+Johto folks carve balls out of Apricorns. Down here we drop an Apricorn and a Poke Ball in the Crafting Box.
+ジョウトの ひとは ぼんぐりから ボールを けずりだす。 こっちでは ぼんぐりと モンスターボールを クラフトボックスに いれる だけ。
+Same ball. Way less carving.
+おなじ ボール。 けずる てまは ずっと すくない。
+They say the best goods in the box can make a Master Ball.
+ボックスで いちばん いい そざいを つかえば マスターボールが できる らしい。
+I've been mixing for three years. I have a lot of Trash.
+3ねん まぜつづけてる。 ゴミが たくさん ある。
+Johto trainers think Kanto is all cities. Stand on Route 25 at sunset and say that again.
+ジョウトの トレーナーは カントーは まち ばかりだと おもってる。 ゆうぐれの 25ばんどうろに たって もういちど いってごらん。
+Ships dock here in Vermilion. Sailors tell stories, and they get bigger every round.
+ふねは ここ クチバに つく。 ふなのりの はなしは いっぱい のむたびに おおきくなる。
+Lt. Surge hid the switches for his gym door in trash cans.
+マチスは ジムの とびらの スイッチを ゴミばこに かくした。
+Honestly, I respect it.
+しょうじき そんけい するよ。
 #-------------------------------
 [Map409]
 It's free today.\nJust come on board!
@@ -10428,6 +10660,12 @@ My dad told me to watch the house while he went on a pokemon journey...
 ポケモンの たびに でた とうさんに いえの るすばんを たのまれたんだ…
 Would you get out of my house!
 わたしの いえから でていって くれる?
+Everyone in Fuchsia is a ninja, kid.
+セキチクの ひとは みんな にんじゃ だよ。
+...Except me. I do taxes.
+...わたし いがいは。 わたしは ぜいりし。
+Prof. Oak and Prof. Elm ask trainers for certain Pokemon. Bring one and they pay you in Server Tokens.
+オーキドはかせと ウツギはかせは トレーナーに ポケモンを たのんでる。 つれていくと トークンで はらって くれる。
 #-------------------------------
 [Map413]
 I train harder than anyone in Kanto. Let's prove it!
@@ -11396,6 +11634,12 @@ Im in last place so im just gonna play pokemon shadow instead...
 ビリだから かわりに ポケモン シャドウを やるよ…
 Did you know theres a guy still making pokeballs for apricorns?
 いまでも ぼんぐりで ボールを つくってる ひとが いるって しってた?
+Lavender is quiet. People come here to remember their Pokemon.
+シオンタウンは しずか。 ひとびとは ポケモンを おもいだしに ここへ くる。
+Trainers all over talk to each other through the SERVER menu now.
+いまは あちこちの トレーナーが サーバーメニューで はなしてる。
+Back in my day we just yelled across the street.
+わたしの わかいころは みちの むこうに さけんでたもんだ。
 #-------------------------------
 [Map483]
 Do you see the really long cords on the floor?
@@ -11820,6 +12064,10 @@ Turn back, traveler. This town was hidden for a reason. No human is meant to set
 ひきかえせ たびびと。 この まちは わけが あって かくされた。 にんげんが ふたたび あしを ふみいれては ならない。
 ...But you came anyway. Then walk softly. The ground here has ears.
 ...それでも きて しまったか。 なら しずかに あるけ。 ここの じめんには みみが ある。
+This looks like a really old instrument... Want to play it?
+とても ふるい がっきの ようだ... ふいてみる?
+(This is just a for fun tool right now, i wated to do something with it but i dont like it yet)
+(いまは あそび ようの ツール です。 なにか つかいみちを かんがえてたけど まだ きにいってない)
 Fire. Smoke. Screaming. That's all I have left of it.
 ひ。 けむり。 ひめい。 のこってるのは それだけ。
 I don't even remember my own name.
@@ -11882,3 +12130,87 @@ Something white and so thin, and so FAST. I blinked and the fountain was in piec
 しろくて ほそくて とても はやい なにか。 まばたき したら ふんすいが こなごなに なってた。
 It looked at us like we were dirt on its shoe.
 わたしたちを くつの どろでも みる ような めで みてた。
+Yes
+はい
+No
+いいえ
+#-------------------------------
+[Map513]
+Grandpa: I promised to visit my grandson this week, I should take him fishing today!
+じいちゃん「こんしゅうは まごに あいにいく やくそくだった。 きょうは つりに つれていこう!
+Ah such a nice day for it too!
+ああ ちょうど いい ひよりだ!
+Well here we are!
+さあ ついたぞ!
+Grandson: Thank you for taking me fishing grandpa!
+まご「つりに つれてきてくれて ありがとう じいちゃん!
+GrandPa: No problem, You should learn the art of fishing young!
+じいちゃん「いいんじゃよ! つりの こころえは わかいうちに まなぶもんじゃ!
+GrandPa: Ok This is my secret spot right in this little bay!
+じいちゃん「よし ここが わしの ひみつの ばしょ。 この ちいさな いりえ じゃ!
+Grandpa: When you get older youl be able to cast out by that island and catch som real big fish!
+じいちゃん「おおきく なったら あの しままで なげて ほんとうに でかい さかなを つれるぞ!
+Grandpa: Woah you already got a magikarp, Nic....
+じいちゃん「おお もう コイキングを つったのか えら....
+Grandson: GO PURPLE BALL!
+まご「いけっ むらさきの ボール!
+Grandpa:... NOOOOOooooo.....
+じいちゃん「... やめろぉぉぉぉぉ.....
+Grandpa... Well this isnt going to be fun to explain...
+じいちゃん「... これは せつめいするのが たいへん じゃ...
+Grandpa: Well I guess we better go show your dad what we... caught...
+じいちゃん「さて おとうさんに みせに いくか... つった ものを...
+Grandpa:Well here goes nothing... (At least he had fun)...
+じいちゃん「ええい なるように なれ... (まあ たのしんでは いたな)...
+Huh you think I had something to do with the break-in at Elms lab?
+はぁ? ウツギの けんきゅうじょの どろぼうに おれが かかわってるって?
+Well if your gonna make accusations you better be able to back them up!
+いいがかりを つけるなら しょうこを みせて みろよ!
+Looks like I got a good pokemon!
+いい ポケモンを てにいれた みたいだ!
+The next time we run into each other Ill be even stronger!
+こんど あうときは もっと つよく なってるぜ!
+This is dumb this pokemon was weak!
+くだらねえ こいつ よわすぎだ!
+Whats that you think I need to raise these pokemon with love?
+なんだ? ポケモンは あいじょうを もって そだてろって?
+If you wanna raise weak pokemon be my guest but dont tell me how to rasie mine!
+よわい ポケモンを そだてたいなら かってに しろ。 でも おれの そだてかたに くちを だすな!
+#-------------------------------
+[Map514]
+Grandpa: Hey guys I wanted to take my grandson out fishing for the day!
+じいちゃん「やあ みんな! きょうは まごを つりに つれていきたくてな!
+Grandpa look at the ball I got for my birthday! Its purple!
+じいちゃん たんじょうびに もらった ボール みて! むらさき なんだよ!
+Dad: Thats a Master ball buddy, remember i told you they are very rare!
+パパ「それは マスターボール だよ。 とても めずらしいって いったろう!
+Dad: If you ever run into a dangerous situation with a very scary pokemon you can use that to catch it and then youll forever be safe!
+パパ「もし とても こわい ポケモンに おそわれたら それで つかまえれば ずっと あんぜん だからね!
+Dad: Yeah he can go just dont bring home anything today. Hes still not ready to raise a pokemon.
+パパ「ああ いっておいで。 でも きょうは なにも つれて かえらないでね。 まだ ポケモンを そだてるのは はやいから。
+Grandpa: Of course, its catch and release day!
+じいちゃん「もちろん きょうは つって にがす ひ じゃ!
+Oh hey your choosing your starter today!
+あ きょうは さいしょの ポケモンを えらぶ ひ なんだね!
+I hope you pick a good one!
+いい ポケモンを えらべると いいね!
+This town has always been so peaceful!
+この まちは ずっと へいわ だったのよ!
+#-------------------------------
+[Map515]
+You baged a pokeball!
+モンスターボールを しまった!
+Get a pokeball first!
+まずは モンスターボールを てにいれよう!
+Either stand here and serve your time or make yourself some pokeballs but do better!
+ここで おつとめ するか モンスターボールを つくるか。 どっちにしろ しっかり やれ!
+Are you here to visit someone?
+だれかに めんかい かい?
+Bag pokeball
+ボールを しまう
+No
+いいえ
+Pick up pokeball
+ボールを ひろう
+Make pokeball
+ボールを つくる

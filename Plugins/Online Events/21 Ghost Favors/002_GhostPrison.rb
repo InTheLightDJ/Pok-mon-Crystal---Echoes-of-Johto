@@ -146,7 +146,8 @@ module GhostPrison
       unless active?
         clear_effects
         # never stuck in the prison without a sentence (an old save, a crash...)
-        if here? && free?
+        # (the Outlaws' jail uses this map for now: Plugins/Online Events/24 Outlaws/004_Jail.rb)
+        if here? && free? && !(defined?(OutlawJail) && OutlawJail.active?)
           send_home
         end
         return

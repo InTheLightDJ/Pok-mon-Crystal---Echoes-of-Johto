@@ -9,7 +9,8 @@
 # shared HP a turn. Only a Blood Ball holds him.
 #
 # The rest of it (all from the server):
-#   blood_gengar_say    lines over heads: gengar / guy / girl / cres / a town ghost's event id
+#   blood_gengar_say    lines over heads: gengar / dusknoir / guy / girl / cres / a town ghost's event id
+#                       (Blood Dusknoir, 026_BloodDusknoir.rb, shares all of these: one of them is out at a time)
 #   blood_gengar_bars   HP bars over them for a few seconds
 #   blood_gengar_ghosts the town ghosts he's drained: gone from Ghost Town (map 510)
 #   blood_gengar_drain / _stop / _done   he's behind you, draining your team; done:
@@ -45,6 +46,7 @@ module BloodGengarFx
   @hidden  = []     # the ones this map has erased
   @drain   = nil    # { start, ms, base: [[pkmn, hp]] }
   @whiteout = false
+  @drainer  = nil   # who drained them (Blood Gengar / Blood Dusknoir: the server says)
   @next_flash = 0
 
   class << self
@@ -54,6 +56,7 @@ module BloodGengarFx
     def target(who)
       obj = case who.to_s
             when "gengar" then BloodGengar
+            when "dusknoir" then (defined?(BloodDusknoir) ? BloodDusknoir : nil)
             when "guy"    then (defined?(GhostTrainer) ? GhostTrainer : nil)
             when "girl"   then (defined?(GhostGirl) ? GhostGirl : nil)
             when "cres"   then (defined?(BloodCresselia) ? BloodCresselia : nil)
@@ -110,9 +113,10 @@ module BloodGengarFx
 
     def drain_stop(_d); @drain = nil; end
 
-    def drain_done(_d)
+    def drain_done(d)
       return unless sees?
       @drain = nil
+      @drainer = d["name"]
       $player.party.each { |p| p.hp = 0 unless p.egg? }
       @whiteout = true
     end
@@ -173,7 +177,7 @@ module BloodGengarFx
       return if $game_temp.in_battle || $game_temp.in_menu || $game_temp.message_window_showing ||
                 pbMapInterpreterRunning? || $game_player.moving?
       @whiteout = false
-      pbMessage(_INTL("Blood Gengar drank the life out of your Pokémon..."))
+      pbMessage(_INTL("{1} drank the life out of your Pokémon...", @drainer || "Blood Gengar"))
       pbStartOver
     end
 

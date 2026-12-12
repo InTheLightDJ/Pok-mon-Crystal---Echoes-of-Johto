@@ -840,6 +840,10 @@ A special Ball designed to catch Bugs.
 Une Ball spéciale conçue pour capturer les Insectes.
 This ball was designed by a talking Fox.
 Cette ball a été conçue par un Renard qui parle.
+A cold Ball the ghosts hand out. Nobody knows what it really does. The ghosts just smile.
+Une Ball froide que distribuent les fantômes. Personne ne sait ce qu'elle fait vraiment. Les fantômes se contentent de sourire.
+Two Ghost Balls pressed into one. It's freezing to the touch. The ghosts stop smiling when they see it.
+Deux Spectre Balls pressées en une seule. Glaciale au toucher. Les fantômes cessent de sourire en la voyant.
 This ball works well on pokemon with teleport, flee, or run away.
 Cette ball est efficace sur les pokémon avec Téléport, Fuite ou Fuite Assurée.
 1st turn: Focus; 2nd turn: Attack.
@@ -1514,5 +1518,99 @@ The top half of a Blood Ball. Fused with the bottom half and a Blood Shard, it m
 La moitié haute d'une Sang Ball. Fusionnée avec la moitié basse et un Éclat de Sang, elle en forme une entière.
 The bottom half of a Blood Ball. Fused with the top half and a Blood Shard, it makes a whole one.
 La moitié basse d'une Sang Ball. Fusionnée avec la moitié haute et un Éclat de Sang, elle en forme une entière.
+A heavy hunk of scrap metal. A crafting good for the PC's Crafting Box.
+Un lourd bout de ferraille. Matériau pour la Boîte d'Artisanat du PC.
+Slippery slime from a fish Pokémon. A crafting good for the PC's Crafting Box.
+De la bave glissante d'un Pokémon poisson. Matériau pour la Boîte d'Artisanat du PC.
+Sticky, smelly purple goo. A crafting good for the PC's Crafting Box.
+Une gelée violette, collante et puante. Matériau pour la Boîte d'Artisanat du PC.
+Bendy, shiny plastic bits. A crafting good for the PC's Crafting Box.
+Des bouts de plastique souples et brillants. Matériau pour la Boîte d'Artisanat du PC.
+A fresh green leaf. A crafting good for the PC's Crafting Box.
+Une feuille verte toute fraîche. Matériau pour la Boîte d'Artisanat du PC.
+A pinch of yellow pollen. A crafting good for the PC's Crafting Box.
+Une pincée de pollen jaune. Matériau pour la Boîte d'Artisanat du PC.
+A pouch of black powder. Keep it away from Fire types! A crafting good for the PC's Crafting Box.
+Un sachet de poudre noire. À tenir loin des types Feu ! Matériau pour la Boîte d'Artisanat du PC.
+A ripe, juicy fruit. A crafting good for the PC's Crafting Box.
+Un fruit mûr et juteux. Matériau pour la Boîte d'Artisanat du PC.
+A handful of hard, shiny scales. A crafting good for the PC's Crafting Box.
+Une poignée d'écailles dures et brillantes. Matériau pour la Boîte d'Artisanat du PC.
+A lump of soft candle wax. A crafting good for the PC's Crafting Box.
+Un morceau de cire de bougie toute molle. Matériau pour la Boîte d'Artisanat du PC.
+An old wrap that's cold to the touch. A crafting good for the PC's Crafting Box.
+Une vieille bande froide au toucher. Matériau pour la Boîte d'Artisanat du PC.
+Just trash... or is it? A crafting good for the PC's Crafting Box.
+Juste des déchets... ou pas ? Matériau pour la Boîte d'Artisanat du PC.
+A clean sheet of paper. A crafting good for the PC's Crafting Box.
+Une feuille de papier propre. Matériau pour la Boîte d'Artisanat du PC.
+A chunk of solid rock. A crafting good for the PC's Crafting Box.
+Un bloc de roche solide. Matériau pour la Boîte d'Artisanat du PC.
+A pile of fine sand. A crafting good for the PC's Crafting Box.
+Un petit tas de sable fin. Matériau pour la Boîte d'Artisanat du PC.
+A soft, light feather. A crafting good for the PC's Crafting Box.
+Une plume douce et légère. Matériau pour la Boîte d'Artisanat du PC.
+A fluffy tuft of fur. A crafting good for the PC's Crafting Box.
+Une touffe de poils toute douce. Matériau pour la Boîte d'Artisanat du PC.
+A crystal of ice that's slow to melt. A crafting good for the PC's Crafting Box.
+Un cristal de glace qui fond lentement. Matériau pour la Boîte d'Artisanat du PC.
+A coil that still crackles with electricity. A crafting good for the PC's Crafting Box.
+Une bobine qui crépite encore d'électricité. Matériau pour la Boîte d'Artisanat du PC.
+A small piece of bone. A crafting good for the PC's Crafting Box.
+Un petit bout d'os. Matériau pour la Boîte d'Artisanat du PC.
+A spool of strong, fine silk. A crafting good for the PC's Crafting Box.
+Une bobine de soie fine et solide. Matériau pour la Boîte d'Artisanat du PC.
+A spongy mushroom cap. A crafting good for the PC's Crafting Box.
+Un chapeau de champignon spongieux. Matériau pour la Boîte d'Artisanat du PC.
+Thick, sweet sap. A crafting good for the PC's Crafting Box.
+De la sève épaisse et sucrée. Matériau pour la Boîte d'Artisanat du PC.
+A shard that seems to soak up light. A crafting good for the PC's Crafting Box.
+Un éclat qui semble absorber la lumière. Matériau pour la Boîte d'Artisanat du PC.
+A wobbly gel that hums when you think. A crafting good for the PC's Crafting Box.
+Un gel tremblotant qui bourdonne quand tu réfléchis. Matériau pour la Boîte d'Artisanat du PC.
+A tough, springy fiber. A crafting good for the PC's Crafting Box.
+Une fibre solide et élastique. Matériau pour la Boîte d'Artisanat du PC.
+An ember that never goes out. A crafting good for the PC's Crafting Box.
+Une braise qui ne s'éteint jamais. Matériau pour la Boîte d'Artisanat du PC.
+Sparkly pink dust. A crafting good for the PC's Crafting Box.
+Une poudre rose scintillante. Matériau pour la Boîte d'Artisanat du PC.
+A shard from long, long ago. A rare crafting good for the PC's Crafting Box.
+Un éclat venu d'il y a très, très longtemps. Matériau rare pour la Boîte d'Artisanat du PC.
+Dust that glitters like a shiny Pokémon. A rare crafting good for the PC's Crafting Box.
+Une poudre qui scintille comme un Pokémon chromatique. Matériau rare pour la Boîte d'Artisanat du PC.
+A four-leaf clover. Lucky! A rare crafting good for the PC's Crafting Box.
+Un trèfle à quatre feuilles. Quelle chance ! Matériau rare pour la Boîte d'Artisanat du PC.
+The glowing heart of a fallen star. A very rare crafting good for the PC's Crafting Box.
+Le noyau brillant d'une étoile tombée. Matériau très rare pour la Boîte d'Artisanat du PC.
+A drop of pure, strange power. A very rare crafting good for the PC's Crafting Box.
+Une goutte de pouvoir pur et étrange. Matériau très rare pour la Boîte d'Artisanat du PC.
+Dark, crusty scabs. Gross... but they might fit into something red. A crafting good for the PC's Crafting Box.
+Des croûtes sombres et sèches. Beurk... mais elles pourraient servir à quelque chose de rouge. Matériau pour la Boîte d'Artisanat du PC.
+Trash so packed down it gleams. Rumor says gold hides inside. Can only be made in the Crafting Box.
+Des déchets si tassés qu'ils brillent. On dit que de l'or s'y cache. Ne se fabrique que dans la Boîte d'Artisanat.
+A bar of tough mixed metal. Can only be made in the Crafting Box.
+Un lingot de métal mélangé très solide. Ne se fabrique que dans la Boîte d'Artisanat.
+Sticky golden resin. Old things love it. Can only be made in the Crafting Box.
+Une résine dorée et collante. Les vieilles choses l'adorent. Ne se fabrique que dans la Boîte d'Artisanat.
+A shard that splits light into rainbows. Can only be made in the Crafting Box.
+Un éclat qui décompose la lumière en arcs-en-ciel. Ne se fabrique que dans la Boîte d'Artisanat.
+A man-made seed. Add something to it and it grows into a Berry. Can only be made in the Crafting Box.
+Une graine artificielle. Ajoute-lui quelque chose et une Baie poussera. Ne se fabrique que dans la Boîte d'Artisanat.
+An empty man-made Apricorn shell. Color it with something. Can only be made in the Crafting Box.
+Une coque de Noigrume artificielle et vide. Colore-la avec quelque chose. Ne se fabrique que dans la Boîte d'Artisanat.
+A cool sprig of mint. Mix it with goods to shape a Pokémon's nature. Can only be made in the Crafting Box.
+Un brin de menthe fraîche. Mélange-le à des matériaux pour façonner la nature d'un Pokémon. Ne se fabrique que dans la Boîte d'Artisanat.
+A disc with nothing on it yet. Can only be made in the Crafting Box.
+Un disque encore vide. Ne se fabrique que dans la Boîte d'Artisanat.
+A core where a star and pure power became one. Can only be made in the Crafting Box.
+Un noyau où une étoile et un pouvoir pur ne font plus qu'un. Ne se fabrique que dans la Boîte d'Artisanat.
+A core of nothing at all. It feels heavy anyway. Can only be made in the Crafting Box.
+Un noyau fait de rien du tout. Pourtant, il est lourd. Ne se fabrique que dans la Boîte d'Artisanat.
+A gel that never looks the same twice. Who knows what it'll make? Can only be made in the Crafting Box.
+Un gel qui ne ressemble jamais deux fois à la même chose. Qui sait ce qu'il donnera ? Ne se fabrique que dans la Boîte d'Artisanat.
+A nectar full of life. Can only be made in the Crafting Box.
+Un nectar débordant de vie. Ne se fabrique que dans la Boîte d'Artisanat.
+A nugget of gleaming gold, dug out of Super Trash. Sell high.
+Une pépite d'or étincelante, tirée des Super Déchets. À vendre cher.
 A sack used to gather and hold volcanic ash.
 Un sac utilisé pour ramasser les cendres volcaniques accumulées au sol.

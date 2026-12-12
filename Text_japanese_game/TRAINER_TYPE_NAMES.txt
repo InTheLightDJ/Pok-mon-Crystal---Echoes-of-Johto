@@ -650,6 +650,62 @@ GHOST ADMIN
 ゴースト アドミン
 GHOST MOD
 ゴースト モッド
+Ember Hex
+エンバーヘックス
+GhostGirl
+ゴーストガール
+Scorned GhostGirl
+うらみの ゴーストガール
+Moonlit GhostGirl
+つきよの ゴーストガール
+ARLE
+アルル
+AXEL
+アクセル
+BARRY
+ジュン
+CREWMATE
+クルーメイト
+CYNTHIA
+シロナ
+FUNKY KONG
+ファンキーコング
+GIOVANNI
+サカキ
+KRYSTAL
+クリスタル
+KUMATORA
+クマトラ
+LYN
+リン
+MARCO
+マルコ
+MAYA
+マヤ
+MEGAMAN EXE
+ロックマン エグゼ
+PEPPY
+ペッピー
+PEPSIMAN
+ペプシマン
+QUOTE
+クォート
+SARIA
+サリア
+SLIPPY
+スリッピー
+STEVEN STONE
+ダイゴ
+TAKUYA
+タクヤ
+VIVIAN
+ビビアン
+WALLACE
+ミクリ
+WALLY
+ミツル
+YOUMU
+ヨウム
 Pokémon Trainer
 ポケモントレーナー
 Rival

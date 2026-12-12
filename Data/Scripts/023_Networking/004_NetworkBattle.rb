@@ -563,6 +563,10 @@ module NetworkBattle
   #-----------------------------------------------------------------------------
   # Challenger side: pick target → wait for accept → run battle
   #-----------------------------------------------------------------------------
+  # Outlaws (Plugins/Online Events/24 Outlaws): set around a request_battle to
+  # make it a bounty claim (the server checks it; the outlaw can't decline)
+  def self.bounty_claim=(value); @bounty_claim = value; end
+
   def self.request_battle(target_username = nil, size = 'single')
     unless NetworkAuth.logged_in?
       pbMessage(_INTL("You need to be connected online to battle."))
@@ -590,7 +594,8 @@ module NetworkBattle
       target_username: target_username,
       trainer_sprite:  $player.trainer_type.to_s,
       team:            _serialize_team($player.party),
-      size:            size
+      size:            size,
+      bounty:          @bounty_claim ? true : nil
     })
 
     # Wait for server ack
@@ -640,7 +645,8 @@ module NetworkBattle
   #-----------------------------------------------------------------------------
   def self._store_request(data)
     return if @battle_id
-    if _busy?
+    # (a forced fight, King of the Hill or a bounty claim, waits until we're free)
+    if _busy? && !data['forced']
       NetworkClient.send_msg({ action: 'battle_decline', battle_id: data['battle_id'], reason: 'busy' })
     else
       @pending_request = data
@@ -666,7 +672,10 @@ module NetworkBattle
   #-----------------------------------------------------------------------------
   def self._handle_incoming(req)
     is_double = req['size'] == 'double'
-    if req['forced']
+    if req['forced'] && req['bounty']
+      # Outlaws: a bounty claim, the outlaw cannot decline.
+      pbMessage(_INTL("{1} has come to collect the bounty on your head!\nYou can't run from this fight!", req['from']))
+    elsif req['forced']
       # King of the Hill title challenge — the reigning king cannot decline.
       pbMessage(_INTL("{1} challenges you for the King of the Hill title!\nYou must defend the crown!", req['from']))
     else

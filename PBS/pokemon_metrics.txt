@@ -6509,3 +6509,9 @@ FrontSprite = 0,4
 ShadowX = 0
 ShadowSize = 0
 #-------------------------------
+[BLOODDUSKNOIR]
+BackSprite = 0,-8
+FrontSprite = 0,4
+ShadowX = 0
+ShadowSize = 0
+#-------------------------------

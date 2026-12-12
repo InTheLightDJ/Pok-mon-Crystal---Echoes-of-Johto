@@ -4,14 +4,16 @@
 #
 # Catches like a Poké Ball (no catch-rate change). When it catches a Pokémon
 # that has a Shadow form, there's a GHOST_BALL_SHADOW_CHANCE % chance it turns
-# Shadow:
+# Shadow (the Super Ghost Ball, SUPERGHOSTBALL = 2 Ghost Balls in the Crafting
+# Box, always does it):
 #   - a Shadow look: Graphics/Pokemon/<SPECIES> SHADOW.png (the Scavenger
 #     Hunt's pictures; pkmn.event_look = "SHADOW", 08 Scavenger Hunt)
 #   - or a Shadow species: SHADOW<SPECIES> (SHADOWLUGIA)
 # Pictures: Graphics/Items/GHOSTBALL, Battle animations/ball_GHOSTBALL(_open),
-# UI/Summary/icon_ball_GHOSTBALL.
+# UI/Summary/icon_ball_GHOSTBALL (and the same with SUPERGHOSTBALL).
 #===============================================================================
-GHOST_BALL_SHADOW_CHANCE = 10   # %
+GHOST_BALL_SHADOW_CHANCE = 20   # % (1 in 5)
+GHOST_BALL_CHANCES = { GHOSTBALL: GHOST_BALL_SHADOW_CHANCE, SUPERGHOSTBALL: 100 }
 
 module GhostBall
   # :look, :species or nil
@@ -24,10 +26,11 @@ module GhostBall
   end
 end
 
-Battle::PokeBallEffects::OnCatch.add(:GHOSTBALL, proc { |ball, battle, pkmn|
+GHOST_BALL_CHANCES.each_key do |ball_id|
+Battle::PokeBallEffects::OnCatch.add(ball_id, proc { |ball, battle, pkmn|
   kind = GhostBall.shadow_kind(pkmn)
   next unless kind
-  next if rand(100) >= GHOST_BALL_SHADOW_CHANCE
+  next if rand(100) >= GHOST_BALL_CHANCES[ball_id]
   name = pkmn.name
   base = GameData::Species.get(pkmn.species).species
   if kind == :look
@@ -44,6 +47,7 @@ Battle::PokeBallEffects::OnCatch.add(:GHOSTBALL, proc { |ball, battle, pkmn|
       $player.pokedex.set_owned(shadow) rescue nil
     end
   end
-  battle.pbDisplay(_INTL("The Ghost Ball pulled out {1}'s shadow side!", name))
+  battle.pbDisplay(_INTL("The {1} pulled out {2}'s shadow side!", GameData::Item.get(ball_id).name, name))
   GhostBallLog.record(base) if defined?(GhostBallLog)   # the Shadow Log (21 Ghost Favors/005_ShadowLog.rb)
 })
+end

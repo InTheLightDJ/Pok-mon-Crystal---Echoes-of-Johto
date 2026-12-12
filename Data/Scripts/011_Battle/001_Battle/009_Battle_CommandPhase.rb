@@ -252,6 +252,12 @@ class Battle
           next
         when -3   # Quick Poké Ball Button
           ball = $bag.pockets[3][$player.lastPokeballIndex][0]
+          # the same checks as throwing from the Bag (no balls in this battle,
+          # boss-only balls, full PC...): the shortcut used to skip them all
+          qb_battler = @battlers[idxBattler]
+          next if !ball || !qb_battler
+          next if !ItemHandlers.triggerCanUseInBattle(ball, qb_battler.pokemon, qb_battler, -1,
+                                                      actioned.length == 1, self, @scene)
           if pbOpposingBattlerCount(idxBattler)==1# && ball > 0
               @scene.pbSelectBattler(-1)
               pbThrowPokeBall(idxBattler,ball)

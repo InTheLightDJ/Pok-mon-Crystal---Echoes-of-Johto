@@ -3,7 +3,8 @@
 # (ServerStuff handlers/records.js): each Pokémon Pinball table, Tower Defense's
 # highest round, the Rhythm Game's best score with its song, and the most
 # players ever online at once (with its date in place of a name), the best
-# Bug Catching Contest score and Lake of Rage Fishing catch. They never
+# Bug Catching Contest score and Lake of Rage Fishing catch, and the biggest
+# bounty an outlaw ever had (24 Outlaws). They never
 # reset, unlike the season / weekly / monthly boards. ROWS_PER_PAGE to a
 # page; Left / Right turn the pages.
 #
@@ -26,12 +27,14 @@ module HallOfRecords
     "tower_bt50"  => "Battle Tower - Battles Lv. 50",
     "tower_bt100" => "Battle Tower - Battles Lv. 100",
     "tower_cards" => "Battle Tower - Card Duels",
-    "tower_triad" => "Battle Tower - Triple Triad"
+    "tower_triad" => "Battle Tower - Triple Triad",
+    "bounty"      => "Highest Bounty"
   }
   ROWS_PER_PAGE = 6
   ROUND_KEYS = ["td"]   # the score is a round reached, not points
   DATE_KEYS  = ["online"]   # the name is a date (YYYY-MM-DD) and the score a number of players
   WEIGHT_KEYS = ["fishing"] # the score is a total weight (lbs.)
+  MONEY_KEYS = ["bounty"]   # the score is money ($)
   TOWER_KEYS = ["tower_bt50", "tower_bt100", "tower_cards", "tower_triad"]   # wins in a row (21 doors a floor)
   WHITE  = Color.new(248, 248, 248)
   GREY   = Color.new(180, 180, 200)
@@ -125,10 +128,11 @@ module HallOfRecords
       end
       score = if ROUND_KEYS.include?(key) then _INTL("Round {1}", r["score"])
               elsif DATE_KEYS.include?(key) then _INTL("{1} players", r["score"])
+              elsif MONEY_KEYS.include?(key) then "$" + r["score"].to_i.to_s_formatted
               elsif WEIGHT_KEYS.include?(key) then _INTL("{1} lbs.", r["score"].to_i.to_s_formatted)
               elsif TOWER_KEYS.include?(key)
-                w = r["score"].to_i
-                _INTL("{1} wins (Floor {2}, Door {3})", w, ((w - 1) / 21) + 1, ((w - 1) % 21) + 1)
+                wins = r["score"].to_i
+                _INTL("{1} wins (Floor {2}, Door {3})", wins, ((wins - 1) / 21) + 1, ((wins - 1) % 21) + 1)
               else r["score"].to_i.to_s_formatted
               end
       name = DATE_KEYS.include?(key) ? date_text(r["name"]) : r["name"].to_s

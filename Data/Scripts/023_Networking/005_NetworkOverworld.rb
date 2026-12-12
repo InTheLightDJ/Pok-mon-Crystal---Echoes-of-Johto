@@ -258,6 +258,27 @@ module NetworkOverworld
     key ? @peers[key][':char_obj'] : nil
   end
 
+  # [username, :player | :follower, character] standing on a tile (nil = none,
+  # or other players are hidden). A thrown ball stops there (Outlaws:
+  # Plugins/Online Events/24 Outlaws/002_Throws.rb).
+  def self.peer_at(x, y)
+    return nil if $PokemonSystem.show_online_players != 0
+    @peers.each do |username, data|
+      next if username.to_s == NetworkAuth.username.to_s
+      char = data[':char_obj']
+      return [username, :player, char] if char && char.x == x && char.y == y
+      foll = data[':foll_obj']
+      return [username, :follower, foll] if foll && foll.x == x && foll.y == y && foll.opacity > 0
+    end
+    nil
+  end
+
+  # the role their name tag was last drawn with ('outlaw' / 'outlaw:<bounty>' = Steal on)
+  def self.peer_role(username)
+    key = @peers.keys.find { |u| u.to_s.casecmp?(username.to_s) }
+    key ? @peers[key]['role'] : nil
+  end
+
   # -------------------------------------------------------------------------
   # Called from on_frame_update every frame.
   # -------------------------------------------------------------------------
@@ -449,6 +470,10 @@ module NetworkOverworld
       end
     end
     if peer[':foll_obj']
+      # a different Pokémon following now (swapped, or theirs was stolen)
+      if data['follower_name'] && data['follower_name'].to_s != peer[':foll_obj'].character_name
+        peer[':foll_obj'].update_appearance(data['follower_name'], data['follower_hue'] || 0)
+      end
       # no follower sync and they only turned: a follower stays where it is
       # (it doesn't swing round behind them)
       turned_only = !@follower_sync && [data['x'], data['y']] == old_spot
@@ -566,17 +591,23 @@ module NetworkOverworld
                  when 'mod'    then Color.new(255, 105, 180, 255)
                  when 'king'   then Color.new(255, 215, 0, 255)
                  when 'tag_it' then Color.new(255, 60, 60, 255)
+                 when /\Aoutlaw/ then Color.new(235, 30, 30, 255)   # Steal on (Outlaws)
                  else               Color.new(255, 255, 255, 255)
                  end
+    # Outlaws: 'outlaw:<bounty>' shows the bounty after the name
+    label = username.to_s
+    if role.to_s =~ /\Aoutlaw:(\d+)\z/ && $1.to_i > 0
+      label = "#{label} $#{$1.to_i.to_s_formatted}"
+    end
     font_size = 16
     padding   = 4
-    bmp       = Bitmap.new(username.length * (font_size / 2 + 2) + padding * 2, font_size + padding)
+    bmp       = Bitmap.new(label.length * (font_size / 2 + 2) + padding * 2, font_size + padding)
     bmp.font.size    = font_size
     bmp.font.bold    = false
     bmp.font.color   = Color.new(0, 0, 0, 200)
-    bmp.draw_text(1, 1, bmp.width, font_size, username, 1)
+    bmp.draw_text(1, 1, bmp.width, font_size, label, 1)
     bmp.font.color   = text_color
-    bmp.draw_text(0, 0, bmp.width, font_size, username, 1)
+    bmp.draw_text(0, 0, bmp.width, font_size, label, 1)
     sprite         = Sprite.new(viewport)
     sprite.bitmap  = bmp
     sprite.ox      = bmp.width / 2

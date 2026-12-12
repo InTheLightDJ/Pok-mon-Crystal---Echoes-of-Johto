@@ -2848,7 +2848,7 @@ BattleBGM = sactuaray
 VictoryBGM = Victory Fanfare
 #-------------------------------
 [POKEMONTRAINER_331]
-Name = STEVEN STONE
+Name = BOUNTY HUNTER STEVEN
 Gender = Male
 BaseMoney = 60
 BattleBGM = sactuaray
@@ -2869,7 +2869,7 @@ BattleBGM = sactuaray
 VictoryBGM = Victory Fanfare
 #-------------------------------
 [POKEMONTRAINER_334]
-Name = WALLACE
+Name = BOUNTY HUNTER WALLACE
 Gender = Male
 BaseMoney = 60
 BattleBGM = sactuaray
