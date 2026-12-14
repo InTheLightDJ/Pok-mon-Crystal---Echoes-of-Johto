@@ -219,7 +219,7 @@ module Outlaw
       return unless Input.trigger?(Input::USE)
       return if defined?(OutlawJail) && OutlawJail.active?
       _map, x, y = pbFacingTile($game_player.direction, $game_player)
-      return if $game_map.events.values.any? { |e| e.x == x && e.y == y && !e.erased? rescue false }
+      return if $game_map.events.values.any? { |e| e.x == x && e.y == y && !e.instance_variable_get(:@erased) }
       pt = OutlawThrow.peer_at(x, y)
       return unless pt && pt.kind == :player
       amount = OutlawThrow.peer_bounty(pt.username)

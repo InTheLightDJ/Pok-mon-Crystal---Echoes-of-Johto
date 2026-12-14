@@ -4390,44 +4390,44 @@ For some reason the trade didnt work perhaps you tried using an egg?
 Por alguna razón el intercambio no ha funcionado. ¿Quizá intentaste usar un huevo?
 \sign[ui_sign]House of Friendship!
 \sign[ui_sign]¡Casa de la Amistad!
-\sign[ui_sign]Card Gym!
-\sign[ui_sign]¡Gimnasio de Cartas!
 What do you want?
 ¿Qué quieres?
-\sign[ui_sign]Beauty Contest!
-\sign[ui_sign]¡Concurso de Belleza!
+\sign[ui_sign]Card Gym!
+\sign[ui_sign]¡Gimnasio de Cartas!
 \sign[ui_sign]Underground Basement!
 \sign[ui_sign]¡Sótano subterráneo!
-\sign[ui_sign]Bike Shop
-\sign[ui_sign]Tienda de Bicis
+\sign[ui_sign]Beauty Contest!
+\sign[ui_sign]¡Concurso de Belleza!
+A ship sails between Vermilion and Olivine. I took it once.
+Hay un barco que navega entre Ciudad Carmín y Ciudad Olivo. Lo cogí una vez.
+Seasick the whole time. Loved it.
+Mareado todo el viaje. Me encantó.
 Is your game broken? Well I have just the cure!
 ¿Tu juego está roto? ¡Pues tengo justo lo que necesitas!
+\sign[ui_sign]Bike Shop
+\sign[ui_sign]Tienda de Bicis
 I was in kanto now im here?
 ¿Estaba en Kanto y ahora estoy aquí?
 (she faded from this world passing through you as she did)
 (se desvaneció de este mundo atravesándote al hacerlo)
+Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
+La emisora 13.5 de la radio da las noticias de actualización. Mi nieto la escucha como si fuera deporte.
 \sign[ui_sign]GOLDENROD CITY!
 \sign[ui_sign]¡CIUDAD TRIGAL!
 \sign[ui_sign]A little bit of gold and a whole lot of.. pokemon!
 \sign[ui_sign]¡Un poquito de oro y muchísimos... pokémon!
 \sign[ui_sign]Train Station!
 \sign[ui_sign]¡Estación de tren!
-\sign[ui_sign]GOLDENROD CITY GYM!
-\sign[ui_sign]¡GIMNASIO DE CIUDAD TRIGAL!
-I hear theres a secret tunnel somewhere full of unown of really high levels!
-¡He oído que en algún sitio hay un túnel secreto lleno de Unown de nivel altísimo!
-\sign[ui_sign]Radio Tower!
-\sign[ui_sign]¡Torre Radio!
-\sign[ui_sign]Game Corner!
-\sign[ui_sign]¡Casino!
-A ship sails between Vermilion and Olivine. I took it once.
-Hay un barco que navega entre Ciudad Carmín y Ciudad Olivo. Lo cogí una vez.
-Seasick the whole time. Loved it.
-Mareado todo el viaje. Me encantó.
-Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
-La emisora 13.5 de la radio da las noticias de actualización. Mi nieto la escucha como si fuera deporte.
 Whitney's Miltank has made grown trainers cry. I'm a grown trainer.
 El Miltank de Blanca ha hecho llorar a entrenadores adultos. Yo soy un entrenador adulto.
+\sign[ui_sign]GOLDENROD CITY GYM!
+\sign[ui_sign]¡GIMNASIO DE CIUDAD TRIGAL!
+\sign[ui_sign]Radio Tower!
+\sign[ui_sign]¡Torre Radio!
+I hear theres a secret tunnel somewhere full of unown of really high levels!
+¡He oído que en algún sitio hay un túnel secreto lleno de Unown de nivel altísimo!
+\sign[ui_sign]Game Corner!
+\sign[ui_sign]¡Casino!
 trade
 intercambiar
 No
@@ -7566,14 +7566,14 @@ No
 [Map229]
 Yeah the trains broke!
 ¡Sí, el tren se ha roto!
+You cannot ride the train with a bounty!
+¡No puedes subir al tren con una recompensa por tu cabeza!
 Ride the train?
 ¿Subir al tren?
 OK. Right this way, please.
 Bien. Por aquí, por favor.
 Okay, as a Magical Ticket Inspector, I will wait.
 Vale, como Revisor Mágico, esperaré.
-You cannot ride the train with a bounty!
-¡No puedes subir al tren con una recompensa por tu cabeza!
 We have arrived in JOHTO REGION.
 Hemos llegado a la REGIÓN DE JOHTO.
 We hope to see you again.
@@ -7586,14 +7586,14 @@ NO
 [Map230]
 Yeah the trains broke!
 ¡Sí, el tren se ha roto!
+You cannot ride the train with a bounty!
+¡No puedes subir al tren con una recompensa por tu cabeza!
 Ride the train?
 ¿Subir al tren?
 OK. Right this way, please.
 Bien. Por aquí, por favor.
 Okay, as a Magical Ticket Inspector, I will wait.
 Vale, como Revisor Mágico, esperaré.
-You cannot ride the train with a bounty!
-¡No puedes subir al tren con una recompensa por tu cabeza!
 We have arrived in KANTO REGION.
 Hemos llegado a la REGIÓN DE KANTO.
 We hope to see you again.

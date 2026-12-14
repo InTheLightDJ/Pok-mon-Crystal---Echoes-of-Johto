@@ -170,6 +170,9 @@ class Battle::NetworkPvP < Battle
       # top-of-file BATTLER INDEXING note): XOR 1 flips side while keeping
       # column, so 0<->1 and 2<->3 both resolve to the correct battler.
       @choices[idxBattler][3] = raw >= 0 ? (raw ^ 1) : raw
+      # they Mega Evolved this turn: so does their Pokémon here (it never did:
+      # the other screen's Pokémon kept its old stats and speed)
+      _net_register_opp_mega(idxBattler) if move_data['mega']
     when 'switch'
       pbRegisterSwitch(idxBattler, move_data['party_slot'].to_i)
     when 'run'
@@ -177,6 +180,19 @@ class Battle::NetworkPvP < Battle
     # 'forced' means the opponent is locked into a multi-turn move;
     # @choices[idxBattler] already holds the forced action from a prior turn.
     end
+  end
+
+  # The opponent's Mega Evolution, as their screen chose it. Their side has no
+  # Mega Ring here (an online opponent carries no trainer items), so the ring
+  # check of pbCanMegaEvolve? is skipped; the rest still holds (once a battle).
+  def _net_register_opp_mega(idxBattler)
+    b = @battlers[idxBattler]
+    return if !b || !b.hasMega? || b.mega? || b.wild?
+    side  = b.idxOwnSide
+    owner = pbGetOwnerIndexFromBattlerIndex(idxBattler)
+    return unless @megaEvolution[side][owner] == -1
+    pbRegisterMegaEvolution(idxBattler)
+    NetworkBattleLog.note("Opponent Mega Evolves #{b.name}") rescue nil
   end
 
   #-----------------------------------------------------------------------------
@@ -431,7 +447,8 @@ class Battle::NetworkPvP < Battle
     moves = (0...@battlers.length).select { |i| pbOwnedByPlayer?(i) }.map do |i|
       c = @choices[i]
       data = case c[0]
-      when :UseMove   then { 'action' => 'fight',  'move_index'  => c[1], 'target_index' => c[3] }
+      when :UseMove   then { 'action' => 'fight',  'move_index'  => c[1], 'target_index' => c[3],
+                             'mega' => pbRegisteredMegaEvolution?(i) }
       when :SwitchOut then { 'action' => 'switch', 'party_slot'  => c[1] }
       when :Run       then { 'action' => 'run' }
       else                 { 'action' => 'forced' }
@@ -566,6 +583,7 @@ module NetworkBattle
   # Outlaws (Plugins/Online Events/24 Outlaws): set around a request_battle to
   # make it a bounty claim (the server checks it; the outlaw can't decline)
   def self.bounty_claim=(value); @bounty_claim = value; end
+  def self.bounty_claim?; !!@bounty_claim; end
 
   def self.request_battle(target_username = nil, size = 'single')
     unless NetworkAuth.logged_in?

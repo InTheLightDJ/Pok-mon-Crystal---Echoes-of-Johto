@@ -155,6 +155,10 @@ module NetworkTrade
       'nickname'  => pkmn.nicknamed? ? pkmn.name : nil,
       'gender'    => pkmn.gender,
       'nature'    => pkmn.nature_id.to_s,
+      # a mint's nature (the one the stats use) and Bottle Cap training: without
+      # them the other screen's copy had ~10% less in a stat (PvP damage drift)
+      'nature_stats' => pkmn.nature_for_stats_id ? pkmn.nature_for_stats_id.to_s : nil,
+      'iv_maxed'  => (pkmn.ivMaxed || {}).select { |_s, v| v }.keys.map(&:to_s),
       'ability'   => pkmn.ability_id.to_s,
       'item'      => pkmn.item_id ? pkmn.item_id.to_s : nil,
       'moves'     => moves,
@@ -237,6 +241,13 @@ module NetworkTrade
     }.each do |key, stat|
       pkmn.iv[stat] = data['ivs'][key].to_i if data['ivs']
       pkmn.ev[stat] = data['evs'][key].to_i if data['evs']
+    end
+    if data['nature_stats']
+      ns = data['nature_stats'].to_sym
+      pkmn.nature_for_stats = ns if GameData::Nature.exists?(ns)
+    end
+    (data['iv_maxed'] || []).each do |s|
+      pkmn.ivMaxed[s.to_sym] = true if GameData::Stat.exists?(s.to_sym)
     end
 
     if data['contest']

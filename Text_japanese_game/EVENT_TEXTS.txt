@@ -4390,44 +4390,44 @@ For some reason the trade didnt work perhaps you tried using an egg?
 なんでか こうかんが うまく いかへんかった。 タマゴを つかおうと したんちゃう?
 \sign[ui_sign]House of Friendship!
 \sign[ui_sign]なかよしハウス!
-\sign[ui_sign]Card Gym!
-\sign[ui_sign]カードジム!
 What do you want?
 なにか よう?
-\sign[ui_sign]Beauty Contest!
-\sign[ui_sign]うつくしさコンテスト!
+\sign[ui_sign]Card Gym!
+\sign[ui_sign]カードジム!
 \sign[ui_sign]Underground Basement!
 \sign[ui_sign]ちかつうろ!
-\sign[ui_sign]Bike Shop
-\sign[ui_sign]じてんしゃや
+\sign[ui_sign]Beauty Contest!
+\sign[ui_sign]うつくしさコンテスト!
+A ship sails between Vermilion and Olivine. I took it once.
+クチバと アサギの あいだを ふねが はしってる。 いちど のったことが ある。
+Seasick the whole time. Loved it.
+ずっと ふなよい。 さいこう だった。
 Is your game broken? Well I have just the cure!
 ゲームが こわれた? いい なおしかたが あるよ!
+\sign[ui_sign]Bike Shop
+\sign[ui_sign]じてんしゃや
 I was in kanto now im here?
 カントーに いたのに なんで ここに?
 (she faded from this world passing through you as she did)
 (かのじょは きみを すりぬけて この せかいから きえていった)
+Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
+ラジオの 13.5ばんで アップデートの ニュースを やってる。 まごが スポーツちゅうけい みたいに きいてる。
 \sign[ui_sign]GOLDENROD CITY!
 \sign[ui_sign]コガネシティ!
 \sign[ui_sign]A little bit of gold and a whole lot of.. pokemon!
 \sign[ui_sign]きんいろ すこしと… ポケモン いっぱい!
 \sign[ui_sign]Train Station!
 \sign[ui_sign]リニアえき!
-\sign[ui_sign]GOLDENROD CITY GYM!
-\sign[ui_sign]コガネシティ ポケモンジム!
-I hear theres a secret tunnel somewhere full of unown of really high levels!
-レベルの すごく たかい アンノーンが いっぱいの ひみつの トンネルが どこかに あるって きいたよ!
-\sign[ui_sign]Radio Tower!
-\sign[ui_sign]ラジオとう!
-\sign[ui_sign]Game Corner!
-\sign[ui_sign]ゲームコーナー!
-A ship sails between Vermilion and Olivine. I took it once.
-クチバと アサギの あいだを ふねが はしってる。 いちど のったことが ある。
-Seasick the whole time. Loved it.
-ずっと ふなよい。 さいこう だった。
-Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
-ラジオの 13.5ばんで アップデートの ニュースを やってる。 まごが スポーツちゅうけい みたいに きいてる。
 Whitney's Miltank has made grown trainers cry. I'm a grown trainer.
 アカネの ミルタンクは おとなの トレーナーを なかせてきた。 わたしも おとなの トレーナー です。
+\sign[ui_sign]GOLDENROD CITY GYM!
+\sign[ui_sign]コガネシティ ポケモンジム!
+\sign[ui_sign]Radio Tower!
+\sign[ui_sign]ラジオとう!
+I hear theres a secret tunnel somewhere full of unown of really high levels!
+レベルの すごく たかい アンノーンが いっぱいの ひみつの トンネルが どこかに あるって きいたよ!
+\sign[ui_sign]Game Corner!
+\sign[ui_sign]ゲームコーナー!
 trade
 こうかん
 No
@@ -7566,14 +7566,14 @@ No
 [Map229]
 Yeah the trains broke!
 そう リニアが こわれたんだ!
+You cannot ride the train with a bounty!
+しょうきんくびは でんしゃに のれないよ!
 Ride the train?
 リニアに のる?
 OK. Right this way, please.
 はい。 こちらへ どうぞ。
 Okay, as a Magical Ticket Inspector, I will wait.
 わかりました。 まほうの けんさつがかりとして おまちします。
-You cannot ride the train with a bounty!
-しょうきんくびは でんしゃに のれないよ!
 We have arrived in JOHTO REGION.
 ジョウトちほうに とうちゃく しました。
 We hope to see you again.
@@ -7586,14 +7586,14 @@ NO
 [Map230]
 Yeah the trains broke!
 そう リニアが こわれたんだ!
+You cannot ride the train with a bounty!
+しょうきんくびは でんしゃに のれないよ!
 Ride the train?
 リニアに のる?
 OK. Right this way, please.
 はい。 こちらへ どうぞ。
 Okay, as a Magical Ticket Inspector, I will wait.
 わかりました。 まほうの けんさつがかりとして おまちします。
-You cannot ride the train with a bounty!
-しょうきんくびは でんしゃに のれないよ!
 We have arrived in KANTO REGION.
 カントーちほうに とうちゃく しました。
 We hope to see you again.

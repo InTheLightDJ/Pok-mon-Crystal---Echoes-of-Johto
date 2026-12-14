@@ -5116,6 +5116,8 @@ Deposit
 Déposer
 Weather
 Météo
+Here you go!
+Tiens !
 \GYou don't have enough money.
 \GTu n'as pas assez d'argent.
 Hello! I'm Kurt!
@@ -11410,6 +11412,268 @@ Un vivant qui nous rend visite ? Reviens demain. Nous serons encore là.
 ...Pour toujours ?
 Forever.
 Pour toujours.
+I raced Rapidash on the long road east. Fastest in the valley.
+Je faisais courir des Galopa sur la longue route de l'est. Le plus rapide de la vallée.
+Did you ever lose?
+Tu as déjà perdu ?
+Once. To a Dodrio. Three heads cheat.
+Une fois. Contre un Dodrio. Trois têtes, c'est de la triche.
+We rode Beedrill over the orchards in spring.
+Au printemps, on survolait les vergers à dos de Dardargnan.
+Beedrill?! Didn't they sting?
+Des Dardargnan ?! Ils ne piquaient pas ?
+Only the ones who fell off.
+Seulement ceux qui tombaient.
+I was at the starting line when the ground split. My Ponyta ran. I hope it kept running.
+J'étais sur la ligne de départ quand le sol s'est fendu. Mon Ponyta a couru. J'espère qu'il a continué.
+Every summer we held the Great Race. Rapidash, Dodrio, Arcanine, all down Main Street.
+Chaque été, on faisait la Grande Course. Galopa, Dodrio, Arcanin, tout le long de la Grand-Rue.
+Who won the last one?
+Qui a gagné la dernière ?
+Nobody. It never finished.
+Personne. Elle ne s'est jamais terminée.
+I was the lantern maker. Three hundred lanterns that last night.
+J'étais le fabricant de lanternes. Trois cents lanternes, cette dernière nuit.
+All for the festival?
+Tous pour la fête ?
+All for the sky. It took them anyway.
+Toutes pour le ciel. Il les a prises quand même.
+My shop sold Apricorn charms. Two for a copper.
+Ma boutique vendait des porte-bonheur en Noigrume. Deux pour un sou.
+What did they do?
+Ils servaient à quoi ?
+Nothing. People just liked them.
+Rien. Les gens les aimaient bien, c'est tout.
+I was the town's Beedrill keeper. Forty hives on the hill.
+J'étais le gardien des Dardargnan de la ville. Quarante ruches sur la colline.
+What happened to them?
+Qu'est-ce qui leur est arrivé ?
+They flew before we knew. They always knew first.
+Ils se sont envolés avant qu'on sache. Ils savaient toujours avant nous.
+I was asleep when it happened. I'm still a little annoyed about that.
+Je dormais quand c'est arrivé. Ça m'agace encore un peu.
+We had a Lapras ferry across the lake. A whole family of them.
+On avait un ferry de Lokhlass pour traverser le lac. Toute une famille.
+Where's the lake now?
+Où est le lac, maintenant ?
+Under your feet, dear.
+Sous tes pieds, mon petit.
+I was in the bathhouse. Worst possible night to be in the bathhouse.
+J'étais aux bains. La pire nuit possible pour être aux bains.
+...I'm so sorry.
+...Je suis désolé.
+Don't be. The water was warm.
+Ne le sois pas. L'eau était chaude.
+Have you ever ridden a Dodrio? Each head wants to go a different way.
+Tu as déjà monté un Dodrio ? Chaque tête veut aller ailleurs.
+Sounds hard!
+Ça a l'air dur !
+We had races just to see who'd stay on.
+On faisait des courses juste pour voir qui restait dessus.
+I was the drummer for the festival. I hit the first beat. The ground hit the second.
+J'étais le tambour de la fête. J'ai frappé le premier coup. Le sol a frappé le deuxième.
+My Mareep's wool kept the whole street warm in winter.
+La laine de mon Wattouat gardait toute la rue au chaud en hiver.
+Was it soft?
+Elle était douce ?
+And sparky. Very sparky.
+Et électrique. Très électrique.
+I sold roasted Oran berries by the fountain. Best stall in town.
+Je vendais des Baies Oran grillées près de la fontaine. Le meilleur stand de la ville.
+Do you miss it?
+Ça te manque ?
+I miss the smell.
+Ce qui me manque, c'est l'odeur.
+Skarmory jousting. Two riders, two birds, one very long stick.
+Joutes en Airmure. Deux cavaliers, deux oiseaux, un très long bâton.
+That sounds dangerous!
+Ça a l'air dangereux !
+That was the fun part.
+C'était ça, le plus drôle.
+I was up on the bell tower when the sky tore open. I saw everything.
+J'étais en haut du clocher quand le ciel s'est déchiré. J'ai tout vu.
+What did you see?
+Qu'est-ce que tu as vu ?
+...Colors that don't have names.
+...Des couleurs qui n'ont pas de nom.
+We taught Smeargle to paint the walls for the festival.
+On a appris aux Queulorior à peindre les murs pour la fête.
+Is any of it left?
+Il en reste quelque chose ?
+A paw print. By the well. Look.
+Une empreinte de patte. Près du puits. Regarde.
+I was proposing that night. Ring in my hand. She never got to say yes.
+Je faisais ma demande ce soir-là. La bague à la main. Elle n'a jamais pu dire oui.
+...Do you think she would have?
+...Tu crois qu'elle aurait dit oui ?
+She says yes every night now.
+Maintenant, elle dit oui chaque nuit.
+We raced Magikarp in the canal. It's harder than it sounds.
+On faisait des courses de Magicarpe dans le canal. C'est plus dur qu'il n'y paraît.
+How do you race a Magikarp?
+Comment on fait courir un Magicarpe ?
+You don't. You wait. And cheer.
+On ne fait pas la course. On attend. Et on encourage.
+I was the night watch. I saw the first crack in the ground and thought it was a Diglett.
+J'étais de garde la nuit. J'ai vu la première fissure dans le sol et j'ai cru que c'était un Taupiqueur.
+It wasn't?
+Ce n'en était pas un ?
+It wasn't.
+Ce n'en était pas un.
+The children rode Stantler through the snow. The antlers made them dizzy.
+Les enfants montaient des Cerfrousse dans la neige. Les bois leur faisaient tourner la tête.
+Dizzy how?
+Comment ça, la tête qui tourne ?
+Stantler magic. They laughed for hours.
+La magie des Cerfrousse. Ils riaient pendant des heures.
+My Pidgeot carried letters to the next valley. Two days there, two days back.
+Mon Roucarnage portait des lettres jusqu'à la vallée voisine. Deux jours à l'aller, deux au retour.
+Did the last letter get there?
+La dernière lettre est arrivée ?
+I like to think so.
+J'aime à le croire.
+Ever played Voltorb toss? Don't. Learn from me.
+Tu as déjà joué au lancer de Voltorbe ? Ne le fais pas. Écoute-moi.
+...Is that how you...?
+...C'est comme ça que tu... ?
+No! But it's how I lost my eyebrows.
+Non ! Mais c'est comme ça que j'ai perdu mes sourcils.
+I was baking bread for the morning. The morning never came.
+Je faisais du pain pour le matin. Le matin n'est jamais venu.
+Every autumn the Ninetales of the hills came down to warm the town.
+Chaque automne, les Feunard des collines descendaient réchauffer la ville.
+Wild ones?
+Des sauvages ?
+We left them bowls of milk. They left us warm nights.
+On leur laissait des bols de lait. Ils nous laissaient des nuits chaudes.
+Our blacksmith shod Rapidash. Hooves of fire, shoes of iron.
+Notre forgeron ferrait des Galopa. Des sabots de feu, des fers de fer.
+Wouldn't the iron melt?
+Le fer ne fondait pas ?
+That's why he was so busy.
+C'est pour ça qu'il était si occupé.
+I was the town's Chansey nurse. I healed everyone that night that I could reach.
+J'étais l'infirmière Leveinard de la ville. Cette nuit-là, j'ai soigné tous ceux que je pouvais atteindre.
+That's brave.
+C'est courageux.
+It wasn't enough.
+Ça n'a pas suffi.
+Tauros rodeo every harvest! Eight seconds, that was the record.
+Rodéo de Tauros à chaque récolte ! Huit secondes, c'était le record.
+Whose record?
+Le record de qui ?
+Mine. I've had a long time to brag about it.
+Le mien. J'ai eu longtemps pour m'en vanter.
+Over there was the Butterfree garden. A thousand wings at sunrise.
+Là-bas, il y avait le jardin des Papilusion. Mille ailes au lever du soleil.
+It's just rubble now.
+Ce ne sont plus que des gravats.
+Look with your heart, dear.
+Regarde avec ton coeur, mon petit.
+We had a festival the night it all ended. Of course we did. We always had a festival.
+On avait une fête le soir où tout s'est fini. Évidemment. On avait toujours une fête.
+I was the town fool. Juggled Exeggcute for the crowds.
+J'étais le bouffon de la ville. Je jonglais avec des Noeunoeuf devant la foule.
+Did they like it?
+Ça leur plaisait ?
+The crowd did. The Exeggcute did not.
+Le public, oui. Les Noeunoeuf, non.
+I was in the orchard picking Apricorns for the Ball maker. My basket was almost full.
+J'étais au verger à cueillir des Noigrumes pour le fabricant de Balls. Mon panier était presque plein.
+Kites! We flew kites with Hoothoot on the strings. Nobody could see them at night but we cheered anyway.
+Des cerfs-volants ! On les faisait voler avec des Hoothoot sur les ficelles. La nuit, personne ne les voyait, mais on applaudissait quand même.
+I was at the edge of town, walking home. Ten more steps and I'd have been out.
+J'étais au bord de la ville, je rentrais chez moi. Dix pas de plus et j'étais sorti.
+Only ten?
+Seulement dix ?
+I count them every night.
+Je les compte chaque nuit.
+We raced Swinub across the frozen pond. They never steered. Ever.
+On faisait courir des Marcacrin sur la mare gelée. Ils ne tournaient jamais. Jamais.
+So who won?
+Alors, qui a gagné ?
+The pond.
+La mare.
+My Machoke built half the houses on this street. Strong arms, gentle heart.
+Mon Machopeur a construit la moitié des maisons de cette rue. Des bras forts, un coeur tendre.
+Is it still here?
+Il est encore là ?
+Somewhere. Building something.
+Quelque part. À construire quelque chose.
+I was singing on the fountain steps. The fountain sang the last note for me.
+Je chantais sur les marches de la fontaine. La fontaine a chanté la dernière note pour moi.
+Ever heard Jigglypuff choirs? Fifty of them. The whole crowd fell asleep, every concert.
+Tu as déjà entendu une chorale de Rondoudou ? Cinquante. Tout le public s'endormait, à chaque concert.
+That doesn't sound like a good concert.
+Ça n'a pas l'air d'être un bon concert.
+Best naps of my life.
+Les meilleures siestes de ma vie.
+I was a Pokémon racer. Ponyta, then Rapidash. Never lost on the hill.
+J'étais coureur Pokémon. Ponyta, puis Galopa. Jamais perdu sur la colline.
+The hill?
+La colline ?
+Was a hill. Before.
+C'était une colline. Avant.
+Our elders told us not to dig past the old stones.
+Nos anciens nous disaient de ne pas creuser au-delà des vieilles pierres.
+Did anyone dig?
+Quelqu'un a creusé ?
+...Nobody ever listens to elders.
+...Personne n'écoute jamais les anciens.
+I ran the Ponyta stables. Thirty of them. I let every one loose that night.
+Je tenais les écuries de Ponyta. Trente. Cette nuit-là, je les ai tous lâchés.
+Did they get out?
+Ils sont sortis ?
+Every single one. I watched them go.
+Tous, jusqu'au dernier. Je les ai regardés partir.
+On festival nights we put out a bowl for the Ghost-types of the old hill.
+Les soirs de fête, on laissait un bol pour les Pokémon Spectre de la vieille colline.
+And now you're the ghosts.
+Et maintenant, les fantômes, c'est vous.
+Funny how that works.
+C'est drôle, la vie.
+Beedrill racing was my sport. Hold on tight and don't look at the stinger.
+Les courses de Dardargnan, c'était mon sport. Tiens-toi bien et ne regarde pas le dard.
+Did you win much?
+Tu gagnais souvent ?
+I won a lot of bandages.
+J'ai gagné beaucoup de pansements.
+I was the town's Unown scribe. Copied their letters onto every door.
+J'étais le scribe Zarbi de la ville. Je recopiais leurs lettres sur chaque porte.
+What did they say?
+Qu'ont-ils dit ?
+'Welcome.' Every door said welcome.
+« Bienvenue. » Chaque porte disait bienvenue.
+My grandmother said the land was older than the sky. I thought she was teasing.
+Ma grand-mère disait que la terre était plus vieille que le ciel. Je croyais qu'elle plaisantait.
+I was at the dance hall. We'd just started the last song.
+J'étais à la salle de bal. On venait de commencer la dernière chanson.
+What song?
+Quelle chanson ?
+The one we're still dancing to.
+Celle sur laquelle on danse encore.
+The ground shook like a Snorlax rolling over. Then it shook like something else.
+Le sol a tremblé comme un Ronflex qui se retourne. Puis il a tremblé comme autre chose.
+We had a Lanturn lighthouse on the lake. It glowed all night so the boats could come home.
+On avait un phare Lanturn sur le lac. Il brillait toute la nuit pour que les bateaux rentrent.
+Did they come home?
+Ils sont rentrés ?
+They're all here now.
+Ils sont tous ici, maintenant.
+Cooking contests, every fall. My Charmeleon roasted. I seasoned. We never lost.
+Des concours de cuisine, chaque automne. Mon Reptincel faisait rôtir. J'assaisonnais. On n'a jamais perdu.
+What was your best dish?
+C'était quoi ton meilleur plat ?
+Fire-roasted Apricorn pie.
+Tarte aux Noigrumes rôtis au feu.
+I was a Pokémon racer's mechanic. Saddles, reins, horseshoes. I fixed it all.
+J'étais le mécano d'un coureur Pokémon. Selles, rênes, fers. Je réparais tout.
+Like Ghost Guy fixing doors?
+Comme Ghost Guy qui répare les portes ?
+He gets it from somewhere.
+Il tient ça de quelqu'un.
+I remember the last sunset. Orange, then red. Then a color I won't say.
+Je me souviens du dernier coucher de soleil. Orange, puis rouge. Puis une couleur que je ne dirai pas.
 Your Pokémon are doing just fine, dear!
 Tes Pokémon vont très bien, mon petit !
 Thanks for looking after them!
@@ -15472,8 +15736,6 @@ For YOU.
 Pour TOI.
 I asked my Pokémon if they want to battle you again.
 J'ai demandé à mes Pokémon s'ils voulaient t'affronter à nouveau.
-What did they say?
-Qu'ont-ils dit ?
 They turned around.
 Ils se sont retournés.
 The fog this week is so thick I battled a tree.
@@ -15662,6 +15924,86 @@ The Gengar?
 L'Ectoplasma ?
 The MACHINE, {1}. The machine winked.
 La MACHINE, {1}. La machine a fait un clin d'oeil.
+Hey, {1}. Rough day? You look like you could use a break.
+Hé, {1}. Journée difficile ? On dirait que tu as besoin d'une pause.
+Is it that obvious?
+Ça se voit tant que ça ?
+Only a little. Take it easy, okay?
+Juste un peu. Vas-y doucement, d'accord ?
+Sorry you're having a hard day. It'll pass. They always do.
+Désolé que ta journée soit difficile. Ça va passer. Ça passe toujours.
+Whatever's going on, {1}, you don't have to carry it all at once.
+Quoi qu'il se passe, {1}, tu n'as pas à tout porter d'un coup.
+...Thanks.
+...Merci.
+Here, sit for a second. The world can wait.
+Viens, assieds-toi une seconde. Le monde peut attendre.
+Just a second.
+Juste une seconde.
+Take two. I won't tell anyone.
+Prends-en deux. Je ne le dirai à personne.
+Bad days don't last, {1}. Good trainers do.
+Les mauvais jours ne durent pas, {1}. Les bons Dresseurs, si.
+You okay? You seem a little down today.
+Ça va ? Tu as l'air un peu à plat aujourd'hui.
+It's been a day.
+C'était une sacrée journée.
+Then I hope tomorrow is a better one.
+Alors j'espère que demain sera meilleur.
+My grandma used to say: when it rains, the berries grow sweeter.
+Ma grand-mère disait : quand il pleut, les Baies poussent plus sucrées.
+I like that.
+J'aime bien ça.
+Your Pokémon are looking at you like you're the best thing in the world.
+Tes Pokémon te regardent comme si tu étais ce qu'il y a de mieux au monde.
+...Yeah?
+...Ah oui ?
+Yeah. Because you are, to them.
+Oui. Parce que pour eux, tu l'es.
+Hey. Whatever happened today, I'm glad you're here.
+Hé. Quoi qu'il se soit passé aujourd'hui, je suis content que tu sois là.
+Go easy on yourself, {1}. You're doing better than you think.
+Ne sois pas trop dur avec toi, {1}. Tu t'en sors mieux que tu ne le crois.
+Want to hear something nice? Somebody out there is rooting for you.
+Tu veux entendre un truc sympa ? Quelqu'un, quelque part, croit en toi.
+Me, for one.
+Moi, déjà.
+If today was tough, a warm drink and a long nap can work wonders.
+Si la journée a été dure, une boisson chaude et une longue sieste font des miracles.
+Doctor's orders?
+Ordre du médecin ?
+Townsperson's orders.
+Ordre d'un voisin.
+Sorry today's been rough. Tomorrow's a fresh map.
+Désolé que la journée ait été dure. Demain, c'est une nouvelle carte.
+It's okay to have an off day. Even Legendaries take naps.
+C'est normal d'avoir un jour sans. Même les légendaires font la sieste.
+Ha. Thanks.
+Ha. Merci.
+Rough day, huh? Me too. Let's just watch the reels spin for a bit.
+Journée difficile, hein ? Moi aussi. Regardons juste les rouleaux tourner un moment.
+Sounds nice.
+Ça me va.
+Forget the coins today, {1}. Some days you just need the lights and the noise.
+Oublie les jetons aujourd'hui, {1}. Certains jours, on a juste besoin des lumières et du bruit.
+...Yeah.
+...Ouais.
+You look like you need a win. Not the coin kind. The day kind.
+Tu as l'air d'avoir besoin d'une victoire. Pas en jetons. Une victoire sur la journée.
+I really do.
+Grave.
+It's coming. I can feel it.
+Ça arrive. Je le sens.
+Here, the stool next to me's free. Bad days go better with company.
+Tiens, le tabouret à côté est libre. Les mauvais jours passent mieux à plusieurs.
+Thanks.
+Merci.
+Sorry you're having a hard day, {1}. Want to spin one together? For luck.
+Désolé que ta journée soit difficile, {1}. On lance une partie ensemble ? Pour la chance.
+Sure. For luck.
+D'accord. Pour la chance.
+Even when the machines are cold, this place is warm. Stay a while.
+Même quand les machines sont froides, cet endroit est chaleureux. Reste un peu.
 Merry Christmas, {1}! I carved you something special.
 Joyeux Noël, {1} ! Je t'ai sculpté quelque chose de spécial.
 A Poke Ball?
@@ -16616,6 +16958,4096 @@ Easy
 Facile
 Hard
 Difficile
+{d} days till Christmas! I've been counting since November.
+Plus que {d} jours avant Noël ! Je compte depuis novembre.
+Since November?!
+Depuis novembre ?!
+Is it just me, or is it getting colder every day?
+C'est moi, ou il fait plus froid chaque jour ?
+Christmas weather!
+Un temps de Noël !
+Got your Christmas list ready?
+Ta liste de Noël est prête ?
+Item one: a Lucky Egg. Item two: another Lucky Egg.
+Un : un Oeuf Chance. Deux : un autre Oeuf Chance.
+I bought a present for my Pokemon. Now it won't stop sniffing the box.
+J'ai acheté un cadeau à mon Pokémon. Maintenant, il n'arrête pas de renifler la boîte.
+Hide it better!
+Cache-le mieux !
+{d} days to go and I still haven't found wrapping paper.
+Plus que {d} jours et je n'ai toujours pas trouvé de papier cadeau.
+Try the Goldenrod Dept. Store!
+Essaie le Centre Commercial de Doublonville !
+I'm saving up for Christmas. No more Potions until the 25th.
+J'économise pour Noël. Pas de Potions avant le 25.
+That's... risky.
+C'est... risqué.
+My Snorlax already ate the Christmas cookies.
+Mon Ronflex a déjà mangé les biscuits de Noël.
+It's not even Christmas yet!
+Ce n'est même pas encore Noël !
+Tell that to Snorlax.
+Dis ça à Ronflex.
+Only {d} days left!
+Plus que {d} jours !
+Don't remind me. I have so much shopping to do.
+Ne m'en parle pas. J'ai tellement d'achats à faire.
+Have you seen the lights in Goldenrod? So pretty this year.
+Tu as vu les lumières de Doublonville ? Elles sont si jolies cette année.
+I'll go look tonight!
+J'irai voir ce soir !
+I'm knitting scarves for my whole team.
+Je tricote des écharpes pour toute mon équipe.
+Even the Onix?
+Même pour l'Onix ?
+...I'm going to need more yarn.
+...Il va me falloir plus de laine.
+My Pikachu keeps lighting up the tree. Literally.
+Mon Pikachu n'arrête pas d'allumer le sapin. Littéralement.
+Free Christmas lights!
+Des guirlandes lumineuses gratuites !
+I hung up a stocking for every Pokemon I own.
+J'ai accroché une chaussette pour chacun de mes Pokémon.
+How many is that?
+Ça en fait combien ?
+Forty-two.
+Quarante-deux.
+Do you think Delibird reads letters?
+Tu crois que Cadoizo lit les lettres ?
+Maybe! Write one.
+Peut-être ! Écris-en une.
+I already wrote six.
+J'en ai déjà écrit six.
+{d} days! I can almost smell the gingerbread.
+Plus que {d} jours ! Je sens presque le pain d'épices.
+Me too!
+Moi aussi !
+I'm wrapping a Poke Ball. It's hard to make it look like anything else.
+J'emballe une Poké Ball. Dur de la faire ressembler à autre chose.
+Just say it's a surprise.
+Dis que c'est une surprise.
+What are you getting your rival?
+Tu offres quoi à ton rival ?
+A participation ribbon.
+Un ruban de participation.
+Every year I say I'll shop early. Every year it's {d} days left.
+Chaque année je dis que j'achèterai tôt. Chaque année, il reste {d} jours.
+There's still time!
+Il est encore temps !
+My Swinub loves this weather. It's been rolling in the snow all day.
+Mon Marcacrin adore ce temps. Il se roule dans la neige depuis ce matin.
+I hear it might snow on Christmas this year.
+Il paraît qu'il pourrait neiger à Noël cette année.
+I hope so!
+J'espère !
+My Jynx is practicing carols.
+Mon Lippoutou répète des chants de Noël.
+...Loudly.
+...Fort.
+I made a gingerbread Pokemon Center!
+J'ai fait un Centre Pokémon en pain d'épices !
+Did you eat it?
+Tu l'as mangé ?
+Only the roof.
+Juste le toit.
+Is that mistletoe?
+C'est du gui ?
+No, it's a Hoppip. It just fell asleep up there.
+Non, c'est un Granivol. Il s'est endormi là-haut.
+I've been good all year. Mostly.
+J'ai été sage toute l'année. Presque.
+I may have skipped a few gyms.
+J'ai peut-être sauté quelques arènes.
+Only {d} more days of waiting!
+Plus que {d} jours à attendre !
+Hang in there!
+Tiens bon !
+I put a Christmas hat on my Cubone.
+J'ai mis un bonnet de Noël à mon Osselait.
+Over the skull?
+Par-dessus le crâne ?
+It's a very big hat.
+C'est un très grand bonnet.
+The Pokemart is selling candy canes now.
+La Boutique Pokémon vend des sucres d'orge maintenant.
+Do Pokemon like them?
+Les Pokémon aiment ça ?
+Mine likes the wrappers.
+Le mien aime les emballages.
+My Growlithe keeps tearing up the wrapping paper.
+Mon Caninos n'arrête pas de déchirer le papier cadeau.
+That's the fun part!
+C'est ça, le plus drôle !
+I'm making a Christmas card with my whole team on it.
+Je fais une carte de Noël avec toute mon équipe dessus.
+Did they sit still?
+Ils sont restés tranquilles ?
+Not even once.
+Pas une seule fois.
+What's the best Christmas Pokemon?
+C'est quoi, le meilleur Pokémon de Noël ?
+Delibird, of course.
+Cadoizo, bien sûr.
+Not Stantler?
+Pas Cerfrousse ?
+...Okay, both.
+...Bon, les deux.
+I saw a Stantler wearing bells today!
+J'ai vu un Cerfrousse avec des clochettes aujourd'hui !
+Was it pulling a sleigh?
+Il tirait un traîneau ?
+It was pulling my bike.
+Il tirait mon vélo.
+{d} days till Christmas and my tree is still in the box.
+Plus que {d} jours avant Noël et mon sapin est encore dans la boîte.
+Get to it!
+Au boulot !
+I'm baking cookies for the Nurse Joys this year.
+Cette année, je fais des biscuits pour les Infirmières Joëlle.
+My Vulpix keeps the house warm. Best winter ever.
+Mon Goupix garde la maison au chaud. Meilleur hiver de ma vie.
+Have you been naughty or nice this year?
+Tu as été sage ou vilain cette année ?
+Nice! ...Mostly.
+Sage ! ...Presque.
+I wrapped my Smeargle's present and it painted the box.
+J'ai emballé le cadeau de mon Queulorior et il a peint la boîte.
+Now it's art!
+Maintenant, c'est de l'art !
+My Christmas wish is a shiny. Any shiny.
+Mon voeu de Noël, c'est un shiny. N'importe lequel.
+I can't wait for Christmas morning!
+J'ai trop hâte d'être au matin de Noël !
+I tried to wrap my Ditto's present. It turned into the box.
+J'ai voulu emballer le cadeau de mon Métamorph. Il s'est transformé en boîte.
+...Which one is the present?
+...Et c'est lequel, le cadeau ?
+Every Christmas I give my Pokemon a day off.
+Chaque Noël, je donne congé à mes Pokémon.
+They give me one too.
+Ils me donnent congé aussi.
+Are you going home for Christmas?
+Tu rentres chez toi pour Noël ?
+Of course! My mom would never forgive me.
+Bien sûr ! Ma mère ne me le pardonnerait jamais.
+The snow's coming in on Route 44. Bundle up.
+La neige arrive sur la Route 44. Couvre-toi.
+Thanks for the warning!
+Merci de prévenir !
+I'm saving my Rare Candy for Christmas Day.
+Je garde mon Super Bonbon pour le jour de Noël.
+Why wait?
+Pourquoi attendre ?
+Tradition!
+La tradition !
+My Sneasel stole a present from under the tree.
+Mon Farfuret a volé un cadeau sous le sapin.
+Of course it did.
+Évidemment.
+I've watched the same Christmas movie four times already.
+J'ai déjà regardé le même film de Noël quatre fois.
+Only {d} more days of that.
+Plus que {d} jours de ça.
+I'm getting my Togepi a tiny sweater.
+Je vais offrir un tout petit pull à mon Togepi.
+Too cute!
+Trop mignon !
+Do you hear bells? I keep hearing bells.
+Tu entends des clochettes ? J'entends sans arrêt des clochettes.
+Probably a Stantler.
+Sûrement un Cerfrousse.
+Or a Chimecho. Or my imagination.
+Ou un Éoko. Ou mon imagination.
+{d} days! My Pokemon can tell something's coming.
+Plus que {d} jours ! Mes Pokémon sentent que quelque chose arrive.
+They can feel the Christmas spirit!
+Ils sentent l'esprit de Noël !
+I'm hosting a Christmas battle at my house.
+J'organise un combat de Noël chez moi.
+Battles at Christmas?
+Des combats à Noël ?
+Friendly ones!
+Amicaux !
+I lost a present in the snow. It was a Poke Ball.
+J'ai perdu un cadeau dans la neige. C'était une Poké Ball.
+Maybe a Pokemon caught itself!
+Peut-être qu'un Pokémon s'est capturé tout seul !
+I can't decide what to get my mom.
+Je ne sais pas quoi offrir à ma mère.
+Something you made!
+Un truc que tu as fait toi-même !
+Good idea!
+Bonne idée !
+Happy almost-Christmas!
+Joyeux presque-Noël !
+Happy almost-Christmas to you!
+Joyeux presque-Noël à toi aussi !
+My Lapras wants to go caroling across the lake.
+Mon Lokhlass veut aller chanter des chants de Noël de l'autre côté du lac.
+Floating carols!
+Des chants de Noël flottants !
+Somebody keeps leaving Berries on my doorstep.
+Quelqu'un n'arrête pas de laisser des Baies devant ma porte.
+A secret Santa!
+Un Père Noël secret !
+Or a Teddiursa.
+Ou un Teddiursa.
+Christmas sweaters are mandatory around here.
+Ici, les pulls de Noël sont obligatoires.
+I didn't get the memo.
+Je n'étais pas au courant.
+Now you have.
+Maintenant, tu l'es.
+I'm counting down with an Apricorn calendar. One a day.
+Je fais le compte à rebours avec un calendrier de Noigrumes. Un par jour.
+How many left?
+Il en reste combien ?
+I heard Delibird gives presents only to trainers who hug their Pokemon.
+Il paraît que Cadoizo n'offre des cadeaux qu'aux Dresseurs qui câlinent leurs Pokémon.
+I'll hug mine twice!
+Je vais câliner les miens deux fois !
+My Charmander roasts chestnuts. Very carefully.
+Mon Salamèche fait griller des châtaignes. Très prudemment.
+Very carefully?
+Très prudemment ?
+We lost a few.
+On en a perdu quelques-unes.
+I hung a wreath on my door. My Bulbasaur thinks it's food.
+J'ai accroché une couronne à ma porte. Mon Bulbizarre croit que c'est à manger.
+Christmas salad!
+Salade de Noël !
+{d} days left! Don't forget to buy something for yourself too.
+Plus que {d} jours ! N'oublie pas de t'acheter quelque chose aussi.
+The kids built a snow Snorlax in the park.
+Les enfants ont fait un Ronflex de neige au parc.
+Is it as big as the real one?
+Il est aussi gros que le vrai ?
+Bigger!
+Plus gros !
+Did you see the Christmas tree on the way here?
+Tu as vu le sapin de Noël en venant ?
+With the Poke Ball star? Yes!
+Celui avec l'étoile en Poké Ball ? Oui !
+I'm trying to teach my Psyduck a Christmas song.
+J'essaie d'apprendre une chanson de Noël à mon Psykokwak.
+Psy... Psy... duck.
+Psy... Psy... kwak.
+Every year my Pokemon get me the same thing. A big lick.
+Chaque année, mes Pokémon m'offrent la même chose. Un gros coup de langue.
+Best present there is.
+Le meilleur cadeau qui soit.
+If you hear jingling at night, it's just my Pokemon.
+Si tu entends des clochettes la nuit, c'est juste mes Pokémon.
+...Okay.
+...D'accord.
+I'm making hot cocoa for everybody on the route.
+Je fais du chocolat chaud pour tout le monde sur la route.
+Can I have some?
+Je peux en avoir ?
+Only {d} days, and my Eevee already knows which present is hers.
+Plus que {d} jours et mon Évoli sait déjà quel cadeau est le sien.
+Clever Eevee!
+Malin, cet Évoli !
+I wrote my Christmas list in very small writing. It's long.
+J'ai écrit ma liste de Noël tout petit. Elle est longue.
+Two Pokedexes long.
+Longue de deux Pokédex.
+Shh! I'm hiding presents behind this sign.
+Chut ! Je cache des cadeaux derrière ce panneau.
+I didn't see anything.
+Je n'ai rien vu.
+Ice-types are so happy this time of year.
+Les Pokémon Glace sont si contents à cette période.
+And so are Fire-types. Warm inside!
+Et les Pokémon Feu aussi. Au chaud à l'intérieur !
+Have you ever met Delibird in person?
+Tu as déjà vu Cadoizo en vrai ?
+Once! It gave me a present.
+Une fois ! Il m'a offert un cadeau.
+Tsune, Deltaray, Plip and Apinhos are planning something for Christmas, I hear.
+Il paraît que Tsune, Deltaray, Plip et Apinhos préparent quelque chose pour Noël.
+Ooh, what is it?
+Oh, c'est quoi ?
+A surprise, obviously.
+Une surprise, évidemment.
+{d} days left and I've carved forty Christmas Balls.
+Plus que {d} jours et j'ai sculpté quarante Balls de Noël.
+Forty?!
+Quarante ?!
+Forty-one. I counted wrong.
+Quarante et une. J'ai mal compté.
+Maybe I'll carve a Ball shaped like a bell this year.
+Peut-être que je sculpterai une Ball en forme de cloche cette année.
+Would it ring?
+Elle sonnerait ?
+Only if you shake it.
+Seulement si tu la secoues.
+My granddaughter wants a Christmas Slowpoke. I said they're all Christmas Slowpoke.
+Ma petite-fille veut un Ramoloss de Noël. Je lui ai dit que tous les Ramoloss sont de Noël.
+Apricorns freeze in this weather. Bring me the warm ones.
+Les Noigrumes gèlent par ce temps. Apporte-moi les chauds.
+Warm ones?
+Les chauds ?
+You'll know.
+Tu sauras.
+{d} days! I'm making a Christmas Pokedex. Only festive Pokemon.
+Plus que {d} jours ! Je fais un Pokédex de Noël. Que des Pokémon festifs.
+Like Delibird?
+Comme Cadoizo ?
+And Stantler!
+Et Cerfrousse !
+Did you know Delibird can carry food for days?
+Tu savais que Cadoizo peut transporter de la nourriture pendant des jours ?
+Perfect for Christmas!
+Parfait pour Noël !
+Exactly my research!
+C'est exactement ma recherche !
+I've wrapped presents for every new trainer. With labels!
+J'ai emballé des cadeaux pour chaque nouveau Dresseur. Avec des étiquettes !
+Is mine in there?
+Le mien est dedans ?
+Christmas is a wonderful time to study Ice-type Pokemon!
+Noël est un moment merveilleux pour étudier les Pokémon Glace !
+Is every time a wonderful time to study?
+Tout moment est merveilleux pour étudier ?
+Yes!
+Oui !
+{d} days! I'm trying to hatch an egg on Christmas Day.
+Plus que {d} jours ! J'essaie de faire éclore un oeuf le jour de Noël.
+Can you plan that?
+Ça se planifie, ça ?
+...Science says no.
+...La science dit que non.
+My lab is full of tinsel. My aide did it.
+Mon labo est plein de guirlandes. C'est mon assistant.
+Looks festive!
+Ça fait festif !
+It's in the machines.
+Il y en a dans les machines.
+I bought my son a Pokedex toy. It beeps!
+J'ai acheté un Pokédex jouet à mon fils. Il bipe !
+Like the real one!
+Comme le vrai !
+{d} days, sweetie! I've already started baking.
+Plus que {d} jours, mon chéri ! J'ai déjà commencé à cuisiner.
+Save me some cookies!
+Garde-moi des biscuits !
+I hung your stocking up. It's the biggest one.
+J'ai accroché ta chaussette. C'est la plus grande.
+Thanks, Mom!
+Merci, maman !
+Don't forget to come home for Christmas!
+N'oublie pas de rentrer pour Noël !
+I won't, Mom!
+Je n'oublierai pas, maman !
+I've been putting a little money away for your present.
+J'ai mis un peu d'argent de côté pour ton cadeau.
+Mom, you don't have to!
+Maman, tu n'es pas obligée !
+Too late!
+Trop tard !
+{d} days till Christmas! Chansey's practicing her carols.
+Plus que {d} jours avant Noël ! Leveinard répète ses chants de Noël.
+I'd love to hear them!
+J'adorerais les entendre !
+We're putting up the tree in the lobby tonight.
+On installe le sapin dans le hall ce soir.
+Can I help?
+Je peux aider ?
+Cold weather means lots of sniffly Pokemon. Keep them warm!
+Le froid, ça fait plein de Pokémon enrhumés. Garde-les au chaud !
+Christmas sale! Only {d} days left!
+Soldes de Noël ! Plus que {d} jours !
+What's on sale?
+Qu'est-ce qui est soldé ?
+...The same as always. But festive!
+...Comme d'habitude. Mais en version fête !
+We're out of wrapping paper. Again.
+On n'a plus de papier cadeau. Encore.
+Everybody's shopping!
+Tout le monde fait ses achats !
+Want your Potions gift-wrapped? Free till Christmas!
+Tu veux tes Potions en paquet cadeau ? Gratuit jusqu'à Noël !
+{d} days till Christmas, {1}! I've got something planned.
+Plus que {d} jours avant Noël, {1} ! J'ai prévu quelque chose.
+You'll see!
+Tu verras !
+Christmas is my favorite time to make the game. Everyone's online.
+Noël, c'est ma période préférée pour faire le jeu. Tout le monde est en ligne.
+Thanks for all of it!
+Merci pour tout !
+Tsune, Deltaray, Plip and Apinhos all helped this year. Big thanks to them.
+Tsune, Deltaray, Plip et Apinhos ont tous aidé cette année. Un grand merci à eux.
+Best mods!
+Les meilleurs modos !
+{d} days! I want a Miltank plushie for Christmas!
+Plus que {d} jours ! Je veux une peluche Écrémeuh pour Noël !
+Don't you have a real Miltank?
+Tu n'as pas déjà un vrai Écrémeuh ?
+A plushie is different!
+Une peluche, c'est différent !
+The Pokemon here made little Christmas decorations. Out of leaves.
+Les Pokémon d'ici ont fait des petites décorations de Noël. Avec des feuilles.
+{d} days till Christmas! My present to you: a rematch.
+Plus que {d} jours avant Noël ! Mon cadeau pour toi : une revanche.
+I'm training extra hard so I can relax on Christmas.
+Je m'entraîne deux fois plus pour me reposer à Noël.
+Merry Christmas, {1}! Did Delibird visit you last night?
+Joyeux Noël, {1} ! Cadoizo est passé cette nuit ?
+I think so!
+Je crois !
+I got a Lucky Egg for Christmas! I'm so lucky!
+J'ai eu un Oeuf Chance pour Noël ! J'ai trop de chance !
+That's the point!
+C'est le principe !
+What did you get?
+Tu as eu quoi ?
+Socks. For my Pokemon. They don't have feet.
+Des chaussettes. Pour mes Pokémon. Ils n'ont pas de pieds.
+My Pokemon got me a present! It's a rock.
+Mon Pokémon m'a fait un cadeau ! C'est un caillou.
+A special rock?
+Un caillou spécial ?
+The most special rock.
+Le caillou le plus spécial.
+Merry Christmas! Want a cookie? My Snorlax left one.
+Joyeux Noël ! Tu veux un biscuit ? Mon Ronflex en a laissé un.
+Just one?
+Un seul ?
+It was a miracle.
+C'était un miracle.
+Snow on Christmas Day! Best gift ever!
+De la neige le jour de Noël ! Le plus beau cadeau !
+It's perfect!
+C'est parfait !
+Merry Christmas! Nice sweater!
+Joyeux Noël ! Joli pull !
+My grandma made it. It has a Jigglypuff on it.
+C'est ma grand-mère qui l'a fait. Il y a un Rondoudou dessus.
+I woke up at five to open presents.
+Je me suis réveillé à cinq heures pour ouvrir les cadeaux.
+Five?!
+À cinq heures ?!
+My Pokemon woke me up at four.
+Mes Pokémon m'ont réveillé à quatre heures.
+Merry Christmas! Peace on earth and good battles to all!
+Joyeux Noël ! Paix sur terre et bons combats à tous !
+My Pikachu got a new bow. It won't take it off.
+Mon Pikachu a un nouveau noeud. Il refuse de l'enlever.
+It looks great!
+Ça lui va super bien !
+Merry Christmas! I'm taking the day off from battling.
+Joyeux Noël ! Je fais une pause dans les combats aujourd'hui.
+...Okay, one battle.
+...Bon, un combat.
+I ate too many cookies.
+J'ai mangé trop de biscuits.
+There's no such thing on Christmas.
+Ça n'existe pas, à Noël.
+My Delibird delivered a present to the wrong house.
+Mon Cadoizo a livré un cadeau à la mauvaise maison.
+The neighbors liked it though.
+Les voisins ont aimé, cela dit.
+Merry Christmas! I hope you got everything you wanted.
+Joyeux Noël ! J'espère que tu as eu tout ce que tu voulais.
+And more!
+Et plus encore !
+The whole town smells like gingerbread today.
+Toute la ville sent le pain d'épices aujourd'hui.
+Best smell ever.
+La meilleure odeur du monde.
+I got a Poke Flute for Christmas. My Snorlax is furious.
+J'ai eu une Poké Flûte pour Noël. Mon Ronflex est furieux.
+Merry Christmas! Want to build a snow Pokemon?
+Joyeux Noël ! On fait un Pokémon de neige ?
+Let's build a Snorlax!
+Faisons un Ronflex !
+That's a lot of snow.
+Ça fait beaucoup de neige.
+Merry Christmas! Did you sleep at all?
+Joyeux Noël ! Tu as dormi un peu ?
+Not a wink!
+Pas une seconde !
+Christmas dinner is in an hour. I'm already hungry.
+Le repas de Noël est dans une heure. J'ai déjà faim.
+Save room for pie!
+Garde de la place pour la tarte !
+Merry Christmas! My Eevee opened every present in the house.
+Joyeux Noël ! Mon Évoli a ouvert tous les cadeaux de la maison.
+Including yours?
+Même le tien ?
+Especially mine.
+Surtout le mien.
+I got a new bike for Christmas!
+J'ai eu un nouveau vélo pour Noël !
+In the snow?
+Dans la neige ?
+...I'll wait till spring.
+...J'attendrai le printemps.
+Merry Christmas, {1}! Nothing beats this day.
+Joyeux Noël, {1} ! Rien ne vaut ce jour-là.
+Nothing at all!
+Rien du tout !
+My Pokemon are all napping in the wrapping paper.
+Mes Pokémon font tous la sieste dans le papier cadeau.
+Best present for them!
+Le meilleur cadeau pour eux !
+I sang carols all morning. My Jigglypuff sang along.
+J'ai chanté des chants de Noël toute la matinée. Mon Rondoudou chantait avec moi.
+Did everyone fall asleep?
+Tout le monde s'est endormi ?
+Everyone.
+Tout le monde.
+Merry Christmas! Peace and joy and Rare Candies to you!
+Joyeux Noël ! Paix, joie et Super Bonbons pour toi !
+And to you!
+À toi aussi !
+I gave my rival a present. It was a Potion. For our next battle.
+J'ai offert un cadeau à mon rival. Une Potion. Pour notre prochain combat.
+How thoughtful!
+Quelle délicate attention !
+My Mr. Mime wrapped the whole house in invisible ribbons.
+Mon M. Mime a emballé toute la maison avec des rubans invisibles.
+...I can't see anything.
+...Je ne vois rien.
+Merry Christmas! I hope the snow lasts all week.
+Joyeux Noël ! J'espère que la neige va tenir toute la semaine.
+I found a present under my tree with no name on it.
+J'ai trouvé un cadeau sans nom sous mon sapin.
+Mysterious!
+Mystérieux !
+It was a Moon Stone!
+C'était une Pierre Lune !
+Happy holidays! Do you want some hot cocoa?
+Joyeuses fêtes ! Tu veux un chocolat chaud ?
+Merry Christmas! You look cold.
+Joyeux Noël ! Tu as l'air d'avoir froid.
+My Charmander's at home. Big mistake.
+Mon Salamèche est à la maison. Grosse erreur.
+Merry Christmas! Today, everyone is a winner.
+Joyeux Noël ! Aujourd'hui, tout le monde gagne.
+Even Magikarp?
+Même Magicarpe ?
+Especially Magikarp.
+Surtout Magicarpe.
+Christmas is the only day my Gyarados is gentle.
+Noël est le seul jour où mon Léviator est doux.
+That's sweet!
+C'est mignon !
+My kids got Pokemon dolls. Now they want real ones.
+Mes enfants ont eu des poupées Pokémon. Maintenant, ils en veulent des vrais.
+Next Christmas!
+Au prochain Noël !
+Merry Christmas! The stars are so bright tonight.
+Joyeux Noël ! Les étoiles brillent tellement ce soir.
+Perfect night for a walk.
+Nuit parfaite pour une promenade.
+I hope Delibird brings something nice to everyone.
+J'espère que Cadoizo apportera un joli cadeau à tout le monde.
+I'm sure it will.
+J'en suis sûr.
+I got a Christmas card from someone I battled last year!
+J'ai reçu une carte de Noël de quelqu'un que j'ai affronté l'an dernier !
+Rivals make good friends.
+Les rivaux font de bons amis.
+Merry Christmas! I'm wearing three scarves.
+Joyeux Noël ! Je porte trois écharpes.
+Is that enough?
+Ça suffit ?
+Ask me in an hour.
+Redemande-moi dans une heure.
+Merry Christmas! Even the Rattata look happy today.
+Joyeux Noël ! Même les Rattata ont l'air contents aujourd'hui.
+Christmas magic!
+La magie de Noël !
+I left cookies out for Delibird. They're gone!
+J'ai laissé des biscuits pour Cadoizo. Ils ont disparu !
+Delibird was here!
+Cadoizo est passé !
+Or my Snorlax.
+Ou mon Ronflex.
+Ho ho ho! Merry Christmas!
+Ho ho ho ! Joyeux Noël !
+I built a snowman. My Magmar melted it.
+J'ai fait un bonhomme de neige. Mon Magmar l'a fait fondre.
+It said sorry. In fire.
+Il s'est excusé. En flammes.
+Merry Christmas! Make sure your Pokemon get a treat today.
+Joyeux Noël ! N'oublie pas de donner une friandise à tes Pokémon aujourd'hui.
+Already did!
+C'est déjà fait !
+Best present this year? My whole team, healthy and happy.
+Le meilleur cadeau de l'année ? Toute mon équipe, en forme et heureuse.
+That's the best one.
+C'est le meilleur.
+I got a Pokegear for Christmas! Can I have your number?
+J'ai eu un Pokématos pour Noël ! Tu me donnes ton numéro ?
+...I'll call you every day.
+...Je t'appellerai tous les jours.
+Merry Christmas! The bells in Ecruteak sound lovely today.
+Joyeux Noël ! Les cloches de Rosalia sonnent si joliment aujourd'hui.
+I heard them!
+Je les ai entendues !
+I'm too full to battle. Merry Christmas though!
+Je suis trop plein pour combattre. Mais joyeux Noël !
+My Pokemon wrapped a present for me. It was my own hat.
+Mes Pokémon m'ont emballé un cadeau. C'était mon propre bonnet.
+Very thoughtful.
+Très attentionné.
+Merry Christmas! Spending it with family?
+Joyeux Noël ! Tu le passes en famille ?
+With my Pokemon. They're family.
+Avec mes Pokémon. C'est ma famille.
+That's right.
+C'est vrai.
+Merry Christmas! I hope next year is your best one yet.
+Joyeux Noël ! J'espère que l'an prochain sera ta meilleure année.
+I got an Everstone. My Pikachu is so relieved.
+J'ai eu une Pierre Stase. Mon Pikachu est tellement soulagé.
+Christmas leftovers for a week. Best week of the year.
+Des restes de Noël pour une semaine. La meilleure semaine de l'année.
+Merry Christmas! Look up, it's snowing again!
+Joyeux Noël ! Lève les yeux, il neige encore !
+So pretty.
+C'est si joli.
+Tsune, Deltaray, Plip and Apinhos all said Merry Christmas in chat!
+Tsune, Deltaray, Plip et Apinhos ont souhaité joyeux Noël dans le chat !
+Merry Christmas, mods!
+Joyeux Noël, les modos !
+Merry Christmas! Even the Ghost Guy seems cheerful today.
+Joyeux Noël ! Même Ghost Guy a l'air joyeux aujourd'hui.
+...Is that a good thing?
+...C'est une bonne chose ?
+Merry Christmas! My Pokemon sang to me this morning.
+Joyeux Noël ! Mes Pokémon m'ont chanté une chanson ce matin.
+Their names. Over and over.
+Leurs noms. Encore et encore.
+Everyone's being so nice today.
+Tout le monde est si gentil aujourd'hui.
+That's Christmas!
+C'est ça, Noël !
+Merry Christmas! Got time for a holiday battle?
+Joyeux Noël ! Tu as le temps pour un combat de fête ?
+Ho ho! Maybe after dinner.
+Ho ho ! Peut-être après le dîner.
+I can't believe Christmas is already here.
+Je n'arrive pas à croire que c'est déjà Noël.
+The countdown went so fast!
+Le compte à rebours est passé si vite !
+Merry Christmas, {1}! Say hi to {2} for me.
+Joyeux Noël, {1} ! Dis bonjour à {2} de ma part.
+...I'll think about it.
+...J'y réfléchirai.
+Merry Christmas! The Slowpoke all got Apricorn ornaments.
+Joyeux Noël ! Tous les Ramoloss ont eu des décorations en Noigrume.
+On their tails?
+Sur leur queue ?
+On their tails!
+Sur leur queue !
+No orders today. Christmas is for family.
+Pas de commandes aujourd'hui. Noël, c'est pour la famille.
+I carved my granddaughter a Ball with a heart on it.
+J'ai sculpté une Ball avec un coeur pour ma petite-fille.
+She'll love it!
+Elle va adorer !
+Merry Christmas! Have an Apricorn. A Christmas Apricorn.
+Joyeux Noël ! Tiens, un Noigrume. Un Noigrume de Noël.
+What makes it a Christmas one?
+Qu'est-ce qui le rend de Noël ?
+I said so!
+Parce que je le dis !
+Merry Christmas! I gave every Pokemon in the lab a present!
+Joyeux Noël ! J'ai offert un cadeau à chaque Pokémon du labo !
+I'm very tired.
+Je suis épuisé.
+Merry Christmas, {1}! The best gift is a completed Pokedex. Hint hint.
+Joyeux Noël, {1} ! Le meilleur cadeau, c'est un Pokédex complet. Hum hum.
+I'm working on it!
+J'y travaille !
+I'm reading my old Pokedex notes by the fire.
+Je relis mes vieilles notes de Pokédex au coin du feu.
+Sounds cozy.
+Ça a l'air confortable.
+Very cozy. And educational!
+Très confortable. Et instructif !
+Merry Christmas! An egg hatched this morning! A Christmas baby!
+Joyeux Noël ! Un oeuf a éclos ce matin ! Un bébé de Noël !
+A Togepi. Again.
+Un Togepi. Encore.
+My son got a toy lab set. He's already better at it than me.
+Mon fils a eu un labo jouet. Il est déjà meilleur que moi.
+Merry Christmas, sweetie! Come eat, the food's getting cold.
+Joyeux Noël, mon chéri ! Viens manger, ça refroidit.
+Coming, Mom!
+J'arrive, maman !
+I'm so proud of you, {1}. Merry Christmas.
+Je suis si fière de toi, {1}. Joyeux Noël.
+Thanks, Mom. Merry Christmas.
+Merci, maman. Joyeux Noël.
+There's a present for you under the tree. Don't shake it!
+Il y a un cadeau pour toi sous le sapin. Ne le secoue pas !
+...I already shook it.
+...Je l'ai déjà secoué.
+Merry Christmas! Healing is free today. ...And every day.
+Joyeux Noël ! Les soins sont gratuits aujourd'hui. ...Et tous les jours.
+Thanks, Nurse Joy!
+Merci, Infirmière Joëlle !
+Chansey made eggnog. Don't ask what's in it.
+Leveinard a fait du lait de poule. Ne demande pas ce qu'il y a dedans.
+Merry Christmas! We're open. We're always open.
+Joyeux Noël ! On est ouverts. On est toujours ouverts.
+Don't you get a day off?
+Vous n'avez jamais de jour de congé ?
+Merry Christmas! Buy a Potion, get a Christmas smile!
+Joyeux Noël ! Une Potion achetée, un sourire de Noël offert !
+Merry Christmas, {1}! Thanks for making this world so fun.
+Joyeux Noël, {1} ! Merci de rendre ce monde si amusant.
+Thanks for making it!
+Merci de l'avoir créé !
+Best part of Christmas? Seeing everyone online together.
+Le meilleur de Noël ? Voir tout le monde en ligne ensemble.
+Merry Christmas, InTheLight!
+Joyeux Noël, InTheLight !
+Merry Christmas! I got a Miltank plushie! I'm so happy!
+Joyeux Noël ! J'ai eu une peluche Écrémeuh ! Je suis trop contente !
+Merry Christmas, Whitney!
+Joyeux Noël, Blanche !
+Merry Christmas! No battle today. Just... merry.
+Joyeux Noël ! Pas de combat aujourd'hui. Juste... joyeux.
+My Christmas present to you: I won't challenge you.
+Mon cadeau de Noël pour toi : je ne te défierai pas.
+How generous.
+Quelle générosité.
+{d} days to go! My Pidgey keeps stealing the tinsel for its nest.
+Plus que {d} jours ! Mon Roucool n'arrête pas de voler les guirlandes pour son nid.
+Festive nest!
+Un nid de fête !
+You look cold!
+Tu as l'air d'avoir froid !
+I gave my scarf to my Growlithe. Worth it.
+J'ai donné mon écharpe à mon Caninos. Ça valait le coup.
+I'm making a gingerbread Pokemon Center.
+Je fais un Centre Pokémon en pain d'épices.
+With a gingerbread Chansey?
+Avec un Leveinard en pain d'épices ?
+Do you think Delibird gets a day off after Christmas?
+Tu crois que Cadoizo a un jour de congé après Noël ?
+It's earned one!
+Il l'a bien mérité !
+{d} more days of being good. I can do it.
+Encore {d} jours à être sage. Je peux le faire.
+Can you?
+Tu es sûr ?
+...Probably.
+...Sans doute.
+My Snorlax already ate the Christmas cookies. All of them.
+Mon Ronflex a déjà mangé les biscuits de Noël. Tous.
+Bake more!
+Fais-en d'autres !
+It's watching me bake.
+Il me regarde cuisiner.
+Did you hang up your lights?
+Tu as mis tes lumières ?
+My Pikachu IS the lights.
+Mon Pikachu, C'EST les lumières.
+I'm knitting tiny scarves for my whole team.
+Je tricote des petites écharpes pour toute mon équipe.
+...I'll need more yarn.
+...Il me faudra plus de laine.
+I hear bells! Is that a Chimecho?
+J'entends des clochettes ! C'est un Éoko ?
+Or a Christmas Chimecho!
+Ou un Éoko de Noël !
+{d} days till Christmas, {1}! Stay warm out there.
+Plus que {d} jours avant Noël, {1} ! Couvre-toi bien.
+The snow keeps making my Sneasel happy.
+La neige rend mon Farfuret tout content.
+Every Ice-type's favorite time!
+La saison préférée des Pokémon Glace !
+{d} days, {1}! I'm writing a paper on Christmas behavior in Pokemon.
+Plus que {d} jours, {1} ! J'écris un article sur le comportement des Pokémon à Noël.
+What have you found?
+Qu'avez-vous trouvé ?
+They like presents!
+Ils aiment les cadeaux !
+Did {2} get me anything this year?
+{2} m'a acheté quelque chose cette année ?
+I can ask!
+Je peux demander !
+No, no! I like surprises.
+Non, non ! J'aime les surprises.
+I tried to tag a Delibird for research. It gave me a present instead.
+J'ai voulu baguer un Cadoizo pour la recherche. Il m'a offert un cadeau à la place.
+What was it?
+C'était quoi ?
+My own tag!
+Ma propre étiquette !
+The lab tree is decorated with Poke Balls. Empty ones, I promise.
+Le sapin du labo est décoré de Poké Balls. Vides, promis.
+...Mostly sure.
+...Presque sûr.
+Every Christmas I re-read my first Pokedex notes.
+Chaque Noël, je relis mes premières notes de Pokédex.
+What's on page one?
+Qu'est-ce qu'il y a page une ?
+'Rattata. Purple. Bites.'
+« Rattata. Violet. Mord. »
+Stantler's antlers are wonderful for hanging ornaments!
+Les bois de Cerfrousse sont parfaits pour accrocher des décorations !
+Does Stantler agree?
+Cerfrousse est d'accord ?
+We're still discussing it.
+On en discute encore.
+{d} days! Elm says he's hatching an egg on Christmas morning.
+Plus que {d} jours ! Le Prof. Orme dit qu'il fera éclore un oeuf le matin de Noël.
+Can he do that?
+Il peut faire ça ?
+He says that every year!
+Il dit ça chaque année !
+Merry almost-Christmas, Professor!
+Joyeux presque-Noël, Professeur !
+Ho ho! Have you filled in any new Pokedex pages?
+Ho ho ! Tu as rempli de nouvelles pages du Pokédex ?
+Christmas cards from trainers are my favorite research data.
+Les cartes de Noël des Dresseurs sont mes données de recherche préférées.
+Cards are data?
+Les cartes, c'est des données ?
+Everything is data!
+Tout est donnée !
+I left cookies out for the Pidgey. Science!
+J'ai laissé des biscuits aux Roucool. C'est de la science !
+Or just kindness?
+Ou juste de la gentillesse ?
+Kind science!
+De la science gentille !
+{d} days! Every egg in the lab has a little Santa hat now.
+Plus que {d} jours ! Chaque oeuf du labo a son petit bonnet de Père Noël.
+Are they warm enough?
+Ils sont assez au chaud ?
+Warmer than me!
+Plus que moi !
+Oak sent me a Christmas card. It was a Pokedex printout.
+Le Prof. Chen m'a envoyé une carte de Noël. C'était une page de Pokédex imprimée.
+That's very Oak.
+C'est bien le Prof. Chen.
+My son asked Santa for a Togepi. I'm... working on it.
+Mon fils a demandé un Togepi au Père Noël. Je... m'en occupe.
+From an egg?
+D'un oeuf ?
+Shh!
+Chut !
+My wife says the lab can't have a tree. I made a tree out of incubators.
+Ma femme dit que le labo ne peut pas avoir de sapin. J'ai fait un sapin avec des incubateurs.
+Does it light up?
+Il s'allume ?
+It beeps!
+Il bipe !
+{1}! How's your first Pokemon doing? Give it an extra treat for Christmas!
+{1} ! Comment va ton premier Pokémon ? Donne-lui une friandise en plus pour Noël !
+I'm studying how cold weather changes egg hatching.
+J'étudie comment le froid change l'éclosion des oeufs.
+It's cold. I need a sweater.
+Il fait froid. Il me faut un pull.
+Is {2} coming home for Christmas?
+{2} rentre pour Noël ?
+Who knows!
+Qui sait !
+Tell {2} there's cake.
+Dis à {2} qu'il y a du gâteau.
+{d} more days of research, then a whole day off!
+Plus que {d} jours de recherche, puis une journée entière de repos !
+Half a day.
+Une demi-journée.
+The aide wrapped my notes as a gift. To me.
+Mon assistant a emballé mes notes en cadeau. Pour moi.
+Nice of them!
+Sympa de sa part !
+I can't find page twelve.
+Je ne trouve pas la page douze.
+Merry almost-Christmas, Professor Elm!
+Joyeux presque-Noël, Prof. Orme !
+Merry almost-Christmas! Careful, the floor's all tinsel.
+Joyeux presque-Noël ! Attention, le sol est plein de guirlandes.
+{d} days till Christmas and the machines play carols now.
+Plus que {d} jours avant Noël et les machines jouent des chants de Noël.
+All day?
+Toute la journée ?
+All. Day.
+Toute. La. Journée.
+If I hit three sevens, I'm buying everyone presents.
+Si je tombe sur trois sept, j'offre des cadeaux à tout le monde.
+And if you don't?
+Et sinon ?
+Everyone gets a card.
+Tout le monde a une carte.
+Somebody put a Santa hat on the slot machine. It's on a hot streak now.
+Quelqu'un a mis un bonnet de Père Noël sur la machine à sous. Elle est en feu maintenant.
+Is it the hat?
+C'est grâce au bonnet ?
+It's the hat.
+C'est le bonnet.
+Shopping for Christmas?
+Tu fais tes achats de Noël ?
+Shopping for coins. Same thing.
+J'achète des jetons. C'est pareil.
+My Christmas list is just 'coins' written twelve times.
+Ma liste de Noël, c'est juste « jetons » écrit douze fois.
+Very festive.
+Très festif.
+The prize counter wrapped my prize! With a bow!
+Le comptoir des lots a emballé mon lot ! Avec un noeud !
+I still don't know what I won.
+Je ne sais toujours pas ce que j'ai gagné.
+I came in for a minute to warm up. That was three hours ago.
+Je suis entré une minute pour me réchauffer. C'était il y a trois heures.
+It IS warm in here.
+C'est VRAI qu'il fait chaud ici.
+{d} days! Gotta win something for my mom.
+Plus que {d} jours ! Je dois gagner un truc pour ma mère.
+...Something small.
+...Un petit truc.
+Jingle bells, jingle bells, jingle all the... come on, cherries!
+Vive le vent, vive le vent... allez, les cerises !
+Merry almost-Christmas! Want my lucky seat?
+Joyeux presque-Noël ! Tu veux ma place porte-bonheur ?
+Not for me!
+Pas pour moi !
+{d} days, {1}! Your room's all ready for Christmas.
+Plus que {d} jours, {1} ! Ta chambre est prête pour Noël.
+I'm making your favorite on Christmas. Don't tell me what it is. I know.
+Je te fais ton plat préféré pour Noël. Ne me dis pas ce que c'est. Je sais.
+Ha! Okay!
+Ha ! D'accord !
+Bring your Pokemon home too! I bought them stockings.
+Ramène aussi tes Pokémon ! Je leur ai acheté des chaussettes.
+All of them?
+Pour tous ?
+Every single one!
+Tous, jusqu'au dernier !
+Are you eating enough out there? It's cold!
+Tu manges assez, dehors ? Il fait froid !
+I am, Mom!
+Oui, maman !
+Eat more!
+Mange plus !
+The neighbors put up so many lights! Our house looks plain.
+Les voisins ont mis tellement de lumières ! Notre maison a l'air toute simple.
+Want me to help?
+Tu veux que je t'aide ?
+Would you?!
+C'est vrai ?!
+Did you write your Christmas list yet, sweetie?
+Tu as déjà écrit ta liste de Noël, mon chéri ?
+Just a few things!
+Juste quelques trucs !
+I wrapped your present in the paper with Pikachu on it.
+J'ai emballé ton cadeau dans le papier avec des Pikachu.
+Mom, you told me what it is!
+Maman, tu m'as dit ce que c'était !
+I told you the PAPER.
+Je t'ai dit le PAPIER.
+Don't forget to call {2}'s family and say Merry Christmas.
+N'oublie pas d'appeler la famille de {2} pour leur souhaiter joyeux Noël.
+Okay, Mom!
+D'accord, maman !
+{d} more days! I can't wait to have you home.
+Plus que {d} jours ! J'ai hâte de t'avoir à la maison.
+Me too, Mom.
+Moi aussi, maman.
+Wear a hat out there! A Christmas hat, ideally.
+Mets un bonnet dehors ! Un bonnet de Noël, idéalement.
+Mom...
+Maman...
+{d} days! A Ball for each grandchild. And one for the Slowpoke.
+Plus que {d} jours ! Une Ball pour chaque petit-enfant. Et une pour le Ramoloss.
+The Slowpoke gets one?
+Le Ramoloss en a une aussi ?
+It asked. Slowly.
+Il me l'a demandé. Lentement.
+Snow on the Apricorn trees. Pretty, but cold on the hands.
+De la neige sur les arbres à Noigrumes. C'est joli, mais ça gèle les mains.
+Want my gloves?
+Tu veux mes gants ?
+Ha! Keep them.
+Ha ! Garde-les.
+A Christmas order came in: a Ball in red and green.
+Une commande de Noël est arrivée : une Ball rouge et verte.
+Is that possible?
+C'est possible ?
+It is now!
+Maintenant, oui !
+I've carved so much this week, my hands smell like Apricorn.
+J'ai tellement sculpté cette semaine que mes mains sentent le Noigrume.
+Festive!
+Festif !
+Need a Christmas gift for a trainer? A Ball says 'I care'.
+Besoin d'un cadeau de Noël pour un Dresseur ? Une Ball, ça dit « je tiens à toi ».
+Very sweet, Kurt.
+C'est adorable, Fargas.
+My granddaughter's making snow Slowpoke in the yard.
+Ma petite-fille fait des Ramoloss de neige dans la cour.
+So far? Nine.
+Pour l'instant ? Neuf.
+Bring me Apricorns before Christmas and I'll make something special.
+Apporte-moi des Noigrumes avant Noël et je te ferai quelque chose de spécial.
+The Slowpoke Well is frozen this year. The Slowpoke don't mind.
+Le Puits Ramoloss est gelé cette année. Les Ramoloss s'en fichent.
+They're too slow to notice!
+Ils sont trop lents pour s'en rendre compte !
+{d} days... my work never ends! Good thing I love it.
+Plus que {d} jours... mon travail ne finit jamais ! Heureusement que j'adore ça.
+Your Balls are the best!
+Tes Balls sont les meilleures !
+A Heavy Ball for Christmas? Sure. Wrap it? Heavy!
+Une Masse Ball pour Noël ? Bien sûr. L'emballer ? C'est lourd !
+{d} days till Christmas! We gave every Pokemon a little bell.
+Plus que {d} jours avant Noël ! On a donné une clochette à chaque Pokémon.
+Jingle!
+Ding-dong !
+Chansey baked cookies for the trainers. Take one!
+Leveinard a fait des biscuits pour les Dresseurs. Prends-en un !
+Your Pokemon are all better! And extra festive.
+Tes Pokémon sont guéris ! Et super festifs.
+Did they get a bow?
+Ils ont eu un noeud ?
+They each got a bow!
+Ils ont tous eu un noeud !
+Cold weather tip: keep your Fire-types close. Free heaters!
+Astuce pour le froid : garde tes Pokémon Feu près de toi. Chauffage gratuit !
+We're open on Christmas, as always. Come by!
+On est ouverts à Noël, comme toujours. Passe nous voir !
+The tree in the lobby keeps falling over.
+Le sapin du hall n'arrête pas de tomber.
+Who's doing it?
+Qui fait ça ?
+A very curious Aipom.
+Un Capumain très curieux.
+Chansey asked Santa for more Eggs. To share!
+Leveinard a demandé plus d'Oeufs au Père Noël. Pour les partager !
+So kind!
+Trop gentil !
+Please don't feed your Pokemon candy canes. Just one.
+S'il te plaît, ne donne pas de sucres d'orge à tes Pokémon. Juste un.
+Just one!
+Juste un !
+{d} days! Every trainer gets a smile at this counter.
+Plus que {d} jours ! À ce comptoir, chaque Dresseur reçoit un sourire.
+Merry almost-Christmas!
+Joyeux presque-Noël !
+We hung a stocking for every Pokemon we healed this year.
+On a accroché une chaussette pour chaque Pokémon soigné cette année.
+That's a lot of stockings!
+Ça fait beaucoup de chaussettes !
+We ran out of wall.
+On n'avait plus de mur.
+Only {d} days left to shop! Can I help you find a gift?
+Plus que {d} jours pour faire tes achats ! Je t'aide à trouver un cadeau ?
+What do you suggest?
+Tu me conseilles quoi ?
+Potions! Everyone needs Potions.
+Des Potions ! Tout le monde a besoin de Potions.
+We sold out of Poke Dolls. Everybody wants a Christmas Clefairy.
+Plus de Poké Poupées. Tout le monde veut un Mélofée de Noël.
+Gift receipt? For a Repel?
+Un ticket cadeau ? Pour un Repousse ?
+Just in case!
+Au cas où !
+I've wrapped two hundred presents today.
+J'ai emballé deux cents cadeaux aujourd'hui.
+Your hands okay?
+Tes mains vont bien ?
+I can't feel them!
+Je ne les sens plus !
+Buy a Poke Ball, get a free bow. Very festive!
+Une Poké Ball achetée, un noeud offert. Très festif !
+I'll take ten!
+J'en prends dix !
+The holiday music has been playing since November.
+La musique de Noël passe depuis novembre.
+Do you still like it?
+Tu l'aimes encore ?
+...Ask me in January.
+...Redemande-moi en janvier.
+Last-minute shopper? You're early! The real rush is the 24th.
+Achats de dernière minute ? Tu es en avance ! Le vrai rush, c'est le 24.
+Glad I came now!
+Heureusement que je viens maintenant !
+Escape Ropes make great stocking stuffers. Trust me.
+Les Cordes Sortie font de super petits cadeaux. Crois-moi.
+For getting out of family dinners!
+Pour s'échapper des repas de famille !
+{d} days till Christmas! Our wrapping paper has Pikachu on it.
+Plus que {d} jours avant Noël ! Notre papier cadeau a des Pikachu dessus.
+I'll take some!
+J'en prends !
+Merry almost-Christmas! Come back soon!
+Joyeux presque-Noël ! Reviens vite !
+{d} days till Christmas, and I'm still not over that loss.
+Plus que {d} jours avant Noël et je ne me suis toujours pas remis de cette défaite.
+Rematch for Christmas?
+Une revanche pour Noël ?
+You're on!
+Ça marche !
+My team wants a new member for Christmas. I want a stronger team.
+Mon équipe veut un nouveau membre pour Noël. Moi, je veux une équipe plus forte.
+Same thing!
+C'est pareil !
+I asked Santa for a way to beat you.
+J'ai demandé au Père Noël un moyen de te battre.
+He said 'train harder'. Rude.
+Il a dit « entraîne-toi plus ». Malpoli.
+My Pokemon got me a present. A pebble. I love it.
+Mon Pokémon m'a fait un cadeau. Un caillou. Je l'adore.
+Even in the snow, I'm out here training!
+Même sous la neige, je m'entraîne !
+Dedication!
+Quelle détermination !
+My toes are frozen.
+J'ai les orteils gelés.
+You beat me fair and square. Merry almost-Christmas, {1}.
+Tu m'as battu à la loyale. Joyeux presque-Noël, {1}.
+I'm giving my whole team the day off on Christmas.
+Je donne congé à toute mon équipe pour Noël.
+Next year I'll be the one with the strong team. That's my New Year's goal.
+L'an prochain, c'est moi qui aurai l'équipe forte. C'est ma bonne résolution.
+I'll be waiting!
+Je t'attendrai !
+{d} days! My Christmas wish: one win against you.
+Plus que {d} jours ! Mon voeu de Noël : une victoire contre toi.
+Maybe next year!
+Peut-être l'an prochain !
+Hot cocoa break! Want some?
+Pause chocolat chaud ! T'en veux ?
+Battle you for it.
+Je te le joue en combat.
+{d} days till Christmas, {1}! Having fun out there?
+Plus que {d} jours avant Noël, {1} ! Tu t'amuses bien ?
+So much fun!
+Énormément !
+Thanks for playing this year, {1}. It means a lot.
+Merci d'avoir joué cette année, {1}. Ça compte beaucoup.
+The mods have been working nonstop. Tsune, Deltaray, Plip and Apinhos are the best.
+Les modos ont bossé sans arrêt. Tsune, Deltaray, Plip et Apinhos sont les meilleurs.
+They really are!
+C'est vrai !
+I hid a few Christmas things around the world. Keep your eyes open!
+J'ai caché quelques trucs de Noël dans le monde. Ouvre l'oeil !
+Ooh, where?
+Oh, où ça ?
+That'd spoil it!
+Ça gâcherait la surprise !
+My favorite part of Christmas? Seeing everyone online at once.
+Mon moment préféré à Noël ? Voir tout le monde en ligne en même temps.
+Everyone's here!
+Tout le monde est là !
+{d} days! Got your team ready for the new year?
+Plus que {d} jours ! Ton équipe est prête pour la nouvelle année ?
+Almost!
+Presque !
+Found any bugs? Tell me after Christmas. Or before. Okay, now.
+Tu as trouvé des bugs ? Dis-le-moi après Noël. Ou avant. Bon, maintenant.
+Ha! I'll report them!
+Ha ! Je les signalerai !
+Merry almost-Christmas, {1}! Go hug your Pokemon.
+Joyeux presque-Noël, {1} ! Va faire un câlin à tes Pokémon.
+Making a game is a lot of work. Players like you make it worth it.
+Faire un jeu, c'est beaucoup de travail. Des joueurs comme toi en valent la peine.
+Snow in Johto, cocoa in hand. Perfect December.
+De la neige à Johto, un chocolat chaud à la main. Un décembre parfait.
+Sounds perfect!
+C'est parfait !
+{d} days till Halloween! I still need a costume.
+Plus que {d} jours avant Halloween ! Il me faut encore un costume.
+Go as a Ghost-type!
+Déguise-toi en Pokémon Spectre !
+Too easy. Everyone does that.
+Trop facile. Tout le monde fait ça.
+The nights are getting longer. Halloween's coming.
+Les nuits rallongent. Halloween approche.
+Only {d} days!
+Plus que {d} jours !
+I'm making a Gengar costume. The grin is the hard part.
+Je fais un costume d'Ectoplasma. Le sourire, c'est le plus dur.
+Just smile really wide.
+Souris très, très grand.
+What are you going as for Halloween?
+Tu te déguises en quoi pour Halloween ?
+A Ditto. I'll just wear whatever.
+En Métamorph. Je mettrai n'importe quoi.
+I bought a pumpkin. My Pokemon ate it.
+J'ai acheté une citrouille. Mes Pokémon l'ont mangée.
+Buy two!
+Achètes-en deux !
+Have you noticed more Gastly around lately?
+Tu as remarqué qu'il y a plus de Fantominus ces temps-ci ?
+Now that you mention it...
+Maintenant que tu le dis...
+Halloween's close.
+Halloween approche.
+{d} days to go! I'm stocking up on candy.
+Plus que {d} jours ! Je fais le plein de bonbons.
+For the kids?
+Pour les enfants ?
+...For me.
+...Pour moi.
+I'm carving a Haunter pumpkin this year.
+Cette année, je sculpte une citrouille Spectrum.
+With the floating hands?
+Avec les mains flottantes ?
+Floating pumpkin hands.
+Des mains flottantes en citrouille.
+Something keeps knocking on my window at night.
+Quelque chose n'arrête pas de taper à ma fenêtre la nuit.
+Probably a Hoothoot.
+Sûrement un Hoothoot.
+My Misdreavus is so excited. It's her favorite time of year.
+Ma Feuforêve est tout excitée. C'est sa période préférée de l'année.
+She's a Ghost-type after all!
+C'est un Pokémon Spectre, après tout !
+I'm going to scare my rival on Halloween.
+Je vais faire peur à mon rival pour Halloween.
+How?
+Comment ?
+I'll let my Gengar handle it.
+Je laisse mon Ectoplasma s'en charger.
+The leaves are turning orange. Halloween colors!
+Les feuilles deviennent orange. Les couleurs d'Halloween !
+I heard the Ghost Guy gets extra busy around Halloween.
+Il paraît que Ghost Guy est très occupé vers Halloween.
+Busy doing what?
+Occupé à quoi ?
+I don't want to know.
+Je ne veux pas savoir.
+{d} days till Halloween and I've already eaten half the candy.
+Plus que {d} jours avant Halloween et j'ai déjà mangé la moitié des bonbons.
+Only half?
+Seulement la moitié ?
+I'm decorating my house with fake cobwebs.
+Je décore ma maison avec de fausses toiles d'araignée.
+Fake ones?
+Fausses ?
+...My Spinarak made the rest.
+...Le reste, c'est mon Mimigal.
+Halloween is coming! Do you like scary stories?
+Halloween arrive ! Tu aimes les histoires qui font peur ?
+Only during the day.
+Seulement le jour.
+My Pokemon keep hiding behind me lately.
+Mes Pokémon se cachent derrière moi ces temps-ci.
+Maybe they know something.
+Ils savent peut-être quelque chose.
+Don't say that.
+Ne dis pas ça.
+I'm sewing a Slowpoke costume for my Slowpoke.
+Je couds un costume de Ramoloss pour mon Ramoloss.
+It's already a Slowpoke.
+C'est déjà un Ramoloss.
+Now it's a costume one!
+Maintenant, c'en sera un déguisé !
+Is it just me or are the Pokemon Centers darker at night now?
+C'est moi, ou les Centres Pokémon sont plus sombres la nuit maintenant ?
+It's just you. ...Probably.
+C'est toi. ...Sûrement.
+I'm planning a haunted house for Halloween.
+Je prépare une maison hantée pour Halloween.
+Can I come?
+Je peux venir ?
+Only if you're brave.
+Seulement si tu es courageux.
+{d} days left! My Murkrow keeps stealing my costume pieces.
+Plus que {d} jours ! Mon Cornèbre n'arrête pas de voler des bouts de mon costume.
+It wants to dress up too!
+Il veut se déguiser aussi !
+Every year I go as a Pokemon trainer.
+Chaque année, je me déguise en Dresseur Pokémon.
+...You ARE a trainer.
+...Tu ES Dresseur.
+Saves money.
+Ça fait des économies.
+Have you heard the Ghost Girl giggling at night?
+Tu as entendu Ghost Girl glousser la nuit ?
+...No?
+...Non ?
+You will.
+Ça viendra.
+I saw a pumpkin move by itself!
+J'ai vu une citrouille bouger toute seule !
+Was it a Pokemon?
+C'était un Pokémon ?
+I didn't stay to find out.
+Je ne suis pas resté pour le savoir.
+I'm getting my Pokemon matching costumes.
+Je prends des costumes assortis pour mes Pokémon.
+What theme?
+Sur quel thème ?
+The Elite Four!
+Le Conseil 4 !
+Halloween candy is already in the Pokemart.
+Les bonbons d'Halloween sont déjà à la Boutique Pokémon.
+That's early!
+C'est tôt !
+I already bought three bags.
+J'en ai déjà acheté trois sacs.
+{d} days until the spookiest night of the year.
+Plus que {d} jours avant la nuit la plus effrayante de l'année.
+My Houndour howls every night now.
+Mon Malosse hurle toutes les nuits maintenant.
+Around Halloween it is.
+Vers Halloween, oui.
+I'm reading ghost stories to my Pokemon at bedtime.
+Je lis des histoires de fantômes à mes Pokémon avant de dormir.
+Do they sleep?
+Et ils dorment ?
+The Burned Tower feels colder lately.
+La Tour Cendrée semble plus froide ces temps-ci.
+Maybe it's just autumn.
+C'est peut-être juste l'automne.
+Maybe.
+Peut-être.
+I want to go trick-or-treating with my Snorlax.
+Je veux faire la tournée des bonbons avec mon Ronflex.
+It'll eat all the candy.
+Il va manger tous les bonbons.
+That's the plan.
+C'est le plan.
+Do ghosts celebrate Halloween too?
+Les fantômes fêtent Halloween aussi ?
+I bet they throw the best parties.
+Je parie qu'ils font les meilleures fêtes.
+Only {d} days! I'm practicing my scary face.
+Plus que {d} jours ! Je m'entraîne à faire peur.
+Show me.
+Montre-moi.
+...That was it.
+...C'était ça.
+My grandma says Halloween is when the ghosts walk with us.
+Ma grand-mère dit qu'à Halloween, les fantômes marchent avec nous.
+That's... comforting?
+C'est... rassurant ?
+Somebody left a pumpkin on my doorstep. No note.
+Quelqu'un a laissé une citrouille devant ma porte. Sans mot.
+I'm going as a Shuppet. It's just a sheet with horns.
+Je me déguise en Polichombr. C'est juste un drap avec des cornes.
+Simple but effective.
+Simple mais efficace.
+The Gastly in the tower have started gathering.
+Les Fantominus de la tour ont commencé à se rassembler.
+For Halloween?
+Pour Halloween ?
+I hope that's why.
+J'espère que c'est pour ça.
+{d} days! My Pokemon and I are carving pumpkins tonight.
+Plus que {d} jours ! Ce soir, on sculpte des citrouilles avec mes Pokémon.
+I hear footsteps behind me sometimes. Nobody's ever there.
+J'entends parfois des pas derrière moi. Il n'y a jamais personne.
+Halloween's early this year.
+Halloween est en avance cette année.
+I'm handing out Berries instead of candy this year.
+Cette année, je distribue des Baies au lieu de bonbons.
+Healthy!
+C'est sain !
+The kids will hate it.
+Les enfants vont détester.
+My Duskull keeps rearranging my furniture.
+Mon Skelénox n'arrête pas de déplacer mes meubles.
+Getting ready for Halloween?
+Il se prépare pour Halloween ?
+Every night.
+Chaque nuit.
+Should I go as a Gengar or a Haunter?
+Je me déguise en Ectoplasma ou en Spectrum ?
+Gengar!
+Ectoplasma !
+Gengar it is!
+Va pour Ectoplasma !
+I bought fake teeth for my Pokemon. They already have real ones.
+J'ai acheté de fausses dents pour mes Pokémon. Ils en ont déjà des vraies.
+Now they have two sets!
+Maintenant, ils en ont deux paires !
+The moon looks bigger this week.
+La lune a l'air plus grosse cette semaine.
+Halloween's almost here.
+Halloween est presque là.
+I left the lights on all night. Just in case.
+J'ai laissé les lumières allumées toute la nuit. Au cas où.
+Just in case of what?
+Au cas où quoi ?
+Halloween.
+Halloween.
+{d} days till Halloween! The ghosts are getting restless.
+Plus que {d} jours avant Halloween ! Les fantômes s'agitent.
+They told me.
+Ils me l'ont dit.
+I'm saving my scariest story for Halloween night.
+Je garde mon histoire la plus effrayante pour la nuit d'Halloween.
+Give me a hint!
+Donne-moi un indice !
+It has a door that wasn't there before.
+Il y a une porte qui n'était pas là avant.
+Tsune, Deltaray, Plip and Apinhos are planning costumes. Top secret.
+Tsune, Deltaray, Plip et Apinhos préparent leurs costumes. Top secret.
+I need to know!
+Il faut que je sache !
+Every year a Gengar steals my candy bowl.
+Chaque année, un Ectoplasma me vole mon bol de bonbons.
+Same Gengar?
+Le même Ectoplasma ?
+Same grin.
+Le même sourire.
+I'm making candy apples. Want one?
+Je fais des pommes d'amour. T'en veux une ?
+Come back on Halloween.
+Reviens à Halloween.
+Halloween is coming. Keep your Poke Balls close.
+Halloween approche. Garde tes Poké Balls près de toi.
+Ghosts like to borrow things.
+Les fantômes aiment emprunter des choses.
+I've got a costume for every day this week.
+J'ai un costume pour chaque jour de la semaine.
+Every day?
+Chaque jour ?
+{d} costumes!
+{d} costumes !
+{d} days till Halloween. I'm carving pumpkins instead of Apricorns.
+Plus que {d} jours avant Halloween. Je sculpte des citrouilles au lieu des Noigrumes.
+Can pumpkins catch Pokemon?
+Les citrouilles peuvent capturer des Pokémon ?
+Not yet.
+Pas encore.
+The well gets a little noisy this time of year.
+Le puits devient un peu bruyant à cette période.
+Noisy how?
+Bruyants comment ?
+Spooky noisy.
+Bruyants qui font peur.
+I'm making a black Apricorn Ball for Halloween.
+Je fais une Ball en Noigrume noir pour Halloween.
+Very spooky!
+Très effrayant !
+{d} days to Halloween! A perfect time to study Ghost-types!
+Plus que {d} jours avant Halloween ! Le moment idéal pour étudier les Pokémon Spectre !
+Bring a flashlight!
+Prends une lampe torche !
+Did you know Gastly is mostly gas?
+Tu savais que Fantominus est surtout fait de gaz ?
+That's in the name, Professor.
+C'est dans le nom, Professeur.
+...So it is!
+...C'est vrai !
+I'm planning my costume. I'll be a Pokedex again.
+Je prépare mon costume. Je serai encore un Pokédex.
+Again?
+Encore ?
+It's a classic!
+C'est un classique !
+{d} days till Halloween, sweetie! Need help with your costume?
+Plus que {d} jours avant Halloween, mon chéri ! Tu veux de l'aide pour ton costume ?
+I'm buying candy for the neighborhood. Don't eat it.
+J'achète des bonbons pour le quartier. Ne les mange pas.
+I won't! ...Much.
+Promis ! ...Pas trop.
+Halloween's in {d} days. Ghost-types come in giggling all week.
+Halloween, c'est dans {d} jours. Les Pokémon Spectre viennent en gloussant toute la semaine.
+Are they sick?
+Ils sont malades ?
+Just excited.
+Juste excités.
+Chansey's practicing her costume. She's going as a Gengar.
+Leveinard essaie son costume. Elle sera un Ectoplasma.
+Halloween candy just came in! {d} days to go!
+Les bonbons d'Halloween sont arrivés ! Plus que {d} jours !
+Can I try one?
+Je peux en goûter un ?
+No samples.
+Pas d'échantillons.
+We're selling extra Repels this week. Just in case.
+On vend plus de Repousses cette semaine. Au cas où.
+In case of what?
+Au cas où quoi ?
+You know.
+Tu sais bien.
+{d} days to Halloween, {1}. The ghosts have been planning.
+Plus que {d} jours avant Halloween, {1}. Les fantômes préparent quelque chose.
+Planning what?
+Préparent quoi ?
+You'll see.
+Tu verras.
+Halloween's my favorite holiday to make. So many ghosts to write.
+Halloween, c'est ma fête préférée à créer. Tant de fantômes à écrire.
+Can't wait!
+J'ai trop hâte !
+The night of lanterns comes in {d} days.
+La nuit des lanternes arrive dans {d} jours.
+Lanterns?
+Des lanternes ?
+You will see them.
+Tu les verras.
+We are preparing, living one. Be patient.
+Nous nous préparons, être vivant. Sois patient.
+For our night.
+Pour notre nuit.
+{d} days till Halloween! I'm only using Ghost-types this week.
+Plus que {d} jours avant Halloween ! Cette semaine, je n'utilise que des Pokémon Spectre.
+Spooky team!
+Équipe effrayante !
+Happy Halloween! Did you hear that?
+Joyeux Halloween ! Tu as entendu ça ?
+Hear what?
+Entendu quoi ?
+...Nothing. Happy Halloween.
+...Rien. Joyeux Halloween.
+Trick or treat! Smell my feet! ...No, wait.
+Un bonbon ou un sort ! Sens mes pieds ! ...Non, attends.
+Here, have a candy.
+Tiens, un bonbon.
+I'm dressed as a Gengar! Am I scary?
+Je suis déguisé en Ectoplasma ! Je fais peur ?
+Terrifying!
+Terrifiant !
+Happy Halloween! The ghosts are out in force tonight.
+Joyeux Halloween ! Les fantômes sont de sortie en masse ce soir.
+Treat! Here, a Rage Candy Bar.
+Un bonbon ! Tiens, un Bonbon Rage.
+My costume? I'm a lost trainer.
+Mon costume ? Je suis un Dresseur perdu.
+Isn't that just you?
+Ce n'est pas juste toi ?
+It's very convincing.
+C'est très convaincant.
+Happy Halloween! I just saw a candle float by.
+Joyeux Halloween ! Je viens de voir une bougie flotter.
+A Litwick?
+Un Funécire ?
+There are no Litwick in Johto.
+Il n'y a pas de Funécire à Johto.
+I've got so much candy my bag won't close.
+J'ai tellement de bonbons que mon sac ne ferme plus.
+Share some!
+Partage !
+Happy Halloween! Don't follow the giggles tonight.
+Joyeux Halloween ! Ne suis pas les gloussements ce soir.
+Why not?
+Pourquoi ?
+Just don't.
+Ne le fais pas, c'est tout.
+Somebody put a pumpkin on my Snorlax's head. It hasn't noticed.
+Quelqu'un a mis une citrouille sur la tête de mon Ronflex. Il n'a rien remarqué.
+My Gastly keeps passing through the candy bowl.
+Mon Fantominus n'arrête pas de traverser le bol de bonbons.
+Can it eat?
+Il peut manger ?
+It tries.
+Il essaie.
+Happy Halloween! Are you dressed up?
+Joyeux Halloween ! Tu es déguisé ?
+As a trainer!
+En Dresseur !
+Very original.
+Très original.
+I went trick-or-treating at the Burned Tower.
+Je suis allé réclamer des bonbons à la Tour Cendrée.
+Chills.
+Des frissons.
+Nice Haunter costume!
+Joli costume de Spectrum !
+Thanks! ...What costume?
+Merci ! ...Quel costume ?
+Happy Halloween! Want to hear a ghost story?
+Joyeux Halloween ! Tu veux entendre une histoire de fantômes ?
+Okay!
+D'accord !
+Once there was a door that wasn't there before...
+Il était une fois une porte qui n'était pas là avant...
+Every year I carve a pumpkin. Every year a Gastly moves in.
+Chaque année, je sculpte une citrouille. Chaque année, un Fantominus s'y installe.
+Free rent!
+Loyer gratuit !
+I hear the Ghost Guy hands out candy tonight.
+Il paraît que Ghost Guy distribue des bonbons ce soir.
+Nobody's brave enough to check.
+Personne n'ose aller vérifier.
+Happy Halloween! My Pokemon are dressed as other Pokemon.
+Joyeux Halloween ! Mes Pokémon sont déguisés en d'autres Pokémon.
+So confusing!
+C'est déroutant !
+I just got spooked by my own shadow.
+Je viens d'avoir peur de ma propre ombre.
+It's that kind of night.
+C'est ce genre de nuit.
+Happy Halloween! Hold on to your Pokemon tonight.
+Joyeux Halloween ! Garde tes Pokémon près de toi ce soir.
+My Murkrow stole three candy bags.
+Mon Cornèbre a volé trois sacs de bonbons.
+Good Murkrow?
+Gentil Cornèbre ?
+Great Murkrow.
+Super Cornèbre.
+I'm dressed as a Misdreavus. I keep giggling.
+Je suis déguisé en Feuforêve. Je n'arrête pas de glousser.
+That's... creepy.
+C'est... flippant.
+Happy Halloween! Watch out for the fog tonight.
+Joyeux Halloween ! Méfie-toi du brouillard ce soir.
+The lanterns in Ecruteak are all orange tonight.
+Ce soir, toutes les lanternes de Rosalia sont orange.
+And so spooky.
+Et elles font si peur.
+Happy Halloween! I ate so much candy I can see sounds.
+Joyeux Halloween ! J'ai mangé tellement de bonbons que je vois les sons.
+...Maybe stop eating.
+...Tu devrais peut-être arrêter de manger.
+I knocked on a door and a Gengar opened it.
+J'ai frappé à une porte et un Ectoplasma a ouvert.
+It gave me candy! Nice Gengar.
+Il m'a donné des bonbons ! Gentil Ectoplasma.
+Happy Halloween! I lost my friend in the corn maze.
+Joyeux Halloween ! J'ai perdu un ami dans le labyrinthe de maïs.
+Their Pokemon too.
+Et ses Pokémon aussi.
+Don't eat the candy that glows.
+Ne mange pas les bonbons qui brillent.
+Why does it glow?
+Pourquoi ils brillent ?
+Happy Halloween! My Cubone wore its costume over its costume.
+Joyeux Halloween ! Mon Osselait a mis son costume par-dessus son costume.
+Double spooky!
+Doublement effrayant !
+I saw the Ghost Girl tonight. She waved at me.
+J'ai vu Ghost Girl ce soir. Elle m'a fait signe.
+Did you wave back?
+Tu lui as répondu ?
+I ran.
+Je me suis enfui.
+Happy Halloween! The moon is so big tonight.
+Joyeux Halloween ! La lune est si grosse ce soir.
+Perfect for ghosts.
+Parfaite pour les fantômes.
+Somebody's playing a flute in the dark.
+Quelqu'un joue de la flûte dans le noir.
+Happy Halloween music?
+De la musique d'Halloween ?
+I hope so.
+J'espère.
+Happy Halloween! I'm handing out Potions.
+Joyeux Halloween ! Je distribue des Potions.
+Not candy?
+Pas des bonbons ?
+Safety first!
+La sécurité d'abord !
+AAAH! ...Oh. Happy Halloween.
+AAAH ! ...Oh. Joyeux Halloween.
+My Haunter licked me and now I'm shivering.
+Mon Spectrum m'a léché et maintenant je grelotte.
+Happy Halloween, I guess!
+Joyeux Halloween, je suppose.
+Happy Halloween! Go home before midnight.
+Joyeux Halloween ! Rentre avant minuit.
+What happens at midnight?
+Qu'est-ce qui se passe à minuit ?
+I always go home.
+Moi, je rentre toujours.
+Somebody dressed as the Ghost Guy. It was very convincing.
+Quelqu'un s'est déguisé en Ghost Guy. C'était très convaincant.
+Too convincing?
+Trop convaincant ?
+...It was him.
+...C'était lui.
+Happy Halloween! My Pokemon want to trick-or-treat too.
+Joyeux Halloween ! Mes Pokémon veulent aussi réclamer des bonbons.
+Take them along!
+Emmène-les !
+I carved a Smoochum pumpkin. It came out scary.
+J'ai sculpté une citrouille Lippouti. Elle fait peur.
+Very fitting.
+Très approprié.
+Happy Halloween! I'm a pumpkin. Don't carve me.
+Joyeux Halloween ! Je suis une citrouille. Ne me sculpte pas.
+The Pokemon Center lights flickered tonight.
+Les lumières du Centre Pokémon ont clignoté ce soir.
+Nurse Joy says it's normal.
+L'Infirmière Joëlle dit que c'est normal.
+Happy Halloween! I'm saving my candy for tomorrow.
+Joyeux Halloween ! Je garde mes bonbons pour demain.
+Will it last?
+Ils vont tenir ?
+My Pokemon won't go near the well tonight.
+Mes Pokémon refusent d'approcher du puits ce soir.
+Smart Pokemon.
+Pokémon malins.
+Happy Halloween! I'm a Ditto. I'm dressed as you.
+Joyeux Halloween ! Je suis un Métamorph. Je suis déguisé en toi.
+...Wow, that's good.
+...Waouh, c'est réussi.
+I heard footsteps in the empty house next door.
+J'ai entendu des pas dans la maison vide d'à côté.
+Halloween guests?
+Des invités d'Halloween ?
+Invisible ones.
+Des invisibles.
+Happy Halloween! Even the Rattata look scary tonight.
+Joyeux Halloween ! Même les Rattata font peur ce soir.
+They always look a little scary.
+Ils font toujours un peu peur.
+I'm going as a Pokemon Center. I heal people with candy.
+Je suis déguisé en Centre Pokémon. Je soigne les gens avec des bonbons.
+Heal me!
+Soigne-moi !
+Here!
+Tiens !
+Happy Halloween! Count your Pokemon twice tonight.
+Joyeux Halloween ! Compte tes Pokémon deux fois ce soir.
+Sometimes there's an extra one.
+Parfois, il y en a un en plus.
+The fog is rolling in. Happy Halloween.
+Le brouillard arrive. Joyeux Halloween.
+Perfect timing.
+Pile au bon moment.
+Happy Halloween! My Sableye dressed as a jewel. Too on the nose?
+Joyeux Halloween ! Mon Ténéfix s'est déguisé en joyau. Trop évident ?
+Just right!
+Pile ce qu'il faut !
+Tsune, Deltaray, Plip and Apinhos all dressed up tonight.
+Tsune, Deltaray, Plip et Apinhos se sont tous déguisés ce soir.
+As what?
+En quoi ?
+As each other!
+En chacun des autres !
+Happy Halloween! Want to visit the haunted house?
+Joyeux Halloween ! On va à la maison hantée ?
+I hear whispers in the tall grass tonight.
+J'entends des murmures dans les hautes herbes ce soir.
+Probably Pokemon.
+Sûrement des Pokémon.
+Probably.
+Sûrement.
+Happy Halloween! Last one to the Pokemon Center is a Gastly!
+Joyeux Halloween ! Le dernier au Centre Pokémon est un Fantominus !
+Wait for me!
+Attends-moi !
+I gave out all my candy in ten minutes.
+J'ai distribué tous mes bonbons en dix minutes.
+Lots of trick-or-treaters?
+Beaucoup d'enfants déguisés ?
+Lots of Snorlax.
+Plein de Ronflex.
+Happy Halloween! Who's that behind you?
+Joyeux Halloween ! C'est qui, derrière toi ?
+...Nobody?
+...Personne ?
+Right. Nobody.
+C'est ça. Personne.
+My costume took me a whole month.
+Mon costume m'a pris un mois entier.
+An Unown. The letter A.
+Un Zarbi. La lettre A.
+Happy Halloween! My Pokemon got more candy than me.
+Joyeux Halloween ! Mes Pokémon ont eu plus de bonbons que moi.
+They're cuter.
+Ils sont plus mignons.
+Ghosts are friendly tonight. Mostly.
+Les fantômes sont gentils ce soir. Presque tous.
+Happy Halloween, {1}! Your rival {2} just ran past screaming.
+Joyeux Halloween, {1} ! Ton rival {2} vient de passer en courant et en hurlant.
+...Good.
+...Tant mieux.
+I left a candy out for the ghosts. It's gone.
+J'ai laissé un bonbon pour les fantômes. Il a disparu.
+They liked it!
+Ils ont aimé !
+Happy Halloween! My flashlight just died.
+Joyeux Halloween ! Ma lampe torche vient de lâcher.
+The bells are ringing on their own tonight.
+Les cloches sonnent toutes seules ce soir.
+Happy Halloween, bells!
+Joyeux Halloween, les cloches !
+Happy Halloween! Be home before the lanterns go out.
+Joyeux Halloween ! Rentre avant que les lanternes s'éteignent.
+Happy Halloween! I carved a pumpkin Ball. It's orange and round.
+Joyeux Halloween ! J'ai sculpté une Ball citrouille. Elle est orange et ronde.
+Isn't that just a pumpkin?
+Ce n'est pas juste une citrouille ?
+The Slowpoke are wearing sheets tonight.
+Les Ramoloss portent des draps ce soir.
+Slowpoke ghosts!
+Des fantômes Ramoloss !
+Very slow ghosts.
+Des fantômes très lents.
+Happy Halloween! Mind the well. Something's down there giggling.
+Joyeux Halloween ! Attention au puits. Quelque chose glousse là-dedans.
+A Slowpoke?
+Un Ramoloss ?
+Slowpoke don't giggle.
+Les Ramoloss ne gloussent pas.
+Happy Halloween! I tried to scan a ghost. The Pokedex screamed.
+Joyeux Halloween ! J'ai voulu scanner un fantôme. Le Pokédex a crié.
+Pokedexes can scream?
+Un Pokédex, ça peut crier ?
+This one can now.
+Celle-ci, si.
+Trick or treat? Here, a fun fact about Misdreavus!
+Un bonbon ou un sort ? Tiens, une anecdote sur Feuforêve !
+I'm studying why Ghost-types are so lively tonight!
+J'étudie pourquoi les Pokémon Spectre sont si agités ce soir !
+Any results?
+Des résultats ?
+They are... very lively.
+Ils sont... très agités.
+Happy Halloween! An egg hatched and it was a Gastly!
+Joyeux Halloween ! Un oeuf a éclos et c'était un Fantominus !
+From an egg?!
+D'un oeuf ?!
+...Okay, it was a Togepi in a sheet.
+...Bon, c'était un Togepi sous un drap.
+My costume is a Pokemon egg. Again.
+Mon costume, c'est un oeuf de Pokémon. Encore.
+It suits you!
+Ça te va bien !
+Happy Halloween, sweetie! Did you get lots of candy?
+Joyeux Halloween, mon chéri ! Tu as eu plein de bonbons ?
+So much!
+Plein !
+Brush your teeth!
+Brosse-toi les dents !
+I'm handing out candy at the door. Want to help?
+Je distribue des bonbons à la porte. Tu veux m'aider ?
+Sure, Mom!
+Bien sûr, maman !
+Happy Halloween! We've had three Gastly check in for fun.
+Joyeux Halloween ! Trois Fantominus sont venus se faire soigner pour s'amuser.
+For fun?
+Pour s'amuser ?
+They like the healing jingle.
+Ils aiment la petite musique des soins.
+Trick or treat? I have Oran Berries!
+Un bonbon ou un sort ? J'ai des Baies Oran !
+Healthy treats!
+Des friandises saines !
+Happy Halloween! Buy candy, get a fright free!
+Joyeux Halloween ! Des bonbons achetés, une frayeur offerte !
+...What kind of fright?
+...Quel genre de frayeur ?
+BOO!
+BOUH !
+Something keeps ringing the shop bell. Nobody's there.
+Quelque chose n'arrête pas de faire sonner la cloche de la boutique. Il n'y a personne.
+Tonight the living and the gone walk the same roads.
+Ce soir, les vivants et les disparus marchent sur les mêmes routes.
+Happy Halloween.
+Joyeux Halloween.
+Happy Halloween, living one.
+Joyeux Halloween, être vivant.
+The lanterns burn brighter tonight. They remember us.
+Les lanternes brillent plus fort ce soir. Elles se souviennent de nous.
+They're beautiful.
+Elles sont magnifiques.
+Dance with us, living one. Just one dance.
+Danse avec nous, être vivant. Juste une danse.
+Just one. Then go home.
+Une seule. Puis rentre chez toi.
+We had a festival like this once. Long ago.
+On a eu une fête comme ça, autrefois. Il y a longtemps.
+You can have one again tonight.
+Vous pouvez en avoir une autre ce soir.
+Happy Halloween, {1}! Every ghost in the game is awake tonight.
+Joyeux Halloween, {1} ! Ce soir, tous les fantômes du jeu sont réveillés.
+Every one?!
+Tous ?!
+Every one.
+Tous.
+Tsune, Deltaray, Plip and Apinhos went trick-or-treating in chat.
+Tsune, Deltaray, Plip et Apinhos ont fait la tournée des bonbons dans le chat.
+What did they get?
+Ils ont eu quoi ?
+Emoji.
+Des émojis.
+Happy Halloween! Battle me if you dare!
+Joyeux Halloween ! Affronte-moi si tu l'oses !
+I dare!
+Je l'ose !
+...Maybe after the candy.
+...Peut-être après les bonbons.
+I'm using an all-ghost team tonight. Spooky battles only!
+Ce soir, j'utilise une équipe 100 % Spectre. Que des combats qui font peur !
+Bring it!
+Vas-y !
+April Fools' is in {d} days. I'm already planning.
+Le 1er avril, c'est dans {d} jours. Je prépare déjà mon coup.
+Wouldn't you like to know.
+Tu aimerais bien le savoir.
+Last April Fools, someone swapped all my Poke Balls with Voltorb.
+Le 1er avril dernier, quelqu'un a remplacé toutes mes Poké Balls par des Voltorbe.
+Very ouch.
+Très aïe.
+Got any pranks ready?
+Tu as des blagues prêtes ?
+{d} of them. One per day till April Fools.
+{d}. Une par jour jusqu'au 1er avril.
+Don't trust anything anyone tells you on April 1st.
+Ne crois rien de ce qu'on te dit le 1er avril.
+Good tip.
+Bon conseil.
+Unless it's me.
+Sauf si c'est moi.
+I'm teaching my Ditto to turn into a Master Ball.
+J'apprends à mon Métamorph à se transformer en Master Ball.
+April Fools is in {d} days.
+Le 1er avril, c'est dans {d} jours.
+{d} days till April Fools. I trust no one.
+Plus que {d} jours avant le 1er avril. Je ne fais confiance à personne.
+Not even me?
+Même pas moi ?
+Especially you.
+Surtout pas toi.
+I'm going to tell my rival their Pokemon evolved into Magikarp.
+Je vais dire à mon rival que son Pokémon a évolué en Magicarpe.
+That's evil.
+C'est diabolique.
+That's April Fools.
+C'est le 1er avril.
+My Mr. Mime is helping me plan an invisible prank.
+Mon M. Mime m'aide à préparer une blague invisible.
+Invisible?
+Invisible ?
+You won't see it coming.
+Tu ne la verras pas venir.
+I bought a whoopee cushion for my Snorlax.
+J'ai acheté un coussin péteur pour mon Ronflex.
+Will it notice?
+Il va remarquer ?
+The whole town will notice.
+Toute la ville va remarquer.
+April Fools is almost here! Check your bag every morning.
+Le 1er avril approche ! Vérifie ton sac chaque matin.
+No reason.
+Pour rien.
+Last year someone told me Mew was in the Pokemart.
+L'an dernier, quelqu'un m'a dit qu'il y avait un Mew à la Boutique Pokémon.
+Did you go?
+Tu y es allé ?
+Twice.
+Deux fois.
+{d} days left. My Pokemon look nervous.
+Plus que {d} jours. Mes Pokémon ont l'air nerveux.
+Did you prank them last year?
+Tu leur as fait une blague l'an dernier ?
+I'm saving my best prank for the big day.
+Je garde ma meilleure blague pour le grand jour.
+Give me a hint.
+Donne-moi un indice.
+It involves a Magikarp.
+Il y a un Magicarpe dedans.
+My Sneasel has been practicing. Pickpocket pranks.
+Mon Farfuret s'entraîne. Des blagues de pickpocket.
+Hold on to your wallet!
+Tiens bien ton porte-monnaie !
+Don't believe anyone who says they found a shiny next week.
+Ne crois personne qui dira avoir trouvé un shiny la semaine prochaine.
+Noted.
+C'est noté.
+I'm wrapping a box inside a box inside a box.
+J'emballe une boîte dans une boîte dans une boîte.
+What's in the last one?
+Qu'est-ce qu'il y a dans la dernière ?
+Another box.
+Une autre boîte.
+April Fools in {d} days! Everyone's acting suspicious.
+Plus que {d} jours avant le 1er avril ! Tout le monde a l'air louche.
+Including you.
+Toi compris.
+I hid a Voltorb in the item bag display.
+J'ai caché un Voltorbe dans le présentoir des sacs.
+Isn't that dangerous?
+Ce n'est pas dangereux ?
+It's a fake one. ...I think.
+C'est un faux. ...Je crois.
+The best prank is no prank. They'll be waiting all day.
+La meilleure blague, c'est pas de blague. Ils attendront toute la journée.
+That's diabolical.
+C'est diabolique.
+I'm going to paint my Pikachu blue and call it a new species.
+Je vais peindre mon Pikachu en bleu et dire que c'est une nouvelle espèce.
+Please don't.
+S'il te plaît, non.
+Water-based paint!
+De la peinture à l'eau !
+{d} days to April Fools! I've written a fake Pokedex entry.
+Plus que {d} jours avant le 1er avril ! J'ai écrit une fausse entrée de Pokédex.
+What does it say?
+Qu'est-ce qu'elle dit ?
+Oakachu. Very rare.
+Chenachu. Très rare.
+My friends say I'm too gullible for April Fools.
+Mes amis disent que je suis trop crédule pour le 1er avril.
+That's not true.
+C'est faux.
+...Is it a prank?
+...C'est une blague ?
+I'm getting my revenge this April Fools.
+Ce 1er avril, je prends ma revanche.
+For what?
+Pour quoi ?
+Last April Fools.
+Pour le dernier 1er avril.
+I'm practicing my straight face.
+Je m'entraîne à garder mon sérieux.
+Let me see.
+Fais voir.
+...Pfft. Hahaha!
+...Pff. Hahaha !
+Needs work.
+Il faut encore travailler.
+Somebody already pranked me and it's only {d} days to April Fools!
+On m'a déjà fait une blague et il reste {d} jours avant le 1er avril !
+Early bird!
+Lève-tôt !
+I hear the Ghost Guy plays pranks all year.
+Il paraît que Ghost Guy fait des blagues toute l'année.
+Every day is April Fools for him.
+Pour lui, c'est le 1er avril tous les jours.
+My Psyduck forgot what April Fools is. Every year.
+Mon Psykokwak oublie ce qu'est le 1er avril. Chaque année.
+Every year a surprise!
+Chaque année, une surprise !
+I'm switching the labels on all my Berries.
+J'échange les étiquettes de toutes mes Baies.
+Your Pokemon will be confused.
+Tes Pokémon vont être perdus.
+{d} days to go. I'm putting googly eyes on everything.
+Plus que {d} jours. Je colle des yeux rigolos sur tout.
+Everything?
+Sur tout ?
+Tsune, Deltaray, Plip and Apinhos are plotting something for April Fools.
+Tsune, Deltaray, Plip et Apinhos préparent un coup pour le 1er avril.
+Uh oh.
+Oh oh.
+Pro tip: on April 1st, check your shoes before putting them on.
+Astuce : le 1er avril, vérifie tes chaussures avant de les mettre.
+What's in them?
+Il y a quoi dedans ?
+Last year? A Grimer.
+L'an dernier ? Un Tadmorv.
+Only {d} more days of honesty.
+Plus que {d} jours d'honnêteté.
+Make them count!
+Profites-en !
+I told my Pokemon it's April Fools early. Now they don't trust me.
+J'ai dit à mes Pokémon que c'était le 1er avril en avance. Maintenant, ils ne me font plus confiance.
+Can you blame them?
+Tu peux leur en vouloir ?
+My April Fools prank needs a Wobbuffet. Got one?
+Ma blague a besoin d'un Qulbutoké. Tu en as un ?
+Why a Wobbuffet?
+Pourquoi un Qulbutoké ?
+Nobody suspects a Wobbuffet.
+Personne ne se méfie d'un Qulbutoké.
+I'm going to tell everyone the Game Corner is giving away coins.
+Je vais dire à tout le monde que le Casino offre des jetons.
+Mean!
+C'est méchant !
+Hilarious.
+Hilarant.
+I can feel it. April Fools is coming.
+Je le sens. Le 1er avril approche.
+Brace yourself.
+Prépare-toi.
+I'm putting a fake Rare Candy in the candy jar.
+Je mets un faux Super Bonbon dans le pot à bonbons.
+What's it made of?
+Il est fait de quoi ?
+Disappointment.
+De déception.
+{d} days till April Fools! Prank war starts now.
+Plus que {d} jours avant le 1er avril ! La guerre des blagues commence maintenant.
+Now?!
+Maintenant ?!
+Too late. You're in.
+Trop tard. Tu en fais partie.
+Every April Fools, my Smeargle paints mustaches on everyone.
+Chaque 1er avril, mon Queulorior dessine des moustaches sur tout le monde.
+Mostly me.
+Surtout sur moi.
+Shh. Don't tell anyone, but I'm planning the biggest prank ever.
+Chut. Ne le dis à personne, mais je prépare la plus grosse blague de tous les temps.
+If someone tells you a Mew is nearby next week, don't run.
+Si quelqu'un te dit la semaine prochaine qu'un Mew est dans le coin, ne cours pas.
+But what if it's true?
+Et si c'est vrai ?
+It never is.
+Ça ne l'est jamais.
+I'm learning ventriloquism with my Chatot.
+J'apprends la ventriloquie avec mon Pijako.
+There's no Chatot in Johto.
+Il n'y a pas de Pijako à Johto.
+That's what makes it a prank.
+C'est ça, la blague.
+{d} days left! I've already pranked myself twice by accident.
+Plus que {d} jours ! Je me suis déjà piégé deux fois par accident.
+Practice makes perfect.
+C'est en forgeant qu'on devient forgeron.
+Last April Fools I said I was quitting Pokemon. Nobody believed me.
+Le 1er avril dernier, j'ai dit que j'arrêtais les Pokémon. Personne ne m'a cru.
+Because you'd never!
+Parce que tu ne le ferais jamais !
+{d} days to April Fools. Last year my granddaughter swapped my Apricorns for tomatoes.
+Plus que {d} jours avant le 1er avril. L'an dernier, ma petite-fille a remplacé mes Noigrumes par des tomates.
+Did you carve them?
+Tu les as sculptées ?
+...One.
+...Une.
+I'm carving a Ball that opens with a spring. For April Fools.
+Je sculpte une Ball qui s'ouvre avec un ressort. Pour le 1er avril.
+Will it catch Pokemon?
+Elle capture des Pokémon ?
+It'll catch surprises.
+Elle capture des surprises.
+{d} days until April Fools. I'm writing a fake research paper!
+Plus que {d} jours avant le 1er avril. J'écris un faux article scientifique !
+Flying Magikarp!
+Des Magicarpe volants !
+My grandson pranks me every year. This year I'm ready!
+Mon petit-fils me fait une blague chaque année. Cette année, je suis prêt !
+Good luck, Professor.
+Bonne chance, Professeur.
+April Fools is in {d} days. Don't you dare prank your mother.
+Le 1er avril, c'est dans {d} jours. Ne t'avise pas de faire une blague à ta mère.
+I wouldn't!
+Jamais !
+Good. ...Because I'm going to prank you.
+Bien. ...Parce que c'est moi qui vais t'en faire une.
+{d} days to April Fools. Chansey keeps hiding the Potions.
+Plus que {d} jours avant le 1er avril. Leveinard n'arrête pas de cacher les Potions.
+Practicing?
+Elle s'entraîne ?
+Practicing.
+Elle s'entraîne.
+Joke items in stock now! Fake Master Balls, {d} days only!
+Articles farces en stock ! Fausses Master Balls, seulement {d} jours !
+Do they work?
+Elles marchent ?
+That's the joke.
+C'est ça, la blague.
+April Fools in {d} days, {1}. I'm cooking something up.
+Le 1er avril, c'est dans {d} jours, {1}. Je mijote quelque chose.
+Should I be worried?
+Je devrais m'inquiéter ?
+Every year Tsune, Deltaray, Plip and Apinhos try to prank me first.
+Chaque année, Tsune, Deltaray, Plip et Apinhos essaient de me piéger en premier.
+Who wins?
+Qui gagne ?
+Nobody. Everybody.
+Personne. Tout le monde.
+{d} days till April Fools. I'm going to pretend to lose to everyone.
+Plus que {d} jours avant le 1er avril. Je vais faire semblant de perdre contre tout le monde.
+Pretend?
+Faire semblant ?
+...Mostly pretend.
+...Surtout faire semblant.
+Did you hear? Pokemon Centers charge now!
+Tu as entendu ? Les Centres Pokémon sont payants maintenant !
+{1}! Your Pokemon got out of their Balls!
+{1} ! Tes Pokémon sont sortis de leurs Balls !
+I caught a Mew this morning.
+J'ai capturé un Mew ce matin.
+Pics or it didn't happen.
+Des photos, sinon j'y crois pas.
+Your bag's open!
+Ton sac est ouvert !
+Not falling for it.
+Je ne tombe pas dans le panneau.
+...It really is open.
+...Il est vraiment ouvert.
+AAH my Potions!
+AAH, mes Potions !
+Magikarp evolves into Gyarados at level 2 now.
+Magicarpe évolue en Léviator au niveau 2 maintenant.
+April Fools! Level 20, like always.
+Poisson d'avril ! Niveau 20, comme toujours.
+Happy April Fools! Is that a Mew?
+Joyeux 1er avril ! C'est un Mew ?
+Nice try.
+Bien essayé.
+...It was a Mew.
+...C'était un Mew.
+The Elite Four retired. Anyone can be Champion now.
+Le Conseil 4 a pris sa retraite. Tout le monde peut devenir Maître maintenant.
+Seriously?!
+Sérieux ?!
+Today I'm only telling the truth.
+Aujourd'hui, je ne dis que la vérité.
+Your hair is on fire!
+Tes cheveux sont en feu !
+WHAT!
+QUOI !
+Ha! April Fools! ...Oh wait, that's a Charmander.
+Ha ! Poisson d'avril ! ...Oh, attends, c'est un Salamèche.
+I'm actually a Ditto.
+En fait, je suis un Métamorph.
+...April Fools?
+...Poisson d'avril ?
+Ditto.
+Métamorph.
+Somebody swapped my Pokemon with Voltorb.
+Quelqu'un a échangé mes Pokémon contre des Voltorbe.
+I don't know. They're all ticking.
+Je ne sais pas. Ils font tous tic-tac.
+The Ghost Guy quit. He's an accountant now.
+Ghost Guy a démissionné. Il est comptable maintenant.
+April Fools! He'd never.
+Poisson d'avril ! Il ne ferait jamais ça.
+Happy April Fools! Your fly is down.
+Joyeux 1er avril ! Ta braguette est ouverte.
+...Okay, suit yourself.
+...D'accord, comme tu veux.
+Pikachu is a Water-type now.
+Pikachu est de type Eau maintenant.
+No it isn't!
+C'est faux !
+April Fools! Electric forever.
+Poisson d'avril ! Électrik pour toujours.
+I just beat Red!
+Je viens de battre Red !
+April Fools! I can't even find him.
+Poisson d'avril ! Je ne le trouve même pas.
+Happy April Fools! I got you a present.
+Joyeux 1er avril ! Je t'ai apporté un cadeau.
+Is it a prank?
+C'est une blague ?
+Open it and see.
+Ouvre-le et tu verras.
+...It's a Voltorb.
+...C'est un Voltorbe.
+They're making Snorlax a Flying-type.
+Ronflex va devenir de type Vol.
+Ha! You're learning.
+Ha ! Tu apprends.
+My Slowpoke is the fastest Pokemon in Johto.
+Mon Ramoloss est le Pokémon le plus rapide de Johto.
+Fastest at napping.
+Le plus rapide pour faire la sieste.
+I lost all my money at the Game Corner. April Fools! ...I wish.
+J'ai perdu tout mon argent au Casino. Poisson d'avril ! ...Si seulement.
+Oh no.
+Oh non.
+The grass is wet today.
+L'herbe est mouillée aujourd'hui.
+Is that a prank?
+C'est une blague ?
+No, it just rained. You're paranoid.
+Non, il a juste plu. Tu es parano.
+Happy April Fools! I'm the Champion now.
+Joyeux 1er avril ! C'est moi le Maître maintenant.
+Since never. April Fools!
+Depuis jamais. Poisson d'avril !
+Look up! A Lugia!
+Regarde en haut ! Un Lugia !
+...Nope.
+...Non.
+Fine. It was a Pidgey anyway.
+Bon. C'était un Roucool de toute façon.
+My Pokemon all evolved overnight!
+Tous mes Pokémon ont évolué cette nuit !
+April Fools. They're still babies.
+Poisson d'avril. Ce sont encore des bébés.
+I'm not going to prank you today.
+Je ne vais pas te faire de blague aujourd'hui.
+...That's the prank.
+...C'est ça, la blague.
+Happy April Fools! Someone put a Weedle in my shoe.
+Joyeux 1er avril ! Quelqu'un a mis un Aspicot dans ma chaussure.
+It was a gummy Weedle. Still ouch.
+C'était un Aspicot en gélatine. Ça fait quand même mal.
+Breaking news! Rattata now evolves into Mewtwo!
+Flash spécial ! Rattata évolue maintenant en Mewtwo !
+Ha! April Fools.
+Ha ! Poisson d'avril.
+...You're no fun.
+...Tu n'es pas drôle.
+Mart's closed forever!
+La boutique a fermé pour toujours !
+Nope. April Fools.
+Non. Poisson d'avril.
+How did you know?
+Comment tu as su ?
+It's April 1st.
+On est le 1er avril.
+I can speak Pokemon now. Pika pi.
+Je parle Pokémon maintenant. Pika pi.
+What does that mean?
+Ça veut dire quoi ?
+Happy April Fools! I already got pranked six times today.
+Joyeux 1er avril ! On m'a déjà piégé six fois aujourd'hui.
+Only six?
+Seulement six ?
+Somebody glued a Magikarp to my fishing rod.
+Quelqu'un a collé un Magicarpe à ma canne à pêche.
+At least you caught something!
+Au moins, tu as attrapé quelque chose !
+You're not the real {1}. You're a Ditto.
+Tu n'es pas le vrai {1}. Tu es un Métamorph.
+...I'm the real me!
+...Je suis le vrai moi !
+That's what a Ditto would say.
+C'est ce que dirait un Métamorph.
+Happy April Fools! Want a cookie?
+Joyeux 1er avril ! Tu veux un biscuit ?
+Is it a real cookie?
+C'est un vrai biscuit ?
+It's a Berry painted like a cookie.
+C'est une Baie peinte comme un biscuit.
+My Mr. Mime put an invisible wall in my door.
+Mon M. Mime a mis un mur invisible devant ma porte.
+Can you get out?
+Tu peux sortir ?
+I'm talking to you from inside.
+Je te parle de l'intérieur.
+Happy April Fools! I told my Gengar a joke. It told me a scarier one.
+Joyeux 1er avril ! J'ai raconté une blague à mon Ectoplasma. Il m'en a raconté une plus effrayante.
+I'm not telling.
+Je ne te dirai pas.
+Pokemon are actually tiny people in costumes.
+En vrai, les Pokémon sont des petites personnes déguisées.
+...Sure. Let's say that.
+...Mais oui. Disons ça.
+Today only, Rare Candies grow on trees!
+Aujourd'hui seulement, les Super Bonbons poussent sur les arbres !
+April Fools! Go check anyway.
+Poisson d'avril ! Va voir quand même.
+Happy April Fools! I'm the best prankster in Johto.
+Joyeux 1er avril ! Je suis le meilleur farceur de Johto.
+Your shoe's untied.
+Ton lacet est défait.
+...Best in Johto?
+...Le meilleur de Johto ?
+Somebody stuck a sign on my back.
+Quelqu'un m'a collé une pancarte dans le dos.
+You tell me!
+À toi de me dire !
+...Kick me.
+...Frappe-moi.
+My Wobbuffet is the mastermind behind all of today's pranks.
+Mon Qulbutoké est le cerveau de toutes les blagues d'aujourd'hui.
+Wobbuffet?
+Qulbutoké ?
+Woooobbuffet.
+Qulbuuuutoké.
+Happy April Fools! I've been honest all day. Nobody believes me.
+Joyeux 1er avril ! J'ai été honnête toute la journée. Personne ne me croit.
+...I don't either.
+...Moi non plus.
+Tsune, Deltaray, Plip and Apinhos swapped names in chat today.
+Tsune, Deltaray, Plip et Apinhos ont échangé leurs noms dans le chat aujourd'hui.
+Who's who?
+Qui est qui ?
+Nobody knows!
+Personne ne sait !
+Your Pokedex says you've caught zero Pokemon.
+Ton Pokédex dit que tu as capturé zéro Pokémon.
+April Fools! It says you caught all of them. Also a lie.
+Poisson d'avril ! Il dit que tu les as tous capturés. C'est faux aussi.
+The moon is made of Moon Stones.
+La lune est faite de Pierres Lune.
+April Fools! ...Or is it?
+Poisson d'avril ! ...Ou pas ?
+Happy April Fools! Watch out, the bushes are pranking people.
+Joyeux 1er avril ! Attention, les buissons font des blagues.
+Bushes can't prank.
+Les buissons ne font pas de blagues.
+Sudowoodo can.
+Simularbre, si.
+I hid a Voltorb in every Poke Ball in this town.
+J'ai caché un Voltorbe dans chaque Poké Ball de la ville.
+...That's terrifying.
+...C'est terrifiant.
+April Fools. Just in yours.
+Poisson d'avril. Juste dans les tiennes.
+Bikes are banned in Johto now.
+Les vélos sont interdits à Johto maintenant.
+You're getting good at this.
+Tu deviens doué.
+Happy April Fools! Your rival {2} just won the Pokemon League.
+Joyeux 1er avril ! Ton rival {2} vient de gagner la Ligue Pokémon.
+My Pokemon pranked me. They all pretended to faint.
+Mes Pokémon m'ont piégé. Ils ont tous fait semblant d'être K.O.
+That's dark.
+C'est sombre.
+I cried.
+J'ai pleuré.
+Happy April Fools! Let's trade. My Magikarp for your best Pokemon.
+Joyeux 1er avril ! On échange ? Mon Magicarpe contre ton meilleur Pokémon.
+Worth a shot.
+Ça valait le coup d'essayer.
+I'm actually from the future. In the future, you're a Slowpoke.
+En fait, je viens du futur. Dans le futur, tu es un Ramoloss.
+We'll see.
+On verra.
+Today's the one day the Ghost Guy tells the truth.
+Aujourd'hui est le seul jour où Ghost Guy dit la vérité.
+April Fools. He never does.
+Poisson d'avril. Jamais.
+Happy April Fools! Every Pokemon is shiny today!
+Joyeux 1er avril ! Tous les Pokémon sont shiny aujourd'hui !
+...They look normal.
+...Ils ont l'air normaux.
+Shiny on the inside.
+Shiny à l'intérieur.
+I just saw two Celebi holding hands.
+Je viens de voir deux Celebi se tenir la main.
+...They were so cute though.
+...Ils étaient trop mignons, quand même.
+Happy April Fools! I put salt in the sugar jar at the Pokemon Center.
+Joyeux 1er avril ! J'ai mis du sel dans le sucrier du Centre Pokémon.
+Nurse Joy will be mad!
+L'Infirmière Joëlle va être fâchée !
+Chansey did it. Not me.
+C'est Leveinard. Pas moi.
+Happy April Fools! I carved a Ball out of cheese.
+Joyeux 1er avril ! J'ai sculpté une Ball dans du fromage.
+Ho! Of course not. ...It's gouda.
+Ho ! Bien sûr que non. ...C'est du gouda.
+My granddaughter told me Slowpoke can fly now.
+Ma petite-fille m'a dit que les Ramoloss volent maintenant.
+Did you believe her?
+Tu l'as crue ?
+For an hour.
+Pendant une heure.
+Every Ball I sell today comes with a surprise inside.
+Chaque Ball que je vends aujourd'hui contient une surprise.
+What surprise?
+Quelle surprise ?
+A Pokemon, if you're lucky!
+Un Pokémon, si tu as de la chance !
+{1}! I've discovered Pokemon number one million!
+{1} ! J'ai découvert le Pokémon numéro un million !
+April Fools! Number two hundred fifty-two.
+Poisson d'avril ! Le numéro deux cent cinquante-deux.
+My grandson told me he's going to be a professor.
+Mon petit-fils m'a dit qu'il allait devenir professeur.
+I hope not! ...I hope so? I'm confused.
+J'espère que non ! ...J'espère que oui ? Je suis perdu.
+Pokedex rating time! You have caught... every Pokemon!
+L'heure de l'évaluation du Pokédex ! Tu as capturé... tous les Pokémon !
+April Fools! Keep going.
+Poisson d'avril ! Continue.
+{1}, I've made a Pokemon that's half Togepi, half Onix!
+{1}, j'ai créé un Pokémon moitié Togepi, moitié Onix !
+April Fools! That would be awful.
+Poisson d'avril ! Ce serait affreux.
+My aide told me my lab was on fire. I ran out in my socks.
+Mon assistant m'a dit que le labo brûlait. Je suis sorti en chaussettes.
+Was it?
+Et c'était vrai ?
+April Fools. Very funny, aide.
+Poisson d'avril. Très drôle, l'assistant.
+Sweetie, I sold your room!
+Mon chéri, j'ai vendu ta chambre !
+April Fools! ...It's a guest room now though.
+Poisson d'avril ! ...Mais c'est une chambre d'amis maintenant.
+I signed you up for dance lessons.
+Je t'ai inscrit à des cours de danse.
+...They start Tuesday.
+...Ils commencent mardi.
+I'm sorry, your Pokemon decided to stay here forever.
+Désolée, tes Pokémon ont décidé de rester ici pour toujours.
+April Fools! They miss you already.
+Poisson d'avril ! Tu leur manques déjà.
+Healing costs a Master Ball today.
+Les soins coûtent une Master Ball aujourd'hui.
+Nice try, Nurse Joy.
+Bien essayé, Infirmière Joëlle.
+Darn.
+Zut.
+Today only! Master Balls, 10 for a dollar!
+Aujourd'hui seulement ! Master Balls, 10 pour un euro !
+I'll take 100!
+J'en prends 100 !
+We only sell Magikarp now.
+On ne vend plus que des Magicarpe.
+Want to buy a Magikarp?
+Tu veux acheter un Magicarpe ?
+{1}, the next update replaces every Pokemon with Magikarp.
+{1}, la prochaine mise à jour remplace tous les Pokémon par des Magicarpe.
+April Fools! ...Probably.
+Poisson d'avril ! ...Sûrement.
+Big news! Tsune is now the Ghost Guy.
+Grande nouvelle ! Tsune est maintenant Ghost Guy.
+April Fools. Nobody is the Ghost Guy but the Ghost Guy.
+Poisson d'avril. Personne n'est Ghost Guy à part Ghost Guy.
+I fixed every bug in the game.
+J'ai corrigé tous les bugs du jeu.
+I give up! You win!
+J'abandonne ! Tu as gagné !
+April Fools! Battle time!
+Poisson d'avril ! À l'attaque !
+My team is six Magikarp.
+Mon équipe, c'est six Magicarpe.
+...No. That one's real.
+...Non. Ça, c'est vrai.
+{d} days till Thanksgiving! I'm already hungry.
+Plus que {d} jours avant Thanksgiving ! J'ai déjà faim.
+I'm making a list of what I'm thankful for.
+Je fais une liste de ce pour quoi je suis reconnaissant.
+What's first?
+C'est quoi, le premier ?
+My Pokemon. Then pie.
+Mes Pokémon. Puis la tarte.
+My grandma's making her famous Berry pie this year.
+Ma grand-mère fait sa fameuse tarte aux Baies cette année.
+Famous?
+Fameuse ?
+In our house, yes.
+Chez nous, oui.
+Thanksgiving's in {d} days. My Snorlax has been fasting.
+Thanksgiving, c'est dans {d} jours. Mon Ronflex jeûne.
+Snorlax can fast?
+Ronflex peut jeûner ?
+For about an hour.
+Pendant une heure environ.
+I'm traveling home for Thanksgiving. By Pidgeot!
+Je rentre chez moi pour Thanksgiving. À dos de Roucarnage !
+Safe travels!
+Bon voyage !
+Somebody hide the Farfetch'd. Thanksgiving's coming.
+Que quelqu'un cache les Canarticho. Thanksgiving approche.
+Poor Farfetch'd.
+Pauvre Canarticho.
+I'm buying a whole cart of Berries for Thanksgiving dinner.
+J'achète tout un chariot de Baies pour le repas de Thanksgiving.
+Need help carrying?
+Tu veux de l'aide pour porter ?
+I have a Machamp.
+J'ai un Mackogneur.
+{d} days till Thanksgiving! Have you started cooking?
+Plus que {d} jours avant Thanksgiving ! Tu as commencé à cuisiner ?
+Me neither. Panic.
+Moi non plus. Panique.
+My family argues about pie every year.
+Ma famille se dispute pour la tarte chaque année.
+Which pie wins?
+Quelle tarte gagne ?
+All of them. We eat all of them.
+Toutes. On les mange toutes.
+The leaves are all orange and brown. Thanksgiving weather.
+Les feuilles sont orange et brunes. Un temps de Thanksgiving.
+My favorite!
+Mon préféré !
+I'm thankful I finally beat that gym.
+Je suis reconnaissant d'avoir enfin battu cette arène.
+Whitney's. Took me eleven tries.
+Celle de Blanche. Il m'a fallu onze essais.
+Pumpkin everything at the Pokemart this week.
+Tout est à la citrouille à la Boutique Pokémon cette semaine.
+Pumpkin Potions?
+Des Potions à la citrouille ?
+Don't give them ideas.
+Ne leur donne pas d'idées.
+{d} more days of waiting for pie.
+Encore {d} jours à attendre la tarte.
+I'm bringing my Pokemon to Thanksgiving dinner this year.
+Cette année, j'emmène mes Pokémon au repas de Thanksgiving.
+All six?
+Les six ?
+Mom said only the small ones.
+Maman a dit seulement les petits.
+My Miltank's milk makes the best mashed potatoes.
+Le lait de mon Écrémeuh fait la meilleure purée.
+I'll take your word for it.
+Je te crois sur parole.
+I hear the Moomoo Farm is busy this week.
+Il paraît que la Ferme Meumeu est débordée cette semaine.
+Everyone needs milk for Thanksgiving!
+Tout le monde a besoin de lait pour Thanksgiving !
+My Charmander is in charge of the oven this year.
+Mon Salamèche s'occupe du four cette année.
+We'll find out.
+On verra bien.
+{d} days to go! I'm practicing my stretchy-pants strategy.
+Plus que {d} jours ! Je travaille ma stratégie du pantalon élastique.
+What's a Thanksgiving without a little battle after dinner?
+Qu'est-ce qu'un Thanksgiving sans un petit combat après le repas ?
+A quiet one.
+Un Thanksgiving tranquille.
+Thanksgiving is the one day my Snorlax and I eat the same amount.
+Thanksgiving, c'est le seul jour où mon Ronflex et moi mangeons autant.
+That's a lot.
+Ça fait beaucoup.
+I'm making cranberry sauce with Pecha Berries.
+Je fais de la sauce aux canneberges avec des Baies Pêcha.
+That's not cranberry sauce.
+Ce n'est pas de la sauce aux canneberges.
+It's Pecha sauce!
+C'est de la sauce Pêcha !
+Only {d} days left. My stomach is getting ready.
+Plus que {d} jours. Mon estomac se prépare.
+Train it well!
+Entraîne-le bien !
+I'm thankful for all the trainers I met this year.
+Je suis reconnaissant pour tous les dresseurs rencontrés cette année.
+Even the ones who beat you?
+Même ceux qui t'ont battu ?
+Especially them.
+Surtout eux.
+My Pidgey keeps hiding when I mention Thanksgiving.
+Mon Roucool se cache dès que je parle de Thanksgiving.
+Tell it it's safe!
+Dis-lui qu'il ne risque rien !
+I volunteered to make the stuffing. I've never made stuffing.
+Je me suis proposé pour la farce. Je n'ai jamais fait de farce.
+Have you planned your Thanksgiving yet?
+Tu as prévu quoi pour Thanksgiving ?
+Eat, sleep, battle.
+Manger, dormir, combattre.
+Perfect plan.
+Plan parfait.
+I'm saving room for Thanksgiving. Haven't eaten since breakfast.
+Je garde de la place pour Thanksgiving. Je n'ai rien mangé depuis le petit-déj.
+It's {d} days away!
+C'est dans {d} jours !
+Tsune, Deltaray, Plip and Apinhos are hosting a Thanksgiving in chat.
+Tsune, Deltaray, Plip et Apinhos organisent un Thanksgiving dans le chat.
+Can I bring pie?
+Je peux apporter une tarte ?
+{d} days till turkey day!
+Plus que {d} jours avant le jour de la dinde !
+Gobble gobble!
+Glou glou !
+My Pokemon helped me rake leaves for Thanksgiving.
+Mes Pokémon m'ont aidé à ratisser les feuilles pour Thanksgiving.
+Did they help?
+Ils ont aidé ?
+They jumped in the pile.
+Ils ont sauté dans le tas.
+I'm writing thank-you cards to my Pokemon.
+J'écris des cartes de remerciement à mes Pokémon.
+They can't read.
+Ils ne savent pas lire.
+They'll know.
+Ils sauront.
+The Berry trees are full this year. Perfect for Thanksgiving.
+Les arbres à Baies sont pleins cette année. Parfait pour Thanksgiving.
+Good harvest!
+Bonne récolte !
+My family's coming from Kanto. All twenty of them.
+Ma famille vient de Kanto. Tous les vingt.
+Twenty?!
+Vingt ?!
+And their Pokemon.
+Et leurs Pokémon.
+I hope the weather's nice for Thanksgiving.
+J'espère qu'il fera beau pour Thanksgiving.
+{d} days! I already ate my practice pie.
+{d} jours ! J'ai déjà mangé ma tarte d'entraînement.
+Practice pie?
+Tarte d'entraînement ?
+Every chef needs practice.
+Tout chef a besoin d'entraînement.
+{d} days to Thanksgiving. I'm grateful for every Apricorn tree in Johto.
+{d} jours avant Thanksgiving. Je suis reconnaissant pour chaque arbre à Noigrumes de Johto.
+That's a lot of trees.
+Ça fait beaucoup d'arbres.
+My granddaughter's planning dinner. I'm planning to hide.
+Ma petite-fille prépare le dîner. Moi, je prépare ma cachette.
+Kurt!
+Fargas !
+{d} days to Thanksgiving! I'm thankful for every new Pokedex page.
+{d} jours avant Thanksgiving ! Je suis reconnaissant pour chaque nouvelle page du Pokédex.
+I'm studying which Pokemon eat the most on holidays.
+J'étudie quels Pokémon mangent le plus pendant les fêtes.
+Snorlax?
+Ronflex ?
+Snorlax. Every time.
+Ronflex. À chaque fois.
+{d} days till Thanksgiving, sweetie. Will you be home for dinner?
+{d} jours avant Thanksgiving, mon chéri. Tu rentres pour le dîner ?
+Of course, Mom!
+Bien sûr, maman !
+I'm making your favorite for Thanksgiving. Don't be late!
+Je fais ton plat préféré pour Thanksgiving. Ne sois pas en retard !
+Thanksgiving is in {d} days. Chansey's baking egg pies.
+Thanksgiving, c'est dans {d} jours. Leveinard prépare des tartes aux oeufs.
+Egg pies?
+Des tartes aux oeufs ?
+Thanksgiving sale! {d} days left! Everything's... the normal price.
+Soldes de Thanksgiving ! Plus que {d} jours ! Tout est... au prix normal.
+That's not a sale.
+Ce ne sont pas des soldes.
+It's a thankful price!
+C'est un prix de gratitude !
+{d} days to Thanksgiving, {1}. I'm thankful you're here.
+{d} jours avant Thanksgiving, {1}. Je suis reconnaissante que tu sois là.
+Happy Thanksgiving! I can't move. I ate too much.
+Joyeux Thanksgiving ! Je ne peux plus bouger. J'ai trop mangé.
+I'm thankful for my Pokemon, my friends, and stretchy pants.
+Je suis reconnaissant pour mes Pokémon, mes amis et les pantalons élastiques.
+Good list.
+Bonne liste.
+Happy Thanksgiving! Want some leftovers?
+Joyeux Thanksgiving ! Tu veux des restes ?
+Already?
+Déjà ?
+We cooked for forty.
+On a cuisiné pour quarante.
+My Snorlax ate the whole table. Not the food. The table.
+Mon Ronflex a mangé toute la table. Pas la nourriture. La table.
+...Happy Thanksgiving?
+...Joyeux Thanksgiving ?
+Happy Thanksgiving! Did you eat yet?
+Joyeux Thanksgiving ! Tu as déjà mangé ?
+Three times.
+Trois fois.
+My family went around the table saying what we're thankful for.
+Ma famille a fait le tour de la table pour dire de quoi on est reconnaissants.
+Pie.
+La tarte.
+Happy Thanksgiving! I'm thankful for every battle this year.
+Joyeux Thanksgiving ! Je suis reconnaissant pour chaque combat de l'année.
+Even the losses?
+Même les défaites ?
+Those taught me the most.
+Ce sont elles qui m'ont le plus appris.
+Somebody put a Farfetch'd costume on my Pidgey. It's terrified.
+Quelqu'un a mis un costume de Canarticho à mon Roucool. Il est terrifié.
+Poor thing!
+Le pauvre !
+Happy Thanksgiving! The pie's still warm.
+Joyeux Thanksgiving ! La tarte est encore chaude.
+Can I have a slice?
+Je peux en avoir une part ?
+Two slices!
+Deux parts !
+I'm in a food coma. Happy Thanksgiving.
+Je suis en coma digestif. Joyeux Thanksgiving.
+Happy Thanksgiving. Rest well.
+Joyeux Thanksgiving. Repose-toi bien.
+My Charmander cooked dinner. Everything is very crispy.
+Mon Salamèche a fait le dîner. Tout est très croustillant.
+Crispy is good!
+Croustillant, c'est bien !
+Happy Thanksgiving! I'm thankful for you, {1}.
+Joyeux Thanksgiving ! Je suis reconnaissant pour toi, {1}.
+Aw, thanks!
+Oh, merci !
+Grandpa fell asleep at the table. So did his Slowpoke.
+Papi s'est endormi à table. Son Ramoloss aussi.
+Classic Thanksgiving.
+Un Thanksgiving classique.
+Happy Thanksgiving! I have room for one more pie.
+Joyeux Thanksgiving ! J'ai encore de la place pour une tarte.
+Only one?
+Une seule ?
+One at a time.
+Une à la fois.
+I gave my Pokemon a feast. They gave me a nap.
+J'ai offert un festin à mes Pokémon. Ils m'ont offert une sieste.
+Fair trade.
+Échange équitable.
+Happy Thanksgiving! The Moomoo Milk was a hit.
+Joyeux Thanksgiving ! Le Lait Meumeu a fait un tabac.
+It always is!
+Comme toujours !
+I'm thankful for Potions. They saved my life this year. Many times.
+Je suis reconnaissant pour les Potions. Elles m'ont sauvé la vie cette année. Souvent.
+Mine too.
+Moi aussi.
+Happy Thanksgiving! Let's battle after dinner.
+Joyeux Thanksgiving ! On se bat après le dîner ?
+Can you even move?
+Tu peux encore bouger ?
+Our family plays a big game of tag after dinner. With our Pokemon.
+Ma famille fait un grand jeu du loup après le dîner. Avec nos Pokémon.
+The Rapidash.
+C'est Galopa qui gagne.
+Happy Thanksgiving! My Miltank is the guest of honor.
+Joyeux Thanksgiving ! Mon Écrémeuh est l'invitée d'honneur.
+She earned it!
+Elle l'a mérité !
+I said I'm thankful for my rival. Then I took it back.
+J'ai dit que j'étais reconnaissant pour mon rival. Puis je l'ai retiré.
+Happy Thanksgiving! The best part is leftovers tomorrow.
+Joyeux Thanksgiving ! Le meilleur, ce sont les restes de demain.
+Leftover pie for breakfast!
+Des restes de tarte au petit-déj !
+I ate so much my Pokemon had to roll me home.
+J'ai tellement mangé que mes Pokémon ont dû me rouler jusqu'à chez moi.
+Good Pokemon.
+Gentils Pokémon.
+Happy Thanksgiving! My Pokemon said thanks too. In their own way.
+Joyeux Thanksgiving ! Mes Pokémon m'ont remercié aussi. À leur façon.
+Licks. Lots of licks.
+Des léchouilles. Plein de léchouilles.
+Thanksgiving dinner with my whole team. Best dinner ever.
+Repas de Thanksgiving avec toute mon équipe. Le meilleur dîner de tous les temps.
+That sounds perfect.
+Ça a l'air parfait.
+Happy Thanksgiving! Did you try the Berry stuffing?
+Joyeux Thanksgiving ! Tu as goûté la farce aux Baies ?
+Is that a thing?
+Ça existe ?
+It is in Johto.
+À Johto, oui.
+I'm thankful for every Pokemon Center in Johto.
+Je suis reconnaissant pour chaque Centre Pokémon de Johto.
+And every Nurse Joy!
+Et chaque Infirmière Joëlle !
+Happy Thanksgiving! I'm too full to walk. I'll just stand here.
+Joyeux Thanksgiving ! Je suis trop plein pour marcher. Je reste debout ici.
+Good plan.
+Bon plan.
+Someone dropped the pie. My Snorlax caught it. With its face.
+Quelqu'un a fait tomber la tarte. Mon Ronflex l'a attrapée. Avec sa tête.
+Saved!
+Sauvée !
+Happy Thanksgiving! I'm thankful for this beautiful day.
+Joyeux Thanksgiving ! Je suis reconnaissante pour cette belle journée.
+My Pokemon are napping in a big pile. So cozy.
+Mes Pokémon font la sieste en tas. Trop douillet.
+That's the best.
+C'est le meilleur.
+Happy Thanksgiving! Want to take a walk to burn off dinner?
+Joyeux Thanksgiving ! Une balade pour digérer ?
+Maybe a slow walk.
+Une balade lente, alors.
+Tsune, Deltaray, Plip and Apinhos said what they're thankful for in chat.
+Tsune, Deltaray, Plip et Apinhos ont dit dans le chat ce pour quoi ils sont reconnaissants.
+Everyone here!
+Pour tout le monde ici !
+Happy Thanksgiving! I'm thankful I didn't burn anything this year.
+Joyeux Thanksgiving ! Je suis reconnaissant de n'avoir rien brûlé cette année.
+Progress!
+Des progrès !
+My kids fed all their vegetables to my Pokemon.
+Mes enfants ont donné tous leurs légumes à mes Pokémon.
+Smart kids.
+Malins, les enfants.
+Happy Thanksgiving! Even the Ghost Guy took the day off.
+Joyeux Thanksgiving ! Même Ghost Guy a pris sa journée.
+I'm thankful for the friends I made on my journey.
+Je suis reconnaissant pour les amis rencontrés pendant mon voyage.
+Me too.
+Moi aussi.
+Happy Thanksgiving! Pass the gravy!
+Joyeux Thanksgiving ! Passe-moi la sauce !
+...That's a Muk.
+...C'est un Grotadmorv.
+I'm thankful my Pokemon are healthy and happy.
+Je suis reconnaissant que mes Pokémon soient en bonne santé et heureux.
+That's what matters.
+C'est ce qui compte.
+Happy Thanksgiving! Want to see my plate? It's mostly pie.
+Joyeux Thanksgiving ! Tu veux voir mon assiette ? C'est surtout de la tarte.
+Perfect plate.
+Assiette parfaite.
+Happy Thanksgiving, {1}! Say thanks to your Pokemon today.
+Joyeux Thanksgiving, {1} ! Dis merci à tes Pokémon aujourd'hui.
+I already did!
+C'est déjà fait !
+My whole family fell asleep after dinner. Even the Pokemon.
+Toute ma famille s'est endormie après le dîner. Même les Pokémon.
+Thanksgiving magic.
+La magie de Thanksgiving.
+Happy Thanksgiving! Save room for dessert!
+Joyeux Thanksgiving ! Garde de la place pour le dessert !
+I'm thankful for every trainer who battled me this year.
+Je suis reconnaissant pour chaque dresseur qui m'a affronté cette année.
+Good battles!
+Beaux combats !
+Happy Thanksgiving! See you at the leftover battle tomorrow.
+Joyeux Thanksgiving ! On se voit demain pour la bataille des restes.
+Leftover battle?
+La bataille des restes ?
+Last one to the fridge loses.
+Le dernier au frigo a perdu.
+Happy Thanksgiving! I'm thankful for you, {1}. You bring me the best Apricorns.
+Joyeux Thanksgiving ! Je suis reconnaissant pour toi, {1}. Tu m'apportes les meilleures Noigrumes.
+My granddaughter's cooking turned out great!
+La cuisine de ma petite-fille était délicieuse !
+Told you!
+Je te l'avais dit !
+...Don't tell her I was scared.
+...Ne lui dis pas que j'avais peur.
+Happy Thanksgiving! I'm thankful for every trainer helping with the Pokedex!
+Joyeux Thanksgiving ! Je suis reconnaissant pour chaque dresseur qui aide avec le Pokédex !
+Glad to help!
+Avec plaisir !
+Did you know Snorlax can eat 900 pounds of food a day?
+Tu savais que Ronflex peut manger 400 kilos de nourriture par jour ?
+On Thanksgiving?
+À Thanksgiving ?
+More!
+Plus !
+Happy Thanksgiving! My wife made me put the notebook down.
+Joyeux Thanksgiving ! Ma femme m'a fait poser mon carnet.
+Good for her!
+Elle a bien fait !
+I'm thankful for every egg that hatched this year!
+Je suis reconnaissant pour chaque oeuf éclos cette année !
+Even the Togepi?
+Même Togepi ?
+Especially the Togepi.
+Surtout Togepi.
+Happy Thanksgiving, sweetie! Eat up, you're getting thin.
+Joyeux Thanksgiving, mon chéri ! Mange, tu maigris.
+Mom, I'm fine!
+Maman, je vais bien !
+Eat anyway!
+Mange quand même !
+I'm so thankful you came home today.
+Je suis si reconnaissante que tu sois rentré aujourd'hui.
+Happy Thanksgiving! We're thankful for every trainer who visits.
+Joyeux Thanksgiving ! Nous sommes reconnaissants pour chaque dresseur qui nous rend visite.
+Thank you for healing us!
+Merci de nous soigner !
+Happy Thanksgiving! We're open, but my mind is on pie.
+Joyeux Thanksgiving ! On est ouverts, mais je pense à la tarte.
+Happy Thanksgiving, {1}! Thanks for being part of this world.
+Joyeux Thanksgiving, {1} ! Merci de faire partie de ce monde.
+I'm thankful for every bug report. Okay, most of them.
+Je suis reconnaissant pour chaque rapport de bug. Bon, la plupart.
+Happy Thanksgiving! I'm thankful you beat me. It made me stronger.
+Joyeux Thanksgiving ! Je suis reconnaissant que tu m'aies battu. Ça m'a rendu plus fort.
+{d} days till Easter! I'm painting eggs.
+Plus que {d} jours avant Pâques ! Je peins des oeufs.
+Pokemon eggs?
+Des oeufs de Pokémon ?
+No! Regular eggs! ...Mostly.
+Non ! Des oeufs normaux ! ...Presque tous.
+Spring is here and the Pokemon are all out!
+Le printemps est là et tous les Pokémon sont dehors !
+Easter's almost here too!
+Et Pâques arrive bientôt !
+I'm planning an egg hunt for the kids.
+Je prépare une chasse aux oeufs pour les enfants.
+Where will you hide them?
+Tu vas les cacher où ?
+Everywhere. Even I'll forget.
+Partout. Même moi, j'oublierai.
+My Togepi thinks every Easter egg is its sibling.
+Mon Togepi croit que chaque oeuf de Pâques est son petit frère.
+{d} days to Easter. My Buneary is hopping with excitement.
+{d} jours avant Pâques. Mon Laporeille saute de joie.
+There's no Buneary in Johto.
+Il n'y a pas de Laporeille à Johto.
+It's very far from home.
+Il est très loin de chez lui.
+I bought chocolate eggs. They're already gone.
+J'ai acheté des oeufs en chocolat. Ils ont déjà disparu.
+Already?!
+Déjà ?!
+Snorlax.
+Ronflex.
+The flowers are blooming everywhere.
+Les fleurs éclosent partout.
+Perfect Easter weather!
+Un temps parfait pour Pâques !
+I'm dyeing eggs pink, blue and yellow.
+Je teins des oeufs en rose, bleu et jaune.
+Like Apricorns!
+Comme des Noigrumes !
+Easter's in {d} days. Hide your Exeggcute.
+Pâques, c'est dans {d} jours. Cache tes Noeunoeuf.
+Someone might paint them.
+Quelqu'un pourrait les peindre.
+My Pokemon keep finding my hidden eggs. I haven't hidden them yet.
+Mes Pokémon trouvent sans cesse mes oeufs cachés. Je ne les ai pas encore cachés.
+Good noses!
+Bon flair !
+I'm making an Easter basket for my Pokemon.
+Je prépare un panier de Pâques pour mes Pokémon.
+Berries! And one Rare Candy.
+Des Baies ! Et un Super Bonbon.
+Have you seen any Hoppip floating around? Spring's here!
+Tu as vu des Granivol flotter ? Le printemps est là !
+Lots of them!
+Plein !
+{d} days till Easter! My kid wants a Pokemon egg instead of chocolate.
+{d} jours avant Pâques ! Mon enfant veut un oeuf de Pokémon au lieu du chocolat.
+Try the Day Care!
+Essaie la Pension !
+The Day Care man says eggs are popular this week.
+Le monsieur de la Pension dit que les oeufs ont la cote cette semaine.
+I wonder why.
+Je me demande pourquoi.
+My Chansey keeps leaving eggs in my Easter basket.
+Mon Leveinard n'arrête pas de laisser des oeufs dans mon panier de Pâques.
+Free eggs!
+Des oeufs gratuits !
+I'm sewing bunny ears for my Pokemon.
+Je couds des oreilles de lapin pour mes Pokémon.
+...Small ears.
+...De petites oreilles.
+Spring cleaning before Easter. My Pokemon are hiding.
+Grand ménage de printemps avant Pâques. Mes Pokémon se cachent.
+They don't want baths!
+Ils ne veulent pas de bain !
+{d} days! I can smell the chocolate already.
+{d} jours ! Je sens déjà le chocolat.
+Easter is coming. Time for the big egg hunt!
+Pâques arrive. C'est l'heure de la grande chasse aux oeufs !
+Can I join?
+Je peux participer ?
+Everyone can!
+Tout le monde peut !
+I painted an egg to look like a Voltorb.
+J'ai peint un oeuf pour qu'il ressemble à un Voltorbe.
+Don't shake it.
+Ne le secoue pas.
+Too late.
+Trop tard.
+My Pidgey built a nest in my Easter basket.
+Mon Roucool a fait un nid dans mon panier de Pâques.
+Let it stay!
+Laisse-le !
+Tsune, Deltaray, Plip and Apinhos are hiding eggs somewhere.
+Tsune, Deltaray, Plip et Apinhos cachent des oeufs quelque part.
+That's the hunt!
+C'est ça, la chasse !
+{d} days to go! Practicing my egg-finding skills.
+Plus que {d} jours ! Je m'entraîne à trouver des oeufs.
+With a Pokedex. Cheating, a bit.
+Avec un Pokédex. C'est un peu tricher.
+I hear the Bug-types love spring weather.
+Il paraît que les Pokémon de type Insecte adorent le printemps.
+They're everywhere today!
+Ils sont partout aujourd'hui !
+Easter's almost here and I still haven't bought chocolate.
+Pâques arrive et je n'ai toujours pas acheté de chocolat.
+Better hurry!
+Dépêche-toi !
+I'm planting a garden for Easter. My Oddish is helping.
+Je plante un jardin pour Pâques. Mon Mystherbe m'aide.
+Is it planting itself?
+Il se plante lui-même ?
+My Pikachu has bunny ears now. It looks like a Pikachu with bunny ears.
+Mon Pikachu a des oreilles de lapin. On dirait un Pikachu avec des oreilles de lapin.
+Only {d} more days of hiding the Easter basket.
+Plus que {d} jours à cacher le panier de Pâques.
+Where is it?
+Il est où ?
+Spring rain today. Good for the flowers, good for Easter.
+Pluie de printemps aujourd'hui. Bon pour les fleurs, bon pour Pâques.
+And good for Lotad!
+Et bon pour les Nénupiot !
+{d} days to Easter! I'm baking a cake shaped like an egg.
+{d} jours avant Pâques ! Je fais un gâteau en forme d'oeuf.
+Pokemon egg?
+Un oeuf de Pokémon ?
+Togepi egg!
+Un oeuf de Togepi !
+I saw a Skiploom floating over the hills. Spring is here!
+J'ai vu un Floravol flotter au-dessus des collines. Le printemps est là !
+So pretty!
+Trop joli !
+I want to hide an egg so well nobody finds it.
+Je veux cacher un oeuf si bien que personne ne le trouve.
+Then what?
+Et après ?
+Then I'll forget where. Every year.
+Puis j'oublie où. Chaque année.
+{d} days till Easter. I'm painting Apricorns like eggs again.
+{d} jours avant Pâques. Je peins encore des Noigrumes comme des oeufs.
+Bring a brush!
+Apporte un pinceau !
+The Slowpoke keep sitting on my painted Apricorns.
+Les Ramoloss s'assoient sans arrêt sur mes Noigrumes peintes.
+Trying to hatch them!
+Ils essaient de les couver !
+{d} days to Easter! A great time to study Pokemon eggs!
+{d} jours avant Pâques ! Le moment idéal pour étudier les oeufs de Pokémon !
+Any new discoveries?
+Des découvertes ?
+They're round!
+Ils sont ronds !
+Spring is when many Pokemon hatch, you know!
+Beaucoup de Pokémon éclosent au printemps, tu sais !
+Perfect for Easter!
+Parfait pour Pâques !
+{d} days to Easter! My eggs will hatch right on time. Hopefully.
+{d} jours avant Pâques ! Mes oeufs vont éclore pile à temps. J'espère.
+Easter's my favorite holiday. It's all eggs!
+Pâques, c'est ma fête préférée. Que des oeufs !
+Of course it is.
+Évidemment.
+{d} days to Easter, sweetie! I'm making you a basket.
+{d} jours avant Pâques, mon chéri ! Je te prépare un panier.
+{d} days to Easter. Chansey is very proud this week.
+{d} jours avant Pâques. Leveinard est très fier cette semaine.
+Egg season!
+La saison des oeufs !
+Easter's in {d} days and we've got more eggs than ever.
+Pâques, c'est dans {d} jours, et on a plus d'oeufs que jamais.
+Bring two Pokemon!
+Amène deux Pokémon !
+{d} days till Easter, {1}. Keep an eye out for eggs.
+{d} jours avant Pâques, {1}. Garde l'oeil ouvert pour les oeufs.
+Every kind.
+De toutes sortes.
+Happy Easter! I found an egg!
+Joyeuses Pâques ! J'ai trouvé un oeuf !
+Chocolate?
+En chocolat ?
+Togepi. It hatched in my hand.
+Togepi. Il a éclos dans ma main.
+Happy Easter! Want some chocolate?
+Joyeuses Pâques ! Tu veux du chocolat ?
+The egg hunt is on! Have you found any?
+La chasse aux oeufs est lancée ! Tu en as trouvé ?
+Three!
+Trois !
+I found zero. My Psyduck ate them.
+Moi zéro. Mon Psykokwak les a mangés.
+Happy Easter! Hop hop!
+Joyeuses Pâques ! Hop hop !
+My Pokemon are wearing bunny ears. All of them.
+Mes Pokémon portent des oreilles de lapin. Tous.
+Even the Gyarados?
+Même Léviator ?
+It was a struggle.
+Ça n'a pas été facile.
+I hid twenty eggs. I can only find twelve.
+J'ai caché vingt oeufs. Je n'en trouve que douze.
+Your Pokemon found the rest?
+Tes Pokémon ont trouvé les autres ?
+My Snorlax did.
+Mon Ronflex.
+Happy Easter! Is that an egg behind you?
+Joyeuses Pâques ! C'est un oeuf derrière toi ?
+It's a Voltorb.
+C'est un Voltorbe.
+...Back away slowly.
+...Recule doucement.
+I painted my egg to look like a Poke Ball.
+J'ai peint mon oeuf comme une Poké Ball.
+Very creative!
+Très créatif !
+Happy Easter! I've eaten six chocolate eggs.
+Joyeuses Pâques ! J'ai mangé six oeufs en chocolat.
+It's only morning!
+On est le matin !
+Easter rules.
+Pâques, c'est trop bien.
+My Togepi found the golden egg!
+Mon Togepi a trouvé l'oeuf doré !
+Lucky Togepi!
+Quel Togepi chanceux !
+Happy Easter! The flowers are beautiful today.
+Joyeuses Pâques ! Les fleurs sont magnifiques aujourd'hui.
+Spring is the best.
+Le printemps, c'est le meilleur.
+I found an egg in the grass. It was an Exeggcute.
+J'ai trouvé un oeuf dans l'herbe. C'était un Noeunoeuf.
+Put it back!
+Remets-le !
+It followed me home.
+Il m'a suivi jusqu'à la maison.
+Happy Easter! Want to join the egg hunt?
+Joyeuses Pâques ! Tu viens à la chasse aux oeufs ?
+Count me in!
+Je suis partant !
+My kid found more eggs than me. Again.
+Mon enfant a trouvé plus d'oeufs que moi. Encore.
+Kids are fast!
+Les enfants sont rapides !
+Happy Easter! I'm hopping everywhere today.
+Joyeuses Pâques ! Je sautille partout aujourd'hui.
+Somebody hid an egg in the Pokemon Center.
+Quelqu'un a caché un oeuf dans le Centre Pokémon.
+Did Nurse Joy find it?
+L'Infirmière Joëlle l'a trouvé ?
+Chansey did.
+Leveinard, oui.
+Happy Easter! My Pikachu is in an egg costume.
+Joyeuses Pâques ! Mon Pikachu est déguisé en oeuf.
+Pikachu egg!
+Un oeuf de Pikachu !
+Spring sun and chocolate. Best day.
+Soleil de printemps et chocolat. Le meilleur jour.
+Happy Easter! I made egg salad for my Pokemon.
+Joyeuses Pâques ! J'ai fait une salade d'oeufs pour mes Pokémon.
+...From real eggs?
+...Avec de vrais oeufs ?
+Chicken eggs! Not Pokemon eggs!
+Des oeufs de poule ! Pas de Pokémon !
+The kids are rolling eggs down the hill.
+Les enfants font rouler des oeufs le long de la colline.
+Can I try?
+Je peux essayer ?
+Watch out for the Geodude.
+Attention aux Racaillou.
+Happy Easter! My Pidgey hid my basket.
+Joyeuses Pâques ! Mon Roucool a caché mon panier.
+Smart Pidgey.
+Malin, ce Roucool.
+I found a chocolate egg from last Easter.
+J'ai trouvé un oeuf en chocolat de l'an dernier.
+Is it still good?
+Il est encore bon ?
+Happy Easter! The Hoppip are floating everywhere today.
+Joyeuses Pâques ! Les Granivol flottent partout aujourd'hui.
+Spring is here!
+Le printemps est là !
+Easter egg hunt winner gets a Rare Candy!
+Le gagnant de la chasse aux oeufs reçoit un Super Bonbon !
+My Meowth. It cheated.
+Mon Miaouss. Il a triché.
+Happy Easter! My Pokemon got their own baskets.
+Joyeuses Pâques ! Mes Pokémon ont eu leurs propres paniers.
+Spoiled!
+Pourris gâtés !
+I hid an egg so well even I can't find it.
+J'ai caché un oeuf si bien que même moi je ne le trouve pas.
+Happy Easter. Help me look.
+Joyeuses Pâques. Aide-moi à chercher.
+Happy Easter! I'm wearing my best spring hat.
+Joyeuses Pâques ! Je porte mon plus beau chapeau de printemps.
+Somebody painted my Exeggcute. Now it's six colors.
+Quelqu'un a peint mon Noeunoeuf. Il a six couleurs maintenant.
+Very festive!
+Très festif !
+Happy Easter! Did you know chocolate counts as breakfast today?
+Joyeuses Pâques ! Tu savais que le chocolat compte comme petit-déj aujourd'hui ?
+Since this morning.
+Depuis ce matin.
+My Buneary is having the best day ever. It's practically its birthday.
+Mon Laporeille passe la meilleure journée de sa vie. C'est presque son anniversaire.
+Happy Easter, Buneary!
+Joyeuses Pâques, Laporeille !
+Happy Easter! Watch where you step, there are eggs everywhere.
+Joyeuses Pâques ! Regarde où tu marches, il y a des oeufs partout.
+...Oops.
+...Oups.
+Tsune, Deltaray, Plip and Apinhos hid eggs all over chat.
+Tsune, Deltaray, Plip et Apinhos ont caché des oeufs partout dans le chat.
+Did you find one?
+Tu en as trouvé un ?
+Just a typo.
+Juste une faute de frappe.
+Happy Easter! I traded my chocolate for a Berry. Mistake.
+Joyeuses Pâques ! J'ai échangé mon chocolat contre une Baie. Erreur.
+Big mistake.
+Grosse erreur.
+My Chansey keeps giving everyone eggs. It's very proud.
+Mon Leveinard donne des oeufs à tout le monde. Il est très fier.
+Happy Easter, Chansey!
+Joyeuses Pâques, Leveinard !
+Happy Easter! Want to see the egg I painted? It's a Gengar.
+Joyeuses Pâques ! Tu veux voir l'oeuf que j'ai peint ? C'est un Ectoplasma.
+Spooky egg!
+Un oeuf effrayant !
+The Easter egg hunt is in the park! Go go go!
+La chasse aux oeufs de Pâques est au parc ! Vite, vite !
+On my way!
+J'arrive !
+Happy Easter! Everything is blooming. Even my Bellsprout.
+Joyeuses Pâques ! Tout fleurit. Même mon Chétiflor.
+Spring!
+Le printemps !
+Happy Easter, {1}! Did your rival {2} find any eggs?
+Joyeuses Pâques, {1} ! Ton rival {2} a trouvé des oeufs ?
+Not a single one.
+Pas un seul.
+Happy Easter! May your eggs hatch and your Pokemon be happy.
+Joyeuses Pâques ! Que tes oeufs éclosent et que tes Pokémon soient heureux.
+And yours too!
+Les tiens aussi !
+I ate so much chocolate I'm vibrating.
+J'ai mangé tellement de chocolat que je vibre.
+Like a Voltorb?
+Comme un Voltorbe ?
+Don't.
+Arrête.
+Happy Easter! I painted every Apricorn in the shop.
+Joyeuses Pâques ! J'ai peint toutes les Noigrumes de la boutique.
+They look like eggs!
+On dirait des oeufs !
+Don't try to eat them.
+N'essaie pas de les manger.
+My granddaughter found all my painted Apricorns. In five minutes.
+Ma petite-fille a trouvé toutes mes Noigrumes peintes. En cinq minutes.
+She's a pro!
+C'est une pro !
+Happy Easter, {1}! Did you know Togepi is full of happiness?
+Joyeuses Pâques, {1} ! Tu savais que Togepi est rempli de bonheur ?
+Like Easter!
+Comme Pâques !
+I hid eggs for the new trainers. Real Pokemon eggs, this time!
+J'ai caché des oeufs pour les nouveaux dresseurs. De vrais oeufs de Pokémon, cette fois !
+Professor!
+Professeur !
+They're very well hidden.
+Ils sont très bien cachés.
+Happy Easter! Three eggs hatched this morning!
+Joyeuses Pâques ! Trois oeufs ont éclos ce matin !
+What were they?
+C'était quoi ?
+Togepi, Togepi and... Togepi.
+Togepi, Togepi et... Togepi.
+I'm spending Easter with my eggs. Is that strange?
+Je passe Pâques avec mes oeufs. C'est bizarre ?
+For you? No.
+Pour toi ? Non.
+Happy Easter, sweetie! I left a basket on your bed.
+Joyeuses Pâques, mon chéri ! Je t'ai laissé un panier sur ton lit.
+Don't eat all your chocolate before lunch!
+Ne mange pas tout ton chocolat avant le déjeuner !
+...Too late.
+...Trop tard.
+Happy Easter! Chansey brought eggs for everyone.
+Joyeuses Pâques ! Leveinard a apporté des oeufs pour tout le monde.
+That's so sweet!
+C'est trop mignon !
+Happy Easter! An egg showed up this morning. Want it?
+Joyeuses Pâques ! Un oeuf est apparu ce matin. Tu le veux ?
+Ha! That one's chocolate.
+Ha ! Celui-là est en chocolat.
+Happy Easter, {1}! Find any hidden eggs?
+Joyeuses Pâques, {1} ! Tu as trouvé des oeufs cachés ?
+Keep looking.
+Continue à chercher.
+Happy Easter! My team today: all egg Pokemon!
+Joyeuses Pâques ! Mon équipe du jour : que des Pokémon oeufs !
+Exeggcute?
+Noeunoeuf ?
+And Togepi and Chansey!
+Et des Togepi et des Leveinard !
+Did you know InTheLight's birthday is in {d} days?
+Tu savais que l'anniversaire d'InTheLight est dans {d} jours ?
+The creator?
+La personne qui a créé le monde ?
+The creator!
+Exactement !
+I'm making a card for InTheLight's birthday.
+Je fais une carte pour l'anniversaire d'InTheLight.
+Thanks for the world!
+Merci pour le monde !
+{d} days till InTheLight's birthday! What should I give?
+Plus que {d} jours avant l'anniversaire d'InTheLight ! Qu'est-ce que j'offre ?
+A bug report?
+Un rapport de bug ?
+...Maybe a nice one.
+...Un gentil, peut-être.
+Somebody's planning a party for InTheLight.
+Quelqu'un prépare une fête pour InTheLight.
+Everybody!
+Tout le monde !
+I want to say happy birthday to InTheLight in {d} days. Remind me!
+Je veux souhaiter bon anniversaire à InTheLight dans {d} jours. Rappelle-le-moi !
+I'm baking a cake for InTheLight's birthday.
+Je fais un gâteau pour l'anniversaire d'InTheLight.
+Can you send cake online?
+On peut envoyer du gâteau en ligne ?
+What do you get the one who made the whole world?
+Qu'est-ce qu'on offre à la personne qui a créé le monde entier ?
+A thank you!
+Un merci !
+InTheLight's birthday is coming! I'm saving a Rare Candy for the occasion.
+L'anniversaire d'InTheLight approche ! Je garde un Super Bonbon pour l'occasion.
+For yourself?
+Pour toi ?
+...To celebrate!
+...Pour fêter ça !
+Only {d} days till InTheLight Day!
+Plus que {d} jours avant le Jour d'InTheLight !
+Is that a real holiday?
+C'est une vraie fête ?
+It is here!
+Ici, oui !
+Tsune, Deltaray, Plip and Apinhos are planning a surprise for InTheLight.
+Tsune, Deltaray, Plip et Apinhos préparent une surprise pour InTheLight.
+Don't spoil it!
+Ne gâche pas tout !
+I'm teaching my Pokemon to sing happy birthday.
+J'apprends à mes Pokémon à chanter joyeux anniversaire.
+My Jigglypuff put everyone to sleep.
+Mon Rondoudou a endormi tout le monde.
+{d} days! I need to find a present fast.
+{d} jours ! Il me faut un cadeau, vite.
+Make something!
+Fabrique quelque chose !
+I heard InTheLight likes it when people play the game.
+Il paraît qu'InTheLight aime quand les gens jouent au jeu.
+Then let's play a lot!
+Alors jouons beaucoup !
+I'm writing a poem for InTheLight's birthday.
+J'écris un poème pour l'anniversaire d'InTheLight.
+Let me hear it!
+Fais écouter !
+Roses are red, Poke Balls are too...
+Les roses sont rouges, les Poké Balls aussi...
+InTheLight's birthday is almost here. I'm so excited!
+L'anniversaire d'InTheLight, c'est bientôt. J'ai trop hâte !
+Should we throw a party in the Pokemon Center?
+On fait une fête au Centre Pokémon ?
+Nurse Joy might say no.
+L'Infirmière Joëlle risque de dire non.
+Chansey will say yes.
+Leveinard dira oui.
+{d} days to InTheLight's birthday! I'm making confetti.
+{d} jours avant l'anniversaire d'InTheLight ! Je fais des confettis.
+Out of what?
+Avec quoi ?
+Old Pokedex pages.
+Avec de vieilles pages du Pokédex.
+I want to give InTheLight a shiny. Any shiny.
+Je veux offrir un shiny à InTheLight. N'importe lequel.
+That's generous!
+C'est généreux !
+InTheLight made this whole world. That's worth a big party.
+InTheLight a créé tout ce monde. Ça mérite une grande fête.
+The biggest!
+La plus grande !
+{d} more days until the best birthday in Johto.
+Encore {d} jours avant le meilleur anniversaire de Johto.
+I'm decorating my house with streamers for InTheLight Day.
+Je décore ma maison de serpentins pour le Jour d'InTheLight.
+The Ghost Guy says he's bringing a gift for InTheLight's birthday.
+Ghost Guy dit qu'il apporte un cadeau pour l'anniversaire d'InTheLight.
+What kind of gift?
+Quel genre de cadeau ?
+A door.
+Une porte.
+InTheLight's birthday is in {d} days. I'm carving a special Ball.
+L'anniversaire d'InTheLight, c'est dans {d} jours. Je sculpte une Ball spéciale.
+A secret kind.
+D'un genre secret.
+{d} days to InTheLight's birthday! The one who made all of this!
+{d} jours avant l'anniversaire d'InTheLight ! La personne qui a créé tout ça !
+Even the Pokedex?
+Même le Pokédex ?
+Even the Pokedex!
+Même le Pokédex !
+Sweetie, InTheLight's birthday is in {d} days. Don't forget to say happy birthday.
+Mon chéri, l'anniversaire d'InTheLight est dans {d} jours. N'oublie pas de le souhaiter.
+{d} days to InTheLight's birthday! Chansey is baking a cake.
+{d} jours avant l'anniversaire d'InTheLight ! Leveinard fait un gâteau.
+An egg cake?
+Un gâteau aux oeufs ?
+My birthday's in {d} days, {1}. Don't tell anyone.
+Mon anniversaire, c'est dans {d} jours, {1}. Ne le dis à personne.
+Everyone already knows!
+Tout le monde le sait déjà !
+...Oh no.
+...Oh non.
+Tsune, Deltaray, Plip and Apinhos keep whispering around me.
+Tsune, Deltaray, Plip et Apinhos n'arrêtent pas de chuchoter autour de moi.
+I wonder why!
+Je me demande pourquoi !
+It's InTheLight Day! The best day of the year!
+C'est le Jour d'InTheLight ! Le meilleur jour de l'année !
+After Christmas?
+Après Noël ?
+Tied with Christmas.
+À égalité avec Noël.
+I made a cake for InTheLight's birthday. My Snorlax ate it.
+J'ai fait un gâteau pour l'anniversaire d'InTheLight. Mon Ronflex l'a mangé.
+Make another!
+Fais-en un autre !
+Happy birthday to the one who made this world!
+Joyeux anniversaire à la personne qui a créé ce monde !
+I'm wearing a party hat in honor of InTheLight.
+Je porte un chapeau de fête en l'honneur d'InTheLight.
+Looks great!
+Il te va bien !
+Did you say happy birthday to InTheLight yet?
+Tu as souhaité bon anniversaire à InTheLight ?
+Go do it! Go go go!
+Vas-y ! Vite, vite !
+My Pokemon are singing happy birthday. Very badly.
+Mes Pokémon chantent joyeux anniversaire. Très mal.
+It's the thought that counts!
+C'est l'intention qui compte !
+Happy InTheLight Day! Confetti for everyone!
+Joyeux Jour d'InTheLight ! Des confettis pour tout le monde !
+Yay!
+Youpi !
+I'm thankful InTheLight made this world. Happy birthday!
+Je suis reconnaissant qu'InTheLight ait créé ce monde. Joyeux anniversaire !
+There's a party in chat for InTheLight. Everyone's there!
+Il y a une fête dans le chat pour InTheLight. Tout le monde est là !
+Happy birthday, InTheLight! May all your bugs be easy ones.
+Joyeux anniversaire, InTheLight ! Que tous tes bugs soient faciles.
+Ha! Good wish.
+Ha ! Joli voeu.
+I made InTheLight a card with all my Pokemon's paw prints.
+J'ai fait à InTheLight une carte avec les empreintes de tous mes Pokémon.
+So cute!
+Trop mignon !
+Happy InTheLight Day! I'm giving everyone I meet a Berry.
+Joyeux Jour d'InTheLight ! Je donne une Baie à tous ceux que je croise.
+Even the Ghost Guy said happy birthday today.
+Même Ghost Guy a souhaité bon anniversaire aujourd'hui.
+Was it spooky?
+C'était flippant ?
+It was sweet. Then spooky.
+C'était mignon. Puis flippant.
+Happy birthday, InTheLight! Thanks for all the updates!
+Joyeux anniversaire, InTheLight ! Merci pour toutes les mises à jour !
+And all the fun!
+Et pour tout ce fun !
+My Jigglypuff sang happy birthday. Everyone fell asleep.
+Mon Rondoudou a chanté joyeux anniversaire. Tout le monde s'est endormi.
+Classic Jigglypuff.
+Du Rondoudou tout craché.
+I lit a candle for InTheLight's birthday. My Charmander lit forty.
+J'ai allumé une bougie pour l'anniversaire d'InTheLight. Mon Salamèche en a allumé quarante.
+That's a lot of candles!
+Ça fait beaucoup de bougies !
+Happy birthday, InTheLight! This world is the best.
+Joyeux anniversaire, InTheLight ! Ce monde est génial.
+The very best!
+Le meilleur de tous !
+I'm celebrating InTheLight's birthday with a battle. Want to join?
+Je fête l'anniversaire d'InTheLight avec un combat. Tu te joins à moi ?
+Let's go!
+C'est parti !
+Happy InTheLight Day! The Pokemon seem extra happy today.
+Joyeux Jour d'InTheLight ! Les Pokémon ont l'air encore plus heureux aujourd'hui.
+They know!
+Ils savent !
+Tsune, Deltaray, Plip and Apinhos threw the best party in chat.
+Tsune, Deltaray, Plip et Apinhos ont organisé la meilleure fête dans le chat.
+I saw!
+J'ai vu !
+Happy birthday to the creator! Long live InTheLight!
+Joyeux anniversaire à la personne qui a tout créé ! Vive InTheLight !
+Long live InTheLight!
+Vive InTheLight !
+I'm eating cake for InTheLight. Is that how it works?
+Je mange du gâteau pour InTheLight. C'est comme ça que ça marche ?
+That's exactly how it works.
+C'est exactement comme ça.
+Happy birthday, InTheLight! Here's to many more years and many more updates!
+Joyeux anniversaire, InTheLight ! À encore beaucoup d'années et de mises à jour !
+Cheers!
+Santé !
+Somebody tied balloons to my Snorlax.
+Quelqu'un a attaché des ballons à mon Ronflex.
+For the birthday?
+Pour l'anniversaire ?
+It's floating a little.
+Il flotte un peu.
+Happy InTheLight Day! Have you had cake yet?
+Joyeux Jour d'InTheLight ! Tu as déjà mangé du gâteau ?
+Three slices!
+Trois parts !
+I want to say thank you to InTheLight. For everything here.
+Je veux dire merci à InTheLight. Pour tout ce qu'il y a ici.
+Go say it in chat!
+Va le dire dans le chat !
+Happy birthday, InTheLight! Even my rival is being nice today.
+Joyeux anniversaire, InTheLight ! Même mon rival est gentil aujourd'hui.
+A birthday miracle!
+Un miracle d'anniversaire !
+Happy InTheLight Day, {1}! Did you bring a present?
+Joyeux Jour d'InTheLight, {1} ! Tu as apporté un cadeau ?
+Just my thanks!
+Juste mes remerciements !
+Best present.
+Le meilleur cadeau.
+I hear InTheLight is going to read every birthday message.
+Il paraît qu'InTheLight va lire chaque message d'anniversaire.
+Better write a good one!
+Alors écris-en un bien !
+Happy birthday, InTheLight! My whole team says so too.
+Joyeux anniversaire, InTheLight ! Toute mon équipe le dit aussi.
+The Pokemon Center has a banner up. Happy Birthday, InTheLight!
+Le Centre Pokémon a une banderole. Joyeux anniversaire, InTheLight !
+I'm making a birthday wish for InTheLight.
+Je fais un voeu d'anniversaire pour InTheLight.
+If I tell you, it won't come true!
+Si je te le dis, il ne se réalisera pas !
+Happy birthday, InTheLight! This place wouldn't exist without you.
+Joyeux anniversaire, InTheLight ! Cet endroit n'existerait pas sans toi.
+Couldn't agree more.
+Je ne pourrais pas être plus d'accord.
+Happy InTheLight Day! I carved a Birthday Ball. It has candles.
+Joyeux Jour d'InTheLight ! J'ai sculpté une Ball d'anniversaire. Avec des bougies.
+Not at all!
+Pas du tout !
+My granddaughter made InTheLight a card. Covered in Slowpoke.
+Ma petite-fille a fait une carte pour InTheLight. Pleine de Ramoloss.
+Perfect card!
+Carte parfaite !
+Happy birthday, InTheLight! A world full of Pokemon is the best gift.
+Joyeux anniversaire, InTheLight ! Un monde plein de Pokémon, c'est le plus beau cadeau.
+Agreed, Professor!
+D'accord, Professeur !
+I'm adding InTheLight to the Pokedex. Species: Creator!
+J'ajoute InTheLight au Pokédex. Espèce : Crée-Monde !
+Happy InTheLight Day! An egg hatched just for the occasion.
+Joyeux Jour d'InTheLight ! Un oeuf a éclos juste pour l'occasion.
+A Togepi?
+Un Togepi ?
+A birthday Togepi!
+Un Togepi d'anniversaire !
+Did you say happy birthday to InTheLight, sweetie?
+Tu as souhaité bon anniversaire à InTheLight, mon chéri ?
+Yes, Mom!
+Oui, maman !
+Good! Manners matter.
+Bien ! La politesse, c'est important.
+Happy InTheLight Day! Chansey baked a birthday cake.
+Joyeux Jour d'InTheLight ! Leveinard a fait un gâteau d'anniversaire.
+After your Pokemon are healed!
+Après les soins de tes Pokémon !
+Happy InTheLight Day! Party hats are free today!
+Joyeux Jour d'InTheLight ! Les chapeaux de fête sont gratuits aujourd'hui !
+I'll take one!
+J'en prends un !
+Thanks for all the birthday wishes, {1}!
+Merci pour tous les voeux, {1} !
+You deserve them!
+Tu les mérites !
+Best birthday present? Seeing everyone playing together.
+Le plus beau cadeau d'anniversaire ? Voir tout le monde jouer ensemble.
+Happy birthday!
+Joyeux anniversaire !
+I'm another year older and the bug list is another year longer.
+Un an de plus, et la liste des bugs aussi.
+The Ghost Guy will help!
+Ghost Guy va aider !
+That's what worries me.
+C'est bien ça qui m'inquiète.
+Happy InTheLight Day! Birthday battle?
+Joyeux Jour d'InTheLight ! Un combat d'anniversaire ?
+Birthday battle!
+Combat d'anniversaire !
+{d} days till InTheLight's birthday. I'm wrapping a Poke Ball as a gift.
+{d} jours avant l'anniversaire d'InTheLight. J'emballe une Poké Ball en cadeau.
+What's inside?
+Qu'est-ce qu'il y a dedans ?
+Thanks. Lots of thanks.
+Des mercis. Plein de mercis.
+I'm learning to bake just for InTheLight Day.
+J'apprends à faire des gâteaux juste pour le Jour d'InTheLight.
+The smoke alarm likes it.
+Le détecteur de fumée adore.
+InTheLight's birthday is coming up. Spread the word!
+L'anniversaire d'InTheLight approche. Fais passer le mot !
+I'll tell everyone!
+Je vais le dire à tout le monde !
+My Pokemon and I are practicing a birthday dance.
+Mes Pokémon et moi répétons une danse d'anniversaire.
+Not till the big day!
+Pas avant le grand jour !
+{d} days! Party hats are sold out already.
+{d} jours ! Les chapeaux de fête sont déjà en rupture.
+Make your own!
+Fabrique le tien !
+I'm saving my best battle for InTheLight's birthday.
+Je garde mon meilleur combat pour l'anniversaire d'InTheLight.
+A birthday battle!
+Un combat d'anniversaire !
+Happy birthday, InTheLight! I hope the cake is as good as this game.
+Joyeux anniversaire, InTheLight ! J'espère que le gâteau est aussi bon que ce jeu.
+Big shoes to fill!
+La barre est haute !
+I said happy birthday to InTheLight five times. Too many?
+J'ai souhaité bon anniversaire à InTheLight cinq fois. Trop ?
+Never too many!
+Jamais trop !
+My Togepi is wearing a party hat for InTheLight.
+Mon Togepi porte un chapeau de fête pour InTheLight.
+Adorable!
+Adorable !
+Happy InTheLight Day! I'm throwing confetti at every Pokemon I see.
+Joyeux Jour d'InTheLight ! Je lance des confettis sur chaque Pokémon que je vois.
+Even the wild ones?
+Même les sauvages ?
+Somebody wrote happy birthday in the sand on the beach.
+Quelqu'un a écrit joyeux anniversaire dans le sable de la plage.
+For InTheLight?
+Pour InTheLight ?
+With a Krabby claw.
+Avec une pince de Krabby.
+Happy birthday, InTheLight! Here's to the world you built.
+Joyeux anniversaire, InTheLight ! Au monde que tu as bâti.
+Cheers to that!
+À ça !
+My Smeargle painted InTheLight a birthday portrait.
+Mon Queulorior a peint un portrait d'anniversaire d'InTheLight.
+Does it look right?
+Il est ressemblant ?
+It looks like a Smeargle.
+On dirait un Queulorior.
+Happy InTheLight Day! Make a wish!
+Joyeux Jour d'InTheLight ! Fais un voeu !
+Done!
+C'est fait !
+The whole server's saying happy birthday. It's wonderful.
+Tout le serveur souhaite bon anniversaire. C'est magnifique.
+It really is.
+C'est vrai.
+Happy birthday, InTheLight! Every Pokemon in Johto is celebrating.
+Joyeux anniversaire, InTheLight ! Tous les Pokémon de Johto font la fête.
+Even Snorlax?
+Même Ronflex ?
+Snorlax is celebrating by sleeping.
+Ronflex fête ça en dormant.
+I made InTheLight a friendship bracelet. Out of Berry vines.
+J'ai fait un bracelet d'amitié pour InTheLight. Avec des lianes de Baies.
+Very thoughtful!
+Très attentionné !
+Happy InTheLight Day! Let's make it the best day of the year.
+Joyeux Jour d'InTheLight ! Faisons-en le meilleur jour de l'année.
+Let's do it!
+Allons-y !
+{d} days till the Fourth! I'm buying fireworks.
+Plus que {d} jours avant le 4 juillet ! J'achète des feux d'artifice.
+Be careful!
+Fais attention !
+My Electrode wants to help.
+Mon Électrode veut aider.
+Summer's here! The Fourth is in {d} days.
+L'été est là ! Le 4 juillet, c'est dans {d} jours.
+Barbecue time!
+C'est l'heure du barbecue !
+I'm planning a barbecue at the lake for the Fourth.
+Je prépare un barbecue au lac pour le 4 juillet.
+Bring your Pokemon!
+Amène tes Pokémon !
+My Voltorb thinks every firework is a friend.
+Mon Voltorbe croit que chaque feu d'artifice est un ami.
+Keep it far away!
+Garde-le bien loin !
+It's so hot! The Fourth is going to be a scorcher.
+Quelle chaleur ! Le 4 juillet va être brûlant.
+Bring a Water-type!
+Prends un type Eau !
+{d} days to go! I'm practicing my sparkler spelling.
+Plus que {d} jours ! Je m'entraîne à écrire avec des cierges magiques.
+What will you write?
+Tu vas écrire quoi ?
+Pikachu. It takes three sparklers.
+Pikachu. Il faut trois cierges magiques.
+I'm making a red, white and blue Poke Ball.
+Je fais une Poké Ball rouge, blanche et bleue.
+Great Ball colors!
+Les couleurs de la Super Ball !
+My Charmander is the official grill master this year.
+Mon Salamèche est le maître du grill officiel cette année.
+It's very passionate.
+Il est très passionné.
+The best spot for fireworks is on the hill. Shh, don't tell anyone.
+Le meilleur endroit pour les feux d'artifice, c'est la colline. Chut, ne le dis à personne.
+{d} days till the Fourth of July!
+Plus que {d} jours avant le 4 juillet !
+Fireworks!
+Des feux d'artifice !
+I'm teaching my Pikachu to make sparks on cue.
+J'apprends à mon Pikachu à faire des étincelles sur commande.
+Pikachu fireworks!
+Des feux d'artifice Pikachu !
+My Pokemon are scared of fireworks. I'm getting them earmuffs.
+Mes Pokémon ont peur des feux d'artifice. Je leur achète des cache-oreilles.
+That's kind!
+C'est gentil !
+I'm buying watermelon for the Fourth.
+J'achète de la pastèque pour le 4 juillet.
+For you or your Pokemon?
+Pour toi ou pour tes Pokémon ?
+Snorlax. Twelve of them.
+Ronflex. Douze.
+Summer vacation and the Fourth. Best week of the year!
+Vacances d'été et 4 juillet. La meilleure semaine de l'année !
+{d} days! I need a flag for my bike.
+{d} jours ! Il me faut un drapeau pour mon vélo.
+Very patriotic!
+Très patriotique !
+Tsune, Deltaray, Plip and Apinhos are hosting a fireworks show in chat.
+Tsune, Deltaray, Plip et Apinhos organisent un spectacle de feux d'artifice dans le chat.
+My Magmar wants to join the fireworks show.
+Mon Magmar veut participer au spectacle de feux d'artifice.
+Will it light them?
+Il va les allumer ?
+It will light everything.
+Il va tout allumer.
+Every Fourth, a Pidgeotto steals my hot dog.
+Chaque 4 juillet, un Roucoups me vole mon hot-dog.
+Same Pidgeotto?
+Le même Roucoups ?
+Same Pidgeotto.
+Le même Roucoups.
+It's so hot my Vulpix is sweating.
+Il fait si chaud que mon Goupix transpire.
+Can Vulpix sweat?
+Goupix peut transpirer ?
+This one can.
+Celui-là, oui.
+{d} days to the Fourth! I'm making lemonade with Berries.
+{d} jours avant le 4 juillet ! Je fais de la limonade aux Baies.
+Berry-ade!
+De la Baie-monade !
+I'm going swimming with my Lapras on the Fourth.
+Je vais nager avec mon Lokhlass le 4 juillet.
+Sounds amazing!
+Ça a l'air génial !
+Somebody already set off a firework last night.
+Quelqu'un a déjà lancé un feu d'artifice hier soir.
+Too early!
+Trop tôt !
+It was an Electrode.
+C'était un Électrode.
+Only {d} more days of waiting for fireworks!
+Plus que {d} jours à attendre les feux d'artifice !
+I'm sewing star patterns on my Pokemon's bandanas.
+Je couds des étoiles sur les bandanas de mes Pokémon.
+So festive!
+Trop festif !
+Have you been to the beach yet this summer?
+Tu es déjà allé à la plage cet été ?
+Go on the Fourth!
+Vas-y le 4 juillet !
+{d} days to the Fourth. I'm carving a Ball that sparkles when thrown.
+{d} jours avant le 4 juillet. Je sculpte une Ball qui scintille quand on la lance.
+A firework Ball!
+Une Ball feu d'artifice !
+{d} days to the Fourth! Did you know Electrode explode with joy?
+{d} jours avant le 4 juillet ! Tu savais que les Électrode explosent de joie ?
+Is it joy?
+C'est de la joie ?
+...Mostly.
+...En général.
+{d} days till the Fourth, sweetie! Come home for the barbecue!
+{d} jours avant le 4 juillet, mon chéri ! Rentre pour le barbecue !
+I'll be there!
+J'y serai !
+{d} days to the Fourth, {1}! Big fireworks planned.
+{d} jours avant le 4 juillet, {1} ! De grands feux d'artifice sont prévus.
+In the game?
+Dans le jeu ?
+Happy Fourth! Did you see the fireworks?
+Joyeux 4 juillet ! Tu as vu les feux d'artifice ?
+Not yet! Tonight!
+Pas encore ! Ce soir !
+My Electrode joined the fireworks. It's fine. It came back.
+Mon Électrode a rejoint les feux d'artifice. Tout va bien. Il est revenu.
+Glad it's okay!
+Content qu'il aille bien !
+Happy Fourth of July! Want a hot dog?
+Joyeux 4 juillet ! Tu veux un hot-dog ?
+Fight the Pidgeotto for it.
+Bats-toi avec le Roucoups pour l'avoir.
+The fireworks over the lake are amazing!
+Les feux d'artifice sur le lac sont incroyables !
+Happy Fourth! Stay cool out there!
+Joyeux 4 juillet ! Reste au frais !
+I'm grilling Berries for everyone!
+Je fais griller des Baies pour tout le monde !
+Grilled Berries?
+Des Baies grillées ?
+Try it! Trust me!
+Goûte ! Fais-moi confiance !
+Happy Fourth! My Pikachu made sparks spell 'Johto'.
+Joyeux 4 juillet ! Mon Pikachu a écrit 'Johto' avec des étincelles.
+Impressive!
+Impressionnant !
+It's so hot! I'm hiding behind my Lapras.
+Quelle chaleur ! Je me cache derrière mon Lokhlass.
+Happy Fourth of July! Watermelon for everyone!
+Joyeux 4 juillet ! De la pastèque pour tout le monde !
+My Pokemon are wearing star bandanas today.
+Mes Pokémon portent des bandanas étoilés aujourd'hui.
+Looking sharp!
+Très classe !
+Happy Fourth! Find a good spot for the fireworks before it gets dark.
+Joyeux 4 juillet ! Trouve une bonne place pour les feux d'artifice avant la nuit.
+Where's the best spot?
+C'est où, la meilleure place ?
+By the lake!
+Près du lac !
+My Voltorb keeps rolling toward the fireworks.
+Mon Voltorbe n'arrête pas de rouler vers les feux d'artifice.
+Stop it!
+Arrête-le !
+Happy Fourth! The barbecue is ready!
+Joyeux 4 juillet ! Le barbecue est prêt !
+Save me a plate!
+Garde-moi une assiette !
+I ate four hot dogs and a watermelon.
+J'ai mangé quatre hot-dogs et une pastèque.
+Happy full Fourth.
+Joyeux 4 juillet bien rempli.
+Happy Fourth! My Magmar is roasting marshmallows.
+Joyeux 4 juillet ! Mon Magmar fait griller des marshmallows.
+Perfect!
+Parfait !
+Very crispy.
+Très croustillants.
+The kids are running around with sparklers.
+Les enfants courent partout avec des cierges magiques.
+And their Pokemon?
+Et leurs Pokémon ?
+Running away from the sparklers.
+Ils fuient les cierges magiques.
+Happy Fourth of July! What a beautiful summer day.
+Joyeux 4 juillet ! Quelle belle journée d'été.
+My Charizard flew through the fireworks. Show-off.
+Mon Dracaufeu a volé à travers les feux d'artifice. Frimeur.
+Cool though!
+C'est cool, quand même !
+Happy Fourth! I'm making lemonade. Want some?
+Joyeux 4 juillet ! Je fais de la limonade. Tu en veux ?
+Please!
+Oui, s'il te plaît !
+Somebody's Electrode exploded and everyone clapped.
+L'Électrode de quelqu'un a explosé et tout le monde a applaudi.
+It's taking a bow.
+Il salue.
+Happy Fourth! The lake is full of swimming Pokemon.
+Joyeux 4 juillet ! Le lac est plein de Pokémon qui nagent.
+Let's join them!
+Allons les rejoindre !
+My Pokemon are hiding from the fireworks under the porch.
+Mes Pokémon se cachent des feux d'artifice sous le porche.
+Poor things. Give them a hug.
+Les pauvres. Fais-leur un câlin.
+Happy Fourth! Red, white and blue Poke Balls everywhere.
+Joyeux 4 juillet ! Des Poké Balls rouges, blanches et bleues partout.
+Tsune, Deltaray, Plip and Apinhos are doing a fireworks countdown in chat.
+Tsune, Deltaray, Plip et Apinhos font un compte à rebours de feux d'artifice dans le chat.
+Let's watch!
+Allons voir !
+Happy Fourth of July! The stars and the fireworks are both out tonight.
+Joyeux 4 juillet ! Ce soir, il y a les étoiles et les feux d'artifice.
+Perfect night.
+Nuit parfaite.
+I tried to grill and my Growlithe ate the burgers.
+J'ai voulu faire un barbecue et mon Caninos a mangé les burgers.
+Happy Fourth, Growlithe!
+Joyeux 4 juillet, Caninos !
+Happy Fourth! I hope your Pokemon like fireworks.
+Joyeux 4 juillet ! J'espère que tes Pokémon aiment les feux d'artifice.
+Mine love them!
+Les miens adorent !
+The fireworks are starting! Look up!
+Les feux d'artifice commencent ! Regarde en l'air !
+Happy Fourth, {1}! Enjoy the summer!
+Joyeux 4 juillet, {1} ! Profite de l'été !
+Happy Fourth! Let's battle by firework light!
+Joyeux 4 juillet ! Combattons à la lumière des feux d'artifice !
+Best Fourth ever. Good food, good Pokemon, good friends.
+Le meilleur 4 juillet. Bonne bouffe, bons Pokémon, bons amis.
+Couldn't ask for more.
+On ne peut pas demander mieux.
+Happy Fourth! My Psyduck is confused by the fireworks.
+Joyeux 4 juillet ! Mon Psykokwak est perdu à cause des feux d'artifice.
+Psyduck is always confused.
+Psykokwak est toujours perdu.
+I'm watching the fireworks from my Lapras. Best seat in the house.
+Je regarde les feux d'artifice depuis mon Lokhlass. La meilleure place.
+Jealous!
+Jaloux !
+Happy Fourth! My sparkle Ball is a hit. Don't throw it at anything.
+Joyeux 4 juillet ! Ma Ball scintillante fait un tabac. Ne la lance sur rien.
+Happy Fourth! I'm measuring the Electrode's explosions. For science!
+Joyeux 4 juillet ! Je mesure les explosions d'Électrode. Pour la science !
+Stand back, Professor!
+Reculez, Professeur !
+Fireworks are like Pokemon moves. Bright, loud and a little dangerous!
+Les feux d'artifice, c'est comme les capacités Pokémon. Brillants, bruyants et un peu dangereux !
+Happy Fourth, sweetie! Wear sunscreen!
+Joyeux 4 juillet, mon chéri ! Mets de la crème solaire !
+I will, Mom!
+Promis, maman !
+Happy Fourth! We've had a few singed Pokemon today.
+Joyeux 4 juillet ! On a eu quelques Pokémon roussis aujourd'hui.
+Electrode?
+Électrode ?
+Always Electrode.
+Toujours Électrode.
+Happy Fourth! Burn Heals are on sale. You'll need them.
+Joyeux 4 juillet ! Les Anti-Brûle sont en promo. Tu vas en avoir besoin.
+Smart sale!
+Promo maligne !
+Happy Fourth, {1}! Enjoy the fireworks!
+Joyeux 4 juillet, {1} ! Profite des feux d'artifice !
+Happy Fourth, InTheLight!
+Joyeux 4 juillet, InTheLight !
+Happy Fourth! Battle me under the fireworks!
+Joyeux 4 juillet ! Affronte-moi sous les feux d'artifice !
+{d} days till the Fourth. I'm cleaning the grill.
+{d} jours avant le 4 juillet. Je nettoie le barbecue.
+My Squirtle's on it.
+Mon Carapuce s'en occupe.
+Summer bugs are out. And Bug-types too.
+Les insectes d'été sont de sortie. Et les types Insecte aussi.
+Bring Repels to the barbecue!
+Apporte des Repousse au barbecue !
+I bought star-shaped sunglasses for my Pikachu.
+J'ai acheté des lunettes de soleil en étoile pour mon Pikachu.
+So cool!
+Trop stylé !
+{d} days to the Fourth! The fireworks crew is already setting up.
+{d} jours avant le 4 juillet ! L'équipe des feux d'artifice s'installe déjà.
+My Electrode keeps practicing its explosions.
+Mon Électrode n'arrête pas de répéter ses explosions.
+Please stop it.
+Arrête-le, s'il te plaît.
+It's too excited.
+Il est trop excité.
+Who's bringing the potato salad?
+Qui apporte la salade de pommes de terre ?
+Then who?!
+Alors qui ?!
+I'm saving my allowance for fireworks.
+J'économise mon argent de poche pour des feux d'artifice.
+Big show?
+Un grand spectacle ?
+The days are so long now. Perfect for the Fourth.
+Les journées sont si longues maintenant. Parfait pour le 4 juillet.
+More time for fun!
+Plus de temps pour s'amuser !
+Happy Fourth! My Squirtle is cooling everyone off.
+Joyeux 4 juillet ! Mon Carapuce rafraîchit tout le monde.
+Squirtle squad!
+La bande à Carapuce !
+Happy Fourth of July! The grill smells amazing.
+Joyeux 4 juillet ! Le barbecue sent trop bon.
+I'm starving!
+Je meurs de faim !
+I'm watching the fireworks with all six of my Pokemon.
+Je regarde les feux d'artifice avec mes six Pokémon.
+Front row!
+Au premier rang !
+Happy Fourth! My Ampharos lit up like a sparkler.
+Joyeux 4 juillet ! Mon Pharamp s'est allumé comme un cierge magique.
+Beautiful!
+Magnifique !
+Somebody's Pidgeotto just stole my burger.
+Le Roucoups de quelqu'un vient de me voler mon burger.
+The same one as last year?
+Le même que l'an dernier ?
+I'd know that look anywhere.
+Je reconnaîtrais ce regard n'importe où.
+Happy Fourth! Don't forget sunscreen.
+Joyeux 4 juillet ! N'oublie pas la crème solaire.
+The fireworks scared a whole flock of Spearow.
+Les feux d'artifice ont effrayé toute une nuée de Piafabec.
+Poor things.
+Les pauvres.
+Happy Fourth! Want to play catch? With a Voltorb?
+Joyeux 4 juillet ! On joue à la balle ? Avec un Voltorbe ?
+My kid wrote their name with a sparkler. Then their Pokemon's name.
+Mon enfant a écrit son nom avec un cierge magique. Puis celui de son Pokémon.
+Happy Fourth of July! The night sky is full of color.
+Joyeux 4 juillet ! Le ciel est plein de couleurs.
+Like a thousand Ampharos.
+Comme mille Pharamp.
+I ate so much watermelon I'm part watermelon now.
+J'ai mangé tellement de pastèque que je suis à moitié pastèque.
+Happy Fourth, watermelon.
+Joyeux 4 juillet, la pastèque.
+Happy Fourth! The big finale is about to start!
+Joyeux 4 juillet ! Le grand final va commencer !
+My Pokemon fell asleep before the fireworks even started.
+Mes Pokémon se sont endormis avant même le début des feux d'artifice.
+Too much barbecue.
+Trop de barbecue.
+Happy Fourth! Best summer day of the year.
+Joyeux 4 juillet ! Le plus beau jour d'été de l'année.
+Happy Fourth! My Growlithe has a red, white and blue collar.
+Joyeux 4 juillet ! Mon Caninos a un collier rouge, blanc et bleu.
+Lookin' good!
+Trop classe !
 TCG_NAME|Grass Energy
 Énergie Plante
 TCG_TEXT|Provides 1 <GRASS> Energy.

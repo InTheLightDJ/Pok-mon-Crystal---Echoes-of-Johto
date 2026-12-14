@@ -5116,6 +5116,8 @@ Deposit
 あずける
 Weather
 てんき
+Here you go!
+はい どうぞ!
 \GYou don't have enough money.
 \Gおかねが たりない。
 Hello! I'm Kurt!
@@ -11410,6 +11412,268 @@ A living one, visiting us? Come back tomorrow. We'll still be here.
 ...えいえんに?
 Forever.
 えいえんに。
+I raced Rapidash on the long road east. Fastest in the valley.
+ひがしの ながい みちで ギャロップレース。 たにいちばんの はやさ。
+Did you ever lose?
+まけた こと ある?
+Once. To a Dodrio. Three heads cheat.
+1かい だけ。 ドードリオに。 あたま 3つは ずるい。
+We rode Beedrill over the orchards in spring.
+はるは スピアーに のって かじゅえんの うえを とんだ。
+Beedrill?! Didn't they sting?
+スピアー!? ささなかったの?
+Only the ones who fell off.
+おちた ひと だけ ね。
+I was at the starting line when the ground split. My Ponyta ran. I hope it kept running.
+じめんが われた とき スタートラインに いた。 ポニータは はしった。 はしりつづけて いますように。
+Every summer we held the Great Race. Rapidash, Dodrio, Arcanine, all down Main Street.
+まいとし なつは だいレース。 ギャロップ、 ドードリオ、 ウインディが おおどおりを かけぬけた。
+Who won the last one?
+さいごの レースは だれが かったの?
+Nobody. It never finished.
+だれも。 おわらなかった。
+I was the lantern maker. Three hundred lanterns that last night.
+ちょうちん しょくにん だった。 あの さいごの よるに 300こ。
+All for the festival?
+ぜんぶ おまつりの?
+All for the sky. It took them anyway.
+ぜんぶ そらの ため。 どうせ そらが もってった。
+My shop sold Apricorn charms. Two for a copper.
+わたしの みせは ぼんぐりの おまもり。 2こで どうか 1まい。
+What did they do?
+どんな こうか?
+Nothing. People just liked them.
+なにも。 みんな すきだった だけ。
+I was the town's Beedrill keeper. Forty hives on the hill.
+まちの スピアー がかり だった。 おかに すが 40こ。
+What happened to them?
+その こたちは どうなったの?
+They flew before we knew. They always knew first.
+わたしたちが きづく まえに とんでった。 いつも さきに わかるの。
+I was asleep when it happened. I'm still a little annoyed about that.
+おきた とき ねてた。 いまでも ちょっと くやしい。
+We had a Lapras ferry across the lake. A whole family of them.
+みずうみには ラプラスの わたしぶねが あった。 かぞく みんなで。
+Where's the lake now?
+みずうみは いま どこ?
+Under your feet, dear.
+あなたの あしの した よ。
+I was in the bathhouse. Worst possible night to be in the bathhouse.
+せんとうに いた。 よりにもよって あの よるに。
+...I'm so sorry.
+…ほんとうに ごめんね。
+Don't be. The water was warm.
+いいのよ。 おゆは あたたかかった。
+Have you ever ridden a Dodrio? Each head wants to go a different way.
+ドードリオに のった こと ある? あたまが みんな ちがう ほうへ いきたがるの。
+Sounds hard!
+むずかしそう!
+We had races just to see who'd stay on.
+だれが おちないか みる ために レースしてた。
+I was the drummer for the festival. I hit the first beat. The ground hit the second.
+まつりの たいこ だった。 わたしが ひとつめを うった。 ふたつめは じめんが うった。
+My Mareep's wool kept the whole street warm in winter.
+ふゆは メリープの けで とおり じゅうが あたたかかった。
+Was it soft?
+ふわふわ だった?
+And sparky. Very sparky.
+あと ビリビリ。 すごく ビリビリ。
+I sold roasted Oran berries by the fountain. Best stall in town.
+ふんすいの そばで やいた オレンのみを うってた。 まちいちばんの やたい。
+Do you miss it?
+こいしい?
+I miss the smell.
+においが こいしい。
+Skarmory jousting. Two riders, two birds, one very long stick.
+エアームドの やりあい。 のりてが ふたり、 とりが 2わ、 すごく ながい ぼう 1ぽん。
+That sounds dangerous!
+あぶなそう!
+That was the fun part.
+そこが たのしいの。
+I was up on the bell tower when the sky tore open. I saw everything.
+そらが さけた とき かねの とうの うえに いた。 ぜんぶ みた。
+What did you see?
+なにを みたの?
+...Colors that don't have names.
+…なまえの ない いろ。
+We taught Smeargle to paint the walls for the festival.
+まつりの ために ドーブルに かべの えを おしえた。
+Is any of it left?
+なにか のこってる?
+A paw print. By the well. Look.
+あしあと ひとつ。 いどの そば。 みて。
+I was proposing that night. Ring in my hand. She never got to say yes.
+あの よる プロポーズ してた。 ゆびわを もって。 かのじょは へんじが できなかった。
+...Do you think she would have?
+…はいって いったと おもう?
+She says yes every night now.
+いまは まいばん はいって いってくれる。
+We raced Magikarp in the canal. It's harder than it sounds.
+うんがで コイキングレース してた。 みため より むずかしいよ。
+How do you race a Magikarp?
+コイキングで どうやって レースするの?
+You don't. You wait. And cheer.
+はしらないよ。 まつの。 それで おうえん するの。
+I was the night watch. I saw the first crack in the ground and thought it was a Diglett.
+よるの みはり だった。 じめんの さいしょの ひびを みて ディグダだと おもった。
+It wasn't?
+ちがったの?
+It wasn't.
+ちがった。
+The children rode Stantler through the snow. The antlers made them dizzy.
+こどもたちは ゆきの なか オドシシに のってた。 つのを みると くらくら するの。
+Dizzy how?
+どう くらくら?
+Stantler magic. They laughed for hours.
+オドシシの まほう。 なんじかんも わらってた。
+My Pidgeot carried letters to the next valley. Two days there, two days back.
+ピジョットが となりの たにまで てがみを はこんでた。 いきに 2にち、 かえりに 2にち。
+Did the last letter get there?
+さいごの てがみは とどいた?
+I like to think so.
+そう おもいたい。
+Ever played Voltorb toss? Don't. Learn from me.
+ビリリダマ なげ やった こと ある? やめときな。 わたしを みて。
+...Is that how you...?
+…もしかして それで…?
+No! But it's how I lost my eyebrows.
+ちがう! でも まゆげは それで なくした。
+I was baking bread for the morning. The morning never came.
+あさの パンを やいてた。 あさは こなかった。
+Every autumn the Ninetales of the hills came down to warm the town.
+まいとし あきに なると おかの キュウコンたちが おりてきて まちを あたためた。
+Wild ones?
+やせいの?
+We left them bowls of milk. They left us warm nights.
+ミルクを おいて おくと あたたかい よるを くれた。
+Our blacksmith shod Rapidash. Hooves of fire, shoes of iron.
+まちの かじやは ギャロップに ていてつを うってた。 ほのおの ひづめに てつの くつ。
+Wouldn't the iron melt?
+てつが とけない?
+That's why he was so busy.
+だから いつも いそがしかった。
+I was the town's Chansey nurse. I healed everyone that night that I could reach.
+まちの ラッキー かんごし だった。 あの よる とどく ひとは みんな なおした。
+That's brave.
+ゆうかんだね。
+It wasn't enough.
+たりなかった。
+Tauros rodeo every harvest! Eight seconds, that was the record.
+しゅうかくの たびに ケンタロス ロデオ! 8びょうが きろく だった。
+Whose record?
+だれの きろく?
+Mine. I've had a long time to brag about it.
+わたしの。 じまんする じかんは たっぷり あった。
+Over there was the Butterfree garden. A thousand wings at sunrise.
+あそこは バタフリーの にわ だった。 あさひに せんの はね。
+It's just rubble now.
+いまは がれき だけ。
+Look with your heart, dear.
+こころで みて ごらん。
+We had a festival the night it all ended. Of course we did. We always had a festival.
+すべてが おわった よるも まつり だった。 そりゃ そうさ。 いつも まつり だった。
+I was the town fool. Juggled Exeggcute for the crowds.
+まちの どうけし だった。 みんなの まえで タマタマを ジャグリング してた。
+Did they like it?
+よろこんでた?
+The crowd did. The Exeggcute did not.
+おきゃくさんは ね。 タマタマは だめ だった。
+I was in the orchard picking Apricorns for the Ball maker. My basket was almost full.
+ボールしょくにんの ために かじゅえんで ぼんぐりを つんでた。 かごは ほとんど いっぱい だった。
+Kites! We flew kites with Hoothoot on the strings. Nobody could see them at night but we cheered anyway.
+たこあげ! ひもの さきに ホーホー。 よるは だれにも みえないけど みんなで おうえんした。
+I was at the edge of town, walking home. Ten more steps and I'd have been out.
+まちの はずれを かえる とちゅう だった。 あと 10ぽで そとに でられた。
+Only ten?
+たった 10ぽ?
+I count them every night.
+まいばん かぞえてる。
+We raced Swinub across the frozen pond. They never steered. Ever.
+こおった いけで ウリムーレース。 ぜったいに まがらない。 ぜったいに。
+So who won?
+で だれが かったの?
+The pond.
+いけ。
+My Machoke built half the houses on this street. Strong arms, gentle heart.
+この とおりの いえの はんぶんは わたしの ゴーリキーが たてた。 つよい うで、 やさしい こころ。
+Is it still here?
+まだ いるの?
+Somewhere. Building something.
+どこかで。 なにかを たててる。
+I was singing on the fountain steps. The fountain sang the last note for me.
+ふんすいの かいだんで うたってた。 さいごの おとは ふんすいが うたって くれた。
+Ever heard Jigglypuff choirs? Fifty of them. The whole crowd fell asleep, every concert.
+プリンの がっしょう きいた こと ある? 50ぴき。 まいかい おきゃくさん みんな ねちゃうの。
+That doesn't sound like a good concert.
+いい コンサートには きこえないけど。
+Best naps of my life.
+じんせい さいこうの ひるね。
+I was a Pokémon racer. Ponyta, then Rapidash. Never lost on the hill.
+ポケモンレーサー だった。 ポニータ、 それから ギャロップ。 おかでは まけしらず。
+The hill?
+おか?
+Was a hill. Before.
+おか だった。 まえは。
+Our elders told us not to dig past the old stones.
+としよりたちは ふるい いしの むこうは ほるなって いってた。
+Did anyone dig?
+だれか ほったの?
+...Nobody ever listens to elders.
+…だれも としよりの はなしは きかない。
+I ran the Ponyta stables. Thirty of them. I let every one loose that night.
+ポニータの うまやを やってた。 30ぴき。 あの よる ぜんぶ にがした。
+Did they get out?
+にげられた?
+Every single one. I watched them go.
+1ぴき のこらず。 はしって いくのを みた。
+On festival nights we put out a bowl for the Ghost-types of the old hill.
+まつりの よるは ふるい おかの ゴーストタイプに おわんを おいてた。
+And now you're the ghosts.
+で いまは あなたたちが ゆうれい。
+Funny how that works.
+ふしぎな もんだね。
+Beedrill racing was my sport. Hold on tight and don't look at the stinger.
+スピアーレースが わたしの スポーツ。 しっかり つかまって はりは みないこと。
+Did you win much?
+よく かった?
+I won a lot of bandages.
+ほうたいは たくさん もらった。
+I was the town's Unown scribe. Copied their letters onto every door.
+まちの アンノーン しょき だった。 アンノーンの もじを どの ドアにも かいた。
+What did they say?
+なんて?
+'Welcome.' Every door said welcome.
+「ようこそ」。 どの ドアにも ようこそって。
+My grandmother said the land was older than the sky. I thought she was teasing.
+おばあちゃんは だいちは そらより ふるいって いってた。 じょうだんだと おもってた。
+I was at the dance hall. We'd just started the last song.
+ダンスホールに いた。 さいごの きょくが はじまった ところ だった。
+What song?
+どんな きょく?
+The one we're still dancing to.
+いまも おどってる きょく。
+The ground shook like a Snorlax rolling over. Then it shook like something else.
+じめんが カビゴンの ねがえりみたいに ゆれた。 それから… ちがう なにかみたいに ゆれた。
+We had a Lanturn lighthouse on the lake. It glowed all night so the boats could come home.
+みずうみには ランターンの とうだいが あった。 ふねが かえれるように ひとばんじゅう ひかってた。
+Did they come home?
+みんな かえって こられた?
+They're all here now.
+いまは みんな ここに いる。
+Cooking contests, every fall. My Charmeleon roasted. I seasoned. We never lost.
+まいとし あきは りょうり たいかい。 リザードが やいて、 わたしが あじつけ。 まけしらず だった。
+What was your best dish?
+いちばんの りょうりは?
+Fire-roasted Apricorn pie.
+ひで やいた ぼんぐりパイ。
+I was a Pokémon racer's mechanic. Saddles, reins, horseshoes. I fixed it all.
+ポケモンレーサーの メカニックだった。 くら、 たづな、 ていてつ。 なんでも なおした。
+Like Ghost Guy fixing doors?
+ゴーストガイが ドアを なおすみたいに?
+He gets it from somewhere.
+だれかに にたんだろうね。
+I remember the last sunset. Orange, then red. Then a color I won't say.
+さいごの ゆうひを おぼえてる。 オレンジ、 それから あか。 それから… いえない いろ。
 Your Pokémon are doing just fine, dear!
 きみの ポケモンは げんきに してるよ!
 Thanks for looking after them!
@@ -15472,8 +15736,6 @@ For YOU.
 きみには ね。
 I asked my Pokémon if they want to battle you again.
 ぼくの ポケモンに また きみと バトル したいか きいた。
-What did they say?
-なんて?
 They turned around.
 せなかを むけた。
 The fog this week is so thick I battled a tree.
@@ -15662,6 +15924,86 @@ The Gengar?
 ゲンガーが?
 The MACHINE, {1}. The machine winked.
 マシン だよ {1}。 マシンが ウインク したんだ。
+Hey, {1}. Rough day? You look like you could use a break.
+やあ、 {1}。 たいへんな ひ? ひとやすみ したほうが よさそうだね。
+Is it that obvious?
+そんなに わかる?
+Only a little. Take it easy, okay?
+ちょっとだけね。 むりしないでね?
+Sorry you're having a hard day. It'll pass. They always do.
+たいへんな いちにち だったね。 だいじょうぶ、 きっと すぎさるよ。
+Whatever's going on, {1}, you don't have to carry it all at once.
+なにが あっても、 {1}、 ぜんぶ いっぺんに せおわなくて いいんだよ。
+...Thanks.
+...ありがとう。
+Here, sit for a second. The world can wait.
+ほら、 ちょっと すわって。 せかいは まっててくれるよ。
+Just a second.
+ちょっとだけ。
+Take two. I won't tell anyone.
+ふたつで いいよ。 だれにも いわないから。
+Bad days don't last, {1}. Good trainers do.
+わるい ひは つづかないよ、 {1}。 いい トレーナーは つづくけどね。
+You okay? You seem a little down today.
+だいじょうぶ? きょうは ちょっと げんき ないみたい。
+It's been a day.
+いろいろ あってさ。
+Then I hope tomorrow is a better one.
+じゃあ あしたは いい ひに なると いいね。
+My grandma used to say: when it rains, the berries grow sweeter.
+おばあちゃんが いってた。 あめの あとは きのみが あまく なるって。
+I like that.
+それ いいね。
+Your Pokémon are looking at you like you're the best thing in the world.
+きみの ポケモン、 きみが せかいで いちばんって かおで みてるよ。
+...Yeah?
+...ほんと?
+Yeah. Because you are, to them.
+うん。 だって あのこたちに とっては そうだもん。
+Hey. Whatever happened today, I'm glad you're here.
+ねえ。 きょう なにが あっても、 きみが いてくれて うれしいよ。
+Go easy on yourself, {1}. You're doing better than you think.
+じぶんに やさしくね、 {1}。 おもってるより ずっと がんばってるよ。
+Want to hear something nice? Somebody out there is rooting for you.
+いいこと おしえてあげる。 どこかで だれかが きみを おうえん してるよ。
+Me, for one.
+たとえば ぼく。
+If today was tough, a warm drink and a long nap can work wonders.
+きょう つらかったなら、 あったかい のみものと ながい ひるねが いちばんだよ。
+Doctor's orders?
+おいしゃさんの いいつけ?
+Townsperson's orders.
+まちの ひとの いいつけ。
+Sorry today's been rough. Tomorrow's a fresh map.
+きょうは たいへん だったね。 あしたは あたらしい マップだよ。
+It's okay to have an off day. Even Legendaries take naps.
+ちょうしが でない ひも あるよ。 でんせつの ポケモンだって ひるねするし。
+Ha. Thanks.
+へへ。 ありがとう。
+Rough day, huh? Me too. Let's just watch the reels spin for a bit.
+たいへんな ひ だった? ぼくもさ。 しばらく リールでも ながめてようよ。
+Sounds nice.
+いいね。
+Forget the coins today, {1}. Some days you just need the lights and the noise.
+きょうは コインの ことは わすれな、 {1}。 ひかりと おとが あれば いい ひも あるさ。
+...Yeah.
+...うん。
+You look like you need a win. Not the coin kind. The day kind.
+かちが ほしいって かおしてる。 コインじゃなくて、 いちにちの かちがね。
+I really do.
+ほんとに ほしい。
+It's coming. I can feel it.
+くるよ。 そんな きがする。
+Here, the stool next to me's free. Bad days go better with company.
+ほら、 となりの いす あいてるよ。 わるい ひは だれかと いっしょが いい。
+Thanks.
+ありがとう。
+Sorry you're having a hard day, {1}. Want to spin one together? For luck.
+たいへんな ひ だったね、 {1}。 いっしょに いっかい まわそうか? えんぎ かつぎに。
+Sure. For luck.
+うん。 えんぎ かつぎに。
+Even when the machines are cold, this place is warm. Stay a while.
+マシンが つめたい ひでも、 ここは あったかいよ。 ゆっくり していきな。
 Merry Christmas, {1}! I carved you something special.
 メリークリスマス {1}! とくべつな ものを ほって やったぞ。
 A Poke Ball?
@@ -16616,6 +16958,4096 @@ Easy
 かんたん
 Hard
 むずかしい
+{d} days till Christmas! I've been counting since November.
+クリスマスまで あと {d}にち! 11がつから かぞえてる。
+Since November?!
+11がつから!?
+Is it just me, or is it getting colder every day?
+まいにち さむく なってない?
+Christmas weather!
+クリスマス びより!
+Got your Christmas list ready?
+クリスマスの リスト できた?
+Item one: a Lucky Egg. Item two: another Lucky Egg.
+ひとつめ: しあわせタマゴ。 ふたつめ: もう ひとつ しあわせタマゴ。
+I bought a present for my Pokemon. Now it won't stop sniffing the box.
+ポケモンに プレゼントを かったら はこを ずっと くんくん してる。
+Hide it better!
+もっと うまく かくして!
+{d} days to go and I still haven't found wrapping paper.
+あと {d}にち なのに まだ つつみがみが みつからない。
+Try the Goldenrod Dept. Store!
+コガネ デパートに いってみて!
+I'm saving up for Christmas. No more Potions until the 25th.
+クリスマスの ために ちょきん ちゅう。 25にちまで キズぐすり なし。
+That's... risky.
+それは… あぶないよ。
+My Snorlax already ate the Christmas cookies.
+カビゴンが もう クリスマスの クッキーを たべちゃった。
+It's not even Christmas yet!
+まだ クリスマス じゃ ないのに!
+Tell that to Snorlax.
+カビゴンに いって。
+Only {d} days left!
+あと {d}にち だけ!
+Don't remind me. I have so much shopping to do.
+いわないで。 かいもの まだ たくさん あるの。
+Have you seen the lights in Goldenrod? So pretty this year.
+コガネの イルミネーション みた? ことしは すごく きれい。
+I'll go look tonight!
+こんや みに いく!
+I'm knitting scarves for my whole team.
+チーム みんなに マフラーを あんでるの。
+Even the Onix?
+イワークにも?
+...I'm going to need more yarn.
+…けいとが もっと いるわね。
+My Pikachu keeps lighting up the tree. Literally.
+ピカチュウが ツリーを ひからせ つづけてる。 ほんとうに。
+Free Christmas lights!
+ただの イルミネーション!
+I hung up a stocking for every Pokemon I own.
+もってる ポケモン 1ぴきごとに くつしたを かざった。
+How many is that?
+なんこ?
+Forty-two.
+42こ。
+Do you think Delibird reads letters?
+デリバードって てがみ よむのかな?
+Maybe! Write one.
+かもね! かいて みたら。
+I already wrote six.
+もう 6つう かいた。
+{d} days! I can almost smell the gingerbread.
+あと {d}にち! ジンジャーブレッドの においが しそう。
+Me too!
+わたしも!
+I'm wrapping a Poke Ball. It's hard to make it look like anything else.
+モンスターボールを つつんでる。 ほかの ものに みせるのが むずかしい。
+Just say it's a surprise.
+サプライズって いえば いいよ。
+What are you getting your rival?
+ライバルには なにを あげるの?
+A participation ribbon.
+さんかしょうの リボン。
+Every year I say I'll shop early. Every year it's {d} days left.
+まいとし はやめに かうって いうのに まいとし あと {d}にち。
+There's still time!
+まだ まにあうよ!
+My Swinub loves this weather. It's been rolling in the snow all day.
+ウリムーは この てんきが だいすき。 いちにち じゅう ゆきで ころがってる。
+I hear it might snow on Christmas this year.
+ことしは クリスマスに ゆきが ふるかも だって。
+I hope so!
+ふると いいな!
+My Jynx is practicing carols.
+ルージュラが クリスマスソングを れんしゅう してる。
+...Loudly.
+…おおごえで。
+I made a gingerbread Pokemon Center!
+ジンジャーブレッドの ポケモンセンター できた!
+Did you eat it?
+たべた?
+Only the roof.
+やね だけ。
+Is that mistletoe?
+あれ ヤドリギ?
+No, it's a Hoppip. It just fell asleep up there.
+ちがう ハネッコ。 うえで ねちゃったの。
+I've been good all year. Mostly.
+いちねん じゅう いいこ だった。 だいたい。
+I may have skipped a few gyms.
+ジムを いくつか とばした かも。
+Only {d} more days of waiting!
+あと {d}にち まつ だけ!
+Hang in there!
+がんばれ!
+I put a Christmas hat on my Cubone.
+カラカラに サンタの ぼうしを かぶせた。
+Over the skull?
+ほねの うえから?
+It's a very big hat.
+すごく おおきい ぼうし なの。
+The Pokemart is selling candy canes now.
+フレンドリィショップで キャンディケインを うってるよ。
+Do Pokemon like them?
+ポケモンは すきなの?
+Mine likes the wrappers.
+うちの こは つつみが すき。
+My Growlithe keeps tearing up the wrapping paper.
+ガーディが つつみがみを やぶっちゃうの。
+That's the fun part!
+そこが たのしいんだよ!
+I'm making a Christmas card with my whole team on it.
+チーム みんなで クリスマス カードを つくってる。
+Did they sit still?
+じっと してた?
+Not even once.
+いちども。
+What's the best Christmas Pokemon?
+いちばん クリスマスっぽい ポケモンは?
+Delibird, of course.
+デリバード でしょ。
+Not Stantler?
+オドシシは?
+...Okay, both.
+…じゃあ りょうほう。
+I saw a Stantler wearing bells today!
+きょう すずを つけた オドシシを みた!
+Was it pulling a sleigh?
+そりを ひいてた?
+It was pulling my bike.
+わたしの じてんしゃを ひいてた。
+{d} days till Christmas and my tree is still in the box.
+クリスマスまで あと {d}にち なのに ツリーが まだ はこの なか。
+Get to it!
+はやく かざって!
+I'm baking cookies for the Nurse Joys this year.
+ことしは ジョーイさんたちに クッキーを やくの。
+My Vulpix keeps the house warm. Best winter ever.
+ロコンが いえを あたためて くれる。 さいこうの ふゆ。
+Have you been naughty or nice this year?
+ことしは いいこ だった? わるいこ だった?
+Nice! ...Mostly.
+いいこ! …だいたい。
+I wrapped my Smeargle's present and it painted the box.
+ドーブルの プレゼントを つつんだら はこに えを かいちゃった。
+Now it's art!
+これは もう アート!
+My Christmas wish is a shiny. Any shiny.
+クリスマスの ねがいは いろちがい。 なんでも いい。
+I can't wait for Christmas morning!
+クリスマスの あさが まちきれない!
+I tried to wrap my Ditto's present. It turned into the box.
+メタモンの プレゼントを つつもうと したら はこに へんしん しちゃった。
+...Which one is the present?
+…どっちが プレゼント?
+Every Christmas I give my Pokemon a day off.
+まいとし クリスマスは ポケモンを おやすみに してる。
+They give me one too.
+ポケモンも わたしを やすませて くれる。
+Are you going home for Christmas?
+クリスマスは いえに かえるの?
+Of course! My mom would never forgive me.
+もちろん! かえらないと ママに ゆるして もらえない。
+The snow's coming in on Route 44. Bundle up.
+44ばんどうろに ゆきが くるよ。 あったかく してね。
+Thanks for the warning!
+おしえて くれて ありがとう!
+I'm saving my Rare Candy for Christmas Day.
+ふしぎなアメは クリスマスまで とっておくの。
+Why wait?
+なんで まつの?
+Tradition!
+でんとう だから!
+My Sneasel stole a present from under the tree.
+ニューラが ツリーの したの プレゼントを ぬすんだ。
+Of course it did.
+だろうね。
+I've watched the same Christmas movie four times already.
+おなじ クリスマス えいがを もう 4かい みた。
+Only {d} more days of that.
+それも あと {d}にち。
+I'm getting my Togepi a tiny sweater.
+トゲピーに ちいさな セーターを かうの。
+Too cute!
+かわいすぎ!
+Do you hear bells? I keep hearing bells.
+すずの おと きこえる? ずっと きこえるの。
+Probably a Stantler.
+オドシシ じゃない?
+Or a Chimecho. Or my imagination.
+それか チリーン。 それか きのせい。
+{d} days! My Pokemon can tell something's coming.
+あと {d}にち! ポケモンも なにか くるって わかってる。
+They can feel the Christmas spirit!
+クリスマスの きぶんを かんじてるんだよ!
+I'm hosting a Christmas battle at my house.
+うちで クリスマス バトルを ひらくよ。
+Battles at Christmas?
+クリスマスに バトル?
+Friendly ones!
+なかよしバトル!
+I lost a present in the snow. It was a Poke Ball.
+ゆきの なかで プレゼントを なくした。 モンスターボール だった。
+Maybe a Pokemon caught itself!
+ポケモンが じぶんで つかまったり して!
+I can't decide what to get my mom.
+ママへの プレゼントが きまらない。
+Something you made!
+てづくりの もの!
+Good idea!
+いいね!
+Happy almost-Christmas!
+もうすぐ クリスマス!
+Happy almost-Christmas to you!
+そっちも もうすぐ クリスマス!
+My Lapras wants to go caroling across the lake.
+ラプラスが みずうみを わたって クリスマスソングを うたいたいって。
+Floating carols!
+ういてる クリスマスソング!
+Somebody keeps leaving Berries on my doorstep.
+だれかが いえの まえに きのみを おいていくの。
+A secret Santa!
+ひみつの サンタ!
+Or a Teddiursa.
+それか ヒメグマ。
+Christmas sweaters are mandatory around here.
+ここでは クリスマス セーターが ひっす。
+I didn't get the memo.
+しらなかった。
+Now you have.
+いま しったね。
+I'm counting down with an Apricorn calendar. One a day.
+ぼんぐり カレンダーで カウントダウン。 1にち 1こ。
+How many left?
+あと いくつ?
+I heard Delibird gives presents only to trainers who hug their Pokemon.
+デリバードは ポケモンを ぎゅっと する トレーナーにだけ プレゼントを くれる らしい。
+I'll hug mine twice!
+わたしは 2かい ぎゅっと する!
+My Charmander roasts chestnuts. Very carefully.
+ヒトカゲが くりを やいてる。 すごく しんちょうに。
+Very carefully?
+しんちょうに?
+We lost a few.
+いくつか こげた。
+I hung a wreath on my door. My Bulbasaur thinks it's food.
+ドアに リースを かけたら フシギダネが たべものだと おもってる。
+Christmas salad!
+クリスマス サラダ!
+{d} days left! Don't forget to buy something for yourself too.
+あと {d}にち! じぶんへの プレゼントも わすれずに。
+The kids built a snow Snorlax in the park.
+こどもたちが こうえんで ゆきカビゴンを つくった。
+Is it as big as the real one?
+ほんものと おなじ くらい?
+Bigger!
+もっと おおきい!
+Did you see the Christmas tree on the way here?
+ここに くる とちゅうで ツリー みた?
+With the Poke Ball star? Yes!
+モンスターボールの ほしの? みた!
+I'm trying to teach my Psyduck a Christmas song.
+コダックに クリスマスソングを おしえてる。
+Psy... Psy... duck.
+コ… コ… ダック。
+Every year my Pokemon get me the same thing. A big lick.
+まいとし ポケモンから おなじ プレゼント。 おおきな ペロペロ。
+Best present there is.
+いちばんの プレゼント だね。
+If you hear jingling at night, it's just my Pokemon.
+よるに すずの おとが したら わたしの ポケモン だから。
+...Okay.
+…わかった。
+I'm making hot cocoa for everybody on the route.
+どうろの みんなに ココアを つくってるの。
+Can I have some?
+わたしにも ちょうだい?
+Only {d} days, and my Eevee already knows which present is hers.
+あと {d}にち なのに イーブイは もう じぶんの プレゼントが わかってる。
+Clever Eevee!
+かしこい イーブイ!
+I wrote my Christmas list in very small writing. It's long.
+クリスマスの リストを すごく ちいさい じで かいた。 ながいの。
+Two Pokedexes long.
+ずかん 2さつぶん。
+Shh! I'm hiding presents behind this sign.
+しーっ! この かんばんの うしろに プレゼントを かくしてるの。
+I didn't see anything.
+なにも みてないよ。
+Ice-types are so happy this time of year.
+この じきは こおりタイプが すごく うれしそう。
+And so are Fire-types. Warm inside!
+ほのおタイプも ね。 なかは ぽかぽか!
+Have you ever met Delibird in person?
+デリバードに あった こと ある?
+Once! It gave me a present.
+いちど だけ! プレゼントを くれた。
+Tsune, Deltaray, Plip and Apinhos are planning something for Christmas, I hear.
+Tsune、 Deltaray、 Plip、 Apinhosが クリスマスに なにか けいかく してる らしい。
+Ooh, what is it?
+おお、 なに?
+A surprise, obviously.
+サプライズに きまってる。
+{d} days left and I've carved forty Christmas Balls.
+あと {d}にち。 クリスマス ボールを 40こ ほった。
+Forty?!
+40こ!?
+Forty-one. I counted wrong.
+41こ。 かぞえ まちがえた。
+Maybe I'll carve a Ball shaped like a bell this year.
+ことしは かねの かたちの ボールでも ほるかのう。
+Would it ring?
+なるの?
+Only if you shake it.
+ふれば なる。
+My granddaughter wants a Christmas Slowpoke. I said they're all Christmas Slowpoke.
+まごが クリスマス ヤドンが ほしいと いう。 ヤドンは みんな クリスマス ヤドンじゃと いうた。
+Apricorns freeze in this weather. Bring me the warm ones.
+この さむさで ぼんぐりが こおる。 あったかいのを もってきとくれ。
+Warm ones?
+あったかいの?
+You'll know.
+みれば わかる。
+{d} days! I'm making a Christmas Pokedex. Only festive Pokemon.
+あと {d}にち! クリスマス ずかんを つくっとる。 クリスマスっぽい ポケモン だけ じゃ。
+Like Delibird?
+デリバード とか?
+And Stantler!
+オドシシも!
+Did you know Delibird can carry food for days?
+デリバードは なんにちも たべものを はこべるって しってた?
+Perfect for Christmas!
+クリスマスに ぴったり!
+Exactly my research!
+まさに わしの けんきゅう じゃ!
+I've wrapped presents for every new trainer. With labels!
+あたらしい トレーナー みんなに プレゼントを つつんだ。 なふだ つき じゃ!
+Is mine in there?
+ぼくのも ある?
+Christmas is a wonderful time to study Ice-type Pokemon!
+クリスマスは こおりタイプの けんきゅうに さいこうの じき じゃ!
+Is every time a wonderful time to study?
+いつでも けんきゅうに さいこう なんでしょ?
+Yes!
+そう じゃ!
+{d} days! I'm trying to hatch an egg on Christmas Day.
+あと {d}にち! クリスマスに タマゴを かえそうと してるんだ。
+Can you plan that?
+そんなの ねらえるの?
+...Science says no.
+…かがくてきには むり。
+My lab is full of tinsel. My aide did it.
+けんきゅうじょが モールだらけ。 じょしゅの しわざ。
+Looks festive!
+クリスマスっぽい!
+It's in the machines.
+きかいの なかにも はいってる。
+I bought my son a Pokedex toy. It beeps!
+むすこに おもちゃの ずかんを かった。 ピーって なるんだ!
+Like the real one!
+ほんものと おなじ!
+{d} days, sweetie! I've already started baking.
+あと {d}にち! もう おかしを やきはじめたわ。
+Save me some cookies!
+クッキー とっといてね!
+I hung your stocking up. It's the biggest one.
+あなたの くつした かざったわ。 いちばん おおきいの。
+Thanks, Mom!
+ありがとう ママ!
+Don't forget to come home for Christmas!
+クリスマスには かえって きてね!
+I won't, Mom!
+わすれないよ ママ!
+I've been putting a little money away for your present.
+プレゼントの ために すこし おかねを ためてたの。
+Mom, you don't have to!
+ママ そんなの いいのに!
+Too late!
+もう おそいわ!
+{d} days till Christmas! Chansey's practicing her carols.
+クリスマスまで あと {d}にち! ラッキーが クリスマスソングを れんしゅう ちゅう。
+I'd love to hear them!
+ききたい!
+We're putting up the tree in the lobby tonight.
+こんや ロビーに ツリーを かざるの。
+Can I help?
+てつだって いい?
+Cold weather means lots of sniffly Pokemon. Keep them warm!
+さむいと はなを すする ポケモンが ふえるの。 あたたかく してあげてね!
+Christmas sale! Only {d} days left!
+クリスマス セール! あと {d}にち だけ!
+What's on sale?
+なにが やすいの?
+...The same as always. But festive!
+…いつもと おなじ。 でも クリスマス しよう!
+We're out of wrapping paper. Again.
+つつみがみが また きれた。
+Everybody's shopping!
+みんな かいもの してるね!
+Want your Potions gift-wrapped? Free till Christmas!
+キズぐすりを プレゼント ようにする? クリスマスまで むりょう!
+{d} days till Christmas, {1}! I've got something planned.
+クリスマスまで あと {d}にち {1}! ある けいかくが あるんだ。
+You'll see!
+おたのしみに!
+Christmas is my favorite time to make the game. Everyone's online.
+クリスマスは ゲームづくりに いちばん すきな じき。 みんな オンラインに いるから。
+Thanks for all of it!
+ぜんぶ ありがとう!
+Tsune, Deltaray, Plip and Apinhos all helped this year. Big thanks to them.
+ことしは Tsune、 Deltaray、 Plip、 Apinhosが てつだって くれた。 ほんとうに ありがとう。
+Best mods!
+さいこうの モデレーター!
+{d} days! I want a Miltank plushie for Christmas!
+あと {d}にち! クリスマスに ミルタンクの ぬいぐるみが ほしい!
+Don't you have a real Miltank?
+ほんものの ミルタンクが いるでしょ?
+A plushie is different!
+ぬいぐるみは べつなの!
+The Pokemon here made little Christmas decorations. Out of leaves.
+ここの ポケモンたちが はっぱで クリスマスの かざりを つくったの。
+{d} days till Christmas! My present to you: a rematch.
+クリスマスまで あと {d}にち! きみへの プレゼントは さいせん だ。
+I'm training extra hard so I can relax on Christmas.
+クリスマスに のんびり する ために いま きたえてる。
+Merry Christmas, {1}! Did Delibird visit you last night?
+メリークリスマス {1}! ゆうべ デリバード きた?
+I think so!
+きた と おもう!
+I got a Lucky Egg for Christmas! I'm so lucky!
+クリスマスに しあわせタマゴ もらった! しあわせ!
+That's the point!
+そういう ものだからね!
+What did you get?
+なにを もらった?
+Socks. For my Pokemon. They don't have feet.
+くつした。 ポケモン ように。 あしが ないのに。
+My Pokemon got me a present! It's a rock.
+ポケモンから プレゼント! いし だった。
+A special rock?
+とくべつな いし?
+The most special rock.
+いちばん とくべつな いし。
+Merry Christmas! Want a cookie? My Snorlax left one.
+メリークリスマス! クッキー いる? カビゴンが ひとつ のこしたの。
+Just one?
+ひとつ だけ?
+It was a miracle.
+きせき だった。
+Snow on Christmas Day! Best gift ever!
+クリスマスに ゆき! さいこうの プレゼント!
+It's perfect!
+かんぺき!
+Merry Christmas! Nice sweater!
+メリークリスマス! すてきな セーター!
+My grandma made it. It has a Jigglypuff on it.
+おばあちゃんの てあみ。 プリンの がら なの。
+I woke up at five to open presents.
+プレゼントを あける ために 5じに おきた。
+Five?!
+5じ!?
+My Pokemon woke me up at four.
+ポケモンに 4じに おこされた。
+Merry Christmas! Peace on earth and good battles to all!
+メリークリスマス! せかいに へいわと いい バトルを!
+My Pikachu got a new bow. It won't take it off.
+ピカチュウが あたらしい リボンを はずして くれない。
+It looks great!
+にあってる!
+Merry Christmas! I'm taking the day off from battling.
+メリークリスマス! きょうは バトルは おやすみ。
+...Okay, one battle.
+…じゃあ 1かい だけ。
+I ate too many cookies.
+クッキー たべすぎた。
+There's no such thing on Christmas.
+クリスマスに たべすぎ なんて ない。
+My Delibird delivered a present to the wrong house.
+デリバードが プレゼントを まちがった いえに とどけちゃった。
+The neighbors liked it though.
+でも となりの ひとは よろこんでた。
+Merry Christmas! I hope you got everything you wanted.
+メリークリスマス! ほしい もの ぜんぶ もらえた?
+And more!
+それ いじょう!
+The whole town smells like gingerbread today.
+きょうは まち じゅう ジンジャーブレッドの におい。
+Best smell ever.
+さいこうの におい。
+I got a Poke Flute for Christmas. My Snorlax is furious.
+クリスマスに ポケモンのふえを もらった。 カビゴンが かんかん。
+Merry Christmas! Want to build a snow Pokemon?
+メリークリスマス! ゆきの ポケモン つくろう?
+Let's build a Snorlax!
+カビゴンを つくろう!
+That's a lot of snow.
+ゆきが すごい りょう だね。
+Merry Christmas! Did you sleep at all?
+メリークリスマス! ちゃんと ねた?
+Not a wink!
+ぜんぜん!
+Christmas dinner is in an hour. I'm already hungry.
+クリスマスの ごはんまで あと 1じかん。 もう おなかが すいた。
+Save room for pie!
+パイの ぶん あけといてね!
+Merry Christmas! My Eevee opened every present in the house.
+メリークリスマス! イーブイが いえじゅうの プレゼントを あけちゃった。
+Including yours?
+あなたのも?
+Especially mine.
+とくに わたしの。
+I got a new bike for Christmas!
+クリスマスに あたらしい じてんしゃ もらった!
+In the snow?
+ゆきの なかで?
+...I'll wait till spring.
+…はるまで まつ。
+Merry Christmas, {1}! Nothing beats this day.
+メリークリスマス {1}! この ひに かなう ものは ない。
+Nothing at all!
+ぜったいに!
+My Pokemon are all napping in the wrapping paper.
+ポケモンたちが つつみがみの なかで ひるね してる。
+Best present for them!
+それが いちばんの プレゼント!
+I sang carols all morning. My Jigglypuff sang along.
+あさから ずっと クリスマスソング。 プリンも いっしょに うたった。
+Did everyone fall asleep?
+みんな ねちゃった?
+Everyone.
+みんな。
+Merry Christmas! Peace and joy and Rare Candies to you!
+メリークリスマス! へいわと よろこびと ふしぎなアメを!
+And to you!
+そっちにも!
+I gave my rival a present. It was a Potion. For our next battle.
+ライバルに プレゼント した。 キズぐすり。 つぎの バトルの ために。
+How thoughtful!
+きが きいてる!
+My Mr. Mime wrapped the whole house in invisible ribbons.
+バリヤードが いえじゅうを みえない リボンで つつんだ。
+...I can't see anything.
+…なにも みえない。
+Merry Christmas! I hope the snow lasts all week.
+メリークリスマス! ゆきが いっしゅうかん つもってると いいな。
+I found a present under my tree with no name on it.
+ツリーの したに なまえの ない プレゼントが あった。
+Mysterious!
+ミステリアス!
+It was a Moon Stone!
+つきのいし だった!
+Happy holidays! Do you want some hot cocoa?
+ハッピー ホリデー! ココア のむ?
+Merry Christmas! You look cold.
+メリークリスマス! さむそう だね。
+My Charmander's at home. Big mistake.
+ヒトカゲを いえに おいてきた。 だいしっぱい。
+Merry Christmas! Today, everyone is a winner.
+メリークリスマス! きょうは みんな かちぐみ。
+Even Magikarp?
+コイキングも?
+Especially Magikarp.
+とくに コイキング。
+Christmas is the only day my Gyarados is gentle.
+ギャラドスが おとなしいのは クリスマス だけ。
+That's sweet!
+かわいい!
+My kids got Pokemon dolls. Now they want real ones.
+こどもたちが ポケモン にんぎょうを もらって こんどは ほんものが ほしいって。
+Next Christmas!
+らいねんの クリスマスに!
+Merry Christmas! The stars are so bright tonight.
+メリークリスマス! こんやは ほしが すごく きれい。
+Perfect night for a walk.
+さんぽに ぴったりの よる。
+I hope Delibird brings something nice to everyone.
+デリバードが みんなに すてきな ものを とどけますように。
+I'm sure it will.
+きっと とどけるよ。
+I got a Christmas card from someone I battled last year!
+きょねん バトルした ひとから クリスマス カードが きた!
+Rivals make good friends.
+ライバルは いい ともだち。
+Merry Christmas! I'm wearing three scarves.
+メリークリスマス! マフラーを 3ぼん まいてる。
+Is that enough?
+それで たりる?
+Ask me in an hour.
+1じかん ごに きいて。
+Merry Christmas! Even the Rattata look happy today.
+メリークリスマス! きょうは コラッタまで うれしそう。
+Christmas magic!
+クリスマスの まほう!
+I left cookies out for Delibird. They're gone!
+デリバードに クッキーを おいといたら なくなってた!
+Delibird was here!
+デリバードが きたんだ!
+Or my Snorlax.
+それか カビゴン。
+Ho ho ho! Merry Christmas!
+ホッホッホー! メリークリスマス!
+I built a snowman. My Magmar melted it.
+ゆきだるまを つくったら ブーバーが とかしちゃった。
+It said sorry. In fire.
+ほのおで ごめんって いってた。
+Merry Christmas! Make sure your Pokemon get a treat today.
+メリークリスマス! きょうは ポケモンに ごほうびを あげてね。
+Already did!
+もう あげた!
+Best present this year? My whole team, healthy and happy.
+ことし いちばんの プレゼントは? チーム みんなが げんきで しあわせな こと。
+That's the best one.
+それが いちばん。
+I got a Pokegear for Christmas! Can I have your number?
+クリスマスに ポケギア もらった! ばんごう おしえて?
+...I'll call you every day.
+…まいにち でんわ するね。
+Merry Christmas! The bells in Ecruteak sound lovely today.
+メリークリスマス! きょうは エンジュの かねの おとが きれい。
+I heard them!
+きこえた!
+I'm too full to battle. Merry Christmas though!
+おなか いっぱいで バトル できない。 でも メリークリスマス!
+My Pokemon wrapped a present for me. It was my own hat.
+ポケモンが プレゼントを つつんで くれた。 わたしの ぼうし だった。
+Very thoughtful.
+きが きいてる。
+Merry Christmas! Spending it with family?
+メリークリスマス! かぞくと すごすの?
+With my Pokemon. They're family.
+ポケモンと。 ポケモンが かぞく だから。
+That's right.
+そうだね。
+Merry Christmas! I hope next year is your best one yet.
+メリークリスマス! らいねんが さいこうの としに なりますように。
+I got an Everstone. My Pikachu is so relieved.
+かわらずのいしを もらった。 ピカチュウが ほっと してる。
+Christmas leftovers for a week. Best week of the year.
+クリスマスの のこりもので いっしゅうかん。 いちねんで いちばんの しゅう。
+Merry Christmas! Look up, it's snowing again!
+メリークリスマス! みて また ゆきが ふってる!
+So pretty.
+きれい。
+Tsune, Deltaray, Plip and Apinhos all said Merry Christmas in chat!
+Tsune、 Deltaray、 Plip、 Apinhosが チャットで メリークリスマスって!
+Merry Christmas, mods!
+メリークリスマス モデレーターの みんな!
+Merry Christmas! Even the Ghost Guy seems cheerful today.
+メリークリスマス! きょうは ゴーストガイまで たのしそう。
+...Is that a good thing?
+…それって いいこと?
+Merry Christmas! My Pokemon sang to me this morning.
+メリークリスマス! けさ ポケモンが うたって くれた。
+Their names. Over and over.
+じぶんの なまえを なんども。
+Everyone's being so nice today.
+きょうは みんな やさしい。
+That's Christmas!
+それが クリスマス!
+Merry Christmas! Got time for a holiday battle?
+メリークリスマス! クリスマス バトル する ひま ある?
+Ho ho! Maybe after dinner.
+ほっほ! ごはんの あと かもね。
+I can't believe Christmas is already here.
+もう クリスマス なんて しんじられない。
+The countdown went so fast!
+カウントダウン あっという まだった!
+Merry Christmas, {1}! Say hi to {2} for me.
+メリークリスマス {1}! {2}に よろしくね。
+...I'll think about it.
+…かんがえとく。
+Merry Christmas! The Slowpoke all got Apricorn ornaments.
+メリークリスマス! ヤドン みんなに ぼんぐりの かざりを つけたぞ。
+On their tails?
+しっぽに?
+On their tails!
+しっぽに!
+No orders today. Christmas is for family.
+きょうは ちゅうもん なし。 クリスマスは かぞくの ひじゃ。
+I carved my granddaughter a Ball with a heart on it.
+まごに ハートの ボールを ほって やった。
+She'll love it!
+きっと よろこぶよ!
+Merry Christmas! Have an Apricorn. A Christmas Apricorn.
+メリークリスマス! ぼんぐりを やろう。 クリスマスの ぼんぐりじゃ。
+What makes it a Christmas one?
+なにが クリスマス なの?
+I said so!
+わしが そう いうから じゃ!
+Merry Christmas! I gave every Pokemon in the lab a present!
+メリークリスマス! けんきゅうじょの ポケモン みんなに プレゼントを あげたよ!
+I'm very tired.
+すごく つかれた。
+Merry Christmas, {1}! The best gift is a completed Pokedex. Hint hint.
+メリークリスマス {1}! いちばんの プレゼントは かんせいした ずかん じゃ。 ごほん ごほん。
+I'm working on it!
+がんばってます!
+I'm reading my old Pokedex notes by the fire.
+だんろの そばで むかしの ずかんの メモを よんどる。
+Sounds cozy.
+いごこち よさそう。
+Very cozy. And educational!
+とても。 しかも べんきょうに なる!
+Merry Christmas! An egg hatched this morning! A Christmas baby!
+メリークリスマス! けさ タマゴが かえった! クリスマス ベビー!
+A Togepi. Again.
+トゲピー。 また。
+My son got a toy lab set. He's already better at it than me.
+むすこが おもちゃの けんきゅう セットを もらった。 もう ぼくより じょうず。
+Merry Christmas, sweetie! Come eat, the food's getting cold.
+メリークリスマス! ごはんが さめるから はやく たべに おいで。
+Coming, Mom!
+いま いく ママ!
+I'm so proud of you, {1}. Merry Christmas.
+あなたを ほこりに おもうわ {1}。 メリークリスマス。
+Thanks, Mom. Merry Christmas.
+ありがとう ママ。 メリークリスマス。
+There's a present for you under the tree. Don't shake it!
+ツリーの したに プレゼントが あるわ。 ふっちゃ だめよ!
+...I already shook it.
+…もう ふっちゃった。
+Merry Christmas! Healing is free today. ...And every day.
+メリークリスマス! きょうは かいふく むりょう。 …まいにち だけどね。
+Thanks, Nurse Joy!
+ありがとう ジョーイさん!
+Chansey made eggnog. Don't ask what's in it.
+ラッキーが エッグノッグを つくったの。 なにが はいってるかは きかないで。
+Merry Christmas! We're open. We're always open.
+メリークリスマス! あいてるわよ。 いつでも あいてるの。
+Don't you get a day off?
+おやすみは ないの?
+Merry Christmas! Buy a Potion, get a Christmas smile!
+メリークリスマス! キズぐすりを かうと クリスマスの えがお つき!
+Merry Christmas, {1}! Thanks for making this world so fun.
+メリークリスマス {1}! この せかいを たのしく してくれて ありがとう。
+Thanks for making it!
+つくって くれて ありがとう!
+Best part of Christmas? Seeing everyone online together.
+クリスマスで いちばん いいのは みんなが いっしょに オンラインに いること。
+Merry Christmas, InTheLight!
+メリークリスマス InTheLight!
+Merry Christmas! I got a Miltank plushie! I'm so happy!
+メリークリスマス! ミルタンクの ぬいぐるみ もらったの! うれしい!
+Merry Christmas, Whitney!
+メリークリスマス アカネ!
+Merry Christmas! No battle today. Just... merry.
+メリークリスマス! きょうは バトル なし。 ただ… メリー。
+My Christmas present to you: I won't challenge you.
+クリスマス プレゼントは… しょうぶを しかけない こと。
+How generous.
+ふとっぱら だね。
+{d} days to go! My Pidgey keeps stealing the tinsel for its nest.
+あと {d}にち! ポッポが すの ために モールを ぬすんで いくの。
+Festive nest!
+クリスマスの す!
+You look cold!
+さむそう!
+I gave my scarf to my Growlithe. Worth it.
+マフラーは ガーディに あげた。 こうかいは ない。
+I'm making a gingerbread Pokemon Center.
+ジンジャーブレッドで ポケモンセンターを つくってる。
+With a gingerbread Chansey?
+ジンジャー ラッキーも?
+Do you think Delibird gets a day off after Christmas?
+デリバードって クリスマスの あと やすめるのかな?
+It's earned one!
+ごほうびが ないとね!
+{d} more days of being good. I can do it.
+あと {d}にち いいこに する。 できる はず。
+Can you?
+ほんとに?
+...Probably.
+…たぶん。
+My Snorlax already ate the Christmas cookies. All of them.
+カビゴンが クリスマスの クッキーを ぜんぶ たべちゃった。
+Bake more!
+もっと やいて!
+It's watching me bake.
+やいてる あいだ ずっと みてるの。
+Did you hang up your lights?
+イルミネーション かざった?
+My Pikachu IS the lights.
+うちの ピカチュウが イルミネーション なの。
+I'm knitting tiny scarves for my whole team.
+チーム みんなに ちいさい マフラーを あんでるの。
+...I'll need more yarn.
+…けいとが たりない。
+I hear bells! Is that a Chimecho?
+すずの おと! チリーン かな?
+Or a Christmas Chimecho!
+それか クリスマス チリーン!
+{d} days till Christmas, {1}! Stay warm out there.
+クリスマスまで あと {d}にち {1}! あったかく してね。
+The snow keeps making my Sneasel happy.
+ゆきで ニューラが ごきげん。
+Every Ice-type's favorite time!
+こおりタイプ みんなの すきな きせつ!
+{d} days, {1}! I'm writing a paper on Christmas behavior in Pokemon.
+あと {d}にち {1}! ポケモンの クリスマスの こうどうに ついて ろんぶんを かいとる。
+What have you found?
+なにが わかったの?
+They like presents!
+プレゼントが すき!
+Did {2} get me anything this year?
+ことし {2}は わしに なにか くれるかのう?
+I can ask!
+きいて みるよ!
+No, no! I like surprises.
+いや いや! サプライズが すき なんじゃ。
+I tried to tag a Delibird for research. It gave me a present instead.
+けんきゅうの ために デリバードに タグを つけようと したら プレゼントを くれた。
+What was it?
+なんだったの?
+My own tag!
+わしの タグ じゃ!
+The lab tree is decorated with Poke Balls. Empty ones, I promise.
+けんきゅうじょの ツリーは モンスターボールで かざった。 からっぽ じゃよ。
+...Mostly sure.
+…たぶん。
+Every Christmas I re-read my first Pokedex notes.
+まいとし クリスマスには さいしょの ずかんの メモを よみかえす。
+What's on page one?
+1ページめには なんて?
+'Rattata. Purple. Bites.'
+「コラッタ。 むらさき。 かむ」
+Stantler's antlers are wonderful for hanging ornaments!
+オドシシの つのは かざりを つるすのに ぴったり じゃ!
+Does Stantler agree?
+オドシシは いいって?
+We're still discussing it.
+まだ はなしあい ちゅう じゃ。
+{d} days! Elm says he's hatching an egg on Christmas morning.
+あと {d}にち! ウツギくんは クリスマスの あさに タマゴを かえすと いっとる。
+Can he do that?
+そんな こと できるの?
+He says that every year!
+まいとし そう いっとる!
+Merry almost-Christmas, Professor!
+もうすぐ クリスマス ですね はかせ!
+Ho ho! Have you filled in any new Pokedex pages?
+ほっほ! ずかんの ページは ふえたかね?
+Christmas cards from trainers are my favorite research data.
+トレーナーからの クリスマス カードは いちばん すきな けんきゅう データ じゃ。
+Cards are data?
+カードが データ?
+Everything is data!
+すべてが データ じゃ!
+I left cookies out for the Pidgey. Science!
+ポッポに クッキーを おいといた。 かがく じゃ!
+Or just kindness?
+それとも ただの やさしさ?
+Kind science!
+やさしい かがく!
+{d} days! Every egg in the lab has a little Santa hat now.
+あと {d}にち! けんきゅうじょの タマゴ みんなに サンタの ぼうし!
+Are they warm enough?
+ちゃんと あったかい?
+Warmer than me!
+ぼくより あったかいよ!
+Oak sent me a Christmas card. It was a Pokedex printout.
+オーキドはかせから クリスマス カード。 ずかんの プリント だった。
+That's very Oak.
+オーキドはかせ らしい。
+My son asked Santa for a Togepi. I'm... working on it.
+むすこが サンタに トゲピーを たのんだ。 いま… なんとか してる。
+From an egg?
+タマゴから?
+Shh!
+しーっ!
+My wife says the lab can't have a tree. I made a tree out of incubators.
+つまが けんきゅうじょに ツリーは だめって。 だから ふかきで ツリーを つくった。
+Does it light up?
+ひかるの?
+It beeps!
+ピーって なる!
+{1}! How's your first Pokemon doing? Give it an extra treat for Christmas!
+{1}! さいしょの ポケモンは げんき? クリスマスは おやつを おおめにね!
+I'm studying how cold weather changes egg hatching.
+さむさで タマゴの かえりかたが どう かわるか しらべてる。
+It's cold. I need a sweater.
+さむい。 セーターが いる。
+Is {2} coming home for Christmas?
+{2}は クリスマスに かえって くるかな?
+Who knows!
+さあ!
+Tell {2} there's cake.
+{2}に ケーキが あるって つたえて。
+{d} more days of research, then a whole day off!
+あと {d}にち けんきゅう したら まる いちにち やすみ!
+Half a day.
+はんにち。
+The aide wrapped my notes as a gift. To me.
+じょしゅが ぼくの ノートを プレゼントに した。 ぼくあてに。
+Nice of them!
+やさしいですね!
+I can't find page twelve.
+12ページめが みつからない。
+Merry almost-Christmas, Professor Elm!
+もうすぐ クリスマス ですね ウツギはかせ!
+Merry almost-Christmas! Careful, the floor's all tinsel.
+もうすぐ クリスマス! ゆかは モールだらけ だから きをつけて。
+{d} days till Christmas and the machines play carols now.
+クリスマスまで あと {d}にち。 マシンが クリスマスソングを ながしてる。
+All day?
+いちにち じゅう?
+All. Day.
+いちにち。 じゅう。
+If I hit three sevens, I'm buying everyone presents.
+7が 3つ そろったら みんなに プレゼント かう。
+And if you don't?
+そろわなかったら?
+Everyone gets a card.
+みんな カード だけ。
+Somebody put a Santa hat on the slot machine. It's on a hot streak now.
+だれかが スロットに サンタの ぼうしを かぶせた。 いま あたりまくり。
+Is it the hat?
+ぼうしの せい?
+It's the hat.
+ぼうしの おかげ。
+Shopping for Christmas?
+クリスマスの かいもの?
+Shopping for coins. Same thing.
+コインの かいもの。 おなじ ことだろ。
+My Christmas list is just 'coins' written twelve times.
+クリスマスの リストは 「コイン」って 12かい かいた だけ。
+Very festive.
+クリスマスっぽいね。
+The prize counter wrapped my prize! With a bow!
+けいひんじょで つつんで くれた! リボン つき!
+I still don't know what I won.
+なにが あたったか まだ わからない。
+I came in for a minute to warm up. That was three hours ago.
+あたたまりに 1ぷん だけ はいった。 3じかん まえの はなし。
+It IS warm in here.
+ここ ほんとに あったかいよね。
+{d} days! Gotta win something for my mom.
+あと {d}にち! かあちゃんに なにか かたないと。
+...Something small.
+…ちいさい ものでも。
+Jingle bells, jingle bells, jingle all the... come on, cherries!
+ジングルベル ジングルベル… たのむ チェリー!
+Merry almost-Christmas! Want my lucky seat?
+もうすぐ クリスマス! わたしの ラッキー シート つかう?
+Not for me!
+わたしには ね!
+{d} days, {1}! Your room's all ready for Christmas.
+あと {d}にち {1}! へやは クリスマスの じゅんび ばっちりよ。
+I'm making your favorite on Christmas. Don't tell me what it is. I know.
+クリスマスは あなたの すきな りょうりを つくるわ。 いわなくて いいの。 しってるから。
+Ha! Okay!
+あはは! わかった!
+Bring your Pokemon home too! I bought them stockings.
+ポケモンも つれて きてね! くつしたを かったの。
+All of them?
+みんなの?
+Every single one!
+1ぴき のこらず!
+Are you eating enough out there? It's cold!
+ちゃんと たべてる? さむいわよ!
+I am, Mom!
+たべてるよ ママ!
+Eat more!
+もっと たべて!
+The neighbors put up so many lights! Our house looks plain.
+となりの いえ イルミネーションが すごいの! うちが じみに みえるわ。
+Want me to help?
+てつだおうか?
+Would you?!
+ほんとに!?
+Did you write your Christmas list yet, sweetie?
+クリスマスの ほしい ものリスト もう かいた?
+Just a few things!
+ちょっと だけ!
+I wrapped your present in the paper with Pikachu on it.
+プレゼントは ピカチュウの つつみがみで つつんだわ。
+Mom, you told me what it is!
+ママ なかみ いっちゃってる!
+I told you the PAPER.
+ママが いったのは つつみがみ よ。
+Don't forget to call {2}'s family and say Merry Christmas.
+{2}の かぞくに メリークリスマスの でんわを わすれずにね。
+Okay, Mom!
+わかった ママ!
+{d} more days! I can't wait to have you home.
+あと {d}にち! かえって くるのが まちどおしいわ。
+Me too, Mom.
+ぼくも だよ ママ。
+Wear a hat out there! A Christmas hat, ideally.
+そとでは ぼうし かぶってね! できれば サンタの ぼうし。
+Mom...
+ママ…
+{d} days! A Ball for each grandchild. And one for the Slowpoke.
+あと {d}にち! まご ひとりに ボール ひとつ。 ヤドンにも ひとつ。
+The Slowpoke gets one?
+ヤドンにも?
+It asked. Slowly.
+たのまれた。 ゆっくり。
+Snow on the Apricorn trees. Pretty, but cold on the hands.
+ぼんぐりの きに ゆき。 きれいじゃが てが つめたい。
+Want my gloves?
+てぶくろ かそうか?
+Ha! Keep them.
+はっは! もっとけ。
+A Christmas order came in: a Ball in red and green.
+クリスマスの ちゅうもんが きた。 あかと みどりの ボール じゃ。
+Is that possible?
+そんなの できるの?
+It is now!
+いまは できる!
+I've carved so much this week, my hands smell like Apricorn.
+こんしゅうは ほりすぎて てが ぼんぐりの においじゃ。
+Festive!
+クリスマスっぽい!
+Need a Christmas gift for a trainer? A Ball says 'I care'.
+トレーナーへの クリスマス プレゼント? ボールは 「だいじに おもってる」の しるしじゃ。
+Very sweet, Kurt.
+すてきですね ガンテツさん。
+My granddaughter's making snow Slowpoke in the yard.
+まごが にわで ゆきヤドンを つくっとる。
+So far? Nine.
+いまのところ? 9ひき。
+Bring me Apricorns before Christmas and I'll make something special.
+クリスマスまでに ぼんぐりを もってきたら とくべつな ものを つくって やろう。
+The Slowpoke Well is frozen this year. The Slowpoke don't mind.
+ことしは ヤドンのいどが こおった。 ヤドンは きに しとらん。
+They're too slow to notice!
+おそすぎて きづかないよ!
+{d} days... my work never ends! Good thing I love it.
+あと {d}にち… しごとが おわらん! すきで よかったわい。
+Your Balls are the best!
+ガンテツさんの ボールが いちばん!
+A Heavy Ball for Christmas? Sure. Wrap it? Heavy!
+クリスマスに ヘビーボール? いいとも。 つつむ? おもいぞ!
+{d} days till Christmas! We gave every Pokemon a little bell.
+クリスマスまで あと {d}にち! ポケモン みんなに すずを つけたよ。
+Jingle!
+チリン!
+Chansey baked cookies for the trainers. Take one!
+ラッキーが トレーナーに クッキーを やいたの。 ひとつ どうぞ!
+Your Pokemon are all better! And extra festive.
+ポケモンは げんきに なったよ! しかも クリスマス しようで。
+Did they get a bow?
+リボン もらった?
+They each got a bow!
+みんな リボンを もらったよ!
+Cold weather tip: keep your Fire-types close. Free heaters!
+さむい ひの コツ: ほのおタイプを そばに。 ただの だんぼう!
+We're open on Christmas, as always. Come by!
+クリスマスも いつもどおり あいてるよ。 よってね!
+The tree in the lobby keeps falling over.
+ロビーの ツリーが なんども たおれるの。
+Who's doing it?
+だれの しわざ?
+A very curious Aipom.
+すごく こうきしんの つよい エイパム。
+Chansey asked Santa for more Eggs. To share!
+ラッキーは サンタに タマゴを もっと たのんだの。 みんなに わける ために!
+So kind!
+やさしい!
+Please don't feed your Pokemon candy canes. Just one.
+ポケモンに キャンディケインは あげないでね。 1ぽん だけ。
+Just one!
+1ぽん だけ!
+{d} days! Every trainer gets a smile at this counter.
+あと {d}にち! この カウンターでは トレーナー みんなに えがおを。
+Merry almost-Christmas!
+もうすぐ クリスマス!
+We hung a stocking for every Pokemon we healed this year.
+ことし なおした ポケモン 1ぴきごとに くつしたを かざったの。
+That's a lot of stockings!
+くつした たくさん だね!
+We ran out of wall.
+かべが たりなく なった。
+Only {d} days left to shop! Can I help you find a gift?
+かいものは あと {d}にち! プレゼント さがし てつだおうか?
+What do you suggest?
+なにが おすすめ?
+Potions! Everyone needs Potions.
+キズぐすり! みんな いるでしょ。
+We sold out of Poke Dolls. Everybody wants a Christmas Clefairy.
+ピッピにんぎょうは うりきれ。 みんな クリスマス ピッピが ほしいの。
+Gift receipt? For a Repel?
+ギフト レシート? むしよけスプレーに?
+Just in case!
+ねんの ため!
+I've wrapped two hundred presents today.
+きょう プレゼントを 200こ つつんだ。
+Your hands okay?
+て だいじょうぶ?
+I can't feel them!
+かんかくが ない!
+Buy a Poke Ball, get a free bow. Very festive!
+モンスターボールを かうと リボンが ついてくる。 クリスマスっぽい でしょ!
+I'll take ten!
+10こ ください!
+The holiday music has been playing since November.
+11がつから ずっと クリスマスソング。
+Do you still like it?
+まだ すき?
+...Ask me in January.
+…1がつに きいて。
+Last-minute shopper? You're early! The real rush is the 24th.
+かけこみ? まだ はやいよ! ほんとうの こんざつは 24にち。
+Glad I came now!
+いま きて よかった!
+Escape Ropes make great stocking stuffers. Trust me.
+あなぬけのヒモは くつしたの プレゼントに さいこう。 ほんとだよ。
+For getting out of family dinners!
+しんせきの しょくじかいから にげる ためにね!
+{d} days till Christmas! Our wrapping paper has Pikachu on it.
+クリスマスまで あと {d}にち! うちの つつみがみは ピカチュウがら!
+I'll take some!
+ちょうだい!
+Merry almost-Christmas! Come back soon!
+もうすぐ クリスマス! また きてね!
+{d} days till Christmas, and I'm still not over that loss.
+クリスマスまで あと {d}にち。 まだ あの まけを ひきずってる。
+Rematch for Christmas?
+クリスマスに さいせん?
+You're on!
+のった!
+My team wants a new member for Christmas. I want a stronger team.
+チームは クリスマスに なかまが ほしいって。 おれは もっと つよい チームが ほしい。
+Same thing!
+おなじ ことだよ!
+I asked Santa for a way to beat you.
+サンタに きみに かつ ほうほうを たのんだ。
+He said 'train harder'. Rude.
+「もっと きたえろ」 だって。 ひどい。
+My Pokemon got me a present. A pebble. I love it.
+ポケモンが プレゼントを くれた。 こいし。 だいすき。
+Even in the snow, I'm out here training!
+ゆきでも そとで とっくん!
+Dedication!
+すごい こんじょう!
+My toes are frozen.
+つまさきが こおってる。
+You beat me fair and square. Merry almost-Christmas, {1}.
+せいせいどうどう まけた。 もうすぐ クリスマス だね {1}。
+I'm giving my whole team the day off on Christmas.
+クリスマスは チームみんな おやすみに する。
+Next year I'll be the one with the strong team. That's my New Year's goal.
+らいねんは おれが つよい チームを もつ。 それが しんねんの もくひょう。
+I'll be waiting!
+まってるよ!
+{d} days! My Christmas wish: one win against you.
+あと {d}にち! クリスマスの ねがいは きみに 1かい かつこと。
+Maybe next year!
+らいねん かもね!
+Hot cocoa break! Want some?
+ココア きゅうけい! のむ?
+Battle you for it.
+バトルで かったらね。
+{d} days till Christmas, {1}! Having fun out there?
+クリスマスまで あと {d}にち {1}! たのしんでる?
+So much fun!
+すっごく!
+Thanks for playing this year, {1}. It means a lot.
+ことしも あそんで くれて ありがとう {1}。 すごく うれしい。
+The mods have been working nonstop. Tsune, Deltaray, Plip and Apinhos are the best.
+モデレーターは ずっと がんばってる。 Tsune、 Deltaray、 Plip、 Apinhosは さいこう。
+They really are!
+ほんとに そう!
+I hid a few Christmas things around the world. Keep your eyes open!
+せかいの あちこちに クリスマスの ものを かくしたよ。 よく みてね!
+Ooh, where?
+おお、 どこ?
+That'd spoil it!
+それじゃ ネタバレ だよ!
+My favorite part of Christmas? Seeing everyone online at once.
+クリスマスで いちばん すきな ところ? みんなが いっしょに オンラインに いること。
+Everyone's here!
+みんな いる!
+{d} days! Got your team ready for the new year?
+あと {d}にち! あたらしい としの じゅんびは できた?
+Almost!
+もうすこし!
+Found any bugs? Tell me after Christmas. Or before. Okay, now.
+バグ みつけた? クリスマスの あとで おしえて。 いや まえでも。 やっぱり いま。
+Ha! I'll report them!
+はは! ほうこく するね!
+Merry almost-Christmas, {1}! Go hug your Pokemon.
+もうすぐ クリスマス だね {1}! ポケモンを ぎゅっと してあげて。
+Making a game is a lot of work. Players like you make it worth it.
+ゲームを つくるのは たいへん。 でも きみみたいな プレイヤーが いるから がんばれる。
+Snow in Johto, cocoa in hand. Perfect December.
+ジョウトに ゆき、 てには ココア。 さいこうの 12がつ。
+Sounds perfect!
+さいこう!
+{d} days till Halloween! I still need a costume.
+ハロウィンまで あと {d}にち! まだ コスチュームが ない。
+Go as a Ghost-type!
+ゴーストタイプに したら!
+Too easy. Everyone does that.
+かんたん すぎ。 みんな やってる。
+The nights are getting longer. Halloween's coming.
+よるが ながく なってきた。 ハロウィンが くる。
+Only {d} days!
+あと {d}にち だけ!
+I'm making a Gengar costume. The grin is the hard part.
+ゲンガーの コスチュームを つくってる。 むずかしいのは にやにや かお。
+Just smile really wide.
+おもいっきり わらえば いいよ。
+What are you going as for Halloween?
+ハロウィンは なんの かっこう する?
+A Ditto. I'll just wear whatever.
+メタモン。 なんでも いいから きる。
+I bought a pumpkin. My Pokemon ate it.
+かぼちゃを かったら ポケモンが たべちゃった。
+Buy two!
+2こ かいなよ!
+Have you noticed more Gastly around lately?
+さいきん ゴースが ふえて ない?
+Now that you mention it...
+いわれて みれば…
+Halloween's close.
+ハロウィンが ちかいから。
+{d} days to go! I'm stocking up on candy.
+あと {d}にち! おかしを かいだめ してる。
+For the kids?
+こどもたちの?
+...For me.
+…じぶんの。
+I'm carving a Haunter pumpkin this year.
+ことしは ゴーストの かぼちゃを ほる。
+With the floating hands?
+ういてる てを つけて?
+Floating pumpkin hands.
+ういてる かぼちゃの て。
+Something keeps knocking on my window at night.
+よるに なにかが まどを たたくの。
+Probably a Hoothoot.
+たぶん ホーホー だよ。
+My Misdreavus is so excited. It's her favorite time of year.
+ムウマが すごく はしゃいでる。 いちねんで いちばん すきな じき なの。
+She's a Ghost-type after all!
+なにしろ ゴーストタイプ だもんね!
+I'm going to scare my rival on Halloween.
+ハロウィンに ライバルを おどかして やる。
+How?
+どうやって?
+I'll let my Gengar handle it.
+ゲンガーに まかせる。
+The leaves are turning orange. Halloween colors!
+はっぱが オレンジに なってきた。 ハロウィンの いろ!
+I heard the Ghost Guy gets extra busy around Halloween.
+ハロウィンの ころは ゴーストガイが いそがしい らしい。
+Busy doing what?
+なにで?
+I don't want to know.
+しりたく ない。
+{d} days till Halloween and I've already eaten half the candy.
+ハロウィンまで あと {d}にち なのに おかしを はんぶん たべちゃった。
+Only half?
+はんぶん だけ?
+I'm decorating my house with fake cobwebs.
+にせものの クモの すで いえを かざってるの。
+Fake ones?
+にせもの?
+...My Spinarak made the rest.
+…のこりは イトマルが つくった。
+Halloween is coming! Do you like scary stories?
+ハロウィンが くる! こわい はなしは すき?
+Only during the day.
+ひるま だけ。
+My Pokemon keep hiding behind me lately.
+さいきん ポケモンが わたしの うしろに かくれるの。
+Maybe they know something.
+なにか しってるの かも。
+Don't say that.
+やめて。
+I'm sewing a Slowpoke costume for my Slowpoke.
+ヤドンに ヤドンの コスチュームを ぬってる。
+It's already a Slowpoke.
+もう ヤドン じゃん。
+Now it's a costume one!
+こんどは かそうの ヤドン!
+Is it just me or are the Pokemon Centers darker at night now?
+さいきん よるの ポケモンセンター くらく ない?
+It's just you. ...Probably.
+きのせい だよ。 …たぶん。
+I'm planning a haunted house for Halloween.
+ハロウィンに おばけやしきを ひらくの。
+Can I come?
+いっても いい?
+Only if you're brave.
+ゆうきが あるなら ね。
+{d} days left! My Murkrow keeps stealing my costume pieces.
+あと {d}にち! ヤミカラスが コスチュームの パーツを ぬすんでいくの。
+It wants to dress up too!
+じぶんも かそう したいんだよ!
+Every year I go as a Pokemon trainer.
+まいとし ポケモン トレーナーの かっこう。
+...You ARE a trainer.
+…トレーナー じゃん。
+Saves money.
+おかねが うく。
+Have you heard the Ghost Girl giggling at night?
+よるに ゴーストガールの わらいごえ きいた こと ある?
+...No?
+…ない けど?
+You will.
+いずれ きくよ。
+I saw a pumpkin move by itself!
+かぼちゃが ひとりでに うごいた!
+Was it a Pokemon?
+ポケモン だった?
+I didn't stay to find out.
+たしかめずに にげた。
+I'm getting my Pokemon matching costumes.
+ポケモンに おそろいの コスチュームを かうの。
+What theme?
+テーマは?
+The Elite Four!
+してんのう!
+Halloween candy is already in the Pokemart.
+ハロウィンの おかしが もう フレンドリィショップに ある。
+That's early!
+はやいね!
+I already bought three bags.
+もう 3ふくろ かった。
+{d} days until the spookiest night of the year.
+いちねんで いちばん こわい よるまで あと {d}にち。
+My Houndour howls every night now.
+デルビルが まいばん とおぼえ するの。
+Around Halloween it is.
+ハロウィンの ころは ね。
+I'm reading ghost stories to my Pokemon at bedtime.
+ねる まえに ポケモンに かいだんを よんで あげてるの。
+Do they sleep?
+ねむれるの?
+The Burned Tower feels colder lately.
+さいきん やけたとうが さむく かんじる。
+Maybe it's just autumn.
+あきの せい かも。
+Maybe.
+かもね。
+I want to go trick-or-treating with my Snorlax.
+カビゴンと おかしを もらいに いきたい。
+It'll eat all the candy.
+おかし ぜんぶ たべられるよ。
+That's the plan.
+それが ねらい。
+Do ghosts celebrate Halloween too?
+ゆうれいも ハロウィンを いわうの?
+I bet they throw the best parties.
+きっと さいこうの パーティー してるよ。
+Only {d} days! I'm practicing my scary face.
+あと {d}にち! こわい かおの れんしゅう ちゅう。
+Show me.
+みせて。
+...That was it.
+…いまの だよ。
+My grandma says Halloween is when the ghosts walk with us.
+おばあちゃんは ハロウィンは ゆうれいが いっしょに あるく ひって いうの。
+That's... comforting?
+それって… あんしん?
+Somebody left a pumpkin on my doorstep. No note.
+だれかが げんかんに かぼちゃを おいていった。 メモ なし。
+I'm going as a Shuppet. It's just a sheet with horns.
+カゲボウズの かっこう。 つのが ついた シーツ だけ。
+Simple but effective.
+シンプル だけど こうかてき。
+The Gastly in the tower have started gathering.
+とうの ゴースたちが あつまりだした。
+For Halloween?
+ハロウィンの ため?
+I hope that's why.
+だと いいけど。
+{d} days! My Pokemon and I are carving pumpkins tonight.
+あと {d}にち! こんやは ポケモンと かぼちゃを ほるの。
+I hear footsteps behind me sometimes. Nobody's ever there.
+ときどき うしろで あしおとが する。 だれも いないのに。
+Halloween's early this year.
+ことしの ハロウィンは はやいね。
+I'm handing out Berries instead of candy this year.
+ことしは おかしの かわりに きのみを くばるの。
+Healthy!
+ヘルシー!
+The kids will hate it.
+こどもたちは いやがる だろうね。
+My Duskull keeps rearranging my furniture.
+ヨマワルが かぐの いちを かえて しまうの。
+Getting ready for Halloween?
+ハロウィンの じゅんび?
+Every night.
+まいばん。
+Should I go as a Gengar or a Haunter?
+ゲンガーと ゴースト どっちに しよう?
+Gengar!
+ゲンガー!
+Gengar it is!
+じゃあ ゲンガー!
+I bought fake teeth for my Pokemon. They already have real ones.
+ポケモンに つけばを かった。 ほんものの はが あるのに。
+Now they have two sets!
+これで 2くみ!
+The moon looks bigger this week.
+こんしゅうは つきが おおきく みえる。
+Halloween's almost here.
+ハロウィンは もうすぐ。
+I left the lights on all night. Just in case.
+ひとばんじゅう でんきを つけて おいた。 ねんの ため。
+Just in case of what?
+なんの ため?
+Halloween.
+ハロウィン。
+{d} days till Halloween! The ghosts are getting restless.
+ハロウィンまで あと {d}にち! ゆうれいたちが そわそわ してる。
+They told me.
+ゆうれいに きいた。
+I'm saving my scariest story for Halloween night.
+いちばん こわい はなしは ハロウィンの よるに とっておくの。
+Give me a hint!
+ヒント ちょうだい!
+It has a door that wasn't there before.
+まえには なかった ドアが でてくる。
+Tsune, Deltaray, Plip and Apinhos are planning costumes. Top secret.
+Tsune、 Deltaray、 Plip、 Apinhosが コスチュームを けいかく ちゅう。 ごくひ。
+I need to know!
+しりたい!
+Every year a Gengar steals my candy bowl.
+まいとし ゲンガーに おかしの うつわを ぬすまれる。
+Same Gengar?
+おなじ ゲンガー?
+Same grin.
+おなじ にやにや かお。
+I'm making candy apples. Want one?
+りんごあめを つくってるの。 ひとつ いる?
+Come back on Halloween.
+ハロウィンに また きて。
+Halloween is coming. Keep your Poke Balls close.
+ハロウィンが くる。 モンスターボールは てばなさないで。
+Ghosts like to borrow things.
+ゆうれいは ものを かりるのが すき だから。
+I've got a costume for every day this week.
+こんしゅうは まいにち ちがう コスチューム。
+Every day?
+まいにち?
+{d} costumes!
+{d}こ の コスチューム!
+{d} days till Halloween. I'm carving pumpkins instead of Apricorns.
+ハロウィンまで あと {d}にち。 ぼんぐりの かわりに かぼちゃを ほっとる。
+Can pumpkins catch Pokemon?
+かぼちゃで ポケモンが つかまえられるの?
+Not yet.
+まだ むりじゃ。
+The well gets a little noisy this time of year.
+この じきは いどが ちょっと うるさい。
+Noisy how?
+どう うるさいの?
+Spooky noisy.
+こわい かんじに。
+I'm making a black Apricorn Ball for Halloween.
+ハロウィンに くろぼんぐりの ボールを つくっとる。
+Very spooky!
+こわい!
+{d} days to Halloween! A perfect time to study Ghost-types!
+ハロウィンまで あと {d}にち! ゴーストタイプの けんきゅうに ぴったり じゃ!
+Bring a flashlight!
+かいちゅうでんとうを もっていって!
+Did you know Gastly is mostly gas?
+ゴースは ほとんど ガス だって しってた?
+That's in the name, Professor.
+なまえで わかるよ はかせ。
+...So it is!
+…たしかに!
+I'm planning my costume. I'll be a Pokedex again.
+コスチュームを かんがえとる。 また ずかんに なる。
+Again?
+また?
+It's a classic!
+ていばん じゃ!
+{d} days till Halloween, sweetie! Need help with your costume?
+ハロウィンまで あと {d}にち! コスチューム てつだおうか?
+I'm buying candy for the neighborhood. Don't eat it.
+きんじょの こに くばる おかしを かったの。 たべちゃ だめよ。
+I won't! ...Much.
+たべないよ! …あんまり。
+Halloween's in {d} days. Ghost-types come in giggling all week.
+ハロウィンまで あと {d}にち。 ゴーストタイプが いっしゅうかん くすくす わらいながら くるの。
+Are they sick?
+びょうき なの?
+Just excited.
+わくわく してる だけ。
+Chansey's practicing her costume. She's going as a Gengar.
+ラッキーが コスチュームの れんしゅう ちゅう。 ゲンガーに なるの。
+Halloween candy just came in! {d} days to go!
+ハロウィンの おかしが はいったよ! あと {d}にち!
+Can I try one?
+ひとつ たべて いい?
+No samples.
+しいんは なし。
+We're selling extra Repels this week. Just in case.
+こんしゅうは むしよけスプレーを おおめに うってるの。 ねんの ため。
+In case of what?
+なんの ため?
+You know.
+わかるでしょ。
+{d} days to Halloween, {1}. The ghosts have been planning.
+ハロウィンまで あと {d}にち {1}。 ゆうれいたちが なにか けいかく してる。
+Planning what?
+なにを?
+You'll see.
+いまに わかるよ。
+Halloween's my favorite holiday to make. So many ghosts to write.
+ハロウィンは つくるのが いちばん たのしい。 ゆうれいを いっぱい かけるから。
+Can't wait!
+まちきれない!
+The night of lanterns comes in {d} days.
+ちょうちんの よるまで あと {d}にち。
+Lanterns?
+ちょうちん?
+You will see them.
+いまに みえる。
+We are preparing, living one. Be patient.
+じゅんび ちゅう だよ いきている ひと。 まってて。
+For our night.
+わたしたちの よるの ために。
+{d} days till Halloween! I'm only using Ghost-types this week.
+ハロウィンまで あと {d}にち! こんしゅうは ゴーストタイプ だけ。
+Spooky team!
+こわい チーム!
+Happy Halloween! Did you hear that?
+ハッピー ハロウィン! いまの きこえた?
+Hear what?
+なにが?
+...Nothing. Happy Halloween.
+…なんでも ない。 ハッピー ハロウィン。
+Trick or treat! Smell my feet! ...No, wait.
+トリック オア トリート! あしの におい かいで! …あれ ちがう。
+Here, have a candy.
+はい おかし。
+I'm dressed as a Gengar! Am I scary?
+ゲンガーの かっこう! こわい?
+Terrifying!
+こわすぎ!
+Happy Halloween! The ghosts are out in force tonight.
+ハッピー ハロウィン! こんやは ゆうれいが たくさん でてる。
+Treat! Here, a Rage Candy Bar.
+トリート! はい いかりまんじゅう。
+My costume? I'm a lost trainer.
+コスチューム? まいごの トレーナー。
+Isn't that just you?
+それ ふだんの あなたじゃ?
+It's very convincing.
+すごく リアル でしょ。
+Happy Halloween! I just saw a candle float by.
+ハッピー ハロウィン! いま ろうそくが ういてた。
+A Litwick?
+ヒトモシ?
+There are no Litwick in Johto.
+ジョウトに ヒトモシは いないよ。
+I've got so much candy my bag won't close.
+おかしが おおすぎて かばんが しまらない。
+Share some!
+わけて!
+Happy Halloween! Don't follow the giggles tonight.
+ハッピー ハロウィン! こんやは わらいごえに ついていっちゃ だめ。
+Why not?
+どうして?
+Just don't.
+とにかく だめ。
+Somebody put a pumpkin on my Snorlax's head. It hasn't noticed.
+だれかが カビゴンの あたまに かぼちゃを のせた。 きづいて ない。
+My Gastly keeps passing through the candy bowl.
+ゴースが おかしの うつわを すりぬけてばかり。
+Can it eat?
+たべられるの?
+It tries.
+がんばってる。
+Happy Halloween! Are you dressed up?
+ハッピー ハロウィン! かそう してる?
+As a trainer!
+トレーナーの!
+Very original.
+オリジナリティ あるね。
+I went trick-or-treating at the Burned Tower.
+やけたとうに おかしを もらいに いった。
+Chills.
+ぞくぞく。
+Nice Haunter costume!
+ゴーストの コスチューム いいね!
+Thanks! ...What costume?
+ありがとう! …コスチューム って?
+Happy Halloween! Want to hear a ghost story?
+ハッピー ハロウィン! かいだん きく?
+Okay!
+きく!
+Once there was a door that wasn't there before...
+むかし まえには なかった ドアが あってね…
+Every year I carve a pumpkin. Every year a Gastly moves in.
+まいとし かぼちゃを ほると まいとし ゴースが すみつく。
+Free rent!
+やちん ただ!
+I hear the Ghost Guy hands out candy tonight.
+こんや ゴーストガイが おかしを くばる らしい。
+Nobody's brave enough to check.
+たしかめに いく ゆうきは だれにも ない。
+Happy Halloween! My Pokemon are dressed as other Pokemon.
+ハッピー ハロウィン! うちの ポケモンは べつの ポケモンに かそう してるの。
+So confusing!
+ややこしい!
+I just got spooked by my own shadow.
+じぶんの かげに びっくり しちゃった。
+It's that kind of night.
+そういう よる だから。
+Happy Halloween! Hold on to your Pokemon tonight.
+ハッピー ハロウィン! こんやは ポケモンから めを はなさないで。
+My Murkrow stole three candy bags.
+ヤミカラスが おかしの ふくろを 3つ ぬすんだ。
+Good Murkrow?
+いい ヤミカラス?
+Great Murkrow.
+さいこうの ヤミカラス。
+I'm dressed as a Misdreavus. I keep giggling.
+ムウマの かっこう してる。 くすくす わらいが とまらない。
+That's... creepy.
+それは… ぶきみ。
+Happy Halloween! Watch out for the fog tonight.
+ハッピー ハロウィン! こんやの きりに きを つけて。
+The lanterns in Ecruteak are all orange tonight.
+こんやは エンジュの ちょうちんが ぜんぶ オレンジ。
+And so spooky.
+しかも すごく こわい。
+Happy Halloween! I ate so much candy I can see sounds.
+ハッピー ハロウィン! おかしを たべすぎて おとが みえる。
+...Maybe stop eating.
+…たべるの やめたら?
+I knocked on a door and a Gengar opened it.
+ドアを ノックしたら ゲンガーが でてきた。
+It gave me candy! Nice Gengar.
+おかしを くれた! いい ゲンガー。
+Happy Halloween! I lost my friend in the corn maze.
+ハッピー ハロウィン! とうもろこし めいろで ともだちと はぐれた。
+Their Pokemon too.
+ポケモンも いっしょに。
+Don't eat the candy that glows.
+ひかってる おかしは たべちゃ だめ。
+Why does it glow?
+なんで ひかってるの?
+Happy Halloween! My Cubone wore its costume over its costume.
+ハッピー ハロウィン! カラカラが かそうの うえに かそう してる。
+Double spooky!
+ダブルで こわい!
+I saw the Ghost Girl tonight. She waved at me.
+こんや ゴーストガールを みた。 てを ふって くれた。
+Did you wave back?
+ふりかえした?
+I ran.
+にげた。
+Happy Halloween! The moon is so big tonight.
+ハッピー ハロウィン! こんやは つきが おおきい。
+Perfect for ghosts.
+ゆうれいに ぴったり。
+Somebody's playing a flute in the dark.
+くらやみで だれかが ふえを ふいてる。
+Happy Halloween music?
+ハロウィンの おんがく?
+I hope so.
+だと いいけど。
+Happy Halloween! I'm handing out Potions.
+ハッピー ハロウィン! キズぐすりを くばってるよ。
+Not candy?
+おかしじゃ ないの?
+Safety first!
+あんぜん だいいち!
+AAAH! ...Oh. Happy Halloween.
+ぎゃあ! …あ。 ハッピー ハロウィン。
+My Haunter licked me and now I'm shivering.
+ゴーストに なめられて ふるえが とまらない。
+Happy Halloween, I guess!
+ハッピー ハロウィン… かな。
+Happy Halloween! Go home before midnight.
+ハッピー ハロウィン! まよなかまでに かえってね。
+What happens at midnight?
+まよなかに なにが あるの?
+I always go home.
+わたしは いつも かえってる。
+Somebody dressed as the Ghost Guy. It was very convincing.
+だれかが ゴーストガイの かっこう してた。 すごく リアル だった。
+Too convincing?
+リアル すぎ?
+...It was him.
+…ほんもの だった。
+Happy Halloween! My Pokemon want to trick-or-treat too.
+ハッピー ハロウィン! ポケモンも おかしを もらいに いきたいって。
+Take them along!
+つれて いきなよ!
+I carved a Smoochum pumpkin. It came out scary.
+ムチュールの かぼちゃを ほったら こわく なった。
+Very fitting.
+ぴったり だね。
+Happy Halloween! I'm a pumpkin. Don't carve me.
+ハッピー ハロウィン! かぼちゃ だよ。 ほらないでね。
+The Pokemon Center lights flickered tonight.
+こんや ポケモンセンターの でんきが ちかちか した。
+Nurse Joy says it's normal.
+ジョーイさんは いつもの ことって。
+Happy Halloween! I'm saving my candy for tomorrow.
+ハッピー ハロウィン! おかしは あしたの ぶんに とっておくの。
+Will it last?
+もつ かな?
+My Pokemon won't go near the well tonight.
+こんやは ポケモンが いどに ちかづかない。
+Smart Pokemon.
+かしこい ポケモン。
+Happy Halloween! I'm a Ditto. I'm dressed as you.
+ハッピー ハロウィン! メタモンだよ。 きみに へんしん してるの。
+...Wow, that's good.
+…うわ そっくり。
+I heard footsteps in the empty house next door.
+となりの あきやで あしおとが した。
+Halloween guests?
+ハロウィンの おきゃくさん?
+Invisible ones.
+みえない おきゃくさん。
+Happy Halloween! Even the Rattata look scary tonight.
+ハッピー ハロウィン! こんやは コラッタまで こわい。
+They always look a little scary.
+いつも ちょっと こわいけど。
+I'm going as a Pokemon Center. I heal people with candy.
+ポケモンセンターの かっこう。 おかしで かいふく させるよ。
+Heal me!
+かいふく して!
+Here!
+はい!
+Happy Halloween! Count your Pokemon twice tonight.
+ハッピー ハロウィン! こんやは ポケモンを 2かい かぞえて。
+Sometimes there's an extra one.
+ときどき おまけも あるの。
+The fog is rolling in. Happy Halloween.
+きりが でてきた。 ハッピー ハロウィン。
+Perfect timing.
+ちょうど いい タイミング。
+Happy Halloween! My Sableye dressed as a jewel. Too on the nose?
+ハッピー ハロウィン! ヤミラミが ほうせきの かそう。 そのまま すぎ?
+Just right!
+ちょうど いい!
+Tsune, Deltaray, Plip and Apinhos all dressed up tonight.
+こんやは Tsune、 Deltaray、 Plip、 Apinhosが みんな かそう してる。
+As what?
+なんの かっこう?
+As each other!
+おたがいの かっこう!
+Happy Halloween! Want to visit the haunted house?
+ハッピー ハロウィン! おばけやしきに いこうか?
+I hear whispers in the tall grass tonight.
+こんやは くさむらから ささやきが きこえる。
+Probably Pokemon.
+たぶん ポケモン。
+Probably.
+たぶん。
+Happy Halloween! Last one to the Pokemon Center is a Gastly!
+ハッピー ハロウィン! ポケモンセンターに さいごに ついた ひとは ゴース!
+Wait for me!
+まって!
+I gave out all my candy in ten minutes.
+おかしが 10ぷんで ぜんぶ なくなった。
+Lots of trick-or-treaters?
+おかし もらいに きた こが いっぱい?
+Lots of Snorlax.
+カビゴンが いっぱい。
+Happy Halloween! Who's that behind you?
+ハッピー ハロウィン! うしろに いるの だれ?
+...Nobody?
+…だれも?
+Right. Nobody.
+そう。 だれも。
+My costume took me a whole month.
+コスチュームに まる ひとつき かかった。
+An Unown. The letter A.
+アンノーン。 Aの もじ。
+Happy Halloween! My Pokemon got more candy than me.
+ハッピー ハロウィン! ポケモンの ほうが おかしを たくさん もらった。
+They're cuter.
+もっと かわいい。
+Ghosts are friendly tonight. Mostly.
+こんやの ゆうれいは やさしい。 だいたい。
+Happy Halloween, {1}! Your rival {2} just ran past screaming.
+ハッピー ハロウィン {1}! ライバルの {2}が さけびながら はしって いったよ。
+...Good.
+…よかった。
+I left a candy out for the ghosts. It's gone.
+ゆうれいに おかしを おいといたら なくなってた。
+They liked it!
+よろこんでた!
+Happy Halloween! My flashlight just died.
+ハッピー ハロウィン! かいちゅうでんとうが いま きれた。
+The bells are ringing on their own tonight.
+こんやは かねが ひとりでに なってる。
+Happy Halloween, bells!
+ハッピー ハロウィン かねさん!
+Happy Halloween! Be home before the lanterns go out.
+ハッピー ハロウィン! ちょうちんが きえる まえに かえってね。
+Happy Halloween! I carved a pumpkin Ball. It's orange and round.
+ハッピー ハロウィン! かぼちゃ ボールを ほった。 オレンジで まるい。
+Isn't that just a pumpkin?
+それ ただの かぼちゃ じゃ?
+The Slowpoke are wearing sheets tonight.
+こんやは ヤドンが シーツを かぶってる。
+Slowpoke ghosts!
+ヤドンの ゆうれい!
+Very slow ghosts.
+すごく おそい ゆうれい。
+Happy Halloween! Mind the well. Something's down there giggling.
+ハッピー ハロウィン! いどに きを つけて。 したで なにかが わらってる。
+A Slowpoke?
+ヤドン?
+Slowpoke don't giggle.
+ヤドンは くすくす わらわない。
+Happy Halloween! I tried to scan a ghost. The Pokedex screamed.
+ハッピー ハロウィン! ゆうれいを ずかんで しらべたら ずかんが ひめいを あげた。
+Pokedexes can scream?
+ずかんが ひめいを?
+This one can now.
+これは もう できる。
+Trick or treat? Here, a fun fact about Misdreavus!
+トリック オア トリート? はい ムウマの まめちしき!
+I'm studying why Ghost-types are so lively tonight!
+こんや ゴーストタイプが なぜ げんきか しらべてるんだ!
+Any results?
+なにか わかった?
+They are... very lively.
+すごく… げんき なんだ。
+Happy Halloween! An egg hatched and it was a Gastly!
+ハッピー ハロウィン! タマゴが かえったら ゴース だった!
+From an egg?!
+タマゴから!?
+...Okay, it was a Togepi in a sheet.
+…まあ シーツを かぶった トゲピー だったけど。
+My costume is a Pokemon egg. Again.
+コスチュームは ポケモンの タマゴ。 また。
+It suits you!
+にあってる!
+Happy Halloween, sweetie! Did you get lots of candy?
+ハッピー ハロウィン! おかし たくさん もらえた?
+So much!
+いっぱい!
+Brush your teeth!
+はみがき してね!
+I'm handing out candy at the door. Want to help?
+げんかんで おかしを くばってるの。 てつだう?
+Sure, Mom!
+もちろん ママ!
+Happy Halloween! We've had three Gastly check in for fun.
+ハッピー ハロウィン! ゴースが 3びき おもしろがって きたの。
+For fun?
+おもしろがって?
+They like the healing jingle.
+かいふくの メロディが すき みたい。
+Trick or treat? I have Oran Berries!
+トリック オア トリート? オレンのみが あるわよ!
+Healthy treats!
+ヘルシーな おかし!
+Happy Halloween! Buy candy, get a fright free!
+ハッピー ハロウィン! おかしを かうと こわい おまけ つき!
+...What kind of fright?
+…どんな おまけ?
+BOO!
+ばあ!
+Something keeps ringing the shop bell. Nobody's there.
+だれも いないのに みせの ベルが なりつづけてる。
+Tonight the living and the gone walk the same roads.
+こんやは いきている ものも いなくなった ものも おなじ みちを あるく。
+Happy Halloween.
+ハッピー ハロウィン。
+Happy Halloween, living one.
+ハッピー ハロウィン いきている ひと。
+The lanterns burn brighter tonight. They remember us.
+こんやは ちょうちんが あかるい。 わたしたちを おぼえてるの。
+They're beautiful.
+きれい。
+Dance with us, living one. Just one dance.
+いっしょに おどって いきている ひと。 1きょく だけ。
+Just one. Then go home.
+1きょく だけ。 それから おかえり。
+We had a festival like this once. Long ago.
+むかし こんな まつりが あった。 ずっと むかし。
+You can have one again tonight.
+こんや また できるよ。
+Happy Halloween, {1}! Every ghost in the game is awake tonight.
+ハッピー ハロウィン {1}! こんやは ゲームの ゆうれいが みんな おきてるよ。
+Every one?!
+みんな!?
+Every one.
+みんな。
+Tsune, Deltaray, Plip and Apinhos went trick-or-treating in chat.
+Tsune、 Deltaray、 Plip、 Apinhosが チャットで おかしを もらいに いった。
+What did they get?
+なにを もらったの?
+Emoji.
+えもじ。
+Happy Halloween! Battle me if you dare!
+ハッピー ハロウィン! ゆうきが あるなら しょうぶだ!
+I dare!
+うけて たつ!
+...Maybe after the candy.
+…おかしの あとで かな。
+I'm using an all-ghost team tonight. Spooky battles only!
+こんやは ゴーストタイプ だけの チーム。 こわい バトル だけ!
+Bring it!
+かかって こい!
+April Fools' is in {d} days. I'm already planning.
+エイプリルフールまで あと {d}にち。 もう けいかく ちゅう。
+Wouldn't you like to know.
+しりたい でしょ。
+Last April Fools, someone swapped all my Poke Balls with Voltorb.
+きょねんの エイプリルフールに モンスターボールを ぜんぶ ビリリダマに すりかえられた。
+Very ouch.
+いたそう。
+Got any pranks ready?
+いたずらの じゅんび できてる?
+{d} of them. One per day till April Fools.
+{d}こ。 エイプリルフールまで 1にち 1こ。
+Don't trust anything anyone tells you on April 1st.
+4がつ1にちは だれの いうことも しんじちゃ だめ。
+Good tip.
+いい アドバイス。
+Unless it's me.
+わたし いがいは ね。
+I'm teaching my Ditto to turn into a Master Ball.
+メタモンに マスターボールに へんしん する れんしゅうを させてる。
+April Fools is in {d} days.
+エイプリルフールまで あと {d}にち。
+{d} days till April Fools. I trust no one.
+エイプリルフールまで あと {d}にち。 だれも しんじない。
+Not even me?
+わたしも?
+Especially you.
+とくに あなた。
+I'm going to tell my rival their Pokemon evolved into Magikarp.
+ライバルに ポケモンが コイキングに しんか したって いってやる。
+That's evil.
+ひどい。
+That's April Fools.
+それが エイプリルフール。
+My Mr. Mime is helping me plan an invisible prank.
+バリヤードと みえない いたずらを けいかく してる。
+Invisible?
+みえない?
+You won't see it coming.
+きづいた ときには もう おそい。
+I bought a whoopee cushion for my Snorlax.
+カビゴンに ブーブー クッションを かった。
+Will it notice?
+きづくかな?
+The whole town will notice.
+まち じゅうが きづく よ。
+April Fools is almost here! Check your bag every morning.
+もうすぐ エイプリルフール! まいあさ かばんを チェック してね。
+No reason.
+べつに。
+Last year someone told me Mew was in the Pokemart.
+きょねん フレンドリィショップに ミュウが いるって いわれた。
+Did you go?
+いったの?
+Twice.
+2かい。
+{d} days left. My Pokemon look nervous.
+あと {d}にち。 ポケモンが そわそわ してる。
+Did you prank them last year?
+きょねん いたずら したの?
+I'm saving my best prank for the big day.
+いちばんの いたずらは とうじつに とっておく。
+Give me a hint.
+ヒント ちょうだい。
+It involves a Magikarp.
+コイキングが からむ。
+My Sneasel has been practicing. Pickpocket pranks.
+ニューラが れんしゅう ちゅう。 すりの いたずら。
+Hold on to your wallet!
+さいふに きを つけて!
+Don't believe anyone who says they found a shiny next week.
+らいしゅう いろちがいを みつけたって いう ひとは しんじちゃ だめ。
+Noted.
+りょうかい。
+I'm wrapping a box inside a box inside a box.
+はこの なかの はこの なかの はこを つつんでる。
+What's in the last one?
+さいごの はこには?
+Another box.
+また はこ。
+April Fools in {d} days! Everyone's acting suspicious.
+エイプリルフールまで あと {d}にち! みんな あやしい。
+Including you.
+あなたも ね。
+I hid a Voltorb in the item bag display.
+かばんの てんじに ビリリダマを かくした。
+Isn't that dangerous?
+あぶなく ない?
+It's a fake one. ...I think.
+にせもの だよ。 …たぶん。
+The best prank is no prank. They'll be waiting all day.
+いちばんの いたずらは なにも しない こと。 いちにち じゅう まちつづける から。
+That's diabolical.
+あくま みたい。
+I'm going to paint my Pikachu blue and call it a new species.
+ピカチュウを あおく ぬって しんしゅって いう。
+Please don't.
+やめて。
+Water-based paint!
+みずで おちる えのぐ!
+{d} days to April Fools! I've written a fake Pokedex entry.
+エイプリルフールまで あと {d}にち! にせの ずかん ページを かいたぞ。
+What does it say?
+なんて かいたの?
+Oakachu. Very rare.
+オーキドチュウ。 すごく めずらしい。
+My friends say I'm too gullible for April Fools.
+ともだちに エイプリルフールには だまされ やすすぎるって いわれる。
+That's not true.
+そんな こと ないよ。
+...Is it a prank?
+…それ うそ?
+I'm getting my revenge this April Fools.
+ことしの エイプリルフールは しかえし する。
+For what?
+なんの?
+Last April Fools.
+きょねんの エイプリルフールの。
+I'm practicing my straight face.
+ポーカーフェイスの れんしゅう ちゅう。
+Let me see.
+みせて。
+...Pfft. Hahaha!
+…ぷっ。 あはは!
+Needs work.
+まだまだ だね。
+Somebody already pranked me and it's only {d} days to April Fools!
+エイプリルフールまで あと {d}にち なのに もう だまされた!
+Early bird!
+はやおき だね!
+I hear the Ghost Guy plays pranks all year.
+ゴーストガイは いちねん じゅう いたずら してる らしい。
+Every day is April Fools for him.
+かれには まいにちが エイプリルフール。
+My Psyduck forgot what April Fools is. Every year.
+コダックは エイプリルフールを わすれる。 まいとし。
+Every year a surprise!
+まいとし サプライズ!
+I'm switching the labels on all my Berries.
+きのみの ラベルを ぜんぶ いれかえてる。
+Your Pokemon will be confused.
+ポケモンが こまるよ。
+{d} days to go. I'm putting googly eyes on everything.
+あと {d}にち。 なんにでも うごく めだまを つけてる。
+Everything?
+なんにでも?
+Tsune, Deltaray, Plip and Apinhos are plotting something for April Fools.
+Tsune、 Deltaray、 Plip、 Apinhosが エイプリルフールに なにか たくらんでる。
+Uh oh.
+あらら。
+Pro tip: on April 1st, check your shoes before putting them on.
+アドバイス: 4がつ1にちは くつを はく まえに なかを みて。
+What's in them?
+なにが はいってるの?
+Last year? A Grimer.
+きょねんは ベトベター。
+Only {d} more days of honesty.
+しょうじきな ひは あと {d}にち だけ。
+Make them count!
+だいじに して!
+I told my Pokemon it's April Fools early. Now they don't trust me.
+ポケモンに はやめに エイプリルフールって いったら しんじて もらえなく なった。
+Can you blame them?
+そりゃ そうだよ。
+My April Fools prank needs a Wobbuffet. Got one?
+いたずらに ソーナンスが いるの。 もってる?
+Why a Wobbuffet?
+なんで ソーナンス?
+Nobody suspects a Wobbuffet.
+ソーナンスを うたがう ひとは いない。
+I'm going to tell everyone the Game Corner is giving away coins.
+ゲームコーナーで コインを くばってるって みんなに いう。
+Mean!
+いじわる!
+Hilarious.
+さいこう。
+I can feel it. April Fools is coming.
+かんじる。 エイプリルフールが くる。
+Brace yourself.
+かくご して。
+I'm putting a fake Rare Candy in the candy jar.
+おかしの びんに にせの ふしぎなアメを いれる。
+What's it made of?
+なにで できてるの?
+Disappointment.
+がっかり。
+{d} days till April Fools! Prank war starts now.
+エイプリルフールまで あと {d}にち! いたずら せんそう かいし!
+Now?!
+いま!?
+Too late. You're in.
+もう おそい。 あなたも さんか。
+Every April Fools, my Smeargle paints mustaches on everyone.
+まいとし エイプリルフールに ドーブルが みんなに ひげを かくの。
+Mostly me.
+とくに わたしに。
+Shh. Don't tell anyone, but I'm planning the biggest prank ever.
+しーっ。 ないしょ だけど しじょう さいだいの いたずらを けいかく ちゅう。
+If someone tells you a Mew is nearby next week, don't run.
+らいしゅう ミュウが ちかくに いるって いわれても はしっちゃ だめ。
+But what if it's true?
+ほんとう だったら?
+It never is.
+ほんとう だった ためしは ない。
+I'm learning ventriloquism with my Chatot.
+ペラップと ふくわじゅつを ならってる。
+There's no Chatot in Johto.
+ジョウトに ペラップは いないよ。
+That's what makes it a prank.
+だから いたずら なの。
+{d} days left! I've already pranked myself twice by accident.
+あと {d}にち! もう 2かい うっかり じぶんを だました。
+Practice makes perfect.
+れんしゅうが だいじ。
+Last April Fools I said I was quitting Pokemon. Nobody believed me.
+きょねんの エイプリルフールに ポケモンを やめるって いったら だれも しんじなかった。
+Because you'd never!
+ぜったい やめない もんね!
+{d} days to April Fools. Last year my granddaughter swapped my Apricorns for tomatoes.
+エイプリルフールまで あと {d}にち。 きょねんは まごに ぼんぐりを トマトに すりかえられた。
+Did you carve them?
+ほったの?
+...One.
+…ひとつ。
+I'm carving a Ball that opens with a spring. For April Fools.
+バネで ひらく ボールを ほっとる。 エイプリルフール ようじゃ。
+Will it catch Pokemon?
+ポケモンは つかまる?
+It'll catch surprises.
+サプライズが つかまる。
+{d} days until April Fools. I'm writing a fake research paper!
+エイプリルフールまで あと {d}にち。 にせの ろんぶんを かいとる!
+Flying Magikarp!
+そらとぶ コイキング!
+My grandson pranks me every year. This year I'm ready!
+まごが まいとし いたずら してくる。 ことしは じゅんび ばんたん じゃ!
+Good luck, Professor.
+がんばって はかせ。
+April Fools is in {d} days. Don't you dare prank your mother.
+エイプリルフールまで あと {d}にち。 ママに いたずら したら ゆるさない わよ。
+I wouldn't!
+しないよ!
+Good. ...Because I'm going to prank you.
+よろしい。 …ママが あなたに いたずら するから。
+{d} days to April Fools. Chansey keeps hiding the Potions.
+エイプリルフールまで あと {d}にち。 ラッキーが キズぐすりを かくしてばかり。
+Practicing?
+れんしゅう?
+Practicing.
+れんしゅう。
+Joke items in stock now! Fake Master Balls, {d} days only!
+いたずら グッズ にゅうか! にせ マスターボール あと {d}にち だけ!
+Do they work?
+つかえるの?
+That's the joke.
+そこが いたずら。
+April Fools in {d} days, {1}. I'm cooking something up.
+エイプリルフールまで あと {d}にち {1}。 なにか たくらんでるよ。
+Should I be worried?
+しんぱい した ほうが いい?
+Every year Tsune, Deltaray, Plip and Apinhos try to prank me first.
+まいとし Tsune、 Deltaray、 Plip、 Apinhosが さきに だまそうと してくる。
+Who wins?
+だれが かつの?
+Nobody. Everybody.
+だれも。 みんな。
+{d} days till April Fools. I'm going to pretend to lose to everyone.
+エイプリルフールまで あと {d}にち。 みんなに まけた ふりを する。
+Pretend?
+ふり?
+...Mostly pretend.
+…だいたい ふり。
+Did you hear? Pokemon Centers charge now!
+しってる? ポケモンセンターが ゆうりょうに なったって!
+{1}! Your Pokemon got out of their Balls!
+{1}! ポケモンが ボールから でちゃったよ!
+I caught a Mew this morning.
+けさ ミュウを つかまえた。
+Pics or it didn't happen.
+しょうこ みせて。
+Your bag's open!
+かばん あいてるよ!
+Not falling for it.
+だまされ ないよ。
+...It really is open.
+…ほんとに あいてる。
+AAH my Potions!
+ぎゃあ キズぐすりが!
+Magikarp evolves into Gyarados at level 2 now.
+コイキングは レベル2で ギャラドスに しんか するように なった。
+April Fools! Level 20, like always.
+エイプリルフール! いつもどおり レベル20。
+Happy April Fools! Is that a Mew?
+ハッピー エイプリルフール! あれ ミュウ?
+Nice try.
+その てには のらない。
+...It was a Mew.
+…ほんとに ミュウ だった。
+The Elite Four retired. Anyone can be Champion now.
+してんのうが いんたい した。 だれでも チャンピオンに なれるよ。
+Seriously?!
+ほんと!?
+Today I'm only telling the truth.
+きょうは ほんとうの ことしか いわない。
+Your hair is on fire!
+かみの けが もえてる!
+WHAT!
+えっ!
+Ha! April Fools! ...Oh wait, that's a Charmander.
+はは! エイプリルフール! …あ まって ヒトカゲ だ。
+I'm actually a Ditto.
+じつは メタモン なんだ。
+...April Fools?
+…エイプリルフール?
+Ditto.
+メタモン。
+Somebody swapped my Pokemon with Voltorb.
+だれかが ポケモンを ビリリダマに すりかえた。
+I don't know. They're all ticking.
+わからない。 ぜんぶ チクタク いってる。
+The Ghost Guy quit. He's an accountant now.
+ゴーストガイが やめた。 いまは かいけいし だって。
+April Fools! He'd never.
+エイプリルフール! ありえない。
+Happy April Fools! Your fly is down.
+ハッピー エイプリルフール! チャック あいてるよ。
+...Okay, suit yourself.
+…まあ いいけど。
+Pikachu is a Water-type now.
+ピカチュウが みずタイプに なった。
+No it isn't!
+うそだ!
+April Fools! Electric forever.
+エイプリルフール! ずっと でんき タイプ。
+I just beat Red!
+いま レッドに かった!
+April Fools! I can't even find him.
+エイプリルフール! みつけても いない。
+Happy April Fools! I got you a present.
+ハッピー エイプリルフール! プレゼント あるよ。
+Is it a prank?
+いたずら?
+Open it and see.
+あけて みて。
+...It's a Voltorb.
+…ビリリダマ だ。
+They're making Snorlax a Flying-type.
+カビゴンが ひこうタイプに なる らしい。
+Ha! You're learning.
+はは! わかって きたね。
+My Slowpoke is the fastest Pokemon in Johto.
+うちの ヤドンは ジョウトで いちばん はやい ポケモン。
+Fastest at napping.
+ねるのが いちばん はやい。
+I lost all my money at the Game Corner. April Fools! ...I wish.
+ゲームコーナーで おかねを ぜんぶ すった。 エイプリルフール! …だったら いいのに。
+Oh no.
+あらら。
+The grass is wet today.
+きょうは くさが ぬれてる。
+Is that a prank?
+それ いたずら?
+No, it just rained. You're paranoid.
+ちがう あめが ふった だけ。 うたがい すぎ。
+Happy April Fools! I'm the Champion now.
+ハッピー エイプリルフール! いまは わたしが チャンピオン。
+Since never. April Fools!
+いちども ない。 エイプリルフール!
+Look up! A Lugia!
+うえを みて! ルギア!
+...Nope.
+…いない。
+Fine. It was a Pidgey anyway.
+まあ いいや。 どうせ ポッポ だった。
+My Pokemon all evolved overnight!
+ひとばんで ポケモンが ぜんぶ しんか した!
+April Fools. They're still babies.
+エイプリルフール。 まだ あかちゃん。
+I'm not going to prank you today.
+きょうは いたずら しないよ。
+...That's the prank.
+…それが いたずら。
+Happy April Fools! Someone put a Weedle in my shoe.
+ハッピー エイプリルフール! くつに ビードルを いれられた。
+It was a gummy Weedle. Still ouch.
+グミの ビードル だった。 でも いたい。
+Breaking news! Rattata now evolves into Mewtwo!
+ニュース! コラッタが ミュウツーに しんか するように なった!
+Ha! April Fools.
+はは! エイプリルフール。
+...You're no fun.
+…つまんないの。
+Mart's closed forever!
+ショップが へいてん した!
+Nope. April Fools.
+うそ。 エイプリルフール。
+How did you know?
+なんで わかったの?
+It's April 1st.
+4がつ1にち だから。
+I can speak Pokemon now. Pika pi.
+ポケモン ごが はなせるように なった。 ピカピ。
+What does that mean?
+どういう いみ?
+Happy April Fools! I already got pranked six times today.
+ハッピー エイプリルフール! きょうは もう 6かい だまされた。
+Only six?
+6かい だけ?
+Somebody glued a Magikarp to my fishing rod.
+だれかが つりざおに コイキングを くっつけた。
+At least you caught something!
+なにか つれた だけ いいじゃん!
+You're not the real {1}. You're a Ditto.
+ほんものの {1}じゃ ない。 メタモン だろ。
+...I'm the real me!
+…ほんもの だよ!
+That's what a Ditto would say.
+メタモンも そう いうよ。
+Happy April Fools! Want a cookie?
+ハッピー エイプリルフール! クッキー いる?
+Is it a real cookie?
+ほんものの クッキー?
+It's a Berry painted like a cookie.
+クッキーの いろを ぬった きのみ。
+My Mr. Mime put an invisible wall in my door.
+バリヤードが ドアに みえない かべを つくった。
+Can you get out?
+そとに でられる?
+I'm talking to you from inside.
+なかから はなしてる。
+Happy April Fools! I told my Gengar a joke. It told me a scarier one.
+ハッピー エイプリルフール! ゲンガーに じょうだんを いったら もっと こわいのを かえされた。
+I'm not telling.
+おしえない。
+Pokemon are actually tiny people in costumes.
+ポケモンは じつは きぐるみを きた ちいさな ひと。
+...Sure. Let's say that.
+…そう いう ことに しとこう。
+Today only, Rare Candies grow on trees!
+きょう だけ ふしぎなアメが きに なってる!
+April Fools! Go check anyway.
+エイプリルフール! でも いちおう みてきて。
+Happy April Fools! I'm the best prankster in Johto.
+ハッピー エイプリルフール! ジョウト いちの いたずらっこ だよ。
+Your shoe's untied.
+くつひも ほどけてる。
+...Best in Johto?
+…ジョウト いち?
+Somebody stuck a sign on my back.
+だれかに せなかに はりがみ された。
+You tell me!
+あなたが いって!
+...Kick me.
+…けって ください。
+My Wobbuffet is the mastermind behind all of today's pranks.
+きょうの いたずらの くろまくは うちの ソーナンス。
+Wobbuffet?
+ソーナンス?
+Woooobbuffet.
+ソーーナンス!
+Happy April Fools! I've been honest all day. Nobody believes me.
+ハッピー エイプリルフール! いちにち じゅう しょうじき だったのに だれも しんじて くれない。
+...I don't either.
+…わたしも。
+Tsune, Deltaray, Plip and Apinhos swapped names in chat today.
+きょうは Tsune、 Deltaray、 Plip、 Apinhosが チャットで なまえを いれかえてる。
+Who's who?
+だれが だれ?
+Nobody knows!
+だれにも わからない!
+Your Pokedex says you've caught zero Pokemon.
+きみの ずかんには つかまえた ポケモン 0ぴきって でてる。
+April Fools! It says you caught all of them. Also a lie.
+エイプリルフール! ぜんぶ つかまえたって でてる。 それも うそ。
+The moon is made of Moon Stones.
+つきは つきのいしで できてる。
+April Fools! ...Or is it?
+エイプリルフール! …ほんとに?
+Happy April Fools! Watch out, the bushes are pranking people.
+ハッピー エイプリルフール! きを つけて きが いたずら してくるよ。
+Bushes can't prank.
+きは いたずら しないよ。
+Sudowoodo can.
+ウソッキーは する。
+I hid a Voltorb in every Poke Ball in this town.
+この まちの モンスターボール ぜんぶに ビリリダマを かくした。
+...That's terrifying.
+…こわすぎる。
+April Fools. Just in yours.
+エイプリルフール。 きみのに だけ。
+Bikes are banned in Johto now.
+ジョウトで じてんしゃが きんし された。
+You're getting good at this.
+うまく なってきたね。
+Happy April Fools! Your rival {2} just won the Pokemon League.
+ハッピー エイプリルフール! ライバルの {2}が ポケモンリーグで ゆうしょう したよ。
+My Pokemon pranked me. They all pretended to faint.
+ポケモンに だまされた。 みんな ひんしの ふりを したの。
+That's dark.
+ブラックすぎ。
+I cried.
+ないた。
+Happy April Fools! Let's trade. My Magikarp for your best Pokemon.
+ハッピー エイプリルフール! こうかん しよう。 コイキングと きみの いちばんの ポケモン。
+Worth a shot.
+ためして みる かちは あった。
+I'm actually from the future. In the future, you're a Slowpoke.
+じつは みらいから きたんだ。 みらいの きみは ヤドン。
+We'll see.
+どうかな。
+Today's the one day the Ghost Guy tells the truth.
+きょうは ゴーストガイが ほんとうの ことを いう ゆいいつの ひ。
+April Fools. He never does.
+エイプリルフール。 いつも いわない。
+Happy April Fools! Every Pokemon is shiny today!
+ハッピー エイプリルフール! きょうは ポケモンが みんな いろちがい!
+...They look normal.
+…ふつうに みえるけど。
+Shiny on the inside.
+こころが いろちがい。
+I just saw two Celebi holding hands.
+いま セレビィが 2ひき てを つないでた。
+...They were so cute though.
+…すごく かわいかった けど。
+Happy April Fools! I put salt in the sugar jar at the Pokemon Center.
+ハッピー エイプリルフール! ポケモンセンターの さとうに しおを いれた。
+Nurse Joy will be mad!
+ジョーイさんが おこるよ!
+Chansey did it. Not me.
+ラッキーが やったの。 わたしじゃ ない。
+Happy April Fools! I carved a Ball out of cheese.
+ハッピー エイプリルフール! チーズで ボールを ほったぞ。
+Ho! Of course not. ...It's gouda.
+ほっ! もちろん うそじゃ。 …ゴーダ じゃ。
+My granddaughter told me Slowpoke can fly now.
+まごが ヤドンが とべるように なったと いうてな。
+Did you believe her?
+しんじたの?
+For an hour.
+1じかん だけ。
+Every Ball I sell today comes with a surprise inside.
+きょう うる ボールには ぜんぶ サプライズ いりじゃ。
+What surprise?
+どんな サプライズ?
+A Pokemon, if you're lucky!
+うんが よければ ポケモン じゃ!
+{1}! I've discovered Pokemon number one million!
+{1}! ひゃくまん ばんめの ポケモンを はっけん したぞ!
+April Fools! Number two hundred fifty-two.
+エイプリルフール! 252ばんめ じゃ。
+My grandson told me he's going to be a professor.
+まごが はかせに なると いうとる。
+I hope not! ...I hope so? I'm confused.
+やめて ほしい! …いや なって ほしい? わからん。
+Pokedex rating time! You have caught... every Pokemon!
+ずかん ひょうか じゃ! きみは… ぜんぶの ポケモンを つかまえた!
+April Fools! Keep going.
+エイプリルフール! がんばりたまえ。
+{1}, I've made a Pokemon that's half Togepi, half Onix!
+{1}! はんぶん トゲピー はんぶん イワークの ポケモンを つくった!
+April Fools! That would be awful.
+エイプリルフール! そんなの こわすぎる。
+My aide told me my lab was on fire. I ran out in my socks.
+じょしゅに けんきゅうじょが かじだと いわれて くつしたで とびだした。
+Was it?
+ほんとに かじ?
+April Fools. Very funny, aide.
+エイプリルフール。 おもしろいね じょしゅくん。
+Sweetie, I sold your room!
+あなたの へや うっちゃった!
+April Fools! ...It's a guest room now though.
+エイプリルフール! …でも いまは きゃくま よ。
+I signed you up for dance lessons.
+ダンス きょうしつに もうしこんで おいたわ。
+...They start Tuesday.
+…かようびから よ。
+I'm sorry, your Pokemon decided to stay here forever.
+ごめんね。 ポケモンたちが ずっと ここに いるって。
+April Fools! They miss you already.
+エイプリルフール! もう さみしがってるわ。
+Healing costs a Master Ball today.
+きょうの かいふくは マスターボール 1こ です。
+Nice try, Nurse Joy.
+その てには のらないよ ジョーイさん。
+Darn.
+ざんねん。
+Today only! Master Balls, 10 for a dollar!
+きょう だけ! マスターボール 10こで 1えん!
+I'll take 100!
+100こ ください!
+We only sell Magikarp now.
+いまは コイキングしか うってません。
+Want to buy a Magikarp?
+コイキング かいませんか?
+{1}, the next update replaces every Pokemon with Magikarp.
+{1}、 つぎの アップデートで ポケモンが ぜんぶ コイキングに なるよ。
+April Fools! ...Probably.
+エイプリルフール! …たぶん。
+Big news! Tsune is now the Ghost Guy.
+ビッグ ニュース! Tsuneが ゴーストガイに なった。
+April Fools. Nobody is the Ghost Guy but the Ghost Guy.
+エイプリルフール。 ゴーストガイは ゴーストガイ だけ。
+I fixed every bug in the game.
+ゲームの バグを ぜんぶ なおした。
+I give up! You win!
+まいった! きみの かち!
+April Fools! Battle time!
+エイプリルフール! バトルだ!
+My team is six Magikarp.
+チームは コイキング 6ぴき。
+...No. That one's real.
+…いや。 それは ほんとう。
+{d} days till Thanksgiving! I'm already hungry.
+かんしゃさいまで あと {d}にち! もう おなかが すいた。
+I'm making a list of what I'm thankful for.
+かんしゃ してる ことの リストを つくってる。
+What's first?
+いちばんは?
+My Pokemon. Then pie.
+ポケモン。 つぎに パイ。
+My grandma's making her famous Berry pie this year.
+ことしは おばあちゃんが じまんの きのみ パイを つくるの。
+Famous?
+じまんの?
+In our house, yes.
+うちでは ね。
+Thanksgiving's in {d} days. My Snorlax has been fasting.
+かんしゃさいまで あと {d}にち。 カビゴンが だんじき ちゅう。
+Snorlax can fast?
+カビゴンが だんじき?
+For about an hour.
+1じかん くらい。
+I'm traveling home for Thanksgiving. By Pidgeot!
+かんしゃさいは いえに かえる。 ピジョットで!
+Safe travels!
+きを つけて!
+Somebody hide the Farfetch'd. Thanksgiving's coming.
+だれか カモネギを かくして。 かんしゃさいが くる。
+Poor Farfetch'd.
+かわいそうな カモネギ。
+I'm buying a whole cart of Berries for Thanksgiving dinner.
+かんしゃさいの ごはんに きのみを カート いっぱい かうの。
+Need help carrying?
+はこぶの てつだおうか?
+I have a Machamp.
+カイリキーが いるから。
+{d} days till Thanksgiving! Have you started cooking?
+かんしゃさいまで あと {d}にち! もう りょうり はじめた?
+Me neither. Panic.
+わたしも まだ。 パニック。
+My family argues about pie every year.
+うちの かぞくは まいとし パイで もめるの。
+Which pie wins?
+どの パイが かつの?
+All of them. We eat all of them.
+ぜんぶ。 ぜんぶ たべるから。
+The leaves are all orange and brown. Thanksgiving weather.
+はっぱが オレンジと ちゃいろ。 かんしゃさい びより。
+My favorite!
+だいすき!
+I'm thankful I finally beat that gym.
+やっと あの ジムに かてた ことに かんしゃ。
+Whitney's. Took me eleven tries.
+アカネの ジム。 11かい かかった。
+Pumpkin everything at the Pokemart this week.
+こんしゅうの フレンドリィショップは なんでも かぼちゃ あじ。
+Pumpkin Potions?
+かぼちゃ キズぐすり?
+Don't give them ideas.
+へんな こと いわないで。
+{d} more days of waiting for pie.
+パイまで あと {d}にち。
+I'm bringing my Pokemon to Thanksgiving dinner this year.
+ことしは ポケモンも かんしゃさいの ごはんに つれていく。
+All six?
+6ぴき ぜんぶ?
+Mom said only the small ones.
+ママが ちいさい こ だけって。
+My Miltank's milk makes the best mashed potatoes.
+うちの ミルタンクの ミルクで さいこうの マッシュポテトが できる。
+I'll take your word for it.
+しんじる よ。
+I hear the Moomoo Farm is busy this week.
+こんしゅうは モーモー ぼくじょうが いそがしい らしい。
+Everyone needs milk for Thanksgiving!
+かんしゃさいには みんな ミルクが いるからね!
+My Charmander is in charge of the oven this year.
+ことしは ヒトカゲが オーブン がかり。
+We'll find out.
+どうなるかな。
+{d} days to go! I'm practicing my stretchy-pants strategy.
+あと {d}にち! ゴムの ズボン さくせんの れんしゅう ちゅう。
+What's a Thanksgiving without a little battle after dinner?
+ごはんの あとの バトルが ない かんしゃさい なんて?
+A quiet one.
+しずかな かんしゃさい。
+Thanksgiving is the one day my Snorlax and I eat the same amount.
+かんしゃさいは カビゴンと おなじ りょうを たべる ゆいいつの ひ。
+That's a lot.
+それは おおい。
+I'm making cranberry sauce with Pecha Berries.
+モモンのみで クランベリー ソースを つくってるの。
+That's not cranberry sauce.
+それ クランベリー ソースじゃ ない。
+It's Pecha sauce!
+モモン ソース よ!
+Only {d} days left. My stomach is getting ready.
+あと {d}にち。 いぶくろが じゅんび ちゅう。
+Train it well!
+しっかり そだててね!
+I'm thankful for all the trainers I met this year.
+ことし であった トレーナー みんなに かんしゃ。
+Even the ones who beat you?
+まけた あいても?
+Especially them.
+とくに その ひとたち。
+My Pidgey keeps hiding when I mention Thanksgiving.
+かんしゃさいの はなしを すると ポッポが かくれるの。
+Tell it it's safe!
+だいじょうぶって いって あげて!
+I volunteered to make the stuffing. I've never made stuffing.
+スタッフィングを つくるって いっちゃった。 つくった こと ないのに。
+Have you planned your Thanksgiving yet?
+かんしゃさいの よてい きめた?
+Eat, sleep, battle.
+たべる、 ねる、 バトル。
+Perfect plan.
+かんぺきな よてい。
+I'm saving room for Thanksgiving. Haven't eaten since breakfast.
+かんしゃさいの ために おなかを あけてる。 あさごはんから なにも たべてない。
+It's {d} days away!
+あと {d}にち あるよ!
+Tsune, Deltaray, Plip and Apinhos are hosting a Thanksgiving in chat.
+Tsune、Deltaray、Plip、Apinhosが チャットで かんしゃさいを ひらくって。
+Can I bring pie?
+パイ もっていって いい?
+{d} days till turkey day!
+ターキーの ひまで あと {d}にち!
+Gobble gobble!
+ゴブル ゴブル!
+My Pokemon helped me rake leaves for Thanksgiving.
+かんしゃさいの ために ポケモンが おちばを あつめて くれた。
+Did they help?
+やくに たった?
+They jumped in the pile.
+やまに とびこんだ。
+I'm writing thank-you cards to my Pokemon.
+ポケモンに おれいの カードを かいてるの。
+They can't read.
+よめないよ。
+They'll know.
+きもちは つたわる。
+The Berry trees are full this year. Perfect for Thanksgiving.
+ことしは きのみが いっぱい。 かんしゃさいに ぴったり。
+Good harvest!
+ほうさく だね!
+My family's coming from Kanto. All twenty of them.
+かぞくが カントーから くるの。 20にん ぜんいん。
+Twenty?!
+20にん?!
+And their Pokemon.
+それと ポケモンも。
+I hope the weather's nice for Thanksgiving.
+かんしゃさいは はれると いいな。
+{d} days! I already ate my practice pie.
+あと {d}にち! れんしゅうの パイは もう たべた。
+Practice pie?
+れんしゅうの パイ?
+Every chef needs practice.
+シェフには れんしゅうが ひつよう。
+{d} days to Thanksgiving. I'm grateful for every Apricorn tree in Johto.
+かんしゃさいまで あと {d}にち。 ジョウトの ぼんぐりの き ぜんぶに かんしゃ。
+That's a lot of trees.
+たくさんの き だね。
+My granddaughter's planning dinner. I'm planning to hide.
+まごが ごはんの けいかく。 わしは かくれる けいかく。
+Kurt!
+ガンテツさん!
+{d} days to Thanksgiving! I'm thankful for every new Pokedex page.
+かんしゃさいまで あと {d}にち! ずかんの あたらしい ページ ひとつ ひとつに かんしゃ じゃ。
+I'm studying which Pokemon eat the most on holidays.
+おやすみの ひに いちばん たべる ポケモンを けんきゅう ちゅう。
+Snorlax?
+カビゴン?
+Snorlax. Every time.
+カビゴン。 まいかい。
+{d} days till Thanksgiving, sweetie. Will you be home for dinner?
+かんしゃさいまで あと {d}にち。 ごはんには かえって くる?
+Of course, Mom!
+もちろん、 ママ!
+I'm making your favorite for Thanksgiving. Don't be late!
+かんしゃさいは あなたの だいすきな もの つくるわ。 おくれないでね!
+Thanksgiving is in {d} days. Chansey's baking egg pies.
+かんしゃさいまで あと {d}にち。 ラッキーが たまごパイを やいてます。
+Egg pies?
+たまごパイ?
+Thanksgiving sale! {d} days left! Everything's... the normal price.
+かんしゃさい セール! あと {d}にち! ぜんぶ… ふつうの ねだん!
+That's not a sale.
+それ セールじゃ ない。
+It's a thankful price!
+かんしゃの ねだん です!
+{d} days to Thanksgiving, {1}. I'm thankful you're here.
+かんしゃさいまで あと {d}にち。 {1}が いて くれて かんしゃ。
+Happy Thanksgiving! I can't move. I ate too much.
+ハッピー かんしゃさい! うごけない。 たべすぎた。
+I'm thankful for my Pokemon, my friends, and stretchy pants.
+ポケモンと ともだちと ゴムの ズボンに かんしゃ。
+Good list.
+いい リスト。
+Happy Thanksgiving! Want some leftovers?
+ハッピー かんしゃさい! のこりもの いる?
+Already?
+もう?
+We cooked for forty.
+40にんぶん つくったから。
+My Snorlax ate the whole table. Not the food. The table.
+カビゴンが テーブルを たべた。 りょうりじゃ なくて テーブルを。
+...Happy Thanksgiving?
+…ハッピー かんしゃさい?
+Happy Thanksgiving! Did you eat yet?
+ハッピー かんしゃさい! もう たべた?
+Three times.
+3かい。
+My family went around the table saying what we're thankful for.
+かぞくで じゅんばんに かんしゃ してる ことを いったの。
+Pie.
+パイ。
+Happy Thanksgiving! I'm thankful for every battle this year.
+ハッピー かんしゃさい! ことしの バトル ぜんぶに かんしゃ。
+Even the losses?
+まけた バトルも?
+Those taught me the most.
+いちばん まなんだ のは そっち。
+Somebody put a Farfetch'd costume on my Pidgey. It's terrified.
+だれかが ポッポに カモネギの きぐるみを きせた。 おびえてる。
+Poor thing!
+かわいそうに!
+Happy Thanksgiving! The pie's still warm.
+ハッピー かんしゃさい! パイ まだ あったかいよ。
+Can I have a slice?
+ひとくち もらえる?
+Two slices!
+ふたくち!
+I'm in a food coma. Happy Thanksgiving.
+たべすぎて うごけない。 ハッピー かんしゃさい。
+Happy Thanksgiving. Rest well.
+ハッピー かんしゃさい。 ゆっくり やすんでね。
+My Charmander cooked dinner. Everything is very crispy.
+ヒトカゲが ごはんを つくった。 ぜんぶ カリカリ。
+Crispy is good!
+カリカリは おいしいよ!
+Happy Thanksgiving! I'm thankful for you, {1}.
+ハッピー かんしゃさい! {1}に かんしゃ。
+Aw, thanks!
+わあ、 ありがとう!
+Grandpa fell asleep at the table. So did his Slowpoke.
+おじいちゃんが テーブルで ねちゃった。 ヤドンも。
+Classic Thanksgiving.
+いつもの かんしゃさい だね。
+Happy Thanksgiving! I have room for one more pie.
+ハッピー かんしゃさい! パイ もう ひとつ はいるよ。
+Only one?
+ひとつ だけ?
+One at a time.
+ひとつずつ。
+I gave my Pokemon a feast. They gave me a nap.
+ポケモンに ごちそうを あげたら ひるねを くれた。
+Fair trade.
+いい こうかん だね。
+Happy Thanksgiving! The Moomoo Milk was a hit.
+ハッピー かんしゃさい! モーモーミルクが だいにんき だった。
+It always is!
+いつも だよ!
+I'm thankful for Potions. They saved my life this year. Many times.
+キズぐすりに かんしゃ。 ことし なんども たすけられた。
+Mine too.
+わたしも。
+Happy Thanksgiving! Let's battle after dinner.
+ハッピー かんしゃさい! ごはんの あと バトル しよう。
+Can you even move?
+うごけるの?
+Our family plays a big game of tag after dinner. With our Pokemon.
+うちは ごはんの あと ポケモンと おにごっこ するの。
+The Rapidash.
+ギャロップの かち。
+Happy Thanksgiving! My Miltank is the guest of honor.
+ハッピー かんしゃさい! ミルタンクが しゅひん なの。
+She earned it!
+とうぜん だね!
+I said I'm thankful for my rival. Then I took it back.
+ライバルに かんしゃ してるって いった。 そのあと とりけした。
+Happy Thanksgiving! The best part is leftovers tomorrow.
+ハッピー かんしゃさい! いちばんは あしたの のこりもの。
+Leftover pie for breakfast!
+あさごはんに のこりの パイ!
+I ate so much my Pokemon had to roll me home.
+たべすぎて ポケモンに いえまで ころがして もらった。
+Good Pokemon.
+いい ポケモン だね。
+Happy Thanksgiving! My Pokemon said thanks too. In their own way.
+ハッピー かんしゃさい! ポケモンも ありがとうって。 かれらなりに。
+Licks. Lots of licks.
+ペロペロ。 いっぱい ペロペロ。
+Thanksgiving dinner with my whole team. Best dinner ever.
+チーム みんなで かんしゃさいの ごはん。 さいこうの ごはん。
+That sounds perfect.
+かんぺき だね。
+Happy Thanksgiving! Did you try the Berry stuffing?
+ハッピー かんしゃさい! きのみの スタッフィング たべた?
+Is that a thing?
+そんなの ある?
+It is in Johto.
+ジョウトには ある。
+I'm thankful for every Pokemon Center in Johto.
+ジョウトの ポケモンセンター ぜんぶに かんしゃ。
+And every Nurse Joy!
+それと ジョーイさん みんなに!
+Happy Thanksgiving! I'm too full to walk. I'll just stand here.
+ハッピー かんしゃさい! おなか いっぱいで あるけない。 ここに たってる。
+Good plan.
+いい かんがえ。
+Someone dropped the pie. My Snorlax caught it. With its face.
+だれかが パイを おとした。 カビゴンが キャッチ。 かおで。
+Saved!
+セーフ!
+Happy Thanksgiving! I'm thankful for this beautiful day.
+ハッピー かんしゃさい! この すてきな ひに かんしゃ。
+My Pokemon are napping in a big pile. So cozy.
+ポケモンたちが かたまって ひるね してる。 ぬくぬく。
+That's the best.
+それが いちばん。
+Happy Thanksgiving! Want to take a walk to burn off dinner?
+ハッピー かんしゃさい! しょうか の ために さんぽ する?
+Maybe a slow walk.
+ゆっくり なら。
+Tsune, Deltaray, Plip and Apinhos said what they're thankful for in chat.
+Tsune、Deltaray、Plip、Apinhosが チャットで かんしゃ してる ことを いってた。
+Everyone here!
+ここの みんなに!
+Happy Thanksgiving! I'm thankful I didn't burn anything this year.
+ハッピー かんしゃさい! ことしは なにも こがさなかった ことに かんしゃ。
+Progress!
+しんぽ だね!
+My kids fed all their vegetables to my Pokemon.
+こどもたちが やさいを ぜんぶ ポケモンに あげちゃった。
+Smart kids.
+かしこい こ たち。
+Happy Thanksgiving! Even the Ghost Guy took the day off.
+ハッピー かんしゃさい! ゴーストガイまで おやすみ してる。
+I'm thankful for the friends I made on my journey.
+たびで できた ともだちに かんしゃ。
+Me too.
+わたしも。
+Happy Thanksgiving! Pass the gravy!
+ハッピー かんしゃさい! グレイビー とって!
+...That's a Muk.
+…それ ベトベトン だよ。
+I'm thankful my Pokemon are healthy and happy.
+ポケモンたちが げんきで しあわせな ことに かんしゃ。
+That's what matters.
+それが だいじ。
+Happy Thanksgiving! Want to see my plate? It's mostly pie.
+ハッピー かんしゃさい! わたしの おさら みる? ほとんど パイ。
+Perfect plate.
+かんぺきな おさら。
+Happy Thanksgiving, {1}! Say thanks to your Pokemon today.
+ハッピー かんしゃさい、 {1}! きょうは ポケモンに ありがとうって いってね。
+I already did!
+もう いったよ!
+My whole family fell asleep after dinner. Even the Pokemon.
+ごはんの あと かぞく みんな ねちゃった。 ポケモンも。
+Thanksgiving magic.
+かんしゃさいの まほう。
+Happy Thanksgiving! Save room for dessert!
+ハッピー かんしゃさい! デザートの ぶん あけといてね!
+I'm thankful for every trainer who battled me this year.
+ことし バトル して くれた トレーナー みんなに かんしゃ。
+Good battles!
+いい バトル だった!
+Happy Thanksgiving! See you at the leftover battle tomorrow.
+ハッピー かんしゃさい! あしたは のこりもの バトル で あおう。
+Leftover battle?
+のこりもの バトル?
+Last one to the fridge loses.
+れいぞうこに さいごに ついた ひとの まけ。
+Happy Thanksgiving! I'm thankful for you, {1}. You bring me the best Apricorns.
+ハッピー かんしゃさい! {1}に かんしゃ じゃ。 いちばん いい ぼんぐりを もって きて くれる。
+My granddaughter's cooking turned out great!
+まごの りょうり うまく いったぞ!
+Told you!
+ほらね!
+...Don't tell her I was scared.
+…こわがってた ことは ないしょ じゃぞ。
+Happy Thanksgiving! I'm thankful for every trainer helping with the Pokedex!
+ハッピー かんしゃさい! ずかんを てつだって くれる トレーナー みんなに かんしゃ じゃ!
+Glad to help!
+よろこんで!
+Did you know Snorlax can eat 900 pounds of food a day?
+カビゴンは 1にちに 400キロも たべるって しってた?
+On Thanksgiving?
+かんしゃさいには?
+More!
+もっと!
+Happy Thanksgiving! My wife made me put the notebook down.
+ハッピー かんしゃさい! つまに ノートを とりあげられたよ。
+Good for her!
+さすが!
+I'm thankful for every egg that hatched this year!
+ことし かえった タマゴ ぜんぶに かんしゃ!
+Even the Togepi?
+トゲピーも?
+Especially the Togepi.
+とくに トゲピー。
+Happy Thanksgiving, sweetie! Eat up, you're getting thin.
+ハッピー かんしゃさい! たべなさい、 やせちゃって。
+Mom, I'm fine!
+ママ、 だいじょうぶ だって!
+Eat anyway!
+それでも たべなさい!
+I'm so thankful you came home today.
+きょう かえって きて くれて ほんとうに うれしいわ。
+Happy Thanksgiving! We're thankful for every trainer who visits.
+ハッピー かんしゃさい! きて くれる トレーナー みなさんに かんしゃ です。
+Thank you for healing us!
+かいふく して くれて ありがとう!
+Happy Thanksgiving! We're open, but my mind is on pie.
+ハッピー かんしゃさい! えいぎょう ちゅう だけど あたまの なかは パイ。
+Happy Thanksgiving, {1}! Thanks for being part of this world.
+ハッピー かんしゃさい、 {1}! この せかいに いて くれて ありがとう。
+I'm thankful for every bug report. Okay, most of them.
+バグ ほうこく ぜんぶに かんしゃ。 まあ、 ほとんどに。
+Happy Thanksgiving! I'm thankful you beat me. It made me stronger.
+ハッピー かんしゃさい! まけて よかった。 つよく なれた。
+{d} days till Easter! I'm painting eggs.
+イースターまで あと {d}にち! たまごに いろを ぬってるの。
+Pokemon eggs?
+ポケモンの タマゴ?
+No! Regular eggs! ...Mostly.
+ちがう! ふつうの たまご! …だいたい。
+Spring is here and the Pokemon are all out!
+はるが きて ポケモンが みんな でて きた!
+Easter's almost here too!
+イースターも もうすぐ!
+I'm planning an egg hunt for the kids.
+こどもたちの ために エッグハントを けいかく ちゅう。
+Where will you hide them?
+どこに かくすの?
+Everywhere. Even I'll forget.
+あちこち。 わたしも わすれちゃう。
+My Togepi thinks every Easter egg is its sibling.
+トゲピーが イースターエッグを みんな きょうだいだと おもってる。
+{d} days to Easter. My Buneary is hopping with excitement.
+イースターまで あと {d}にち。 ミミロルが わくわくして はねてる。
+There's no Buneary in Johto.
+ジョウトに ミミロルは いないよ。
+It's very far from home.
+とおくから きたの。
+I bought chocolate eggs. They're already gone.
+チョコの たまごを かったのに もう ない。
+Already?!
+もう?!
+Snorlax.
+カビゴン。
+The flowers are blooming everywhere.
+あちこちで はなが さいてる。
+Perfect Easter weather!
+さいこうの イースター びより!
+I'm dyeing eggs pink, blue and yellow.
+たまごを ピンクと あおと きいろに そめてるの。
+Like Apricorns!
+ぼんぐり みたい!
+Easter's in {d} days. Hide your Exeggcute.
+イースターまで あと {d}にち。 タマタマを かくして おいて。
+Someone might paint them.
+だれかに ぬられちゃう かも。
+My Pokemon keep finding my hidden eggs. I haven't hidden them yet.
+ポケモンが かくした たまごを みつけちゃう。 まだ かくして ないのに。
+Good noses!
+いい はな してる!
+I'm making an Easter basket for my Pokemon.
+ポケモンの ために イースターの かごを つくってるの。
+Berries! And one Rare Candy.
+きのみ! それと ふしぎなアメ ひとつ。
+Have you seen any Hoppip floating around? Spring's here!
+ハネッコが ふわふわ とんでるの みた? はるだね!
+Lots of them!
+いっぱい!
+{d} days till Easter! My kid wants a Pokemon egg instead of chocolate.
+イースターまで あと {d}にち! こどもが チョコより ポケモンの タマゴが いいって。
+Try the Day Care!
+あずかりやに いって みて!
+The Day Care man says eggs are popular this week.
+あずかりやの おじさんが こんしゅうは タマゴが にんきだって。
+I wonder why.
+なんで だろうね。
+My Chansey keeps leaving eggs in my Easter basket.
+ラッキーが イースターの かごに タマゴを いれて くるの。
+Free eggs!
+タマゴ ただで もらえるね!
+I'm sewing bunny ears for my Pokemon.
+ポケモンに うさみみを ぬってるの。
+...Small ears.
+…ちいさい みみ。
+Spring cleaning before Easter. My Pokemon are hiding.
+イースターの まえの はるの おおそうじ。 ポケモンが かくれてる。
+They don't want baths!
+おふろが いやなんだ!
+{d} days! I can smell the chocolate already.
+あと {d}にち! もう チョコの においが する。
+Easter is coming. Time for the big egg hunt!
+イースターが くる。 おおきな エッグハントの じかん!
+Can I join?
+いれて くれる?
+Everyone can!
+だれでも いいよ!
+I painted an egg to look like a Voltorb.
+たまごを ビリリダマ みたいに ぬったの。
+Don't shake it.
+ふらないでね。
+Too late.
+もう おそい。
+My Pidgey built a nest in my Easter basket.
+ポッポが イースターの かごに すを つくった。
+Let it stay!
+そのままに して あげて!
+Tsune, Deltaray, Plip and Apinhos are hiding eggs somewhere.
+Tsune、Deltaray、Plip、Apinhosが どこかに たまごを かくしてる。
+That's the hunt!
+それが エッグハント!
+{d} days to go! Practicing my egg-finding skills.
+あと {d}にち! たまご さがしの れんしゅう ちゅう。
+With a Pokedex. Cheating, a bit.
+ずかんを つかって。 ちょっと ずるい。
+I hear the Bug-types love spring weather.
+むしタイプは はるの てんきが だいすき らしい。
+They're everywhere today!
+きょうは どこにでも いる!
+Easter's almost here and I still haven't bought chocolate.
+イースターが もうすぐ なのに まだ チョコを かってない。
+Better hurry!
+いそいで!
+I'm planting a garden for Easter. My Oddish is helping.
+イースターに むけて にわを つくってる。 ナゾノクサが てつだって くれる。
+Is it planting itself?
+じぶんを うえてるの?
+My Pikachu has bunny ears now. It looks like a Pikachu with bunny ears.
+ピカチュウに うさみみを つけた。 うさみみの ピカチュウ みたい。
+Only {d} more days of hiding the Easter basket.
+イースターの かごを かくすのも あと {d}にち。
+Where is it?
+どこに あるの?
+Spring rain today. Good for the flowers, good for Easter.
+きょうは はるの あめ。 はなにも イースターにも いいね。
+And good for Lotad!
+ハスボーにも ね!
+{d} days to Easter! I'm baking a cake shaped like an egg.
+イースターまで あと {d}にち! たまごの かたちの ケーキを やいてるの。
+Pokemon egg?
+ポケモンの タマゴ?
+Togepi egg!
+トゲピーの タマゴ!
+I saw a Skiploom floating over the hills. Spring is here!
+ポポッコが おかの うえを とんでた。 はるだね!
+So pretty!
+きれい!
+I want to hide an egg so well nobody finds it.
+だれにも みつからない ように たまごを かくしたい。
+Then what?
+それで?
+Then I'll forget where. Every year.
+どこか わすれる。 まいとし。
+{d} days till Easter. I'm painting Apricorns like eggs again.
+イースターまで あと {d}にち。 また ぼんぐりを たまご みたいに ぬって おる。
+Bring a brush!
+ふでを もって おいで!
+The Slowpoke keep sitting on my painted Apricorns.
+ヤドンが ぬった ぼんぐりの うえに すわっちゃう。
+Trying to hatch them!
+かえそうと してるんだ!
+{d} days to Easter! A great time to study Pokemon eggs!
+イースターまで あと {d}にち! ポケモンの タマゴを けんきゅう するには さいこうの じき!
+Any new discoveries?
+あたらしい はっけんは?
+They're round!
+まるい!
+Spring is when many Pokemon hatch, you know!
+はるは たくさんの ポケモンが うまれる じき なんだよ!
+Perfect for Easter!
+イースターに ぴったり!
+{d} days to Easter! My eggs will hatch right on time. Hopefully.
+イースターまで あと {d}にち! タマゴが ちょうど かえる はず。 たぶん。
+Easter's my favorite holiday. It's all eggs!
+イースターが いちばん すき。 タマゴ だらけ!
+Of course it is.
+やっぱりね。
+{d} days to Easter, sweetie! I'm making you a basket.
+イースターまで あと {d}にち! あなたの かごを つくってるわ。
+{d} days to Easter. Chansey is very proud this week.
+イースターまで あと {d}にち。 こんしゅうの ラッキーは とくいげ です。
+Egg season!
+タマゴの きせつ!
+Easter's in {d} days and we've got more eggs than ever.
+イースターまで あと {d}にち。 タマゴが かつて ないほど ある。
+Bring two Pokemon!
+ポケモンを 2ひき つれて おいで!
+{d} days till Easter, {1}. Keep an eye out for eggs.
+イースターまで あと {d}にち、 {1}。 タマゴを さがして みて。
+Every kind.
+どんな タマゴでも。
+Happy Easter! I found an egg!
+ハッピー イースター! たまご みつけた!
+Chocolate?
+チョコ?
+Togepi. It hatched in my hand.
+トゲピー。 てのなかで かえった。
+Happy Easter! Want some chocolate?
+ハッピー イースター! チョコ いる?
+The egg hunt is on! Have you found any?
+エッグハント かいし! みつけた?
+Three!
+3こ!
+I found zero. My Psyduck ate them.
+わたしは 0こ。 コダックが たべちゃった。
+Happy Easter! Hop hop!
+ハッピー イースター! ぴょん ぴょん!
+My Pokemon are wearing bunny ears. All of them.
+ポケモンが みんな うさみみ つけてる。 ぜんいん。
+Even the Gyarados?
+ギャラドスも?
+It was a struggle.
+たいへん だった。
+I hid twenty eggs. I can only find twelve.
+たまごを 20こ かくした。 12こ しか みつからない。
+Your Pokemon found the rest?
+のこりは ポケモンが みつけた?
+My Snorlax did.
+カビゴンが ね。
+Happy Easter! Is that an egg behind you?
+ハッピー イースター! うしろに ある のって たまご?
+It's a Voltorb.
+ビリリダマ だよ。
+...Back away slowly.
+…ゆっくり はなれて。
+I painted my egg to look like a Poke Ball.
+たまごを モンスターボール みたいに ぬったの。
+Very creative!
+すごい アイデア!
+Happy Easter! I've eaten six chocolate eggs.
+ハッピー イースター! チョコの たまごを 6こ たべた。
+It's only morning!
+まだ あさ だよ!
+Easter rules.
+イースター さいこう。
+My Togepi found the golden egg!
+トゲピーが きんの たまごを みつけた!
+Lucky Togepi!
+ラッキーな トゲピー!
+Happy Easter! The flowers are beautiful today.
+ハッピー イースター! きょうは はなが きれい。
+Spring is the best.
+はるが いちばん。
+I found an egg in the grass. It was an Exeggcute.
+くさむらで たまごを みつけた。 タマタマ だった。
+Put it back!
+もどして あげて!
+It followed me home.
+いえまで ついて きた。
+Happy Easter! Want to join the egg hunt?
+ハッピー イースター! エッグハント さんか する?
+Count me in!
+さんか する!
+My kid found more eggs than me. Again.
+こどもの ほうが たまごを みつけた。 また。
+Kids are fast!
+こどもは はやい!
+Happy Easter! I'm hopping everywhere today.
+ハッピー イースター! きょうは どこへでも ぴょんぴょん。
+Somebody hid an egg in the Pokemon Center.
+だれかが ポケモンセンターに たまごを かくした。
+Did Nurse Joy find it?
+ジョーイさんが みつけた?
+Chansey did.
+ラッキーが ね。
+Happy Easter! My Pikachu is in an egg costume.
+ハッピー イースター! ピカチュウが たまごの きぐるみ きてるの。
+Pikachu egg!
+ピカチュウ たまご!
+Spring sun and chocolate. Best day.
+はるの おひさまと チョコ。 さいこうの ひ。
+Happy Easter! I made egg salad for my Pokemon.
+ハッピー イースター! ポケモンに たまごサラダを つくったの。
+...From real eggs?
+…ほんものの たまごで?
+Chicken eggs! Not Pokemon eggs!
+にわとりの たまご! ポケモンの じゃ ない!
+The kids are rolling eggs down the hill.
+こどもたちが おかで たまごを ころがしてる。
+Can I try?
+やって いい?
+Watch out for the Geodude.
+イシツブテに きを つけて。
+Happy Easter! My Pidgey hid my basket.
+ハッピー イースター! ポッポが わたしの かごを かくした。
+Smart Pidgey.
+かしこい ポッポ。
+I found a chocolate egg from last Easter.
+きょねんの イースターの チョコ たまごを みつけた。
+Is it still good?
+まだ たべられる?
+Happy Easter! The Hoppip are floating everywhere today.
+ハッピー イースター! きょうは ハネッコが あちこち とんでる。
+Spring is here!
+はるが きた!
+Easter egg hunt winner gets a Rare Candy!
+エッグハントの ゆうしょうは ふしぎなアメ!
+My Meowth. It cheated.
+わたしの ニャース。 ずるを した。
+Happy Easter! My Pokemon got their own baskets.
+ハッピー イースター! ポケモンにも かごを あげたの。
+Spoiled!
+あまやかしすぎ!
+I hid an egg so well even I can't find it.
+たまごを うまく かくしすぎて じぶんでも みつからない。
+Happy Easter. Help me look.
+ハッピー イースター。 いっしょに さがして。
+Happy Easter! I'm wearing my best spring hat.
+ハッピー イースター! いちばんの はるの ぼうしを かぶってるの。
+Somebody painted my Exeggcute. Now it's six colors.
+だれかが タマタマを ぬった。 いまは 6しょく。
+Very festive!
+おまつり みたい!
+Happy Easter! Did you know chocolate counts as breakfast today?
+ハッピー イースター! きょうは チョコが あさごはんに なるって しってた?
+Since this morning.
+けさから ね。
+My Buneary is having the best day ever. It's practically its birthday.
+ミミロルが さいこうの いちにちを すごしてる。 たんじょうびみたい。
+Happy Easter, Buneary!
+ハッピー イースター、 ミミロル!
+Happy Easter! Watch where you step, there are eggs everywhere.
+ハッピー イースター! あしもとに きを つけて。 たまごが いっぱい あるから。
+...Oops.
+…あっ。
+Tsune, Deltaray, Plip and Apinhos hid eggs all over chat.
+Tsune、Deltaray、Plip、Apinhosが チャットの あちこちに たまごを かくした。
+Did you find one?
+みつけた?
+Just a typo.
+うちまちがい だけ。
+Happy Easter! I traded my chocolate for a Berry. Mistake.
+ハッピー イースター! チョコと きのみを こうかん した。 しっぱい。
+Big mistake.
+おおきな しっぱい。
+My Chansey keeps giving everyone eggs. It's very proud.
+ラッキーが みんなに タマゴを くばってる。 とくいげ なの。
+Happy Easter, Chansey!
+ハッピー イースター、 ラッキー!
+Happy Easter! Want to see the egg I painted? It's a Gengar.
+ハッピー イースター! ぬった たまご みる? ゲンガー だよ。
+Spooky egg!
+こわい たまご!
+The Easter egg hunt is in the park! Go go go!
+イースターの エッグハントは こうえんで! いそげ いそげ!
+On my way!
+いま いく!
+Happy Easter! Everything is blooming. Even my Bellsprout.
+ハッピー イースター! なにもかも さいてる。 マダツボミまで。
+Spring!
+はるだね!
+Happy Easter, {1}! Did your rival {2} find any eggs?
+ハッピー イースター、 {1}! ライバルの {2}は たまご みつけた?
+Not a single one.
+ひとつも。
+Happy Easter! May your eggs hatch and your Pokemon be happy.
+ハッピー イースター! タマゴが かえって ポケモンが しあわせで ありますように。
+And yours too!
+きみもね!
+I ate so much chocolate I'm vibrating.
+チョコを たべすぎて ブルブル してる。
+Like a Voltorb?
+ビリリダマ みたいに?
+Don't.
+やめて。
+Happy Easter! I painted every Apricorn in the shop.
+ハッピー イースター! みせの ぼんぐりを ぜんぶ ぬったぞ。
+They look like eggs!
+たまご みたい!
+Don't try to eat them.
+たべちゃ いかんぞ。
+My granddaughter found all my painted Apricorns. In five minutes.
+まごが ぬった ぼんぐりを ぜんぶ みつけた。 5ふんで。
+She's a pro!
+プロ だね!
+Happy Easter, {1}! Did you know Togepi is full of happiness?
+ハッピー イースター、 {1}! トゲピーは しあわせで いっぱい なんじゃ。
+Like Easter!
+イースター みたい!
+I hid eggs for the new trainers. Real Pokemon eggs, this time!
+しんじん トレーナーの ために タマゴを かくした。 こんどは ほんものの ポケモンの タマゴ!
+Professor!
+はかせ!
+They're very well hidden.
+とても うまく かくして ある。
+Happy Easter! Three eggs hatched this morning!
+ハッピー イースター! けさ タマゴが 3こ かえった!
+What were they?
+なにが うまれたの?
+Togepi, Togepi and... Togepi.
+トゲピー、 トゲピー、 それと… トゲピー。
+I'm spending Easter with my eggs. Is that strange?
+イースターは タマゴと すごす。 へんかな?
+For you? No.
+きみ なら ふつう。
+Happy Easter, sweetie! I left a basket on your bed.
+ハッピー イースター! ベッドに かごを おいて おいたわ。
+Don't eat all your chocolate before lunch!
+おひるの まえに チョコを ぜんぶ たべちゃ だめよ!
+...Too late.
+…もう おそい。
+Happy Easter! Chansey brought eggs for everyone.
+ハッピー イースター! ラッキーが みんなに タマゴを もって きました。
+That's so sweet!
+やさしい!
+Happy Easter! An egg showed up this morning. Want it?
+ハッピー イースター! けさ タマゴが ひとつ あったんじゃ。 いるかい?
+Ha! That one's chocolate.
+はっは! それは チョコ じゃ。
+Happy Easter, {1}! Find any hidden eggs?
+ハッピー イースター、 {1}! かくれた たまご みつけた?
+Keep looking.
+さがしつづけて。
+Happy Easter! My team today: all egg Pokemon!
+ハッピー イースター! きょうの チームは たまごの ポケモン だけ!
+Exeggcute?
+タマタマ?
+And Togepi and Chansey!
+それと トゲピーと ラッキー!
+Did you know InTheLight's birthday is in {d} days?
+InTheLightの たんじょうびまで あと {d}にち って しってた?
+The creator?
+せかいを つくった ひと?
+The creator!
+その ひと!
+I'm making a card for InTheLight's birthday.
+InTheLightの たんじょうびカードを つくってるの。
+Thanks for the world!
+せかいを ありがとう!
+{d} days till InTheLight's birthday! What should I give?
+InTheLightの たんじょうびまで あと {d}にち! なにを あげよう?
+A bug report?
+バグ ほうこく?
+...Maybe a nice one.
+…やさしい やつ なら。
+Somebody's planning a party for InTheLight.
+だれかが InTheLightの パーティーを けいかく してる。
+Everybody!
+みんなで!
+I want to say happy birthday to InTheLight in {d} days. Remind me!
+あと {d}にちで InTheLightに おめでとうを いいたい。 おしえてね!
+I'm baking a cake for InTheLight's birthday.
+InTheLightの たんじょうびケーキを やいてるの。
+Can you send cake online?
+ケーキって オンラインで おくれる?
+What do you get the one who made the whole world?
+せかいを まるごと つくった ひとに なにを あげる?
+A thank you!
+ありがとうを!
+InTheLight's birthday is coming! I'm saving a Rare Candy for the occasion.
+InTheLightの たんじょうびが ちかい! この ために ふしぎなアメを とって ある。
+For yourself?
+じぶん よう?
+...To celebrate!
+…おいわい よう!
+Only {d} days till InTheLight Day!
+InTheLightの ひまで あと {d}にち!
+Is that a real holiday?
+それ ほんとうの しゅくじつ?
+It is here!
+ここでは ね!
+Tsune, Deltaray, Plip and Apinhos are planning a surprise for InTheLight.
+Tsune、Deltaray、Plip、Apinhosが InTheLightに サプライズを けいかく ちゅう。
+Don't spoil it!
+ネタバレ しないでね!
+I'm teaching my Pokemon to sing happy birthday.
+ポケモンに ハッピーバースデーの うたを おしえてるの。
+My Jigglypuff put everyone to sleep.
+プリンが みんなを ねむらせちゃった。
+{d} days! I need to find a present fast.
+あと {d}にち! はやく プレゼントを さがさなきゃ。
+Make something!
+てづくり したら!
+I heard InTheLight likes it when people play the game.
+InTheLightは みんなが ゲームを あそぶと うれしい らしい。
+Then let's play a lot!
+じゃあ いっぱい あそぼう!
+I'm writing a poem for InTheLight's birthday.
+InTheLightの たんじょうびに しを かいてるの。
+Let me hear it!
+きかせて!
+Roses are red, Poke Balls are too...
+バラは あかい、 モンスターボールも あかい…
+InTheLight's birthday is almost here. I'm so excited!
+InTheLightの たんじょうびが もうすぐ。 わくわく!
+Should we throw a party in the Pokemon Center?
+ポケモンセンターで パーティー しようか?
+Nurse Joy might say no.
+ジョーイさんが だめって いう かも。
+Chansey will say yes.
+ラッキーは いいよって いう。
+{d} days to InTheLight's birthday! I'm making confetti.
+InTheLightの たんじょうびまで あと {d}にち! かみふぶきを つくってる。
+Out of what?
+なにで?
+Old Pokedex pages.
+ふるい ずかんの ページ。
+I want to give InTheLight a shiny. Any shiny.
+InTheLightに いろちがいを あげたい。 どれでも いいから。
+That's generous!
+ふとっぱら!
+InTheLight made this whole world. That's worth a big party.
+InTheLightが この せかいを ぜんぶ つくった。 おおきな パーティーに あたいする。
+The biggest!
+いちばん おおきな!
+{d} more days until the best birthday in Johto.
+ジョウト いちの たんじょうびまで あと {d}にち。
+I'm decorating my house with streamers for InTheLight Day.
+InTheLightの ひの ために いえを かざりつけ ちゅう。
+The Ghost Guy says he's bringing a gift for InTheLight's birthday.
+ゴーストガイが InTheLightの たんじょうびに プレゼントを もって くるって。
+What kind of gift?
+どんな プレゼント?
+A door.
+ドア。
+InTheLight's birthday is in {d} days. I'm carving a special Ball.
+InTheLightの たんじょうびまで あと {d}にち。 とくべつな ボールを ほって おる。
+A secret kind.
+ひみつの しゅるい じゃ。
+{d} days to InTheLight's birthday! The one who made all of this!
+InTheLightの たんじょうびまで あと {d}にち! これ ぜんぶ つくった ひと じゃ!
+Even the Pokedex?
+ずかんも?
+Even the Pokedex!
+ずかんも じゃ!
+Sweetie, InTheLight's birthday is in {d} days. Don't forget to say happy birthday.
+InTheLightの たんじょうびまで あと {d}にちよ。 おめでとうを わすれないでね。
+{d} days to InTheLight's birthday! Chansey is baking a cake.
+InTheLightの たんじょうびまで あと {d}にち! ラッキーが ケーキを やいてます。
+An egg cake?
+たまごケーキ?
+My birthday's in {d} days, {1}. Don't tell anyone.
+{1}、 あと {d}にちで わたしの たんじょうび。 だれにも いわないで。
+Everyone already knows!
+もう みんな しってるよ!
+...Oh no.
+…あらら。
+Tsune, Deltaray, Plip and Apinhos keep whispering around me.
+Tsune、Deltaray、Plip、Apinhosが まわりで ひそひそ してる。
+I wonder why!
+なんで だろうね!
+It's InTheLight Day! The best day of the year!
+InTheLightの ひ! いちねんで いちばんの ひ!
+After Christmas?
+クリスマスの つぎ?
+Tied with Christmas.
+クリスマスと おなじ。
+I made a cake for InTheLight's birthday. My Snorlax ate it.
+InTheLightの たんじょうびケーキを つくったら カビゴンが たべた。
+Make another!
+もう ひとつ つくって!
+Happy birthday to the one who made this world!
+この せかいを つくった ひと、 おたんじょうび おめでとう!
+I'm wearing a party hat in honor of InTheLight.
+InTheLightの ために パーティーぼうしを かぶってるの。
+Looks great!
+にあってる!
+Did you say happy birthday to InTheLight yet?
+もう InTheLightに おめでとう いった?
+Go do it! Go go go!
+いって! いそいで いそいで!
+My Pokemon are singing happy birthday. Very badly.
+ポケモンが ハッピーバースデーを うたってる。 すごく へた。
+It's the thought that counts!
+きもちが だいじ!
+Happy InTheLight Day! Confetti for everyone!
+ハッピー InTheLightの ひ! みんなに かみふぶき!
+Yay!
+やったー!
+I'm thankful InTheLight made this world. Happy birthday!
+InTheLightが この せかいを つくって くれて かんしゃ。 おめでとう!
+There's a party in chat for InTheLight. Everyone's there!
+チャットで InTheLightの パーティー ちゅう。 みんな いるよ!
+Happy birthday, InTheLight! May all your bugs be easy ones.
+おめでとう、 InTheLight! バグが ぜんぶ かんたんで ありますように。
+Ha! Good wish.
+はは! いい ねがいごと。
+I made InTheLight a card with all my Pokemon's paw prints.
+InTheLightに ポケモン みんなの あしあとの カードを つくったの。
+So cute!
+かわいい!
+Happy InTheLight Day! I'm giving everyone I meet a Berry.
+ハッピー InTheLightの ひ! あった ひと みんなに きのみを あげてるの。
+Even the Ghost Guy said happy birthday today.
+ゴーストガイまで きょう おめでとうって いってた。
+Was it spooky?
+こわかった?
+It was sweet. Then spooky.
+やさしかった。 そのあと こわかった。
+Happy birthday, InTheLight! Thanks for all the updates!
+おめでとう、 InTheLight! アップデート いつも ありがとう!
+And all the fun!
+たのしさも ありがとう!
+My Jigglypuff sang happy birthday. Everyone fell asleep.
+プリンが ハッピーバースデーを うたったら みんな ねちゃった。
+Classic Jigglypuff.
+プリン らしいね。
+I lit a candle for InTheLight's birthday. My Charmander lit forty.
+InTheLightの たんじょうびに ろうそくを 1ぽん つけた。 ヒトカゲは 40ぽん つけた。
+That's a lot of candles!
+ろうそく おおすぎ!
+Happy birthday, InTheLight! This world is the best.
+おめでとう、 InTheLight! この せかいは さいこう。
+The very best!
+さいこうの さいこう!
+I'm celebrating InTheLight's birthday with a battle. Want to join?
+InTheLightの たんじょうびを バトルで おいわい。 やる?
+Let's go!
+やろう!
+Happy InTheLight Day! The Pokemon seem extra happy today.
+ハッピー InTheLightの ひ! きょうは ポケモンが とくに うれしそう。
+They know!
+わかってるんだ!
+Tsune, Deltaray, Plip and Apinhos threw the best party in chat.
+Tsune、Deltaray、Plip、Apinhosが チャットで さいこうの パーティーを ひらいた。
+I saw!
+みたよ!
+Happy birthday to the creator! Long live InTheLight!
+ぜんぶを つくった ひと、 おめでとう! InTheLight ばんざい!
+Long live InTheLight!
+InTheLight ばんざい!
+I'm eating cake for InTheLight. Is that how it works?
+InTheLightの ために ケーキを たべてる。 これで いいの?
+That's exactly how it works.
+まさに それ。
+Happy birthday, InTheLight! Here's to many more years and many more updates!
+おめでとう、 InTheLight! これからも なんねんも アップデートを!
+Cheers!
+かんぱい!
+Somebody tied balloons to my Snorlax.
+だれかが カビゴンに ふうせんを むすんだ。
+For the birthday?
+たんじょうびの ため?
+It's floating a little.
+ちょっと ういてる。
+Happy InTheLight Day! Have you had cake yet?
+ハッピー InTheLightの ひ! もう ケーキ たべた?
+Three slices!
+3きれ!
+I want to say thank you to InTheLight. For everything here.
+InTheLightに ありがとうを いいたい。 ここの ぜんぶに。
+Go say it in chat!
+チャットで いって きて!
+Happy birthday, InTheLight! Even my rival is being nice today.
+おめでとう、 InTheLight! きょうは ライバルまで やさしい。
+A birthday miracle!
+たんじょうびの きせき!
+Happy InTheLight Day, {1}! Did you bring a present?
+ハッピー InTheLightの ひ、 {1}! プレゼント もって きた?
+Just my thanks!
+ありがとうの きもち だけ!
+Best present.
+さいこうの プレゼント。
+I hear InTheLight is going to read every birthday message.
+InTheLightが おいわいの メッセージを ぜんぶ よむ らしい。
+Better write a good one!
+いい の かかなきゃ!
+Happy birthday, InTheLight! My whole team says so too.
+おめでとう、 InTheLight! チーム みんなも そう いってる。
+The Pokemon Center has a banner up. Happy Birthday, InTheLight!
+ポケモンセンターに たれまく。 おめでとう、 InTheLight!
+I'm making a birthday wish for InTheLight.
+InTheLightの ために たんじょうびの ねがいごとを してるの。
+If I tell you, it won't come true!
+いったら かなわなく なっちゃう!
+Happy birthday, InTheLight! This place wouldn't exist without you.
+おめでとう、 InTheLight! きみが いなきゃ ここは なかった。
+Couldn't agree more.
+ほんとに そう。
+Happy InTheLight Day! I carved a Birthday Ball. It has candles.
+ハッピー InTheLightの ひ! バースデーボールを ほったぞ。 ろうそく つき じゃ。
+Not at all!
+ぜんぜん!
+My granddaughter made InTheLight a card. Covered in Slowpoke.
+まごが InTheLightに カードを つくった。 ヤドン だらけ じゃ。
+Perfect card!
+かんぺきな カード!
+Happy birthday, InTheLight! A world full of Pokemon is the best gift.
+おめでとう、 InTheLight! ポケモンで いっぱいの せかいは さいこうの おくりもの じゃ。
+Agreed, Professor!
+そうですね、 はかせ!
+I'm adding InTheLight to the Pokedex. Species: Creator!
+InTheLightを ずかんに とうろく じゃ。 ぶんるい: そうぞう ポケモン!
+Happy InTheLight Day! An egg hatched just for the occasion.
+ハッピー InTheLightの ひ! ちょうど タマゴが かえったよ。
+A Togepi?
+トゲピー?
+A birthday Togepi!
+たんじょうびの トゲピー!
+Did you say happy birthday to InTheLight, sweetie?
+InTheLightに おめでとう いった?
+Yes, Mom!
+うん、 ママ!
+Good! Manners matter.
+えらいわ! れいぎは だいじ。
+Happy InTheLight Day! Chansey baked a birthday cake.
+ハッピー InTheLightの ひ! ラッキーが バースデーケーキを やきました。
+After your Pokemon are healed!
+ポケモンの かいふくが おわってから!
+Happy InTheLight Day! Party hats are free today!
+ハッピー InTheLightの ひ! きょうは パーティーぼうしが ただ!
+I'll take one!
+ひとつ ください!
+Thanks for all the birthday wishes, {1}!
+おいわいの メッセージ ありがとう、 {1}!
+You deserve them!
+とうぜん だよ!
+Best birthday present? Seeing everyone playing together.
+いちばんの プレゼント? みんなが いっしょに あそんでる ところ。
+Happy birthday!
+おめでとう!
+I'm another year older and the bug list is another year longer.
+また ひとつ としを とって バグの リストも また ながく なった。
+The Ghost Guy will help!
+ゴーストガイが てつだうよ!
+That's what worries me.
+それが しんぱい なんだ。
+Happy InTheLight Day! Birthday battle?
+ハッピー InTheLightの ひ! バースデーバトル する?
+Birthday battle!
+バースデーバトル!
+{d} days till InTheLight's birthday. I'm wrapping a Poke Ball as a gift.
+InTheLightの たんじょうびまで あと {d}にち。 モンスターボールを プレゼントに つつんでる。
+What's inside?
+なかみは?
+Thanks. Lots of thanks.
+ありがとう。 いっぱいの ありがとう。
+I'm learning to bake just for InTheLight Day.
+InTheLightの ひの ために おかしづくりを ならってるの。
+The smoke alarm likes it.
+かさい けいほうきが よろこんでる。
+InTheLight's birthday is coming up. Spread the word!
+InTheLightの たんじょうびが もうすぐ。 みんなに しらせて!
+I'll tell everyone!
+みんなに いうね!
+My Pokemon and I are practicing a birthday dance.
+ポケモンと バースデーダンスを れんしゅう ちゅう。
+Not till the big day!
+とうじつまで ひみつ!
+{d} days! Party hats are sold out already.
+あと {d}にち! パーティーぼうしは もう うりきれ。
+Make your own!
+じぶんで つくろう!
+I'm saving my best battle for InTheLight's birthday.
+さいこうの バトルは InTheLightの たんじょうびに とって おく。
+A birthday battle!
+バースデーバトル!
+Happy birthday, InTheLight! I hope the cake is as good as this game.
+おめでとう、 InTheLight! ケーキが この ゲームくらい おいしいと いいね。
+Big shoes to fill!
+ハードルが たかい!
+I said happy birthday to InTheLight five times. Too many?
+InTheLightに 5かい おめでとうって いった。 おおすぎ?
+Never too many!
+おおすぎる なんて ない!
+My Togepi is wearing a party hat for InTheLight.
+トゲピーが InTheLightの ために パーティーぼうしを かぶってるの。
+Adorable!
+かわいい!
+Happy InTheLight Day! I'm throwing confetti at every Pokemon I see.
+ハッピー InTheLightの ひ! みかけた ポケモン みんなに かみふぶき!
+Even the wild ones?
+やせいの ポケモンにも?
+Somebody wrote happy birthday in the sand on the beach.
+だれかが はまべの すなに おめでとうって かいた。
+For InTheLight?
+InTheLightに?
+With a Krabby claw.
+クラブの ハサミで。
+Happy birthday, InTheLight! Here's to the world you built.
+おめでとう、 InTheLight! きみが つくった せかいに かんぱい。
+Cheers to that!
+かんぱい!
+My Smeargle painted InTheLight a birthday portrait.
+ドーブルが InTheLightの バースデー にがおえを かいた。
+Does it look right?
+にてる?
+It looks like a Smeargle.
+ドーブルに にてる。
+Happy InTheLight Day! Make a wish!
+ハッピー InTheLightの ひ! ねがいごとを して!
+Done!
+できた!
+The whole server's saying happy birthday. It's wonderful.
+サーバー みんなが おめでとうって いってる。 すてき。
+It really is.
+ほんとうに ね。
+Happy birthday, InTheLight! Every Pokemon in Johto is celebrating.
+おめでとう、 InTheLight! ジョウトの ポケモン みんなが おいわい してる。
+Even Snorlax?
+カビゴンも?
+Snorlax is celebrating by sleeping.
+カビゴンは ねて おいわい。
+I made InTheLight a friendship bracelet. Out of Berry vines.
+InTheLightに きのみの つるで ミサンガを つくったの。
+Very thoughtful!
+こころが こもってる!
+Happy InTheLight Day! Let's make it the best day of the year.
+ハッピー InTheLightの ひ! いちねんで いちばんの ひに しよう。
+Let's do it!
+そうしよう!
+{d} days till the Fourth! I'm buying fireworks.
+7がつ 4かまで あと {d}にち! はなびを かってるの。
+Be careful!
+きを つけてね!
+My Electrode wants to help.
+マルマインが てつだいたいって。
+Summer's here! The Fourth is in {d} days.
+なつが きた! 7がつ 4かまで あと {d}にち。
+Barbecue time!
+バーベキューの じかん!
+I'm planning a barbecue at the lake for the Fourth.
+7がつ 4かに みずうみで バーベキューを けいかく ちゅう。
+Bring your Pokemon!
+ポケモンも つれて きてね!
+My Voltorb thinks every firework is a friend.
+ビリリダマが はなびを みんな ともだちだと おもってる。
+Keep it far away!
+とおくに はなして おいて!
+It's so hot! The Fourth is going to be a scorcher.
+あつい! 7がつ 4かは もっと あつく なりそう。
+Bring a Water-type!
+みずタイプを つれて いこう!
+{d} days to go! I'm practicing my sparkler spelling.
+あと {d}にち! せんこうはなびで もじを かく れんしゅう ちゅう。
+What will you write?
+なんて かくの?
+Pikachu. It takes three sparklers.
+ピカチュウ。 3ぼん いるの。
+I'm making a red, white and blue Poke Ball.
+あかと しろと あおの モンスターボールを つくってるの。
+Great Ball colors!
+スーパーボールの いろ!
+My Charmander is the official grill master this year.
+ことしは ヒトカゲが こうしきの グリル がかり。
+It's very passionate.
+すごく ねっしん なの。
+The best spot for fireworks is on the hill. Shh, don't tell anyone.
+はなびが いちばん よく みえるのは おかの うえ。 しーっ、 ないしょ。
+{d} days till the Fourth of July!
+7がつ 4かまで あと {d}にち!
+Fireworks!
+はなび!
+I'm teaching my Pikachu to make sparks on cue.
+ピカチュウに あいずで ひばなを だす れんしゅうを させてる。
+Pikachu fireworks!
+ピカチュウ はなび!
+My Pokemon are scared of fireworks. I'm getting them earmuffs.
+ポケモンが はなびを こわがるの。 みみあてを かって あげる。
+That's kind!
+やさしい!
+I'm buying watermelon for the Fourth.
+7がつ 4かの ために スイカを かってるの。
+For you or your Pokemon?
+じぶん よう? ポケモン よう?
+Snorlax. Twelve of them.
+カビゴン。 12こ。
+Summer vacation and the Fourth. Best week of the year!
+なつやすみと 7がつ 4か。 いちねんで いちばんの しゅう!
+{d} days! I need a flag for my bike.
+あと {d}にち! じてんしゃに はたを つけなきゃ。
+Very patriotic!
+あいこくしん たっぷり!
+Tsune, Deltaray, Plip and Apinhos are hosting a fireworks show in chat.
+Tsune、Deltaray、Plip、Apinhosが チャットで はなびショーを ひらくって。
+My Magmar wants to join the fireworks show.
+ブーバーが はなびショーに でたいって。
+Will it light them?
+ひを つけるの?
+It will light everything.
+なにもかもに つける。
+Every Fourth, a Pidgeotto steals my hot dog.
+まいとし 7がつ 4かに ピジョンが ホットドッグを ぬすむの。
+Same Pidgeotto?
+おなじ ピジョン?
+Same Pidgeotto.
+おなじ ピジョン。
+It's so hot my Vulpix is sweating.
+あつすぎて ロコンが あせを かいてる。
+Can Vulpix sweat?
+ロコンって あせ かくの?
+This one can.
+この こは ね。
+{d} days to the Fourth! I'm making lemonade with Berries.
+7がつ 4かまで あと {d}にち! きのみで レモネードを つくってるの。
+Berry-ade!
+きのみネード!
+I'm going swimming with my Lapras on the Fourth.
+7がつ 4かは ラプラスと およぎに いく。
+Sounds amazing!
+すてき!
+Somebody already set off a firework last night.
+ゆうべ もう だれかが はなびを あげてた。
+Too early!
+はやすぎ!
+It was an Electrode.
+マルマイン だった。
+Only {d} more days of waiting for fireworks!
+はなびまで あと {d}にち!
+I'm sewing star patterns on my Pokemon's bandanas.
+ポケモンの バンダナに ほしの もようを ぬってるの。
+So festive!
+おまつり みたい!
+Have you been to the beach yet this summer?
+この なつ もう うみに いった?
+Go on the Fourth!
+7がつ 4かに いきなよ!
+{d} days to the Fourth. I'm carving a Ball that sparkles when thrown.
+7がつ 4かまで あと {d}にち。 なげると キラキラ ひかる ボールを ほって おる。
+A firework Ball!
+はなびボール!
+{d} days to the Fourth! Did you know Electrode explode with joy?
+7がつ 4かまで あと {d}にち! マルマインは うれしくて ばくはつ するって しってた?
+Is it joy?
+うれしくて?
+...Mostly.
+…だいたい。
+{d} days till the Fourth, sweetie! Come home for the barbecue!
+7がつ 4かまで あと {d}にち! バーベキューには かえって きてね!
+I'll be there!
+かえるよ!
+{d} days to the Fourth, {1}! Big fireworks planned.
+7がつ 4かまで あと {d}にち、 {1}! おおきな はなびを よてい してるよ。
+In the game?
+ゲームの なかで?
+Happy Fourth! Did you see the fireworks?
+ハッピー 7がつ 4か! はなび みた?
+Not yet! Tonight!
+まだ! こんや だよ!
+My Electrode joined the fireworks. It's fine. It came back.
+マルマインが はなびに まざった。 だいじょうぶ。 もどって きた。
+Glad it's okay!
+ぶじで よかった!
+Happy Fourth of July! Want a hot dog?
+ハッピー 7がつ 4か! ホットドッグ いる?
+Fight the Pidgeotto for it.
+ピジョンと うばいあって。
+The fireworks over the lake are amazing!
+みずうみの うえの はなび すごい!
+Happy Fourth! Stay cool out there!
+ハッピー 7がつ 4か! あつさに きを つけて!
+I'm grilling Berries for everyone!
+みんなに きのみを やいてるよ!
+Grilled Berries?
+やいた きのみ?
+Try it! Trust me!
+たべて みて! ほんとに!
+Happy Fourth! My Pikachu made sparks spell 'Johto'.
+ハッピー 7がつ 4か! ピカチュウが ひばなで 'ジョウト'って かいた。
+Impressive!
+すごい!
+It's so hot! I'm hiding behind my Lapras.
+あつい! ラプラスの かげに かくれてる。
+Happy Fourth of July! Watermelon for everyone!
+ハッピー 7がつ 4か! みんなに スイカ!
+My Pokemon are wearing star bandanas today.
+きょうは ポケモンが ほしの バンダナを つけてるの。
+Looking sharp!
+きまってる!
+Happy Fourth! Find a good spot for the fireworks before it gets dark.
+ハッピー 7がつ 4か! くらく なる まえに はなびの いい ばしょを さがしてね。
+Where's the best spot?
+いちばん いい ばしょは?
+By the lake!
+みずうみの そば!
+My Voltorb keeps rolling toward the fireworks.
+ビリリダマが はなびの ほうに ころがって いっちゃう。
+Stop it!
+とめて!
+Happy Fourth! The barbecue is ready!
+ハッピー 7がつ 4か! バーベキュー できたよ!
+Save me a plate!
+ひとさら とって おいて!
+I ate four hot dogs and a watermelon.
+ホットドッグ 4ほんと スイカ 1こ たべた。
+Happy full Fourth.
+おなか いっぱいの 7がつ 4か。
+Happy Fourth! My Magmar is roasting marshmallows.
+ハッピー 7がつ 4か! ブーバーが マシュマロを やいてる。
+Perfect!
+かんぺき!
+Very crispy.
+カリカリ。
+The kids are running around with sparklers.
+こどもたちが せんこうはなびを もって はしりまわってる。
+And their Pokemon?
+ポケモンは?
+Running away from the sparklers.
+せんこうはなびから にげてる。
+Happy Fourth of July! What a beautiful summer day.
+ハッピー 7がつ 4か! すてきな なつの ひ。
+My Charizard flew through the fireworks. Show-off.
+リザードンが はなびの なかを とんだ。 めだちたがり。
+Cool though!
+でも かっこいい!
+Happy Fourth! I'm making lemonade. Want some?
+ハッピー 7がつ 4か! レモネード つくってるの。 いる?
+Please!
+ください!
+Somebody's Electrode exploded and everyone clapped.
+だれかの マルマインが ばくはつ して みんな はくしゅ した。
+It's taking a bow.
+おじぎ してる。
+Happy Fourth! The lake is full of swimming Pokemon.
+ハッピー 7がつ 4か! みずうみが およぐ ポケモンで いっぱい。
+Let's join them!
+いっしょに およごう!
+My Pokemon are hiding from the fireworks under the porch.
+ポケモンが はなびから にげて ポーチの したに かくれてる。
+Poor things. Give them a hug.
+かわいそうに。 だきしめて あげて。
+Happy Fourth! Red, white and blue Poke Balls everywhere.
+ハッピー 7がつ 4か! あかと しろと あおの モンスターボールが いっぱい じゃ。
+Tsune, Deltaray, Plip and Apinhos are doing a fireworks countdown in chat.
+Tsune、Deltaray、Plip、Apinhosが チャットで はなびの カウントダウン ちゅう。
+Let's watch!
+みに いこう!
+Happy Fourth of July! The stars and the fireworks are both out tonight.
+ハッピー 7がつ 4か! こんやは ほしも はなびも でてる。
+Perfect night.
+さいこうの よる。
+I tried to grill and my Growlithe ate the burgers.
+バーベキュー しようと したら ガーディが ハンバーガーを たべた。
+Happy Fourth, Growlithe!
+ハッピー 7がつ 4か、 ガーディ!
+Happy Fourth! I hope your Pokemon like fireworks.
+ハッピー 7がつ 4か! きみの ポケモンが はなびを すきだと いいな。
+Mine love them!
+うちの こは だいすき!
+The fireworks are starting! Look up!
+はなびが はじまる! うえを みて!
+Happy Fourth, {1}! Enjoy the summer!
+ハッピー 7がつ 4か、 {1}! なつを たのしんでね!
+Happy Fourth! Let's battle by firework light!
+ハッピー 7がつ 4か! はなびの あかりで バトルしよう!
+Best Fourth ever. Good food, good Pokemon, good friends.
+さいこうの 7がつ 4か。 おいしい ごはん、 いい ポケモン、 いい ともだち。
+Couldn't ask for more.
+これ いじょうの ものは ない。
+Happy Fourth! My Psyduck is confused by the fireworks.
+ハッピー 7がつ 4か! コダックが はなびで こんらん してる。
+Psyduck is always confused.
+コダックは いつも こんらん してる。
+I'm watching the fireworks from my Lapras. Best seat in the house.
+ラプラスの うえから はなびを みてる。 とくとう せき。
+Jealous!
+うらやましい!
+Happy Fourth! My sparkle Ball is a hit. Don't throw it at anything.
+ハッピー 7がつ 4か! キラキラボールが だいにんき じゃ。 なにかに なげちゃ いかんぞ。
+Happy Fourth! I'm measuring the Electrode's explosions. For science!
+ハッピー 7がつ 4か! マルマインの ばくはつを そくてい ちゅう。 かがくの ため!
+Stand back, Professor!
+さがって、 はかせ!
+Fireworks are like Pokemon moves. Bright, loud and a little dangerous!
+はなびは ポケモンの わざ みたい。 まぶしくて うるさくて ちょっと きけん!
+Happy Fourth, sweetie! Wear sunscreen!
+ハッピー 7がつ 4か! ひやけどめを ぬってね!
+I will, Mom!
+うん、 ママ!
+Happy Fourth! We've had a few singed Pokemon today.
+ハッピー 7がつ 4か! きょうは こげた ポケモンが なんびきか きました。
+Electrode?
+マルマイン?
+Always Electrode.
+いつも マルマイン。
+Happy Fourth! Burn Heals are on sale. You'll need them.
+ハッピー 7がつ 4か! やけどなおしが セール ちゅう。 ひつように なりますよ。
+Smart sale!
+かしこい セール!
+Happy Fourth, {1}! Enjoy the fireworks!
+ハッピー 7がつ 4か、 {1}! はなびを たのしんでね!
+Happy Fourth, InTheLight!
+ハッピー 7がつ 4か、 InTheLight!
+Happy Fourth! Battle me under the fireworks!
+ハッピー 7がつ 4か! はなびの したで バトルだ!
+{d} days till the Fourth. I'm cleaning the grill.
+7がつ 4かまで あと {d}にち。 グリルを そうじ してる。
+My Squirtle's on it.
+ゼニガメが やって くれてる。
+Summer bugs are out. And Bug-types too.
+なつの むしが でて きた。 むしタイプも。
+Bring Repels to the barbecue!
+バーベキューに むしよけスプレーを もって いこう!
+I bought star-shaped sunglasses for my Pikachu.
+ピカチュウに ほしがたの サングラスを かったの。
+So cool!
+かっこいい!
+{d} days to the Fourth! The fireworks crew is already setting up.
+7がつ 4かまで あと {d}にち! はなびの スタッフが もう じゅんび してる。
+My Electrode keeps practicing its explosions.
+マルマインが ばくはつの れんしゅうを してる。
+Please stop it.
+おねがい、 とめて。
+It's too excited.
+こうふん しすぎ てるの。
+Who's bringing the potato salad?
+ポテトサラダは だれが もって くる?
+Then who?!
+じゃあ だれが?!
+I'm saving my allowance for fireworks.
+おこづかいを はなびの ために ためてるの。
+Big show?
+おおきな ショー?
+The days are so long now. Perfect for the Fourth.
+いまは ひが ながい。 7がつ 4かに ぴったり。
+More time for fun!
+あそぶ じかんが ふえる!
+Happy Fourth! My Squirtle is cooling everyone off.
+ハッピー 7がつ 4か! ゼニガメが みんなを すずしく してる。
+Squirtle squad!
+ゼニガメ だん!
+Happy Fourth of July! The grill smells amazing.
+ハッピー 7がつ 4か! グリルの いい におい。
+I'm starving!
+おなか ぺこぺこ!
+I'm watching the fireworks with all six of my Pokemon.
+6ぴきの ポケモン みんなで はなびを みてる。
+Front row!
+さいぜんれつ!
+Happy Fourth! My Ampharos lit up like a sparkler.
+ハッピー 7がつ 4か! デンリュウが せんこうはなび みたいに ひかった。
+Beautiful!
+きれい!
+Somebody's Pidgeotto just stole my burger.
+だれかの ピジョンに ハンバーガーを とられた。
+The same one as last year?
+きょねんと おなじ やつ?
+I'd know that look anywhere.
+あの めつきは わすれない。
+Happy Fourth! Don't forget sunscreen.
+ハッピー 7がつ 4か! ひやけどめを わすれずに。
+The fireworks scared a whole flock of Spearow.
+はなびで オニスズメの むれが にげちゃった。
+Poor things.
+かわいそうに。
+Happy Fourth! Want to play catch? With a Voltorb?
+ハッピー 7がつ 4か! キャッチボール しよう? ビリリダマで?
+My kid wrote their name with a sparkler. Then their Pokemon's name.
+こどもが せんこうはなびで じぶんの なまえを かいた。 つぎに ポケモンの なまえも。
+Happy Fourth of July! The night sky is full of color.
+ハッピー 7がつ 4か! よぞらが いろとりどり。
+Like a thousand Ampharos.
+デンリュウ せんびき みたい。
+I ate so much watermelon I'm part watermelon now.
+スイカを たべすぎて はんぶん スイカに なった。
+Happy Fourth, watermelon.
+ハッピー 7がつ 4か、 スイカ。
+Happy Fourth! The big finale is about to start!
+ハッピー 7がつ 4か! フィナーレが はじまるよ!
+My Pokemon fell asleep before the fireworks even started.
+はなびが はじまる まえに ポケモンが ねちゃった。
+Too much barbecue.
+バーベキューの たべすぎ。
+Happy Fourth! Best summer day of the year.
+ハッピー 7がつ 4か! ことし いちばんの なつの ひ。
+Happy Fourth! My Growlithe has a red, white and blue collar.
+ハッピー 7がつ 4か! ガーディの くびわは あかと しろと あお。
+Lookin' good!
+にあってる!
 TCG_NAME|Grass Energy
 くさエネルギー
 TCG_TEXT|Provides 1 <GRASS> Energy.

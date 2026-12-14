@@ -775,6 +775,13 @@ module RadioUpdateNews
   # Keep only the last few updates (newest first) and keep it to hints:
   # never name secret bosses, hidden places or who's behind them.
   SEGS = [
+    { title: "v2.9.1", lines: [
+      "Online battles should look the same on both screens now - Mega Evolution included!",
+      "Tournament matches got some fixes. No more opponents frozen in place!",
+      "The ghosts are getting better at answering your questions.",
+      "Something festive might be popping up around town this month...",
+      "Stay tuned for more updates!"
+    ]},
     { title: "v2.9.0", lines: [
       "Outlaws, beware! Bounty hunters are on the prowl - and they don't give up easy.",
       "Check your PC - there's a new box in there for crafting all sorts of things.",
@@ -799,14 +806,6 @@ module RadioUpdateNews
       "There's talk of a strange new Poke Ball. The ghosts won't say what it does...",
       "Holidays feel a little more festive around Johto now.",
       "Be kind to the ghosts... or you may find yourself somewhere you can't leave.",
-      "Stay tuned for more updates!"
-    ]},
-    { title: "v2.8.0", lines: [
-      "Ghost Guy isn't alone anymore - say hi to Ghost Girl!",
-      "Trainers can chat right on the overworld now. Say hello!",
-      "Team Up with a friend and take on battles together.",
-      "Tournaments and the Battle Tower are open - who will be champion?",
-      "New outfits are in. Time for a new look!",
       "Stay tuned for more updates!"
     ]}
   ]

@@ -4390,44 +4390,44 @@ For some reason the trade didnt work perhaps you tried using an egg?
 Aus irgendeinem Grund hat der Tausch nicht geklappt. Hast du vielleicht versucht, ein Ei zu benutzen?
 \sign[ui_sign]House of Friendship!
 \sign[ui_sign]Haus der Freundschaft!
-\sign[ui_sign]Card Gym!
-\sign[ui_sign]Karten-Arena!
 What do you want?
 Was willst du?
-\sign[ui_sign]Beauty Contest!
-\sign[ui_sign]Schönheitswettbewerb!
+\sign[ui_sign]Card Gym!
+\sign[ui_sign]Karten-Arena!
 \sign[ui_sign]Underground Basement!
 \sign[ui_sign]Untergeschoss!
-\sign[ui_sign]Bike Shop
-\sign[ui_sign]Fahrradladen
+\sign[ui_sign]Beauty Contest!
+\sign[ui_sign]Schönheitswettbewerb!
+A ship sails between Vermilion and Olivine. I took it once.
+Ein Schiff fährt zwischen Orania City und Oliviana City. Ich bin einmal mitgefahren.
+Seasick the whole time. Loved it.
+Die ganze Zeit seekrank. Hat mir super gefallen.
 Is your game broken? Well I have just the cure!
 Ist dein Spiel kaputt? Ich habe genau das richtige Heilmittel!
+\sign[ui_sign]Bike Shop
+\sign[ui_sign]Fahrradladen
 I was in kanto now im here?
 Ich war in Kanto, und jetzt bin ich hier?
 (she faded from this world passing through you as she did)
 (sie verschwand aus dieser Welt und ging dabei durch dich hindurch)
+Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
+Sender 13.5 im Radio bringt die Update-News. Mein Enkel hört das wie eine Sportübertragung.
 \sign[ui_sign]GOLDENROD CITY!
 \sign[ui_sign]DUKATIA CITY!
 \sign[ui_sign]A little bit of gold and a whole lot of.. pokemon!
 \sign[ui_sign]Ein bisschen Gold und jede Menge.. Pokémon!
 \sign[ui_sign]Train Station!
 \sign[ui_sign]Bahnhof!
-\sign[ui_sign]GOLDENROD CITY GYM!
-\sign[ui_sign]ARENA VON DUKATIA CITY!
-I hear theres a secret tunnel somewhere full of unown of really high levels!
-Ich habe gehört, irgendwo gibt es einen geheimen Tunnel voller Icognito mit richtig hohen Leveln!
-\sign[ui_sign]Radio Tower!
-\sign[ui_sign]Radioturm!
-\sign[ui_sign]Game Corner!
-\sign[ui_sign]Spielhalle!
-A ship sails between Vermilion and Olivine. I took it once.
-Ein Schiff fährt zwischen Orania City und Oliviana City. Ich bin einmal mitgefahren.
-Seasick the whole time. Loved it.
-Die ganze Zeit seekrank. Hat mir super gefallen.
-Station 13.5 on the radio has the update news. My grandson listens to it like it's sports.
-Sender 13.5 im Radio bringt die Update-News. Mein Enkel hört das wie eine Sportübertragung.
 Whitney's Miltank has made grown trainers cry. I'm a grown trainer.
 Biankas Miltank hat schon erwachsene Trainer zum Weinen gebracht. Ich bin ein erwachsener Trainer.
+\sign[ui_sign]GOLDENROD CITY GYM!
+\sign[ui_sign]ARENA VON DUKATIA CITY!
+\sign[ui_sign]Radio Tower!
+\sign[ui_sign]Radioturm!
+I hear theres a secret tunnel somewhere full of unown of really high levels!
+Ich habe gehört, irgendwo gibt es einen geheimen Tunnel voller Icognito mit richtig hohen Leveln!
+\sign[ui_sign]Game Corner!
+\sign[ui_sign]Spielhalle!
 trade
 tauschen
 No
@@ -7566,14 +7566,14 @@ Nein
 [Map229]
 Yeah the trains broke!
 Ja, die Züge sind kaputt!
+You cannot ride the train with a bounty!
+Mit einem Kopfgeld darfst du nicht mit dem Zug fahren!
 Ride the train?
 Mit dem Zug fahren?
 OK. Right this way, please.
 OK. Hier entlang, bitte.
 Okay, as a Magical Ticket Inspector, I will wait.
 Okay, als Magischer Fahrkartenkontrolleur werde ich warten.
-You cannot ride the train with a bounty!
-Mit einem Kopfgeld darfst du nicht mit dem Zug fahren!
 We have arrived in JOHTO REGION.
 Wir sind in der JOHTO-REGION angekommen.
 We hope to see you again.
@@ -7586,14 +7586,14 @@ NEIN
 [Map230]
 Yeah the trains broke!
 Ja, die Züge sind kaputt!
+You cannot ride the train with a bounty!
+Mit einem Kopfgeld darfst du nicht mit dem Zug fahren!
 Ride the train?
 Mit dem Zug fahren?
 OK. Right this way, please.
 OK. Hier entlang, bitte.
 Okay, as a Magical Ticket Inspector, I will wait.
 Okay, als Magischer Fahrkartenkontrolleur werde ich warten.
-You cannot ride the train with a bounty!
-Mit einem Kopfgeld darfst du nicht mit dem Zug fahren!
 We have arrived in KANTO REGION.
 Wir sind in der KANTO-REGION angekommen.
 We hope to see you again.

@@ -7,7 +7,10 @@
 #     something to say (a Show Text) can chat too (WorldChatter::HOLIDAY_ANY)
 #   - Player Bubbles (15): the "hi"s between players
 # Any day: meeting a mod (Tsune, Deltaray, Plip, Apinhos), a hello of its own.
-# No emoji (the game's font). {1} you, {2} the rival, {d} days till Christmas.
+# The week before each one (Christmas: the twelve days) has lead-up chats
+# (:pre_halloween, ... and :countdown). Most of the lines are in 002-008
+# (Holidays.more); someone with chats of their own also says the :any ones.
+# No emoji (the game's font). {1} you, {2} the rival, {d} days to go.
 #===============================================================================
 module Holidays
   CHAT_CHANCE   = 0.6    # a holiday: the chance a chat is a holiday one
@@ -26,6 +29,20 @@ module Holidays
     [11, 1 + ((4 - first + 7) % 7) + 21]
   end
 
+  LEAD_DAYS = 7          # the week before a holiday has lead-up chats ({d} days to go)
+
+  def self.days_to(y, md, t)
+    ((Time.local(y, md[0], md[1]) - Time.local(t.year, t.mon, t.day)) / 86400.0).round
+  end
+
+  # Christmas tree season (Dec 13-28; the :countdown chats keep their own
+  # Dec 13-24 dates). Switch 118 is named "s:Holidays.twelve_days?" so events
+  # can use it as a page condition; it's on only on those days.
+  def self.twelve_days?
+    t = Time.now
+    t.mon == 12 && t.day >= 13 && t.day <= 28
+  end
+
   # { key:, days: } or nil
   def self.today
     t = Time.now
@@ -38,9 +55,23 @@ module Holidays
     return { key: :aprilfools } if m == 4 && d == 1
     return { key: :birthday } if m == 4 && d == 19
     return { key: :july4 } if m == 7 && d == 4
+    # the week before one (the nearest, if two are close)
+    lead = [[:pre_halloween, [10, 31]], [:pre_thanksgiving, thanksgiving(y)], [:pre_easter, easter(y)],
+            [:pre_aprilfools, [4, 1]], [:pre_birthday, [4, 19]], [:pre_july4, [7, 4]]]
+    best = lead.map { |k, md| [k, days_to(y, md, t)] }.select { |_, n| n.between?(1, LEAD_DAYS) }.min_by { |_, n| n }
+    return { key: best[0], days: best[1] } if best
     nil
   rescue StandardError
     nil
+  end
+
+  # more chats / greetings for a holiday (the files after this one)
+  def self.more(key, chats = {}, greets = [], replies = [])
+    h = (CHATS[key] ||= {})
+    chats.each { |g, list| (h[g] ||= []).concat(list) }
+    gr = (GREETS[key] ||= [[], []])
+    gr[0].concat(greets)
+    gr[1].concat(replies)
   end
 
   # _INTL: CHATS - holiday => { World Chatter group (or :any) => chats }
@@ -310,21 +341,36 @@ module Holidays
 
   @recent = Hash.new { |h, k| h[k] = [] }
   class << self
-    def fill(text, h) = text.gsub("{d}", (h && h[:days]).to_s)
+    # {d}: days to go ("1 day", not "1 days")
+    def fill(text, h)
+      n = (h && h[:days]).to_i
+      text = text.gsub(/\{d\}( more)? days/) { "{d}#{$1} day" } if n == 1
+      text.gsub("{d}", n.to_s)
+    end
+
+    # a fresh pick from pool (none again until half of it has played)
+    def fresh_pick(pool, seen_key)
+      seen = @recent[seen_key]
+      fresh = pool.reject { |c| seen.include?(c.object_id) }
+      fresh = pool if fresh.empty?
+      pick = fresh.sample
+      seen << pick.object_id
+      seen.shift while seen.length > pool.length / 2
+      pick
+    end
 
     # a World Chatter chat for this group today (nil: its usual chats)
+    # (someone with holiday chats of their own also says the everyone ones)
     def chat_for(key, also = nil)
       h = today or return nil
       return nil unless key == :holiday || rand < CHAT_CHANCE
-      pool = CHATS.dig(h[:key], key) || (also && CHATS.dig(h[:key], also)) || CHATS.dig(h[:key], :any)
-      return nil if !pool || pool.empty?
-      seen = @recent[[h[:key], key]]
-      fresh = pool.reject { |c| seen.include?(c.object_id) }
-      fresh = pool if fresh.empty?
-      chat = fresh.sample
-      seen << chat.object_id
-      seen.shift while seen.length > pool.length / 2
-      chat.map { |who, line| [who, fill(line, h)] }
+      day = CHATS[h[:key]] or return nil
+      pool = (key != :any && day[key]) || []
+      pool += day[also] || [] if also && also != key
+      pool += day[:any] || []
+      return nil if pool.empty?
+      # translated first ({d} is in the translation too), then the days filled in
+      fresh_pick(pool, [h[:key], key]).map { |who, line| [who, fill(_INTL(line), h)] }
     end
 
     # a holiday: someone who has something to say (a Show Text) chats too
@@ -345,14 +391,14 @@ module Holidays
         return m[1].sample
       end
       h = today or return nil
-      return nil unless rand < GREET_CHANCE && GREETS[h[:key]]
-      fill(GREETS[h[:key]][0].sample, h)
+      return nil unless rand < GREET_CHANCE && GREETS[h[:key]] && !GREETS[h[:key]][0].empty?
+      fill(fresh_pick(GREETS[h[:key]][0], [h[:key], :greet]), h)
     end
 
     def reply(_name)
       h = today or return nil
-      return nil unless rand < GREET_CHANCE && GREETS[h[:key]]
-      fill(GREETS[h[:key]][1].sample, h)
+      return nil unless rand < GREET_CHANCE && GREETS[h[:key]] && !GREETS[h[:key]][1].empty?
+      fill(fresh_pick(GREETS[h[:key]][1], [h[:key], :reply]), h)
     end
   end
 end

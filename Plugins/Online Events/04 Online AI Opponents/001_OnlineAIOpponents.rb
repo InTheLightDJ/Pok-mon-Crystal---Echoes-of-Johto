@@ -163,7 +163,9 @@ class << NetworkBattle
       target_username = _select_player(players)
       return unless target_username
     end
-    return OnlineAI.battle(target_username, size) if OnlineAI.ai?(target_username)
+    # arresting a wanted AI player (24 Outlaws) is a real fight against them
+    bounty = NetworkBattle.respond_to?(:bounty_claim?) && NetworkBattle.bounty_claim?
+    return OnlineAI.battle(target_username, size) if OnlineAI.ai?(target_username) && !bounty
     online_ai_request_battle(target_username, size)
   end
 end

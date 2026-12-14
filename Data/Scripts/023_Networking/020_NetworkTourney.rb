@@ -398,6 +398,7 @@ module NetworkTourney
   @@board_version  = 0
   @@notices        = []    # [:message, text] / [:board, title]: shown when back on the map
   @@ready_sent     = {}    # battle_id => true
+  @@current_bid    = nil   # the battle_id of the last tourney_match
 
   def self.board;          @@board;          end
   def self.board_version;  @@board_version;  end
@@ -438,12 +439,22 @@ module NetworkTourney
       _send({ action: 'tourney_ready', battle_id: bid,
               team: _serialize_team($player.party), trainer_sprite: $player.trainer_type.to_s })
     end
+    @@current_bid = bid
+    # a start still waiting from an older match (the player was in a menu) is dead now
+    @@pending_start = nil if @@pending_start && @@pending_start["battle_id"] != bid
     @@pending_match = data unless @@in_match
     TourneyBanner.push(_INTL("{1}: you vs {2}!", data["match_label"] || "Your match", data["opponent"] || "???"))
   end
 
   def self._set_pending_start(data)
+    # only the start of the match the server gave us last
+    return if @@current_bid && data["battle_id"] != @@current_bid
     @@pending_start = data
+  end
+
+  # the server said this match is over: its start must not run any more
+  def self._match_ended(bid)
+    @@pending_start = nil if @@pending_start && (bid.nil? || @@pending_start["battle_id"] == bid)
   end
 
   # ── Network helpers ───────────────────────────────────────────────────────────
@@ -576,6 +587,9 @@ module NetworkTourney
     battle.switchStyle = false
     $game_temp.clear_battle_rules
 
+    # the battle log, for \issue (the tournament never wrote one)
+    NetworkBattleLog.start(NetworkAuth.username, opp_name, player_party, opp_trainer.party) rescue nil
+    NetworkBattleLog.note("Tournament match #{battle_id} (seed #{seed}, #{is_p1 ? 'player 1' : 'player 2'})") rescue nil
     begin
       bgm = pbGetTrainerBattleBGM([opp_trainer])
       pbBattleAnimation(bgm, 1, [opp_trainer]) do
@@ -583,6 +597,7 @@ module NetworkTourney
       end
     ensure
       battle.net_cleanup
+      NetworkBattleLog.close(battle.instance_variable_get(:@tourney_timed_out) ? "timed out" : "decision #{battle.decision}") rescue nil
     end
 
     my_remaining = 0
@@ -775,17 +790,27 @@ class Battle::TourneyPvP < Battle::NetworkPvP
     @net_cbs = []
     reg = lambda { |ev, &blk| @net_cbs << [ev, NetworkClient.on(ev, &blk)] }
     reg.call('tourney_moves_ready') do |d|
+      next unless _this_match?(d)
       @current_turn_seed    = d['turn_seed']
-      @net_opp_move_pending = d['opp_move']
+      # by the battler it's for (Battle::NetworkAI looks it up that way since
+      # duels went doubles-ready): a tournament is singles, theirs is battler 1.
+      # (A bare move here was never found: their Pokémon never moved on our screen.)
+      @net_opp_move_pending = d['opp_move'] ? { 1 => d['opp_move'] } : {}
       @net_moves_ready      = true
     end
-    reg.call('tourney_opp_switch_result') { |d| @opp_switch_queue << d['party_slot'].to_i }
-    reg.call('tourney_timeout')           { |_d| @tourney_timed_out = true; @battle_ended_ext = true }
+    reg.call('tourney_opp_switch_result') { |d| @opp_switch_queue << d['party_slot'].to_i if _this_match?(d) }
+    reg.call('tourney_timeout')           { |d| (@tourney_timed_out = true; @battle_ended_ext = true) if _this_match?(d) }
     reg.call('tourney_match_over')        { |d| _match_over(d) }
-    reg.call('tourney_disqualified')      { |_d| @tourney_ended = true; @battle_ended_ext = true }
+    reg.call('tourney_disqualified')      { |d| (@tourney_ended = true; @battle_ended_ext = true) if _this_match?(d) }
     reg.call('disconnected')              { |_| @lost_connection = true; @battle_ended_ext = true }
-    reg.call('tourney_hp_sync')           { |d| @hp_sync_data = d['hp']; @hp_sync_received = true }
-    reg.call('tourney_hp_update')         { |d| @hp_update_queue << d }
+    reg.call('tourney_hp_sync')           { |d| (@hp_sync_data = d['hp']; @hp_sync_received = true) if _this_match?(d) }
+    reg.call('tourney_hp_update')         { |d| @hp_update_queue << d if _this_match?(d) }
+  end
+
+  # a message for another match (an older one, or someone else's) is ignored;
+  # one without a battle_id (an older server) is taken as this match's
+  def _this_match?(d)
+    !d.is_a?(Hash) || d['battle_id'].nil? || d['battle_id'] == @battle_id
   end
 
   # the server decided it (a forfeit, a disconnect, the other game's report)
@@ -804,7 +829,8 @@ class Battle::TourneyPvP < Battle::NetworkPvP
   def _net_send_my_choice
     c = @choices[0]
     data = case c[0]
-           when :UseMove   then { 'action' => 'fight',  'move_index' => c[1], 'target_index' => c[3] }
+           when :UseMove   then { 'action' => 'fight',  'move_index' => c[1], 'target_index' => c[3],
+                                  'mega' => pbRegisteredMegaEvolution?(0) }
            when :SwitchOut then { 'action' => 'switch', 'party_slot' => c[1] }
            when :Run       then { 'action' => 'run' }
            else                 { 'action' => 'forced' }
@@ -922,6 +948,7 @@ NetworkClient.on('tourney_bracket') do |data|
 end
 
 NetworkClient.on('tourney_match_over') do |data|
+  NetworkTourney._match_ended(data['battle_id'])
   winner = data['winner'] || '???'
   if data['result'] == 'won'
     unless data['final']
@@ -949,6 +976,7 @@ NetworkClient.on('tourney_complete') do |data|
 end
 
 NetworkClient.on('tourney_disqualified') do |data|
+  NetworkTourney._match_ended(data['battle_id'])
   NetworkTourney.notice(_INTL("You were disqualified from the tournament.\nReason: {1}", data['reason'] || _INTL("unknown")))
 end
 
